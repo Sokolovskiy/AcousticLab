@@ -210,6 +210,7 @@ class FileSource:
         self._stop = threading.Event()
         self._lock = threading.Lock()
         self._seek = None
+        self.epoch = 0
         self.thread = None
 
     def start(self):
@@ -219,6 +220,7 @@ class FileSource:
     def seek(self, seconds):
         with self._lock:
             self._seek = min(max(0, int(seconds * self.rate)), self.frames)
+            self.epoch += 1
 
     def _run(self):
         output = None
@@ -231,10 +233,11 @@ class FileSource:
                 while not self._stop.is_set():
                     with self._lock:
                         seek, self._seek = self._seek, None
+                        if seek is not None:
+                            epoch = self.epoch
                     if seek is not None:
                         f.seek(seek)
                         self.position = seek / self.rate
-                        epoch += 1
                         if output:
                             output.abort()
                             output.start()

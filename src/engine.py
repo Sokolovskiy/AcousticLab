@@ -16,34 +16,54 @@ class InferenceWorker:
     def __init__(self, adapter, on_result, on_error, queue_size=2):
         self.adapter, self.on_result, self.on_error = adapter, on_result, on_error
         self.queue = LatestQueue(queue_size)
-        self.enabled = True
+        self._context_lock = threading.Lock()
+        self._enabled = True
+        self.generation = 0
         self.stop_event = threading.Event()
         self.thread = threading.Thread(target=self.run, name=adapter.name, daemon=False)
         self.latencies = deque(maxlen=1000)
         self.thread.start()
 
     def submit(self, window):
-        if self.enabled:
-            self.queue.put(window)
+        with self._context_lock:
+            if self._enabled:
+                self.queue.put((self.generation, window))
+
+    @property
+    def enabled(self):
+        with self._context_lock:
+            return self._enabled
+
+    @enabled.setter
+    def enabled(self, enabled):
+        with self._context_lock:
+            if enabled != self._enabled:
+                self.generation += 1
+                self._enabled = enabled
+                self.queue.clear()
 
     def run(self):
         while not self.stop_event.is_set():
             try:
-                window = self.queue.get()
+                generation, window = self.queue.get()
             except queue.Empty:
                 continue
             if not self.enabled:
                 self.queue.queue.task_done()
                 continue
             try:
-                result = self.adapter.predict(window)
+                result = replace(self.adapter.predict(window), generation=generation)
                 self.latencies.append(result.total_ms)
-                if self.enabled and not self.stop_event.is_set():
+                if self.enabled and generation == self.generation and not self.stop_event.is_set():
                     self.on_result(result)
             except Exception as exc:
-                self.enabled = False
-                self.queue.clear()
-                self.on_error(f"{self.adapter.name}: {exc}")
+                with self._context_lock:
+                    current = generation == self.generation
+                    if current:
+                        self._enabled = False
+                        self.queue.clear()
+                if current:
+                    self.on_error(f"{self.adapter.name}: {exc}")
             finally:
                 self.queue.queue.task_done()
 

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="6" time="4.484" timestamp="2026-12-12T19:08:44.232158+02:00" hostname="Sokolovskyi"><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_old_session_is_rejected" time="1.104" /><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_stopped_session_is_not_displayed" time="0.324" /><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_capture_old_epoch_is_not_displayed" time="0.327" /><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_file_old_epoch_can_be_displayed_observed_gap" time="0.320"><failure message="AttributeError: 'FileSource' object has no attribute 'epoch'">window = &lt;src.ui.main_window.MainWindow(0x282fcd6e990) at 0x00000282FD0D5680&gt;
+
+    def test_file_old_epoch_can_be_displayed_observed_gap(window):
+        # The live FileSource does not expose an epoch to receive; emulate a post-seek source.
+        window.source = FileSource.__new__(FileSource)
+        window.source.position = 10.
+        p = prediction(window,0)
+&gt;       window.receive(window.session,p)
+
+research\classification_error_audit\test_ui_diagnostics.py:69:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;src.ui.main_window.MainWindow(0x282fcd6e990) at 0x00000282FD0D5680&gt;
+session = 0
+prediction = Prediction(model='YAMNet FP32', window=AudioWindow(samples=array([0., 0., 0., ..., 0., 0., 0.]), rate=48000, start=0, ...[0., 0., 0., ..., 0., 0., 0.],
+       [0., 0., 0., ..., 0., 0., 0.]]), padding_seconds=0.0, queue_ms=0.0, generation=0)
+
+    def receive(self, session, prediction):
+        if session != self.session or self._stop_pending or self._session_stopped:
+            return
+        index = next((i for i, a in enumerate(self.adapters) if a.name == prediction.model), None)
+        if index is None:
+            return
+        panel = self.panels[index]
+        if not panel.enable.isChecked() or prediction.generation != panel.processing_generation:
+            return
+&gt;       if isinstance(self.source, FileSource) and prediction.window.epoch != self.source.epoch:
+E       AttributeError: 'FileSource' object has no attribute 'epoch'
+
+src\ui\main_window.py:628: AttributeError</failure></testcase><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_disabled_panel_can_receive_queued_result_observed_gap" time="0.343"><failure message="AssertionError: assert Prediction(model='YAMNet FP32', window=AudioWindow(samples=array([0., 0., 0., ..., 0., 0., 0.]), rate=48000, start=0, ...[0., 0., 0., ..., 0., 0., 0.],\n       [0., 0., 0., ..., 0., 0., 0.]]), padding_seconds=0.0, queue_ms=0.0, generation=0) is Prediction(model='YAMNet FP32', window=AudioWindow(samples=array([0., 0., 0., ..., 0., 0., 0.]), rate=48000, start=0, ...[0., 0., 0., ..., 0., 0., 0.],\n       [0., 0., 0., ..., 0., 0., 0.]]), padding_seconds=0.0, queue_ms=0.0, generation=0)">window = &lt;src.ui.main_window.MainWindow(0x282fd76f0c0) at 0x00000282FBDB5000&gt;
+
+    def test_disabled_panel_can_receive_queued_result_observed_gap(window):
+        p = prediction(window)
+        window.receive(window.session,p)
+        window.panels[0].enable.setChecked(False)
+        assert window.panels[0].prediction is p
+        late = prediction(window)
+        late.completed = p.completed + .1
+        window.receive(window.session,late)
+&gt;       assert window.latest[0] is late
+E       AssertionError: assert Prediction(model='YAMNet FP32', window=AudioWindow(samples=array([0., 0., 0., ..., 0., 0., 0.]), rate=48000, start=0, ...[0., 0., 0., ..., 0., 0., 0.],\n       [0., 0., 0., ..., 0., 0., 0.]]), padding_seconds=0.0, queue_ms=0.0, generation=0) is Prediction(model='YAMNet FP32', window=AudioWindow(samples=array([0., 0., 0., ..., 0., 0., 0.]), rate=48000, start=0, ...[0., 0., 0., ..., 0., 0., 0.],\n       [0., 0., 0., ..., 0., 0., 0.]]), padding_seconds=0.0, queue_ms=0.0, generation=0)
+
+research\classification_error_audit\test_ui_diagnostics.py:82: AssertionError</failure></testcase><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_topk_can_hide_accepted_multilabel_without_mutating_scores" time="0.567" /></testsuite></testsuites>

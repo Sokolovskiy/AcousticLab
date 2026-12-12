@@ -492,6 +492,7 @@ class MainWindow(W.QMainWindow):
         self._capture_display_state = None
         for i, panel in enumerate(self.panels):
             self.engine.workers[i].enabled = panel.enable.isChecked()
+            panel.processing_generation = self.engine.workers[i].generation
             panel.clear_prediction("BUFFERING" if panel.enable.isChecked() else "DISABLED",
                                    "Buffering audio…" if panel.enable.isChecked() else "Disabled")
         try:
@@ -578,10 +579,12 @@ class MainWindow(W.QMainWindow):
 
     def toggle_model(self, index, enabled):
         self.log_display()
+        panel = self.panels[index]
+        panel.processing_generation += 1
         if self.engine:
             worker = self.engine.workers[index]
             worker.enabled = enabled
-            worker.queue.clear()
+            panel.processing_generation = worker.generation
         self.panels[index].state.setText("● READY" if enabled and self.adapters else "DISABLED")
 
     def clear_current_results(self, state, message, detail):
@@ -614,11 +617,21 @@ class MainWindow(W.QMainWindow):
             self.banner.setText(f"Running · Buffering {self.settings.window_seconds:g} s of contiguous source audio.")
 
     def receive(self, session, prediction):
-        if session != self.session:
+        if session != self.session or self._stop_pending or self._session_stopped:
             return
         index = next((i for i, a in enumerate(self.adapters) if a.name == prediction.model), None)
         if index is None:
             return
+        panel = self.panels[index]
+        if not panel.enable.isChecked() or prediction.generation != panel.processing_generation:
+            return
+        if isinstance(self.source, FileSource) and prediction.window.epoch != self.source.epoch:
+            return
+        if isinstance(self.source, CaptureSource) and self.engine is not None:
+            state, epoch = self.engine.source_activity()
+            if state != "live" or prediction.window.epoch != epoch:
+                return
+        self.update_capture_display(time.monotonic())
         decision = self.panels[index].detection_policy.decide(self.adapters[index], prediction.window)
         effective = (prediction.window.rate, round(prediction.window.end - prediction.window.start, 9),
                      tuple(decision.thresholds.tolist()), decision.profile_active)
@@ -628,20 +641,13 @@ class MainWindow(W.QMainWindow):
                                thresholds=list(effective[2]), profile_active=decision.profile_active,
                                note=decision.note)
             self._logged_thresholds = effective
-        self.update_capture_display(time.monotonic())
-        show_current = not self._stop_pending and not self._session_stopped
-        if isinstance(self.source, CaptureSource) and self.engine is not None:
-            state, epoch = self.engine.source_activity()
-            show_current = show_current and state == "live" and prediction.window.epoch == epoch
-        if show_current:
-            self.latest[index] = prediction
-            self.panels[index].set_prediction(prediction)
+        self.latest[index] = prediction
+        self.panels[index].set_prediction(prediction)
         self.traces[index].append(prediction)
-        if show_current:
-            image = self.mel_images[index]
-            image.setImage(prediction.mel, autoLevels=True)
-            image.setRect(QtCore.QRectF(0, 0, prediction.mel.shape[1], prediction.mel.shape[0]))
-            self.mel_plots[index].autoRange()
+        image = self.mel_images[index]
+        image.setImage(prediction.mel, autoLevels=True)
+        image.setRect(QtCore.QRectF(0, 0, prediction.mel.shape[1], prediction.mel.shape[0]))
+        self.mel_plots[index].autoRange()
         if self.tabs.currentIndex() == 1:
             self.refresh_classes()
         self.refresh_trace()

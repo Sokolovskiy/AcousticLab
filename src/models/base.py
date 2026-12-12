@@ -39,6 +39,7 @@ class Prediction:
     mel: np.ndarray
     padding_seconds: float = 0.0
     queue_ms: float = 0.0
+    generation: int = 0
 
     @property
     def total_ms(self):

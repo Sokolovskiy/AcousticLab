@@ -1,4 +1,6 @@
 """Freeze operational identity, preprocessing, outputs and session evidence."""
+import ast
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -18,6 +20,16 @@ AUDIT = ROOT / 'reports/regression-audit-20261212-01/run-01'
 
 def test_frozen_preprocessing_and_regression_evidence():
     references = json.loads((ROOT / 'tests/baseline-reference.json').read_text())
+    lifecycle = json.loads((ROOT / 'tests/stale-inference-reference.json').read_text())
+    assert set(lifecycle) == {'src/audio.py', 'src/engine.py'}
+    for path, record in lifecycle.items():
+        assert references[path] == record['previous_sha256']
+        tree = ast.parse((ROOT / path).read_text(encoding='utf-8'))
+        frozen = {node.name: hashlib.sha256(ast.dump(node, include_attributes=False).encode()).hexdigest()
+                  for node in tree.body if isinstance(node, (ast.ClassDef, ast.FunctionDef))
+                  and node.name in record['frozen_ast']}
+        assert frozen == record['frozen_ast'], path
+        references[path] = record['sha256']
     for path, expected in references.items():
         assert sha256(ROOT / path) == expected, path
 

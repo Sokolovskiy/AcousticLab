@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "initial_head": "64cd6a5f8cce066d76debe2a2b28580568ce2152",
+  "protected_unchanged": 2379,
+  "research_unchanged": 1815,
+  "registered_models_verified": 30,
+  "intentional_protected_changes": [
+    "tests/test_baseline_recovery.py"
+  ],
+  "source_sha256": {
+    "src/audio.py": "686e800f8d98d340b32bea743dd491ccf2ea5d2fa9bec716624d48069da976e3",
+    "src/engine.py": "8e63186d2a0bd75ffdb021b098385d771ea3b39c1b053e5b14a590501002ab0e",
+    "src/models/base.py": "bba6cc9808519f435cbb4fa119f7102aa07d55475c8f3a33aeb536d9575b9b5a",
+    "src/ui/main_window.py": "e239999a8d3097ccfd001b46098724ea597003c22e069b1acfb3cb12d747632c",
+    "src/ui/widgets.py": "27386593874b9bf57d4273d7c98a5a0b9a5b3c3e72b71a8ccadc4c967614a6fb",
+    "tests/test_baseline_recovery.py": "12a36106f4af6b944d2a3b0b18bb77298b3af3bcb08f168f15a456a6929f347c",
+    "tests/test_stale_inference.py": "430f4c2f704c1cfdda92ff223071740319f94986cbaf3960f1a120cde69fc11e",
+    "tests/stale-inference-reference.json": "621f3e7e0d8e60b6f98b691e8a3f9d5b08e5dc87e5db0a915ddbc781c7a4992b"
+  },
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0"
+}

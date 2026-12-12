@@ -182,6 +182,7 @@ class ModelPanel(W.QFrame):
         body.addLayout(results, 5)
         layout.addLayout(body)
         self.adapter = self.prediction = None
+        self.processing_generation = 0
         self.completed_times = []
 
     def set_live_settings(self, settings):

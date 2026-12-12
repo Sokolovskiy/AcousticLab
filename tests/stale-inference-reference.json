@@ -1,0 +1,21 @@
+{
+  "src/audio.py": {
+    "previous_sha256": "9fbddf9bf1db2689d659552626e03eae1575e7028c252e2660bec97ec7e0caf9",
+    "sha256": "686e800f8d98d340b32bea743dd491ccf2ea5d2fa9bec716624d48069da976e3",
+    "frozen_ast": {
+      "AudioBlock": "ef2ae5697dd13ddb4f3dffb49e6a77e03d6bb0286551b704937539892863118d",
+      "AudioWindow": "5e7c8799324f807310026de78e82673c261229965614a7d49cf6033d9081d96e",
+      "LatestQueue": "21f1ccf516a2880c2cb4ce0af4326dce205625d3d501cd15263f667d6337811e",
+      "WindowBuffer": "6f386fa272ec47b2f8a8fb655a84ac54431bdd99b04178fd5808053443cc39ec",
+      "input_devices": "1797e9d58490aafee41db6037d6044ce59ac8382f4e8eb38d1bcaaadf0c12dd4",
+      "CaptureSource": "cb67e640ca67f0cb6c1e54f36751eab63df96da1182b135f3423c4642c0f4649"
+    }
+  },
+  "src/engine.py": {
+    "previous_sha256": "75716b0662aaa5216f2af33d601f74ec342409aaf589efe30e0d0862cc53be50",
+    "sha256": "8e63186d2a0bd75ffdb021b098385d771ea3b39c1b053e5b14a590501002ab0e",
+    "frozen_ast": {
+      "Engine": "33c2bc865c16ef65c5e0264e663e5de3b01e180f746d611cb5a644012f75cb28"
+    }
+  }
+}
