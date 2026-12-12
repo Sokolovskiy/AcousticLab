@@ -1,0 +1,7 @@
+{
+  "reason": "Before quality analysis: use measured sequential median E2E per model/config for causal readiness; concurrent shard component times are retained as raw diagnostics only. Full-input reflect/repeat use baseline runtime because no natural short clips exist.",
+  "method": "Offline replay of observed scores at window end plus independently measured median desktop E2E; not a physical streaming-latency measurement",
+  "previous_analysis_sha256": "436b843ef618dcd0951a2d3a3e61b03423b7d6da0bc5d8c48b12182065b5bcfc",
+  "final_analysis_sha256": "15a3c3081a9befc730cb3d6653d6f2332013d4368966918f4e7be3e8c6e8cbc7",
+  "quality_results_examined": false
+}

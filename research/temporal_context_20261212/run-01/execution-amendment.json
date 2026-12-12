@@ -1,0 +1,7 @@
+{
+  "reason": "Disjoint source scheduling only; preserve completed files; no protocol or model changes; main-loop timings under concurrency are descriptive only, separate sequential end-to-end benchmark required",
+  "completed_records": 9,
+  "shards": 3,
+  "resume_sha256": "0ce4575a779bd537ec4efa7dd2103e1663a825edd0fa67a6bd3fe7f1c5ae7d37",
+  "original_study_sha256": "f3f85300a82e4dbacae9039121e79b60bb9ab0555d516a58356612db49858095"
+}

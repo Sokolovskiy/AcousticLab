@@ -1,0 +1,15 @@
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\backend.py:1398: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\layers\normalization\batch_normalization.py:979: The name tf.nn.fused_batch_norm is deprecated. Please use tf.compat.v1.nn.fused_batch_norm instead.
+
+1 / 105 FSD50K 393509 unique windows 8
+2 / 105 FSD50K 408810 unique windows 177
+3 / 105 FSD50K 121556 unique windows 451
+4 / 105 FSD50K 205597 unique windows 162
+5 / 105 FSD50K 2538 unique windows 233
+6 / 105 FSD50K 365060 unique windows 276
+7 / 105 FSD50K 161214 unique windows 445
+8 / 105 FSD50K 335082 unique windows 153
+9 / 105 FSD50K 185258 unique windows 91

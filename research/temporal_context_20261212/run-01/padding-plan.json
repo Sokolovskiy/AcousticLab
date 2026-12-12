@@ -1,0 +1,607 @@
+{
+  "parent_plan_sha256": "0434046bfae81561a17f83c300504e5e0e5c49d6e897ac1c3c745c384129ec7a",
+  "script_sha256": "13cd5034e72d8ab97fe51d674321d59f5262b62a5c2fa7f9da76842d712c3d34",
+  "reason": "No naturally short recordings in the frozen main subset; predefined diagnostic crops, no parameter selection",
+  "crop_seconds": [
+    0.25,
+    0.495,
+    0.75
+  ],
+  "policies": [
+    "zero",
+    "reflect",
+    "repeat"
+  ],
+  "records": [
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fx2yDgMqYJA",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fx2yDgMqYJA.flac",
+      "sha256": "c9ad78321d506167cbd6479ce6203d4454603735b070f8bb2e650ec6ae9bf6fa",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 0.252,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/02x984l",
+          "index": 406
+        },
+        {
+          "start": 1.654,
+          "end": 3.543,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 4.378,
+          "end": 5.48,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 5.921,
+          "end": 6.646,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 7.449,
+          "end": 7.748,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 7.984,
+          "end": 8.181,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 8.425,
+          "end": 9.339,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        406
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fx2yDgMqYJA",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "LweDKxCcXAI",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LweDKxCcXAI.flac",
+      "sha256": "3d32c44b164ee08126dfcfc75a29b579188703208b18ad4829d23f2b8b76001c",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.02,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 0.095,
+          "end": 0.502,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 0.788,
+          "end": 1.046,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 1.304,
+          "end": 2.716,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 3.116,
+          "end": 4.236,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 4.623,
+          "end": 5.241,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 5.642,
+          "end": 6.361,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 6.477,
+          "end": 7.06,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 7.074,
+          "end": 8.16,
+          "mid": "/m/039jq",
+          "index": 435
+        },
+        {
+          "start": 7.101,
+          "end": 8.14,
+          "mid": "/m/07rn7sz",
+          "index": 437
+        },
+        {
+          "start": 7.108,
+          "end": 8.14,
+          "mid": "/m/07pc8lb",
+          "index": 464
+        },
+        {
+          "start": 8.276,
+          "end": 9.348,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 9.837,
+          "end": 10.0,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        132,
+        435,
+        437,
+        464
+      ],
+      "source_url": "https://www.youtube.com/watch?v=LweDKxCcXAI",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "G98iAL8N1IM",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G98iAL8N1IM.flac",
+      "sha256": "24f4cef0cc7323894bb5e66cad93e87e6f42c862b4cead5993e8cad727c8dcfc",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 1.772,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/t/dd00067",
+          "index": 343
+        },
+        {
+          "start": 2.425,
+          "end": 10.0,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        343
+      ],
+      "source_url": "https://www.youtube.com/watch?v=G98iAL8N1IM",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "GFg6BowJgh0",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\GFg6BowJgh0.flac",
+      "sha256": "f53f5e2ad5628c418b588d1618d554ec33e29c124d695c6e7a50655155bb6f28",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.021,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 1.206,
+          "end": 4.806,
+          "mid": "/m/01d380",
+          "index": 419
+        },
+        {
+          "start": 1.232,
+          "end": 4.859,
+          "mid": "/m/0_ksk",
+          "index": 418
+        },
+        {
+          "start": 1.232,
+          "end": 4.87,
+          "mid": "/m/07k1x",
+          "index": 412
+        },
+        {
+          "start": 6.134,
+          "end": 9.511,
+          "mid": "/m/0_ksk",
+          "index": 418
+        },
+        {
+          "start": 6.139,
+          "end": 9.501,
+          "mid": "/m/01d380",
+          "index": 419
+        },
+        {
+          "start": 6.139,
+          "end": 9.533,
+          "mid": "/m/07k1x",
+          "index": 412
+        }
+      ],
+      "expected": [
+        132,
+        412,
+        418,
+        419
+      ],
+      "source_url": "https://www.youtube.com/watch?v=GFg6BowJgh0",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "71KE7B1vvdI",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\71KE7B1vvdI.flac",
+      "sha256": "d524e2387af5219d020d90d25be1de6fc75aa2d237c8c1ed37292e2841a79981",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=71KE7B1vvdI",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "FzG8ZQAhKrE",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FzG8ZQAhKrE.flac",
+      "sha256": "46b20602008fc9de06050a56f34fee87d77a136110869e779becb7577e450856",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.02,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=FzG8ZQAhKrE",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "G2XmUYSvXIM",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G2XmUYSvXIM.flac",
+      "sha256": "618d77056d7d9c8805ab1e71354bb46df40fcfa534fdcc9b782561d7fe4aef57",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.007,
+          "end": 10.0,
+          "mid": "/m/07pqc89",
+          "index": 444
+        },
+        {
+          "start": 0.027,
+          "end": 10.0,
+          "mid": "/m/04k94",
+          "index": 438
+        },
+        {
+          "start": 0.041,
+          "end": 10.0,
+          "mid": "/m/0838f",
+          "index": 282
+        },
+        {
+          "start": 2.437,
+          "end": 10.0,
+          "mid": "/t/dd00066",
+          "index": 342
+        },
+        {
+          "start": 2.485,
+          "end": 10.0,
+          "mid": "/m/07yv9",
+          "index": 294
+        },
+        {
+          "start": 2.512,
+          "end": 10.0,
+          "mid": "/m/012f08",
+          "index": 300
+        },
+        {
+          "start": 3.836,
+          "end": 10.0,
+          "mid": "/m/07q2z82",
+          "index": 347
+        }
+      ],
+      "expected": [
+        282,
+        294,
+        300,
+        342,
+        347,
+        438,
+        444
+      ],
+      "source_url": "https://www.youtube.com/watch?v=G2XmUYSvXIM",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "3T8XhCkaA8M",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3T8XhCkaA8M.flac",
+      "sha256": "409ae134690d15810d0263fc73fa9b6cb706d3665cecb207e053dcec038204d7",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/02rlv9",
+          "index": 298
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/0838f",
+          "index": 282
+        },
+        {
+          "start": 0.929,
+          "end": 0.937,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 3.787,
+          "end": 3.803,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 4.764,
+          "end": 4.78,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 7.15,
+          "end": 7.157,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 8.197,
+          "end": 8.213,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 9.684,
+          "end": 9.739,
+          "mid": "/m/07qjznt",
+          "index": 401
+        }
+      ],
+      "expected": [
+        282,
+        298,
+        401
+      ],
+      "source_url": "https://www.youtube.com/watch?v=3T8XhCkaA8M",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "LtFHLdluyzM",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LtFHLdluyzM.flac",
+      "sha256": "495319f4e6f3fddf8270c1e56b0bd9f95bbc54e75ee718f01f13862e455c9333",
+      "duration_seconds": 9.0735,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.081,
+          "end": 9.079,
+          "mid": "/m/0838f",
+          "index": 282
+        },
+        {
+          "start": 0.748,
+          "end": 1.022,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 1.253,
+          "end": 1.521,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 2.281,
+          "end": 2.518,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 3.733,
+          "end": 5.683,
+          "mid": "/m/07rrlb6",
+          "index": 439
+        },
+        {
+          "start": 4.026,
+          "end": 4.736,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 4.879,
+          "end": 4.991,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 5.197,
+          "end": 5.34,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 6.194,
+          "end": 6.711,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 6.879,
+          "end": 7.503,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 7.515,
+          "end": 7.895,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 8.063,
+          "end": 8.288,
+          "mid": "/m/0bt9lr",
+          "index": 69
+        },
+        {
+          "start": 8.817,
+          "end": 9.079,
+          "mid": "/m/01j3sz",
+          "index": 13
+        }
+      ],
+      "expected": [
+        13,
+        69,
+        70,
+        282,
+        439
+      ],
+      "source_url": "https://www.youtube.com/watch?v=LtFHLdluyzM",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fz99QvWup20",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fz99QvWup20.flac",
+      "sha256": "0f019d8d1486ddeeacc5096e2369736ca582465710310c7ca24dbf1ccec3799b",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/06mb1",
+          "index": 283
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/t/dd00038",
+          "index": 285
+        },
+        {
+          "start": 0.016,
+          "end": 10.0,
+          "mid": "/m/07r10fb",
+          "index": 284
+        },
+        {
+          "start": 1.0,
+          "end": 1.795,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 2.992,
+          "end": 3.386,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 4.268,
+          "end": 4.953,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 5.819,
+          "end": 6.543,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 8.244,
+          "end": 9.189,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        }
+      ],
+      "expected": [
+        12,
+        283,
+        284,
+        285
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fz99QvWup20",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    }
+  ],
+  "positive_truth": "Only annotated events covering the entire [0,crop_length) interval; no negative labels or window inheritance",
+  "interpretation": "Derived recordings, not independent sources; padding quality claims limited to positive Top-k"
+}

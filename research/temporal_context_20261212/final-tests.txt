@@ -1,0 +1,28 @@
+........................................................................ [ 45%]
+........................................................................ [ 91%]
+.............                                                            [100%]
+============================== warnings summary ===============================
+tests/test_fp32_adapter.py::test_fp32_adapter_reproduces_original_waveform_model
+tests/test_integration.py::test_efficientat_matches_official_forward
+  C:\Projects\AcousticLab\.venv\Lib\site-packages\torchvision\ops\misc.py:120: UserWarning: Don't use ConvNormActivation directly, please use Conv2dNormActivation and Conv3dNormActivation instead.
+    warnings.warn(
+
+tests/test_improved_yamnet_int8.py: 4 warnings
+tests/test_integration.py: 56 warnings
+  C:\Users\SumFa\AppData\Local\Programs\Python\Python311\Lib\random.py:362: DeprecationWarning: non-integer arguments to randrange() have been deprecated since Python 3.10 and will be removed in a subsequent version
+    return self.randrange(a, b+1)
+
+tests/test_integration.py::test_inference_runs_with_network_disabled
+  C:\Projects\AcousticLab\.venv\Lib\site-packages\torch\functional.py:704: UserWarning: stft with return_complex=False is deprecated. In a future pytorch release, stft will return complex tensors for all inputs, and return_complex=False will raise an error.
+  Note: you can still call torch.view_as_real on the complex output to recover the old return format. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\SpectralOps.cpp:878.)
+    return _VF.stft(  # type: ignore[attr-defined]
+
+tests/test_integration.py::test_inference_runs_with_network_disabled
+tests/test_integration.py::test_efficientat_matches_official_forward
+tests/test_integration.py::test_real_model_benchmark_and_evaluation
+  C:\Projects\AcousticLab\vendor\efficientat\models\preprocess.py:56: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+    with torch.cuda.amp.autocast(enabled=False):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\Projects\AcousticLab\research\temporal_context_20261212\final-tests.xml -
+157 passed, 66 warnings in 70.06s (0:01:10)

@@ -1,0 +1,8 @@
+{
+  "script_sha256": "f445853522093538bf6cfd5300ac418e7e160e82d89c5deb417af50912b02bca",
+  "repeats": 30,
+  "warmup": 3,
+  "execution": "Sequential, after all quality shards and tests finish",
+  "source": "First AudioSetStrong record in the frozen main plan",
+  "direct_e2e": "Mono and resample, mel frontend, all patch calls, aggregation; excludes decode/load/init"
+}

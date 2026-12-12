@@ -1,0 +1,21 @@
+{
+  "parent_plan_sha256": "0434046bfae81561a17f83c300504e5e0e5c49d6e897ac1c3c745c384129ec7a",
+  "script_sha256": "7525233f70cbfd363c385d292b4349000b848c82f366d8099154389f95165e51",
+  "labels": [
+    "Cough",
+    "Sneeze",
+    "Finger snapping",
+    "Clapping",
+    "Slam",
+    "Knock",
+    "Tap",
+    "Burst, pop",
+    "Shatter",
+    "Thump, thud",
+    "Tick",
+    "Thunk",
+    "Clang"
+  ],
+  "duration": "Strictly less than 1 second, based only on annotations",
+  "caveat": "Semantic operational subgroup; waveform impulses not manually adjudicated; truncated annotations possible; overlaps with intermittent"
+}

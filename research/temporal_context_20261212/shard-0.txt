@@ -1,0 +1,38 @@
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\backend.py:1398: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\layers\normalization\batch_normalization.py:979: The name tf.nn.fused_batch_norm is deprecated. Please use tf.compat.v1.nn.fused_batch_norm instead.
+
+10 / 105 FSD50K 94213 unique windows 346
+13 / 105 FSD50K 152717 unique windows 34
+16 / 105 FSD50K 332563 unique windows 49
+19 / 105 FSD50K 41864 unique windows 26
+22 / 105 FSD50K 214006 unique windows 106
+25 / 105 FSD50K 380812 unique windows 106
+28 / 105 FSD50K 425684 unique windows 82
+31 / 105 FSD50K 122491 unique windows 65
+34 / 105 FSD50K 117238 unique windows 8
+37 / 105 FSD50K 354023 unique windows 266
+40 / 105 FSD50K 347562 unique windows 280
+43 / 105 FSD50K 410868 unique windows 41
+46 / 105 FSD50K 218418 unique windows 217
+49 / 105 FSD50K 408703 unique windows 336
+52 / 105 FSD50K 191732 unique windows 91
+55 / 105 FSD50K 331907 unique windows 362
+58 / 105 FSD50K 253760 unique windows 265
+61 / 105 FSD50K 404684 unique windows 457
+64 / 105 FSD50K 147321 unique windows 153
+67 / 105 AudioSetStrong LweDKxCcXAI unique windows 145
+70 / 105 AudioSetStrong 71KE7B1vvdI unique windows 145
+73 / 105 AudioSetStrong 3T8XhCkaA8M unique windows 145
+76 / 105 AudioSetStrong Fz1SAYd7js0 unique windows 145
+79 / 105 AudioSetStrong LpJtRZl0uC4 unique windows 145
+82 / 105 AudioSetStrong Fz2VI-6exXU unique windows 145
+85 / 105 AudioSetStrong FtTzkBlkLJ4 unique windows 145
+88 / 105 AudioSetStrong 7GjdyxNBxZQ unique windows 145
+91 / 105 AudioSetStrong -22tna7KHzI unique windows 131
+94 / 105 AudioSetStrong 2mkJkrFeqjc unique windows 145
+97 / 105 AudioSetStrong M5sptjrboqA unique windows 145
+100 / 105 AudioSetStrong GFJNgqcX7u0 unique windows 145
+103 / 105 AudioSetStrong 6tIrKWJt6OE unique windows 145

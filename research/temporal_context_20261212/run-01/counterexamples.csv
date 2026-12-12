@@ -1,0 +1,142 @@
+﻿config,model,source,group,baseline_hit,candidate_hit,baseline_label,candidate_label,expected
+context_0.495,Original_FP32,161214,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,Original_FP32,335082,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,Original_FP32,85087,doors,False,True,Hammer,Knock,Knock | Door
+context_0.495,Original_FP32,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_0.495,Original_FP32,380133,keyboard,False,True,Mechanisms,Typewriter,Typewriter | Typing
+context_0.495,Original_FP32,387909,keyboard,True,False,Typing,Door,Typewriter | Typing
+context_0.495,Original_FP32,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+context_0.495,Original_FP32,91352,music,True,False,Trumpet,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+context_0.495,Original_FP32,354023,nature,True,False,Rain,Wind,Thunder | Rain | Water | Thunderstorm
+context_0.495,Original_FP32,400869,power_tools,True,False,Tools,Water,Sawing | Speech | Tools
+context_0.495,Original_FP32,323793,power_tools,True,False,Tools,Silence,Sawing | Tools
+context_0.495,FP16,161214,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,FP16,335082,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,FP16,85087,doors,False,True,Hammer,Knock,Knock | Door
+context_0.495,FP16,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_0.495,FP16,380133,keyboard,False,True,Mechanisms,Typewriter,Typewriter | Typing
+context_0.495,FP16,387909,keyboard,True,False,Typing,Door,Typewriter | Typing
+context_0.495,FP16,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+context_0.495,FP16,91352,music,True,False,Trumpet,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+context_0.495,FP16,354023,nature,True,False,Rain,Wind,Thunder | Rain | Water | Thunderstorm
+context_0.495,FP16,400869,power_tools,True,False,Tools,Water,Sawing | Speech | Tools
+context_0.495,FP16,323793,power_tools,True,False,Tools,Silence,Sawing | Tools
+context_0.495,Improved_PTQ_INT8,161214,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,Improved_PTQ_INT8,335082,appliances,True,False,Mechanisms,Wood,Printer | Mechanisms
+context_0.495,Improved_PTQ_INT8,338404,birds,True,False,Clock,Tick,"Chirp, tweet | Tick-tock | Bird vocalization, bird call, bird song | Bird | Wild animals | Animal | Clock | Mechanisms"
+context_0.495,Improved_PTQ_INT8,72718,birds,True,False,Animal,Silence,Bird | Wild animals | Animal
+context_0.495,Improved_PTQ_INT8,214006,footsteps,True,False,Door,Silence,Run | Door
+context_0.495,Improved_PTQ_INT8,122491,music,True,False,Music,Cacophony,Keyboard (musical) | Musical instrument | Music
+context_0.495,Improved_PTQ_INT8,91352,music,True,False,Brass instrument,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+context_0.495,Improved_PTQ_INT8,354023,nature,True,False,Thunderstorm,Gurgling,Thunder | Rain | Water | Thunderstorm
+context_0.495,Improved_PTQ_INT8,240229,nature,True,False,Thunderstorm,"Whoosh, swoosh, swish",Raindrop | Thunder | Rain | Water | Thunderstorm
+context_0.495,Improved_PTQ_INT8,400869,power_tools,True,False,Tools,Water,Sawing | Speech | Tools
+context_0.495,Improved_PTQ_INT8,323793,power_tools,True,False,Tools,Silence,Sawing | Tools
+context_0.495,Improved_PTQ_INT8,85757,transport,True,False,Skateboard,Scrape,Skateboard | Vehicle
+context_0.495,Improved_PTQ_INT8,404684,water_rain,True,False,Ocean,Gurgling,"Waves, surf | Ocean | Water"
+context_0.495,INT16x8,161214,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,INT16x8,335082,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,INT16x8,85087,doors,False,True,Hammer,Knock,Knock | Door
+context_0.495,INT16x8,387909,keyboard,True,False,Typing,Door,Typewriter | Typing
+context_0.495,INT16x8,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+context_0.495,INT16x8,91352,music,True,False,Trumpet,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+context_0.495,INT16x8,354023,nature,True,False,Rain,Wind,Thunder | Rain | Water | Thunderstorm
+context_0.495,INT16x8,400869,power_tools,True,False,Tools,Water,Sawing | Speech | Tools
+context_0.495,INT16x8,323793,power_tools,True,False,Tools,Silence,Sawing | Tools
+context_0.495,QAT_trained_INT8,121556,animals,True,False,Frog,"Crying, sobbing",Cricket | Frog | Insect | Wild animals | Animal
+context_0.495,QAT_trained_INT8,161214,appliances,True,False,Printer,Silence,Printer | Mechanisms
+context_0.495,QAT_trained_INT8,335082,appliances,True,False,Mechanisms,Silence,Printer | Mechanisms
+context_0.495,QAT_trained_INT8,424791,birds,True,False,Animal,Music,"Church bell | Bird vocalization, bird call, bird song | Speech | Bird | Wild animals | Animal | Bell"
+context_0.495,QAT_trained_INT8,338404,birds,True,False,Clock,Silence,"Chirp, tweet | Tick-tock | Bird vocalization, bird call, bird song | Bird | Wild animals | Animal | Clock | Mechanisms"
+context_0.495,QAT_trained_INT8,72718,birds,True,False,Animal,Silence,Bird | Wild animals | Animal
+context_0.495,QAT_trained_INT8,85087,doors,False,True,"Inside, small room",Knock,Knock | Door
+context_0.495,QAT_trained_INT8,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_0.495,QAT_trained_INT8,380812,footsteps,True,False,"Walk, footsteps",Silence,"Walk, footsteps | Knock | Door"
+context_0.495,QAT_trained_INT8,380133,keyboard,False,True,Keys jangling,Typing,Typewriter | Typing
+context_0.495,QAT_trained_INT8,387909,keyboard,True,False,Typing,Thunk,Typewriter | Typing
+context_0.495,QAT_trained_INT8,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+context_0.495,QAT_trained_INT8,117238,music,True,False,Music,Doorbell,Tambourine | Guitar | Keyboard (musical) | Plucked string instrument | Musical instrument | Music | Percussion
+context_0.495,QAT_trained_INT8,354023,nature,True,False,Thunderstorm,Wind,Thunder | Rain | Water | Thunderstorm
+context_0.495,QAT_trained_INT8,37244,nature,True,False,Thunderstorm,Explosion,Thunder | Thunderstorm
+context_0.495,QAT_trained_INT8,400869,power_tools,True,False,Tools,Vacuum cleaner,Sawing | Speech | Tools
+context_0.495,QAT_trained_INT8,323793,power_tools,True,False,Tools,Silence,Sawing | Tools
+context_0.495,QAT_trained_INT8,408703,power_tools,False,True,"Dental drill, dentist's drill",Tools,Wood | Drill | Power tool | Tools
+context_0.495,QAT_trained_INT8,85757,transport,True,False,Skateboard,Sound effect,Skateboard | Vehicle
+context_0.495,QAT_trained_INT8,404684,water_rain,False,True,Pink noise,Water,"Waves, surf | Ocean | Water"
+context_0.495,QAT_trained_INT8,104953,water_rain,False,True,Water,Liquid,"Tap | Drip | Trickle, dribble | Toilet flush | Liquid | Pour"
+context_1.455,Original_FP32,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_1.455,FP16,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_1.455,Improved_PTQ_INT8,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+context_1.455,Improved_PTQ_INT8,91352,music,True,False,Brass instrument,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+context_1.455,Improved_PTQ_INT8,104953,water_rain,False,True,Water,Liquid,"Tap | Drip | Trickle, dribble | Toilet flush | Liquid | Pour"
+context_1.455,INT16x8,380133,keyboard,True,False,Typewriter,Mechanisms,Typewriter | Typing
+context_1.455,INT16x8,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+context_1.935,Original_FP32,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_1.935,Original_FP32,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+context_1.935,FP16,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_1.935,FP16,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+context_1.935,Improved_PTQ_INT8,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+context_1.935,Improved_PTQ_INT8,91352,music,True,False,Brass instrument,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+context_1.935,INT16x8,380133,keyboard,True,False,Typewriter,Mechanisms,Typewriter | Typing
+context_1.935,INT16x8,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+context_1.935,INT16x8,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+context_2.895,Original_FP32,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_2.895,Original_FP32,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+context_2.895,Original_FP32,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+context_2.895,FP16,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+context_2.895,FP16,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+context_2.895,FP16,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+context_2.895,Improved_PTQ_INT8,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+context_2.895,Improved_PTQ_INT8,91352,music,True,False,Brass instrument,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+context_2.895,INT16x8,380133,keyboard,True,False,Typewriter,Mechanisms,Typewriter | Typing
+context_2.895,INT16x8,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+context_2.895,INT16x8,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+context_2.895,QAT_trained_INT8,85757,transport,True,False,Skateboard,"Outside, rural or natural",Skateboard | Vehicle
+context_2.895,QAT_trained_INT8,404684,water_rain,False,True,Pink noise,Water,"Waves, surf | Ocean | Water"
+hop_0.25,Original_FP32,118984,footsteps,True,False,"Walk, footsteps",Fireworks,"Walk, footsteps | Run"
+hop_0.25,Original_FP32,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+hop_0.25,FP16,118984,footsteps,True,False,"Walk, footsteps",Fireworks,"Walk, footsteps | Run"
+hop_0.25,FP16,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+hop_0.25,Improved_PTQ_INT8,205597,animals,True,False,Animal,Vehicle,"Chirp, tweet | Cricket | Bird | Wild animals | Animal | Bird vocalization, bird call, bird song | Insect"
+hop_0.25,Improved_PTQ_INT8,91352,music,True,False,Brass instrument,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+hop_0.25,INT16x8,380133,keyboard,True,False,Typewriter,Mechanisms,Typewriter | Typing
+hop_0.25,INT16x8,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+hop_0.25,QAT_trained_INT8,205597,animals,True,False,Animal,Cat,"Chirp, tweet | Cricket | Bird | Wild animals | Animal | Bird vocalization, bird call, bird song | Insect"
+hop_1.0,Improved_PTQ_INT8,408703,power_tools,False,True,"Dental drill, dentist's drill",Tools,Wood | Drill | Power tool | Tools
+hop_1.0,Improved_PTQ_INT8,85757,transport,True,False,Skateboard,Chop,Skateboard | Vehicle
+hop_1.0,INT16x8,380133,keyboard,True,False,Typewriter,Coin (dropping),Typewriter | Typing
+hop_1.0,QAT_trained_INT8,327914,other,False,True,Speech,Laughter,"Chuckle, chortle | Giggle | Laughter"
+max_2.895,Original_FP32,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+max_2.895,Original_FP32,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+max_2.895,FP16,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+max_2.895,FP16,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+max_2.895,Improved_PTQ_INT8,122491,music,True,False,Music,"Vehicle horn, car horn, honking",Keyboard (musical) | Musical instrument | Music
+max_2.895,Improved_PTQ_INT8,104953,water_rain,False,True,Water,Liquid,"Tap | Drip | Trickle, dribble | Toilet flush | Liquid | Pour"
+max_2.895,INT16x8,380133,keyboard,True,False,Typewriter,Camera,Typewriter | Typing
+max_2.895,INT16x8,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+max_2.895,QAT_trained_INT8,72718,birds,True,False,Animal,Silence,Bird | Wild animals | Animal
+max_2.895,QAT_trained_INT8,122491,music,True,False,Music,Accordion,Keyboard (musical) | Musical instrument | Music
+max_2.895,QAT_trained_INT8,327914,other,False,True,Speech,Laughter,"Chuckle, chortle | Giggle | Laughter"
+max_2.895,QAT_trained_INT8,400869,power_tools,True,False,Tools,Vacuum cleaner,Sawing | Speech | Tools
+max_2.895,QAT_trained_INT8,400590,speech,False,True,Speech,Cheering,Applause | Screaming | Chatter | Crowd | Cheering | Clapping | Shout | Hands
+max_2.895,QAT_trained_INT8,404684,water_rain,False,True,Pink noise,Water,"Waves, surf | Ocean | Water"
+max_2.895,QAT_trained_INT8,104953,water_rain,False,True,Water,Liquid,"Tap | Drip | Trickle, dribble | Toilet flush | Liquid | Pour"
+last_2.895,Original_FP32,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+last_2.895,Original_FP32,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+last_2.895,Original_FP32,339159,speech,True,False,Speech,Rattle,Speech
+last_2.895,FP16,118984,footsteps,True,False,"Walk, footsteps",Explosion,"Walk, footsteps | Run"
+last_2.895,FP16,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+last_2.895,FP16,339159,speech,True,False,Speech,Rattle,Speech
+last_2.895,Improved_PTQ_INT8,205597,animals,True,False,Animal,Vehicle,"Chirp, tweet | Cricket | Bird | Wild animals | Animal | Bird vocalization, bird call, bird song | Insect"
+last_2.895,Improved_PTQ_INT8,91352,music,True,False,Brass instrument,"Vehicle horn, car horn, honking",Trumpet | Brass instrument | Musical instrument | Music
+last_2.895,Improved_PTQ_INT8,339159,speech,True,False,Speech,Breathing,Speech
+last_2.895,INT16x8,380133,keyboard,True,False,Typewriter,Camera,Typewriter | Typing
+last_2.895,INT16x8,37244,nature,False,True,Explosion,Thunderstorm,Thunder | Thunderstorm
+last_2.895,INT16x8,339159,speech,True,False,Speech,Snake,Speech
+last_2.895,QAT_trained_INT8,205597,animals,True,False,Animal,Cat,"Chirp, tweet | Cricket | Bird | Wild animals | Animal | Bird vocalization, bird call, bird song | Insect"
+last_2.895,QAT_trained_INT8,425684,keyboard,False,True,Silence,Typing,Computer keyboard | Typing
+last_2.895,QAT_trained_INT8,410868,other,False,True,Speech,Applause,Applause | Cheering | Clapping | Shout | Hands
+last_2.895,QAT_trained_INT8,408703,power_tools,False,True,"Dental drill, dentist's drill",Tools,Wood | Drill | Power tool | Tools
+last_2.895,QAT_trained_INT8,339159,speech,True,False,Speech,Silence,Speech
+last_2.895,QAT_trained_INT8,85757,transport,True,False,Skateboard,Crackle,Skateboard | Vehicle
+last_2.895,QAT_trained_INT8,404684,water_rain,False,True,Pink noise,Water,"Waves, surf | Ocean | Water"

@@ -1,0 +1,6 @@
+{
+  "reason": "Preserve original figures; correct mojibake dash in timeline titles and render deterministic annotation-selected Speech/Music/Rain/Cough/Bird examples; no score or metric changes",
+  "script_sha256": "8a1c640d3140ddf22d082af8e60c249fd81b01e6a0e70f338dfe24b392ceb42c",
+  "source_rule": "First Strong source in frozen plan with direct target annotation",
+  "display_rule": "Causal hold explicitly extends to EOF; future outputs hidden"
+}

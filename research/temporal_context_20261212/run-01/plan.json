@@ -1,0 +1,7281 @@
+{
+  "initial_head": "3777b1f4bd1bad83fe9b5caf68daea7b2f8b62a0",
+  "models": {
+    "Original_FP32": {
+      "path": "C:\\Projects\\AcousticLab\\models\\yamnet-reference.h5",
+      "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+      "bytes": 15296092
+    },
+    "FP16": {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\FP16.tflite",
+      "sha256": "1c617cc5d0a94e6b376297cb7d9bfc4a8575c3f4a9becb30decdc516fc46d6d7",
+      "bytes": 7484192
+    },
+    "Improved_PTQ_INT8": {
+      "path": "C:\\Projects\\AcousticLab\\models\\yamnet-live-improved-int8\\yamnet-google-verified-int8.tflite",
+      "sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+      "bytes": 4044176
+    },
+    "INT16x8": {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\INT16x8.tflite",
+      "sha256": "ab75ae25a642e0e658f5582b617841d750de9f7eb1d967384261125c8a0d7a72",
+      "bytes": 4180096
+    },
+    "QAT_trained_INT8": {
+      "path": "C:\\Projects\\AcousticLab\\research\\qat_household_20261212\\runs\\pilot-03\\QAT-trained-INT8.tflite",
+      "sha256": "0c4c53562bd9fcacba834b409f24ea3ce922cdd9088daa0173e8d6af1b3e6f12",
+      "bytes": 4049496
+    }
+  },
+  "records": [
+    {
+      "dataset": "FSD50K",
+      "source_id": "393509",
+      "group": "animals",
+      "uploader": "rubekolo",
+      "expected": [
+        127,
+        103,
+        67
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/393509/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "eac70656ff5599c4959aeadfbfd1d92964e357341a21dc142646fb0fe0fdb41a",
+      "decoded_pcm_sha256": "62ef7981ec25f9417d8201ee4008e92b2cd8364300b1da994f5e4dd6fbb31e10",
+      "rate": 44100,
+      "duration_seconds": 1.0927891156462586
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "408810",
+      "group": "animals",
+      "uploader": "Okuhle",
+      "expected": [
+        70,
+        107,
+        69,
+        68,
+        67,
+        106,
+        103
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/408810/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "1fcfb55be360cf5b31327ce5e881c221596bae8e9c5c15d88c10c0184e160c9a",
+      "decoded_pcm_sha256": "f10c26b4038e2415e5e8e634df6173ec56df77cfd917206c71b909c3977b3282",
+      "rate": 44100,
+      "duration_seconds": 12.12
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "121556",
+      "group": "animals",
+      "uploader": "sbarncar",
+      "expected": [
+        122,
+        127,
+        121,
+        103,
+        67
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/121556/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "ff311b3fe48471fb8ddf16102be80877ac80e31bcb7d4626ada4b155e1b8692e",
+      "decoded_pcm_sha256": "96e048216f88ad9b153eff674dd4a927123c135147cd228a161424161de7f30a",
+      "rate": 44100,
+      "duration_seconds": 29.429319727891155
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "205597",
+      "group": "animals",
+      "uploader": "clt008",
+      "expected": [
+        108,
+        122,
+        106,
+        103,
+        67,
+        107,
+        121
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/205597/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "d58126c1fcdf7e3e373cd7b10f925b25a51d78058481c34c0a18959ae2a4caac",
+      "decoded_pcm_sha256": "368689de48d64e3a5a61d3a42b64bcfa4b36dac4b4c79125e3906dee43a90653",
+      "rate": 44100,
+      "duration_seconds": 11.348435374149659
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "2538",
+      "group": "animals",
+      "uploader": "eliasheuninck",
+      "expected": [
+        122,
+        121,
+        103,
+        67
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/2538/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "e834b615e20f42bfbfd1f384d9127d25a53fb41c2a210fcd8739702373b3cee2",
+      "decoded_pcm_sha256": "e557cb3a4d720120e2d82c799de5dbe4cc9ad96a18e565333030436277d261c0",
+      "rate": 44100,
+      "duration_seconds": 15.630839002267575
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "365060",
+      "group": "appliances",
+      "uploader": "Ryntjie",
+      "expected": [
+        409,
+        398
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/365060/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "da699d13dba183a18207a4cc161cccf87c9930089cfe5955354f3c5c5cf78062",
+      "decoded_pcm_sha256": "1c9d48070cba48ead22254a5b95437918af5d58c863b7b26cf62b6510862451a",
+      "rate": 44100,
+      "duration_seconds": 18.44265306122449
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "161214",
+      "group": "appliances",
+      "uploader": "lolamadeus",
+      "expected": [
+        409,
+        398
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/161214/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "e4bafabbb8f57889435aa8aa41a9f5f4aa35840436330c154ddffed3b38a7f91",
+      "decoded_pcm_sha256": "36d83ff7aa487b6b58d012ccc9194089e098d5585cca9fda44e9040c468608f2",
+      "rate": 44100,
+      "duration_seconds": 28.969795918367346
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "335082",
+      "group": "appliances",
+      "uploader": "jcpolur",
+      "expected": [
+        409,
+        398
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/335082/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "d0c9e3d161262cacc4f2d72b37263639c779efdb0b1a103941ddf27281ba0c52",
+      "decoded_pcm_sha256": "b71acc73a4a712e752a580fa832157e847d7a8a8ce1aaf0a3dc501867fb2934e",
+      "rate": 44100,
+      "duration_seconds": 10.721292517006802
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "185258",
+      "group": "appliances",
+      "uploader": "ifm185",
+      "expected": [
+        409,
+        398
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/185258/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "d26437e514ab755c34838bca02e3af1e77c158846cf608412836e2fbeecf93a9",
+      "decoded_pcm_sha256": "48648e5fcfbfe209741eadb2a355a4c02b6c0db11634d387e32023c5ceed03c7",
+      "rate": 44100,
+      "duration_seconds": 6.907936507936508
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "94213",
+      "group": "appliances",
+      "uploader": "higginsdj",
+      "expected": [
+        362
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/94213/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "31d4c6ec83bc1eebc956f870a27ad6113c16edb4f65a916679ecb3b79bc1924a",
+      "decoded_pcm_sha256": "9ddee940f7efb9cfed39ce5fda70131dc272b0fe008cb1f232b8fbe684e75b15",
+      "rate": 44100,
+      "duration_seconds": 22.85156462585034
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "424791",
+      "group": "birds",
+      "uploader": "bolkmar",
+      "expected": [
+        196,
+        107,
+        0,
+        106,
+        103,
+        67,
+        195
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/424791/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "07d5562d795a8b4522c8ed9d72e05528842bbb6d23f348664761b111a421ad8c",
+      "decoded_pcm_sha256": "0e0ef8f5d055897cd3f9529b3cf0a615af78e8b28b4a6248d0dc3180ec314d76",
+      "rate": 44100,
+      "duration_seconds": 28.6
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "338404",
+      "group": "birds",
+      "uploader": "Gvido",
+      "expected": [
+        108,
+        402,
+        107,
+        106,
+        103,
+        67,
+        400,
+        398
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/338404/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "b25d28c1238ac49d64a70f6d5480fd09d1137e8c152e8a304481073a9c1768ee",
+      "decoded_pcm_sha256": "903e8d6cd017b843539d6f784217f5f4728dd657e0425737217851379fa1136b",
+      "rate": 44100,
+      "duration_seconds": 24.42222222222222
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "152717",
+      "group": "birds",
+      "uploader": "timgormly",
+      "expected": [
+        147,
+        107,
+        133,
+        132,
+        106,
+        103,
+        67
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/152717/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "e1c88a6c1ca931941b3f1b9fc599ca776f925182a3623fb90df53d3785b5479f",
+      "decoded_pcm_sha256": "e22069ff11ea5aa4597eb199368ae7048a377c223985198526ef677d78b18cea",
+      "rate": 44100,
+      "duration_seconds": 3.3749886621315195
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "96926",
+      "group": "birds",
+      "uploader": "Tomlija",
+      "expected": [
+        108,
+        107,
+        106,
+        103,
+        67
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/96926/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "c7c0545dba6b8dce785b000fd5a9a11d9b98b153094b5527b6c446509b4cce66",
+      "decoded_pcm_sha256": "b78ec23f028234f8e95840a9e71baabe5074ba06edf1520c71d7cd278bbf93aa",
+      "rate": 44100,
+      "duration_seconds": 23.208321995464853
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "72718",
+      "group": "birds",
+      "uploader": "nigelcoop",
+      "expected": [
+        106,
+        103,
+        67
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/72718/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "a035f9ef602735dadd424e555e8797baf0162e1d92d3b122a8dfe669181d1a1c",
+      "decoded_pcm_sha256": "db9c6e53fe18265d5b5337f9620462739bb00b822ca8ee5c4c68ed8f78c824f0",
+      "rate": 44100,
+      "duration_seconds": 17.011065759637187
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "332563",
+      "group": "doors",
+      "uploader": "larasark",
+      "expected": [
+        349,
+        382,
+        348
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/332563/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "a87f6fe84555341369d9bb7a5d532895ae5496d41bfc9e64380d5d760de5ead5",
+      "decoded_pcm_sha256": "8b8c2f786e33a370fd98f66ac19482df17b9a1c8a1213dcc6482a95c263449d4",
+      "rate": 44100,
+      "duration_seconds": 4.0
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "323559",
+      "group": "doors",
+      "uploader": "jameswrowles",
+      "expected": [
+        355,
+        348
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/323559/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "885bea1676a9ab2383e7b89c9df119f161ababfb78d4015f59902834256d9a02",
+      "decoded_pcm_sha256": "e7e87cf2224b7d291c41b903a56ae858b8490cacaa8c9a6843e470ff15d0a353",
+      "rate": 44100,
+      "duration_seconds": 4.654603174603174
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "397621",
+      "group": "doors",
+      "uploader": "laft2k",
+      "expected": [
+        195,
+        349,
+        348,
+        382
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/397621/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "db0b127c5f0a9c038be8c38b37a26ed551524e890e1238f7506f09561294c99c",
+      "decoded_pcm_sha256": "bf8d444ef76b0e7fa2ddb0515891c3406c4cd3fceeafe7b9ced90461ac092495",
+      "rate": 44100,
+      "duration_seconds": 6.745396825396825
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "41864",
+      "group": "doors",
+      "uploader": "kemitix",
+      "expected": [
+        356
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/41864/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "18c5596661e90c380b2567fc80805ab2101bc2fd232abed255176c5ccf549024",
+      "decoded_pcm_sha256": "d354c539deb754b84b6513fbb90f530e9d41311d97975f3c5e772d02535a9cba",
+      "rate": 44100,
+      "duration_seconds": 2.6238548752834467
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "85087",
+      "group": "doors",
+      "uploader": "gambler9",
+      "expected": [
+        353,
+        348
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/85087/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "26ed53fcd5f70246b9b8fa55fa5036044948665cf91899dd6b57d586095a85f8",
+      "decoded_pcm_sha256": "cbafab230a0a496c257440efba5e95cdaa310dd969226de469f4a38671ca6ab1",
+      "rate": 44100,
+      "duration_seconds": 1.6979591836734693
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "218999",
+      "group": "footsteps",
+      "uploader": "Yap_Audio_Production",
+      "expected": [
+        48,
+        9,
+        46,
+        6
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/218999/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "71024254fcb687c487a8d761ef9ed0024528b8dd3150424f028be646f8ab100f",
+      "decoded_pcm_sha256": "f73cc7158f6a2ad0d82aa47bcda9a25b91a8d1d8d6cfa3f0f6b6b73bc11c23c9",
+      "rate": 44100,
+      "duration_seconds": 26.72326530612245
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "214006",
+      "group": "footsteps",
+      "uploader": "Cerezaflotante",
+      "expected": [
+        46,
+        348
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/214006/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "ea3a994c17b393a3f9d4d3981397a776d7cf66ea9c6a03d7d6231676528340e7",
+      "decoded_pcm_sha256": "4a307aa04f846ab1ac90f49d8f3c750a08cb0b124dffe47a7fbd891032fbf380",
+      "rate": 44100,
+      "duration_seconds": 7.760430839002267
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "118984",
+      "group": "footsteps",
+      "uploader": "ragamuffin",
+      "expected": [
+        48,
+        46
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/118984/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "df0d7e89441551498e07571979814538439d4141ea34451250c2d68c3f390789",
+      "decoded_pcm_sha256": "390fe6315530ef5ce0f0878d6b65800a3d12e54e53ba1b1e16a0d459db15ea0a",
+      "rate": 44100,
+      "duration_seconds": 6.748843537414966
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "147345",
+      "group": "footsteps",
+      "uploader": "fuzzpapi",
+      "expected": [
+        46
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/147345/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "62ece1c22290b9eda813d6f145c235d93e9139e3de6209282aacf6ed3401a531",
+      "decoded_pcm_sha256": "d2ca4fce703a72a997e7fc11d404cb75d27c1bc7eb9b79f94d69eae5233a0fcb",
+      "rate": 44100,
+      "duration_seconds": 8.820748299319728
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "380812",
+      "group": "footsteps",
+      "uploader": "Giannisk3",
+      "expected": [
+        48,
+        353,
+        348
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/380812/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "5a3f74e3a2118b8a2790f1976321cc1e2d9ad6031a57fea1349b219259e79186",
+      "decoded_pcm_sha256": "ccebaec81d19157139f8d71b95650a5e427572bc7c3a6be3dc73563c4147404b",
+      "rate": 44100,
+      "duration_seconds": 7.888888888888889
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "75105",
+      "group": "keyboard",
+      "uploader": "juskiddink",
+      "expected": [
+        379,
+        195,
+        378
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/75105/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "eb4d413b0f149d831c77119ac5247bc0a9067046acc2a46131e50a1550891f8b",
+      "decoded_pcm_sha256": "51e700ed31069e1c7560e16c2c07cbfa5a166f66cddb6f720e0240d3ed003c15",
+      "rate": 44100,
+      "duration_seconds": 27.738367346938777
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "380133",
+      "group": "keyboard",
+      "uploader": "yottasounds",
+      "expected": [
+        379,
+        378
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/380133/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "7d162ccdfce3f54b6bb3912801013621b24cedd3732ea6c9c3b8827ddc33b2f5",
+      "decoded_pcm_sha256": "013fa80ab2fa9303d58e5d3a16e4dafe6cdb835eb62f49b563836a029a5291d0",
+      "rate": 44100,
+      "duration_seconds": 1.6560090702947845
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "425684",
+      "group": "keyboard",
+      "uploader": "Camo1018",
+      "expected": [
+        380,
+        378
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/425684/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "d9d392e1e12b37f8cd76760b17892d54d90dcde648da640f3787a22e57dae2e5",
+      "decoded_pcm_sha256": "aeb753ba6cb31b3de3fd06405edb858a4e6dce381f0962fb2dae49504fdf171b",
+      "rate": 44100,
+      "duration_seconds": 6.3454648526077095
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "318686",
+      "group": "keyboard",
+      "uploader": "ramsamba",
+      "expected": [
+        379,
+        378
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/318686/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "4beefb5669d25654ff6daa4bbb728c74594a6a2bedabcc5c9f3ef6cb8d41b54e",
+      "decoded_pcm_sha256": "3097a460f2653d71551baa40798a5fc4c1813236091f0cf7aac10f2db791c9c7",
+      "rate": 44100,
+      "duration_seconds": 1.147936507936508
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "387909",
+      "group": "keyboard",
+      "uploader": "Owl",
+      "expected": [
+        379,
+        378
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/387909/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "2b2a1cc39e97f49111c75e84bd1241f62cf2abc280a2707b708f28d03a5a3fa7",
+      "decoded_pcm_sha256": "66d19179f6d858d138fe74326b1bbdb79302796ea2bdb614f021e937d7a17171",
+      "rate": 44100,
+      "duration_seconds": 9.60002267573696
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "122491",
+      "group": "music",
+      "uploader": "Anillogic",
+      "expected": [
+        147,
+        133,
+        132
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/122491/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "871068272a4790fd879e3dd6dc46d1f0f37ade7d1ae590d1bd7be54299b7c8f5",
+      "decoded_pcm_sha256": "607847462862025c06df6135bd78199ad0c83aa36902a57b3e1f45f78c43f358",
+      "rate": 44100,
+      "duration_seconds": 4.996530612244898
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "255811",
+      "group": "music",
+      "uploader": "Care13",
+      "expected": [
+        138,
+        135,
+        134,
+        133,
+        132
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/255811/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "0defd73e6651cb840653111c8f6be919ac295af83d53154a0bb0050de935ae8a",
+      "decoded_pcm_sha256": "af535d49f3c2cf9d8e900bb20225fde08ea72570f7825fe0d8027948f044432f",
+      "rate": 44100,
+      "duration_seconds": 7.1321768707482995
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "325230",
+      "group": "music",
+      "uploader": "adamamazing",
+      "expected": [
+        24
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/325230/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "c3e4c830862065a49ef1027b0048084744b7b6a42a7cdf5547bad9c72877a46b",
+      "decoded_pcm_sha256": "11f37de8546735be9ef6da8ef1749d2cd36c287b64446c829c708c8a2093020e",
+      "rate": 44100,
+      "duration_seconds": 15.5
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "117238",
+      "group": "music",
+      "uploader": "SpaceTigers",
+      "expected": [
+        169,
+        135,
+        147,
+        134,
+        133,
+        132,
+        156
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/117238/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "828a53de5ee7c195a68ab20c353ee25cd4390cc7b98a14e5f716665fdc9ebe5d",
+      "decoded_pcm_sha256": "0341092afec5f6ace432d4e7db0cb1af937ed5f57e3b87cba41b1b47420a4c41",
+      "rate": 44100,
+      "duration_seconds": 1.1484353741496598
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "91352",
+      "group": "music",
+      "uploader": "ttptp",
+      "expected": [
+        182,
+        180,
+        133,
+        132
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/91352/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "66e43b504e13a5855b942b17c946ee0d4d18439bfc61875b0db1d3a32b50add7",
+      "decoded_pcm_sha256": "5fe4ba6c53bd88eea321f5722f2fd3179a772973fc3a4f28080ee9e31d8cc0e9",
+      "rate": 44100,
+      "duration_seconds": 1.5
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "336792",
+      "group": "nature",
+      "uploader": "luminadii",
+      "expected": [
+        293,
+        348,
+        292
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/336792/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "39a6c656db8fe2b9107bd30a3a4051f1c6321c0be5da9766c857828846211be7",
+      "decoded_pcm_sha256": "1416e6ba361d2cfa1551509676ea6694443bd0df22a68d07e31f9bc8ac29eea7",
+      "rate": 44100,
+      "duration_seconds": 8.153106575963719
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "354023",
+      "group": "nature",
+      "uploader": "stondi",
+      "expected": [
+        281,
+        283,
+        282,
+        280
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/354023/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "2bfb05e2cfbb924552738187df3d75cb3a7d42431d6c42df625829c4c15bd5d4",
+      "decoded_pcm_sha256": "1e8d4d27b3e29d1b8c4f45aa7a4e7d803108fb2523cdb6b90c278dfb2018532c",
+      "rate": 44100,
+      "duration_seconds": 17.725646258503403
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "240229",
+      "group": "nature",
+      "uploader": "the_yura",
+      "expected": [
+        284,
+        281,
+        283,
+        282,
+        280
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/240229/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "1e8eba140e99013cabc2ff91a99a453accf9917e9a4e579c290d93a49c80d66c",
+      "decoded_pcm_sha256": "1dc413482fa1222c1a3b9e4776daea66a01b235dbf657d70390d2179fc7755f9",
+      "rate": 44100,
+      "duration_seconds": 18.76825396825397
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "37244",
+      "group": "nature",
+      "uploader": "Shades",
+      "expected": [
+        281,
+        280
+      ],
+      "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+      "source_url": "https://freesound.org/s/37244/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "6eae42eb2a53dbe51c5fe687ed88da3bb175f1b2bd0f464b71cb8c98d89e6791",
+      "decoded_pcm_sha256": "56983834e18fe85f8bb73d637c97f89cf4a8a49c89f005076dcb6998638813cf",
+      "rate": 44100,
+      "duration_seconds": 11.345804988662131
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "347562",
+      "group": "nature",
+      "uploader": "mikala_oidua",
+      "expected": [
+        281,
+        280
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/347562/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "e928e8afb8f5cceb93cbe6c56e367a247e4bfe6bc4ce9b2078adfdff7f67cdec",
+      "decoded_pcm_sha256": "8a65be20d72d3670491e4a0a897cc8ebe53e30b050e0eadb8fbf1e1445054030",
+      "rate": 44100,
+      "duration_seconds": 18.477437641723355
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "278107",
+      "group": "other",
+      "uploader": "kanexor",
+      "expected": [
+        18,
+        15,
+        13
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/278107/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "d913b3b45ab9cb38b91d25f5398f55a15a768829c942a7f249db33e64cc3d388",
+      "decoded_pcm_sha256": "485536279f3bda40362e30653c64e0070bf6806f63208014866b3ed27fd21dfe",
+      "rate": 44100,
+      "duration_seconds": 11.517097505668934
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "178559",
+      "group": "other",
+      "uploader": "laiskvorst",
+      "expected": [
+        15,
+        13
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/178559/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "f5ba416fb51f1f187919cf246bd1a4d18af749d69d17cd95dab6e218b70fd270",
+      "decoded_pcm_sha256": "49d8d637055e54ceb6ea4d1d3f91e010dd42350652c688023cfeaa6071563348",
+      "rate": 44100,
+      "duration_seconds": 23.84514739229025
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "410868",
+      "group": "other",
+      "uploader": "djnicke",
+      "expected": [
+        62,
+        61,
+        58,
+        6,
+        56
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/410868/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "89dddedf5368248a957e1644afacd43a506a4463ffa345d46fd88b8543675732",
+      "decoded_pcm_sha256": "9fc7c7a4cf5784801df21fe258c7e656c052380eb5943a9abbde88fcb3ffc4d4",
+      "rate": 44100,
+      "duration_seconds": 3.562925170068027
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "327914",
+      "group": "other",
+      "uploader": "RuonVNiekerk",
+      "expected": [
+        18,
+        15,
+        13
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/327914/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "0e5c206c231747ad80853f2d135a25906aaf03b21a73ec3d78c67ae00530bb6e",
+      "decoded_pcm_sha256": "a9c08206ced4e5766353c227bf05dc1ced8fe3823a6a7dea7c18568af4ba6518",
+      "rate": 44100,
+      "duration_seconds": 15.640702947845805
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "434790",
+      "group": "other",
+      "uploader": "David_Jacob",
+      "expected": [
+        18,
+        15,
+        13
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/434790/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "041895e824a9cb15b3100c9ae0218ef03937d588b77da918a10196b8bbd7d489",
+      "decoded_pcm_sha256": "1b1582e4b178a45259b43c5bdf483415ac6166043f550a27372d1064f2f86bab",
+      "rate": 44100,
+      "duration_seconds": 4.045034013605442
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "218418",
+      "group": "power_tools",
+      "uploader": "kokopetiyot",
+      "expected": [
+        415,
+        412
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/218418/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "3df909604b228762c1408ce08e634dbe58e6b2778eff2ae3ac79d5f18a600d16",
+      "decoded_pcm_sha256": "de65c38f6eb7af06bfc79af88e2b68aef8cba8888c02064637873a5bbfebe77f",
+      "rate": 44100,
+      "duration_seconds": 14.497210884353741
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "400869",
+      "group": "power_tools",
+      "uploader": "Mystikuum",
+      "expected": [
+        415,
+        0,
+        412
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/400869/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "965e1e3cde7088fe14c66b137ddde826d5b6440ce7b38e309b229c3dcb8051ac",
+      "decoded_pcm_sha256": "192f7f4696a4ec556c168d9489971b8aeed4cc432499315a755434330385ef92",
+      "rate": 44100,
+      "duration_seconds": 23.0
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "323793",
+      "group": "power_tools",
+      "uploader": "150237_Matthys",
+      "expected": [
+        415,
+        412
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/323793/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "63f237e3f0f7c6156e8d2e1a3e9a4f518ad6c0926df244d153a370f9dfdc2b96",
+      "decoded_pcm_sha256": "200b46853e03c98cfcec4230191d092f9d2f51bc767c7a43a77c4c3ab8d3f928",
+      "rate": 44100,
+      "duration_seconds": 14.72
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "408703",
+      "group": "power_tools",
+      "uploader": "Nkone_M",
+      "expected": [
+        431,
+        419,
+        418,
+        412
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/408703/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "0d7f384d8f39fd6c7cd4f34a6864a2537b03e425878070b2b953262d7fe82556",
+      "decoded_pcm_sha256": "428bf074a6ae01488028f4549e96278b0321ada8e347b0b9f25d146dc5411d55",
+      "rate": 44100,
+      "duration_seconds": 21.98
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "128607",
+      "group": "power_tools",
+      "uploader": "1pjladd2",
+      "expected": [
+        419,
+        418,
+        412
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/128607/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "1177c782d2e53a77b6531c498a5dcf123ad3923705fff5f9fc8850ef60ff6011",
+      "decoded_pcm_sha256": "9458216c7e6cc2958b81c99f6c40d677ff4e71485dcaee2f72c485fc90e58bde",
+      "rate": 44100,
+      "duration_seconds": 24.551337868480726
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "339159",
+      "group": "speech",
+      "uploader": "girlhurl",
+      "expected": [
+        0
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/339159/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "beca2f248b7c89a43b82cea6592e1c74779919a295e9bff08325107bf55c7bc9",
+      "decoded_pcm_sha256": "ef2e0d0e0a6d63bf8d8980a1eedde87859c1fe0c44674437ef8e73cc8060dd16",
+      "rate": 44100,
+      "duration_seconds": 2.234920634920635
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "191732",
+      "group": "speech",
+      "uploader": "JBrandl",
+      "expected": [
+        125,
+        0,
+        121,
+        103,
+        67
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/191732/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "74daee030456ca0daee7fd1cbc662dd000769668ddf8dd9c778d8db2fd0c4b3b",
+      "decoded_pcm_sha256": "fcbacedaed792da498eb88a529e8ef564fa47586ccebb24f010e43a9bf5ccbdc",
+      "rate": 44100,
+      "duration_seconds": 6.899433106575963
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "400590",
+      "group": "speech",
+      "uploader": "misjoc",
+      "expected": [
+        62,
+        11,
+        63,
+        64,
+        61,
+        58,
+        6,
+        56
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/400590/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "857930cd13afe539a14ea0fa18df63c84cd1abda1bc32b347ff33ef7a44fa270",
+      "decoded_pcm_sha256": "bcbbf0ee9ac1fb8df52fff4304b94e5bdca21b7813edcb5e643122cee5f3257e",
+      "rate": 44100,
+      "duration_seconds": 5.6637414965986395
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "14576",
+      "group": "speech",
+      "uploader": "LS",
+      "expected": [
+        63,
+        383,
+        382
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/14576/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "69f73d68c1290fd7aac1c2d59d76528a30cbd13865b7b5c23fd97e9f32939481",
+      "decoded_pcm_sha256": "2ee8cb97be4cdff14585cdb13c11762e54d52d30d5ecb84135d6406361272cd1",
+      "rate": 44100,
+      "duration_seconds": 23.883650793650794
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "331907",
+      "group": "speech",
+      "uploader": "pyro13djt",
+      "expected": [
+        9,
+        0,
+        6
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/331907/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "bb4da1df5e14e42a6821bd3b29caf7a797fe764f572b4040747f28875686776a",
+      "decoded_pcm_sha256": "7164a3a1aa1d2346f1b3ae37add9a7fccc305874e79a92a16069274379fb32f4",
+      "rate": 44100,
+      "duration_seconds": 23.73079365079365
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "141533",
+      "group": "transport",
+      "uploader": "escortmarius",
+      "expected": [
+        345,
+        301,
+        300,
+        294,
+        337
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/141533/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "e249c5d2a6cff699e94ca08d8305c98e99fded1ae6bfe4596fc04488cf70429a",
+      "decoded_pcm_sha256": "a04d0b227a5e4e472ae22b67fe5505639e3a6b18fb8bf84d648052a9006d7aac",
+      "rate": 44100,
+      "duration_seconds": 3.7420861678004536
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "348857",
+      "group": "transport",
+      "uploader": "MickBoere",
+      "expected": [
+        346,
+        300,
+        294,
+        337
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/348857/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "1afb8b41acf2998206f050c651f45c02a90eee43f681e80d7da72ad796f8ed1e",
+      "decoded_pcm_sha256": "7dde234c7e09eef04e85eec4d0258bea84c3e2b09dfd2033a07091eba3fafd25",
+      "rate": 44100,
+      "duration_seconds": 3.1114965986394556
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "253760",
+      "group": "transport",
+      "uploader": "caculo",
+      "expected": [
+        308,
+        321,
+        337,
+        301,
+        300,
+        294
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/253760/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "5fb6a3bdf26b4375aa2fcccc596d5221a0249b45342af4b98c9604487bfd1d1a",
+      "decoded_pcm_sha256": "5ac5cae79b730b1b577a17606533a00dde8b0507f6273904a780b749567ce025",
+      "rate": 44100,
+      "duration_seconds": 17.52
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "321456",
+      "group": "transport",
+      "uploader": "cartoonrob",
+      "expected": [
+        63,
+        334,
+        337,
+        0,
+        329,
+        294
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/321456/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "2be0dfeb137cd9d6fd3a68da0850e6b3f3d3be359e5494636f422aa30eab9c69",
+      "decoded_pcm_sha256": "474976c308e19042626f843f55b49534952fb474d11fd972bac6456cbea86ce2",
+      "rate": 44100,
+      "duration_seconds": 27.115102040816325
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "85757",
+      "group": "transport",
+      "uploader": "schatzl03",
+      "expected": [
+        336,
+        294
+      ],
+      "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+      "source_url": "https://freesound.org/s/85757/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "222ed482669cf65822b8140a5c34633cbdd6fc5a6e1a18d539d846fff4cfc4a3",
+      "decoded_pcm_sha256": "8f382ea25778193077b469cf57e72af318d14315ac5a82acbf5eb5531241a1d1",
+      "rate": 44100,
+      "duration_seconds": 3.370045351473923
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "404684",
+      "group": "water_rain",
+      "uploader": "johnderekbishop",
+      "expected": [
+        289,
+        288,
+        282
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/404684/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "06d8800fb1ee01c83e934c354cd2fdbe8c598da659221da5bf6561bb7dfd8110",
+      "decoded_pcm_sha256": "c6be02c2a0b578e1253abb5be9661fbc6f294b3c1b63683510081a3cfc18bcb2",
+      "rate": 44100,
+      "duration_seconds": 29.66639455782313
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "223048",
+      "group": "water_rain",
+      "uploader": "ProductionNow",
+      "expected": [
+        365,
+        364
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/223048/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "84a66df60287ef61594b17bf03651bf2c47d7e8d1d0b7d920104ddd81cae49f8",
+      "decoded_pcm_sha256": "2066805c1306e05dfbb0610e8067560b6299138f0582c005121fc85610e44931",
+      "rate": 44100,
+      "duration_seconds": 19.509274376417235
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "104953",
+      "group": "water_rain",
+      "uploader": "Glaneur de sons",
+      "expected": [
+        354,
+        442,
+        444,
+        368,
+        438,
+        443
+      ],
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://freesound.org/s/104953/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "071e682bf93830b9d051340ad1360afe440c1990dd235993a64f2ff1a1f1dee4",
+      "decoded_pcm_sha256": "74a12337e68eaad327a454bd505a6043bbc3e0eb0b873c08fac269500cb3d5ca",
+      "rate": 44100,
+      "duration_seconds": 17.450680272108844
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "147321",
+      "group": "water_rain",
+      "uploader": "JohnLaVine333",
+      "expected": [
+        442,
+        438
+      ],
+      "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "source_url": "https://freesound.org/s/147321/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "5614581ac7a7569a3daf91ce736d1d4c949f74fa04993e23ead185b32f791418",
+      "decoded_pcm_sha256": "f0979d8faba9a19b0142d1f9c4b4ecdfc81f9861545f99cdd90182a8e779678a",
+      "rate": 44100,
+      "duration_seconds": 10.589365079365079
+    },
+    {
+      "dataset": "FSD50K",
+      "source_id": "418366",
+      "group": "water_rain",
+      "uploader": "SomeoneCool14",
+      "expected": [
+        289,
+        288,
+        282
+      ],
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://freesound.org/s/418366/",
+      "history": "FSD eval previously evaluated globally; not a blind test",
+      "sha256": "08b4baebef85caab4ae3f131898cbe78cbf185002d10fd50a9fdb3947946ca16",
+      "decoded_pcm_sha256": "4af4f8747ece104ef625ed681acab69823d93747b34b4ce6329f43d19832044b",
+      "rate": 44100,
+      "duration_seconds": 11.544013605442176
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fx2yDgMqYJA",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fx2yDgMqYJA.flac",
+      "sha256": "c9ad78321d506167cbd6479ce6203d4454603735b070f8bb2e650ec6ae9bf6fa",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 0.252,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/02x984l",
+          "index": 406
+        },
+        {
+          "start": 1.654,
+          "end": 3.543,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 4.378,
+          "end": 5.48,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 5.921,
+          "end": 6.646,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 7.449,
+          "end": 7.748,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 7.984,
+          "end": 8.181,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 8.425,
+          "end": 9.339,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        406
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fx2yDgMqYJA",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "LweDKxCcXAI",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LweDKxCcXAI.flac",
+      "sha256": "3d32c44b164ee08126dfcfc75a29b579188703208b18ad4829d23f2b8b76001c",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.02,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 0.095,
+          "end": 0.502,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 0.788,
+          "end": 1.046,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 1.304,
+          "end": 2.716,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 3.116,
+          "end": 4.236,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 4.623,
+          "end": 5.241,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 5.642,
+          "end": 6.361,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 6.477,
+          "end": 7.06,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 7.074,
+          "end": 8.16,
+          "mid": "/m/039jq",
+          "index": 435
+        },
+        {
+          "start": 7.101,
+          "end": 8.14,
+          "mid": "/m/07rn7sz",
+          "index": 437
+        },
+        {
+          "start": 7.108,
+          "end": 8.14,
+          "mid": "/m/07pc8lb",
+          "index": 464
+        },
+        {
+          "start": 8.276,
+          "end": 9.348,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 9.837,
+          "end": 10.0,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        132,
+        435,
+        437,
+        464
+      ],
+      "source_url": "https://www.youtube.com/watch?v=LweDKxCcXAI",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "G98iAL8N1IM",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G98iAL8N1IM.flac",
+      "sha256": "24f4cef0cc7323894bb5e66cad93e87e6f42c862b4cead5993e8cad727c8dcfc",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 1.772,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/t/dd00067",
+          "index": 343
+        },
+        {
+          "start": 2.425,
+          "end": 10.0,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        343
+      ],
+      "source_url": "https://www.youtube.com/watch?v=G98iAL8N1IM",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "GFg6BowJgh0",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\GFg6BowJgh0.flac",
+      "sha256": "f53f5e2ad5628c418b588d1618d554ec33e29c124d695c6e7a50655155bb6f28",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.021,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 1.206,
+          "end": 4.806,
+          "mid": "/m/01d380",
+          "index": 419
+        },
+        {
+          "start": 1.232,
+          "end": 4.859,
+          "mid": "/m/0_ksk",
+          "index": 418
+        },
+        {
+          "start": 1.232,
+          "end": 4.87,
+          "mid": "/m/07k1x",
+          "index": 412
+        },
+        {
+          "start": 6.134,
+          "end": 9.511,
+          "mid": "/m/0_ksk",
+          "index": 418
+        },
+        {
+          "start": 6.139,
+          "end": 9.501,
+          "mid": "/m/01d380",
+          "index": 419
+        },
+        {
+          "start": 6.139,
+          "end": 9.533,
+          "mid": "/m/07k1x",
+          "index": 412
+        }
+      ],
+      "expected": [
+        132,
+        412,
+        418,
+        419
+      ],
+      "source_url": "https://www.youtube.com/watch?v=GFg6BowJgh0",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "71KE7B1vvdI",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\71KE7B1vvdI.flac",
+      "sha256": "d524e2387af5219d020d90d25be1de6fc75aa2d237c8c1ed37292e2841a79981",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=71KE7B1vvdI",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "FzG8ZQAhKrE",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FzG8ZQAhKrE.flac",
+      "sha256": "46b20602008fc9de06050a56f34fee87d77a136110869e779becb7577e450856",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.02,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=FzG8ZQAhKrE",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "G2XmUYSvXIM",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G2XmUYSvXIM.flac",
+      "sha256": "618d77056d7d9c8805ab1e71354bb46df40fcfa534fdcc9b782561d7fe4aef57",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.007,
+          "end": 10.0,
+          "mid": "/m/07pqc89",
+          "index": 444
+        },
+        {
+          "start": 0.027,
+          "end": 10.0,
+          "mid": "/m/04k94",
+          "index": 438
+        },
+        {
+          "start": 0.041,
+          "end": 10.0,
+          "mid": "/m/0838f",
+          "index": 282
+        },
+        {
+          "start": 2.437,
+          "end": 10.0,
+          "mid": "/t/dd00066",
+          "index": 342
+        },
+        {
+          "start": 2.485,
+          "end": 10.0,
+          "mid": "/m/07yv9",
+          "index": 294
+        },
+        {
+          "start": 2.512,
+          "end": 10.0,
+          "mid": "/m/012f08",
+          "index": 300
+        },
+        {
+          "start": 3.836,
+          "end": 10.0,
+          "mid": "/m/07q2z82",
+          "index": 347
+        }
+      ],
+      "expected": [
+        282,
+        294,
+        300,
+        342,
+        347,
+        438,
+        444
+      ],
+      "source_url": "https://www.youtube.com/watch?v=G2XmUYSvXIM",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "3T8XhCkaA8M",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3T8XhCkaA8M.flac",
+      "sha256": "409ae134690d15810d0263fc73fa9b6cb706d3665cecb207e053dcec038204d7",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/02rlv9",
+          "index": 298
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/0838f",
+          "index": 282
+        },
+        {
+          "start": 0.929,
+          "end": 0.937,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 3.787,
+          "end": 3.803,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 4.764,
+          "end": 4.78,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 7.15,
+          "end": 7.157,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 8.197,
+          "end": 8.213,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 9.684,
+          "end": 9.739,
+          "mid": "/m/07qjznt",
+          "index": 401
+        }
+      ],
+      "expected": [
+        282,
+        298,
+        401
+      ],
+      "source_url": "https://www.youtube.com/watch?v=3T8XhCkaA8M",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "LtFHLdluyzM",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LtFHLdluyzM.flac",
+      "sha256": "495319f4e6f3fddf8270c1e56b0bd9f95bbc54e75ee718f01f13862e455c9333",
+      "duration_seconds": 9.0735,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.081,
+          "end": 9.079,
+          "mid": "/m/0838f",
+          "index": 282
+        },
+        {
+          "start": 0.748,
+          "end": 1.022,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 1.253,
+          "end": 1.521,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 2.281,
+          "end": 2.518,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 3.733,
+          "end": 5.683,
+          "mid": "/m/07rrlb6",
+          "index": 439
+        },
+        {
+          "start": 4.026,
+          "end": 4.736,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 4.879,
+          "end": 4.991,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 5.197,
+          "end": 5.34,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 6.194,
+          "end": 6.711,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 6.879,
+          "end": 7.503,
+          "mid": "/m/05tny_",
+          "index": 70
+        },
+        {
+          "start": 7.515,
+          "end": 7.895,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 8.063,
+          "end": 8.288,
+          "mid": "/m/0bt9lr",
+          "index": 69
+        },
+        {
+          "start": 8.817,
+          "end": 9.079,
+          "mid": "/m/01j3sz",
+          "index": 13
+        }
+      ],
+      "expected": [
+        13,
+        69,
+        70,
+        282,
+        439
+      ],
+      "source_url": "https://www.youtube.com/watch?v=LtFHLdluyzM",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fz99QvWup20",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fz99QvWup20.flac",
+      "sha256": "0f019d8d1486ddeeacc5096e2369736ca582465710310c7ca24dbf1ccec3799b",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/06mb1",
+          "index": 283
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/t/dd00038",
+          "index": 285
+        },
+        {
+          "start": 0.016,
+          "end": 10.0,
+          "mid": "/m/07r10fb",
+          "index": 284
+        },
+        {
+          "start": 1.0,
+          "end": 1.795,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 2.992,
+          "end": 3.386,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 4.268,
+          "end": 4.953,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 5.819,
+          "end": 6.543,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        },
+        {
+          "start": 8.244,
+          "end": 9.189,
+          "mid": "/m/02rtxlg",
+          "index": 12
+        }
+      ],
+      "expected": [
+        12,
+        283,
+        284,
+        285
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fz99QvWup20",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fz1SAYd7js0",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fz1SAYd7js0.flac",
+      "sha256": "514b07bffe067c13bdc3faf631d3823632d568bcfaccb3b736c678cbedf72c7d",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 6.914,
+          "mid": "/m/0jb2l",
+          "index": 280
+        },
+        {
+          "start": 0.0,
+          "end": 6.914,
+          "mid": "/m/0ngt1",
+          "index": 281
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/06mb1",
+          "index": 283
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/t/dd00038",
+          "index": 285
+        }
+      ],
+      "expected": [
+        280,
+        281,
+        283,
+        285
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fz1SAYd7js0",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "LvHVrKhkKBE",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LvHVrKhkKBE.flac",
+      "sha256": "e0ba4c7e2f8bce891ddef5290699e1d6e29779d89e7a2d5b5371fff352d55992",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04k94",
+          "index": 438
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/06mb1",
+          "index": 283
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/07r10fb",
+          "index": 284
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/0838f",
+          "index": 282
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/t/dd00038",
+          "index": 285
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/t/dd00128",
+          "index": 503
+        },
+        {
+          "start": 1.26,
+          "end": 10.0,
+          "mid": "/m/0jb2l",
+          "index": 280
+        },
+        {
+          "start": 1.291,
+          "end": 10.0,
+          "mid": "/m/0ngt1",
+          "index": 281
+        }
+      ],
+      "expected": [
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        438,
+        503
+      ],
+      "source_url": "https://www.youtube.com/watch?v=LvHVrKhkKBE",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "3V-q5MJSzAk",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3V-q5MJSzAk.flac",
+      "sha256": "f773ebd152a87e2f6787b41a127b364357a52a6715a0abf6044f6c52c8d40bd6",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 0.165,
+          "mid": "/m/07st89h",
+          "index": 95
+        },
+        {
+          "start": 0.22,
+          "end": 0.419,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 0.386,
+          "end": 0.803,
+          "mid": "/m/07st89h",
+          "index": 95
+        },
+        {
+          "start": 0.906,
+          "end": 1.039,
+          "mid": "/m/07qcpgn",
+          "index": 354
+        },
+        {
+          "start": 1.407,
+          "end": 1.606,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 1.764,
+          "end": 2.118,
+          "mid": "/m/07qcpgn",
+          "index": 354
+        },
+        {
+          "start": 2.709,
+          "end": 2.976,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 3.488,
+          "end": 3.858,
+          "mid": "/m/07st89h",
+          "index": 95
+        },
+        {
+          "start": 3.717,
+          "end": 3.866,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 4.283,
+          "end": 4.559,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 5.031,
+          "end": 5.168,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 6.129,
+          "end": 6.266,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 6.709,
+          "end": 7.496,
+          "mid": "/m/07st89h",
+          "index": 95
+        },
+        {
+          "start": 7.083,
+          "end": 7.474,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 8.655,
+          "end": 8.806,
+          "mid": "/m/020bb7",
+          "index": 107
+        }
+      ],
+      "expected": [
+        95,
+        107,
+        354
+      ],
+      "source_url": "https://www.youtube.com/watch?v=3V-q5MJSzAk",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "LpJtRZl0uC4",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LpJtRZl0uC4.flac",
+      "sha256": "545d0bed4f5311239d45787d9dae419c25f2a876618d37b9e637a9cfafd666ce",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.008,
+          "end": 10.0,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 1.063,
+          "end": 1.378,
+          "mid": "/m/02mk9",
+          "index": 337
+        },
+        {
+          "start": 2.228,
+          "end": 10.0,
+          "mid": "/m/02mk9",
+          "index": 337
+        },
+        {
+          "start": 2.228,
+          "end": 10.0,
+          "mid": "/t/dd00066",
+          "index": 342
+        },
+        {
+          "start": 2.244,
+          "end": 10.0,
+          "mid": "/t/dd00130",
+          "index": 345
+        },
+        {
+          "start": 2.252,
+          "end": 10.0,
+          "mid": "/m/07yv9",
+          "index": 294
+        },
+        {
+          "start": 5.268,
+          "end": 5.48,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 9.472,
+          "end": 10.0,
+          "mid": "/m/07q2z82",
+          "index": 347
+        }
+      ],
+      "expected": [
+        13,
+        107,
+        294,
+        337,
+        342,
+        345,
+        347
+      ],
+      "source_url": "https://www.youtube.com/watch?v=LpJtRZl0uC4",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "MVDR9JeJA6o",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\MVDR9JeJA6o.flac",
+      "sha256": "e0147807c695dfc1eae8c2a3aa750c93aa77e2e3b1135335d36de07151f16231",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 0.732,
+          "mid": "/m/01rd7k",
+          "index": 97
+        },
+        {
+          "start": 0.0,
+          "end": 0.764,
+          "mid": "/m/07svc2k",
+          "index": 98
+        },
+        {
+          "start": 0.0,
+          "end": 0.787,
+          "mid": "/m/01280g",
+          "index": 103
+        },
+        {
+          "start": 0.0,
+          "end": 0.803,
+          "mid": "/m/0jbk",
+          "index": 67
+        },
+        {
+          "start": 0.008,
+          "end": 0.756,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 0.008,
+          "end": 10.0,
+          "mid": "/t/dd00129",
+          "index": 504
+        },
+        {
+          "start": 0.016,
+          "end": 0.827,
+          "mid": "/m/015p6",
+          "index": 106
+        },
+        {
+          "start": 2.126,
+          "end": 2.732,
+          "mid": "/m/01280g",
+          "index": 103
+        },
+        {
+          "start": 2.134,
+          "end": 2.787,
+          "mid": "/m/01rd7k",
+          "index": 97
+        },
+        {
+          "start": 2.15,
+          "end": 2.764,
+          "mid": "/m/015p6",
+          "index": 106
+        },
+        {
+          "start": 2.181,
+          "end": 2.827,
+          "mid": "/m/07svc2k",
+          "index": 98
+        },
+        {
+          "start": 2.189,
+          "end": 2.748,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 2.189,
+          "end": 2.803,
+          "mid": "/m/0jbk",
+          "index": 67
+        },
+        {
+          "start": 3.921,
+          "end": 6.496,
+          "mid": "/m/0jbk",
+          "index": 67
+        },
+        {
+          "start": 3.929,
+          "end": 6.528,
+          "mid": "/m/01rd7k",
+          "index": 97
+        },
+        {
+          "start": 3.937,
+          "end": 6.449,
+          "mid": "/m/01280g",
+          "index": 103
+        },
+        {
+          "start": 3.953,
+          "end": 6.465,
+          "mid": "/m/07svc2k",
+          "index": 98
+        },
+        {
+          "start": 3.992,
+          "end": 6.417,
+          "mid": "/m/020bb7",
+          "index": 107
+        },
+        {
+          "start": 4.0,
+          "end": 6.48,
+          "mid": "/m/015p6",
+          "index": 106
+        }
+      ],
+      "expected": [
+        67,
+        97,
+        98,
+        103,
+        106,
+        107,
+        504
+      ],
+      "source_url": "https://www.youtube.com/watch?v=MVDR9JeJA6o",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "G6A9NKeK8ko",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G6A9NKeK8ko.flac",
+      "sha256": "1632b4529085ac0164e0609f2264b2eb60e1f51f5a8b0f94f33135fba31e2b02",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.724,
+          "end": 1.583,
+          "mid": "/m/07rrh0c",
+          "index": 455
+        },
+        {
+          "start": 0.772,
+          "end": 1.472,
+          "mid": "/m/02dgv",
+          "index": 348
+        },
+        {
+          "start": 2.622,
+          "end": 3.622,
+          "mid": "/m/07rrh0c",
+          "index": 455
+        },
+        {
+          "start": 2.646,
+          "end": 3.346,
+          "mid": "/m/02dgv",
+          "index": 348
+        },
+        {
+          "start": 4.465,
+          "end": 5.331,
+          "mid": "/m/02dgv",
+          "index": 348
+        },
+        {
+          "start": 4.48,
+          "end": 5.157,
+          "mid": "/m/07rrh0c",
+          "index": 455
+        },
+        {
+          "start": 6.315,
+          "end": 6.992,
+          "mid": "/m/02dgv",
+          "index": 348
+        },
+        {
+          "start": 6.331,
+          "end": 7.055,
+          "mid": "/m/07rrh0c",
+          "index": 455
+        },
+        {
+          "start": 8.087,
+          "end": 8.654,
+          "mid": "/m/02dgv",
+          "index": 348
+        },
+        {
+          "start": 8.11,
+          "end": 8.638,
+          "mid": "/m/07rrh0c",
+          "index": 455
+        },
+        {
+          "start": 9.843,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132,
+        348,
+        455
+      ],
+      "source_url": "https://www.youtube.com/watch?v=G6A9NKeK8ko",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fz2VI-6exXU",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fz2VI-6exXU.flac",
+      "sha256": "ad95f3ca17df30fcb3ae7cc19251e8d9604787c75c3252dc0ea09d2fee9ff39e",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.034,
+          "end": 0.172,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 2.176,
+          "end": 2.272,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 4.454,
+          "end": 4.578,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 5.367,
+          "end": 5.518,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 6.726,
+          "end": 6.925,
+          "mid": "/m/07qjznt",
+          "index": 401
+        },
+        {
+          "start": 6.98,
+          "end": 7.186,
+          "mid": "/m/04rmv",
+          "index": 119
+        },
+        {
+          "start": 7.749,
+          "end": 8.332,
+          "mid": "/m/03qc9zr",
+          "index": 11
+        },
+        {
+          "start": 8.744,
+          "end": 8.895,
+          "mid": "/m/02dgv",
+          "index": 348
+        },
+        {
+          "start": 9.108,
+          "end": 9.925,
+          "mid": "/m/01j3sz",
+          "index": 13
+        }
+      ],
+      "expected": [
+        11,
+        13,
+        119,
+        348,
+        401
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fz2VI-6exXU",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "7Gua0-UrKIw",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\7Gua0-UrKIw.flac",
+      "sha256": "263a810965981ab673151e2e2d6dc8034975879e68c9a0c2e47831af5eb58b4e",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/07r04",
+          "index": 310
+        },
+        {
+          "start": 0.312,
+          "end": 0.492,
+          "mid": "/m/02dgv",
+          "index": 348
+        },
+        {
+          "start": 2.313,
+          "end": 3.146,
+          "mid": "/m/02rhddq",
+          "index": 313
+        },
+        {
+          "start": 3.175,
+          "end": 3.644,
+          "mid": "/m/0gvgw0",
+          "index": 311
+        },
+        {
+          "start": 3.557,
+          "end": 3.852,
+          "mid": "/m/02rhddq",
+          "index": 313
+        },
+        {
+          "start": 3.742,
+          "end": 5.616,
+          "mid": "/m/07q2z82",
+          "index": 347
+        },
+        {
+          "start": 5.639,
+          "end": 6.165,
+          "mid": "/m/02rhddq",
+          "index": 313
+        },
+        {
+          "start": 6.339,
+          "end": 7.259,
+          "mid": "/m/02rhddq",
+          "index": 313
+        },
+        {
+          "start": 7.287,
+          "end": 7.704,
+          "mid": "/m/0gvgw0",
+          "index": 311
+        },
+        {
+          "start": 7.721,
+          "end": 8.641,
+          "mid": "/m/02rhddq",
+          "index": 313
+        },
+        {
+          "start": 9.173,
+          "end": 10.0,
+          "mid": "/m/07q2z82",
+          "index": 347
+        }
+      ],
+      "expected": [
+        310,
+        311,
+        313,
+        347,
+        348
+      ],
+      "source_url": "https://www.youtube.com/watch?v=7Gua0-UrKIw",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "3aM1Kt1sO5s",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3aM1Kt1sO5s.flac",
+      "sha256": "5ab61790f0343466f9e9357dd9b6948c311cfda6b0750f361b11557f0b861e80",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/01h8n0",
+          "index": 2
+        },
+        {
+          "start": 1.504,
+          "end": 2.087,
+          "mid": "/m/0c1dj",
+          "index": 498
+        },
+        {
+          "start": 1.528,
+          "end": 2.047,
+          "mid": "/m/07q6cd_",
+          "index": 355
+        },
+        {
+          "start": 2.181,
+          "end": 2.402,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 2.591,
+          "end": 2.787,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 2.937,
+          "end": 3.772,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 3.811,
+          "end": 4.134,
+          "mid": "/t/dd00121",
+          "index": 492
+        },
+        {
+          "start": 6.362,
+          "end": 7.016,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 7.189,
+          "end": 7.591,
+          "mid": "/m/0c1dj",
+          "index": 498
+        },
+        {
+          "start": 7.748,
+          "end": 8.394,
+          "mid": "/m/01j3sz",
+          "index": 13
+        }
+      ],
+      "expected": [
+        2,
+        13,
+        48,
+        355,
+        492,
+        498
+      ],
+      "source_url": "https://www.youtube.com/watch?v=3aM1Kt1sO5s",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "FtTzkBlkLJ4",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FtTzkBlkLJ4.flac",
+      "sha256": "797637f1e99ed02d1b2de78c84e822799b508a2a1da1b4e0f7213754f6596c62",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.088,
+          "end": 0.509,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 0.312,
+          "end": 0.557,
+          "mid": "/m/07pggtn",
+          "index": 108
+        },
+        {
+          "start": 0.52,
+          "end": 1.063,
+          "mid": "/m/0jbk",
+          "index": 67
+        },
+        {
+          "start": 1.1,
+          "end": 2.234,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 1.928,
+          "end": 2.478,
+          "mid": "/m/07rpkh9",
+          "index": 86
+        },
+        {
+          "start": 1.969,
+          "end": 2.519,
+          "mid": "/m/07q0h5t",
+          "index": 91
+        },
+        {
+          "start": 2.291,
+          "end": 2.465,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 2.919,
+          "end": 3.632,
+          "mid": "/m/07q0h5t",
+          "index": 91
+        },
+        {
+          "start": 3.134,
+          "end": 3.331,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 3.198,
+          "end": 3.686,
+          "mid": "/m/07rpkh9",
+          "index": 86
+        },
+        {
+          "start": 3.504,
+          "end": 3.677,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 3.999,
+          "end": 4.508,
+          "mid": "/m/07rpkh9",
+          "index": 86
+        },
+        {
+          "start": 4.019,
+          "end": 4.908,
+          "mid": "/m/07q0h5t",
+          "index": 91
+        },
+        {
+          "start": 5.276,
+          "end": 5.402,
+          "mid": "/m/07qcpgn",
+          "index": 354
+        },
+        {
+          "start": 5.526,
+          "end": 6.633,
+          "mid": "/m/07q0h5t",
+          "index": 91
+        },
+        {
+          "start": 7.135,
+          "end": 7.97,
+          "mid": "/m/07q0h5t",
+          "index": 91
+        },
+        {
+          "start": 7.875,
+          "end": 8.669,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 8.512,
+          "end": 8.772,
+          "mid": "/m/07plct2",
+          "index": 472
+        },
+        {
+          "start": 8.629,
+          "end": 9.586,
+          "mid": "/m/07q0h5t",
+          "index": 91
+        },
+        {
+          "start": 8.663,
+          "end": 9.647,
+          "mid": "/m/07s2xch",
+          "index": 33
+        },
+        {
+          "start": 9.409,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 9.543,
+          "end": 9.795,
+          "mid": "/m/07plct2",
+          "index": 472
+        }
+      ],
+      "expected": [
+        13,
+        33,
+        48,
+        67,
+        86,
+        91,
+        108,
+        132,
+        354,
+        472
+      ],
+      "source_url": "https://www.youtube.com/watch?v=FtTzkBlkLJ4",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "2wIrHCaxBNU",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2wIrHCaxBNU.flac",
+      "sha256": "126f6efa6f45f98f12bb6d160b25a08e65e15635a6ededfd7fe8f1bd0d1fcab5",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 1.064,
+          "end": 10.0,
+          "mid": "/m/04k94",
+          "index": 438
+        },
+        {
+          "start": 3.725,
+          "end": 3.91,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 3.765,
+          "end": 8.207,
+          "mid": "/m/0h2mp",
+          "index": 124
+        },
+        {
+          "start": 4.014,
+          "end": 4.216,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 4.419,
+          "end": 4.662,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 4.974,
+          "end": 5.298,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 5.651,
+          "end": 5.876,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 5.98,
+          "end": 6.223,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 6.42,
+          "end": 7.068,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        },
+        {
+          "start": 7.235,
+          "end": 7.733,
+          "mid": "/m/07pbtc8",
+          "index": 48
+        }
+      ],
+      "expected": [
+        48,
+        124,
+        438
+      ],
+      "source_url": "https://www.youtube.com/watch?v=2wIrHCaxBNU",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "3XJo4kA5mVI",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3XJo4kA5mVI.flac",
+      "sha256": "4e6387456e1c4b89d31b81ca0b848ca19cfebe9a275797013a6d91139a2fce68",
+      "duration_seconds": 9.6135,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 2.222,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 0.383,
+          "end": 0.996,
+          "mid": "/m/01b_21",
+          "index": 42
+        },
+        {
+          "start": 1.731,
+          "end": 2.16,
+          "mid": "/m/01b_21",
+          "index": 42
+        },
+        {
+          "start": 2.293,
+          "end": 2.63,
+          "mid": "/m/0lyf6",
+          "index": 36
+        },
+        {
+          "start": 2.793,
+          "end": 3.58,
+          "mid": "/m/01b_21",
+          "index": 42
+        },
+        {
+          "start": 3.636,
+          "end": 3.937,
+          "mid": "/m/0lyf6",
+          "index": 36
+        },
+        {
+          "start": 5.143,
+          "end": 5.439,
+          "mid": "/m/01b_21",
+          "index": 42
+        },
+        {
+          "start": 6.169,
+          "end": 6.23,
+          "mid": "/m/0c1dj",
+          "index": 498
+        },
+        {
+          "start": 6.552,
+          "end": 6.741,
+          "mid": "/m/01b_21",
+          "index": 42
+        },
+        {
+          "start": 6.726,
+          "end": 8.278,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 7.931,
+          "end": 8.278,
+          "mid": "/m/0lyf6",
+          "index": 36
+        },
+        {
+          "start": 8.661,
+          "end": 9.596,
+          "mid": "/m/01j3sz",
+          "index": 13
+        },
+        {
+          "start": 8.728,
+          "end": 9.33,
+          "mid": "/m/01b_21",
+          "index": 42
+        }
+      ],
+      "expected": [
+        13,
+        36,
+        42,
+        498
+      ],
+      "source_url": "https://www.youtube.com/watch?v=3XJo4kA5mVI",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "7GjdyxNBxZQ",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\7GjdyxNBxZQ.flac",
+      "sha256": "f52baa8e7079082ec2953b3b022fa86fb571c25fba97c0c42a199dfc69a37a52",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/03qtwd",
+          "index": 64
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/096m7z",
+          "index": 507
+        },
+        {
+          "start": 6.16,
+          "end": 7.663,
+          "mid": "/m/07p6fty",
+          "index": 6
+        },
+        {
+          "start": 7.837,
+          "end": 10.0,
+          "mid": "/m/053hz1",
+          "index": 61
+        },
+        {
+          "start": 7.843,
+          "end": 10.0,
+          "mid": "/m/07rwj3x",
+          "index": 8
+        }
+      ],
+      "expected": [
+        6,
+        8,
+        61,
+        64,
+        507
+      ],
+      "source_url": "https://www.youtube.com/watch?v=7GjdyxNBxZQ",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "FujRXXHxYtA",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FujRXXHxYtA.flac",
+      "sha256": "43dfedd913865c6b2a9322fabba46e3cc021136c397511c25eb3b126ef12cd19",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 5.257,
+          "end": 5.601,
+          "mid": "/m/07rv4dm",
+          "index": 478
+        }
+      ],
+      "expected": [
+        478
+      ],
+      "source_url": "https://www.youtube.com/watch?v=FujRXXHxYtA",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fs462T7ODUQ",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fs462T7ODUQ.flac",
+      "sha256": "02c19b1e32fca6ad984146be439d1b7b626a59a2086b4b66931404bbbbd8fe71",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.008,
+          "end": 10.0,
+          "mid": "/t/dd00129",
+          "index": 504
+        },
+        {
+          "start": 1.157,
+          "end": 1.402,
+          "mid": "/m/07pggtn",
+          "index": 108
+        },
+        {
+          "start": 1.441,
+          "end": 1.772,
+          "mid": "/m/07qnq_y",
+          "index": 454
+        },
+        {
+          "start": 1.929,
+          "end": 2.74,
+          "mid": "/m/07pggtn",
+          "index": 108
+        },
+        {
+          "start": 3.087,
+          "end": 3.693,
+          "mid": "/m/07pggtn",
+          "index": 108
+        },
+        {
+          "start": 3.685,
+          "end": 4.024,
+          "mid": "/m/07qnq_y",
+          "index": 454
+        },
+        {
+          "start": 5.244,
+          "end": 5.63,
+          "mid": "/m/07qnq_y",
+          "index": 454
+        },
+        {
+          "start": 5.528,
+          "end": 6.559,
+          "mid": "/m/07pggtn",
+          "index": 108
+        },
+        {
+          "start": 9.134,
+          "end": 10.0,
+          "mid": "/m/07pggtn",
+          "index": 108
+        }
+      ],
+      "expected": [
+        108,
+        454,
+        504
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fs462T7ODUQ",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "-22tna7KHzI",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\-22tna7KHzI.flac",
+      "sha256": "2a670683cb6c0facbc9e5cd4eae86bb262b5ab875b22c6e27a5d18e30e204ef9",
+      "duration_seconds": 9.4335,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 9.442,
+          "mid": "/m/096m7z",
+          "index": 507
+        }
+      ],
+      "expected": [
+        507
+      ],
+      "source_url": "https://www.youtube.com/watch?v=-22tna7KHzI",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "2qO-OQtOBK0",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2qO-OQtOBK0.flac",
+      "sha256": "ce1cceb1b866475cb1086ef6ca48c1e70df1e51b5ef8bd571874be12ba2fa60e",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=2qO-OQtOBK0",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "FrlIx-FwBO0",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FrlIx-FwBO0.flac",
+      "sha256": "7200a3083cda135f2d428c0488cfa79383b19b3dddb0d7efb3d45f7c3b4e2b5a",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 1.795,
+          "end": 2.717,
+          "mid": "/m/0ytgt",
+          "index": 1
+        },
+        {
+          "start": 3.449,
+          "end": 4.228,
+          "mid": "/m/0ytgt",
+          "index": 1
+        },
+        {
+          "start": 7.906,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        1,
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=FrlIx-FwBO0",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "2mkJkrFeqjc",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2mkJkrFeqjc.flac",
+      "sha256": "9cad5374569c7d23996b9c8b4c506c876cb17d4e66b6e93eaf52958ecc677887",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/06q74",
+          "index": 299
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/07hvw1",
+          "index": 520
+        },
+        {
+          "start": 0.984,
+          "end": 1.908,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 2.96,
+          "end": 3.523,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 4.888,
+          "end": 5.587,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        299,
+        520
+      ],
+      "source_url": "https://www.youtube.com/watch?v=2mkJkrFeqjc",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "2wGvpfAkly0",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2wGvpfAkly0.flac",
+      "sha256": "5aa86975a019860f93c8a28693c715ad04e9396192c97cab197e24d3cec2a455",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 0.405,
+          "mid": "/t/dd00005",
+          "index": 29
+        },
+        {
+          "start": 0.59,
+          "end": 1.668,
+          "mid": "/t/dd00005",
+          "index": 29
+        },
+        {
+          "start": 1.833,
+          "end": 4.419,
+          "mid": "/t/dd00005",
+          "index": 29
+        },
+        {
+          "start": 4.72,
+          "end": 6.883,
+          "mid": "/t/dd00005",
+          "index": 29
+        },
+        {
+          "start": 6.744,
+          "end": 6.975,
+          "mid": "/m/07r5v4s",
+          "index": 442
+        },
+        {
+          "start": 7.039,
+          "end": 8.93,
+          "mid": "/t/dd00005",
+          "index": 29
+        },
+        {
+          "start": 9.028,
+          "end": 9.479,
+          "mid": "/m/04k94",
+          "index": 438
+        },
+        {
+          "start": 9.202,
+          "end": 10.0,
+          "mid": "/t/dd00005",
+          "index": 29
+        }
+      ],
+      "expected": [
+        29,
+        438,
+        442
+      ],
+      "source_url": "https://www.youtube.com/watch?v=2wGvpfAkly0",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "-1OlgJWehn8",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\-1OlgJWehn8.flac",
+      "sha256": "db801779777edf30fc5ad0b3e984095a35516f9d3d640b9f71fc6a7c3733dd46",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 2.882,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 2.89,
+          "end": 4.252,
+          "mid": "/m/07rgkc5",
+          "index": 509
+        },
+        {
+          "start": 4.26,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132,
+        509
+      ],
+      "source_url": "https://www.youtube.com/watch?v=-1OlgJWehn8",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "M5sptjrboqA",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M5sptjrboqA.flac",
+      "sha256": "8d2b1d4c1bfba52baa494854452962ba14a6bf459fd4b448698682fc80f1379b",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=M5sptjrboqA",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "M2iOUwFHv9Q",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M2iOUwFHv9Q.flac",
+      "sha256": "f0a7f7f97953fda427e3ef63c395d62fdd69d58d9752faca42e96c3f6f1199eb",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=M2iOUwFHv9Q",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "M61BBJpvvx8",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M61BBJpvvx8.flac",
+      "sha256": "cf8f1bc8f2792ba3ac19f6c00892162d0b9739482d3d81a1f109bfd2e7d57256",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 1.638,
+          "end": 4.0,
+          "mid": "/t/dd00077",
+          "index": 398
+        },
+        {
+          "start": 2.26,
+          "end": 4.008,
+          "mid": "/m/0llzx",
+          "index": 405
+        },
+        {
+          "start": 4.252,
+          "end": 5.409,
+          "mid": "/t/dd00077",
+          "index": 398
+        },
+        {
+          "start": 4.268,
+          "end": 5.409,
+          "mid": "/m/0llzx",
+          "index": 405
+        },
+        {
+          "start": 7.008,
+          "end": 10.0,
+          "mid": "/m/0llzx",
+          "index": 405
+        }
+      ],
+      "expected": [
+        132,
+        398,
+        405
+      ],
+      "source_url": "https://www.youtube.com/watch?v=M61BBJpvvx8",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "GFJNgqcX7u0",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\GFJNgqcX7u0.flac",
+      "sha256": "664f36d6d062516d2ad31f97a017264f026556e87f81e39c398fd0539f464137",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/01b9nn",
+          "index": 505
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/01jnbd",
+          "index": 506
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/02rr_",
+          "index": 457
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/07m2kt",
+          "index": 458
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/0g12c5",
+          "index": 511
+        }
+      ],
+      "expected": [
+        132,
+        457,
+        458,
+        505,
+        506,
+        511
+      ],
+      "source_url": "https://www.youtube.com/watch?v=GFJNgqcX7u0",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "M2Xd3b0-rAI",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M2Xd3b0-rAI.flac",
+      "sha256": "e40906bde6d802fdbc6e00c0a7b985eb77f85f77f12e803c16b87bf35ef8fa33",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.005,
+          "end": 0.632,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 0.016,
+          "end": 10.0,
+          "mid": "/t/dd00125",
+          "index": 500
+        },
+        {
+          "start": 1.19,
+          "end": 2.13,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 2.146,
+          "end": 3.287,
+          "mid": "/t/dd00077",
+          "index": 398
+        },
+        {
+          "start": 2.167,
+          "end": 3.266,
+          "mid": "/m/01m4t",
+          "index": 409
+        },
+        {
+          "start": 3.271,
+          "end": 4.148,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 4.355,
+          "end": 6.394,
+          "mid": "/m/09x0r",
+          "index": 0
+        },
+        {
+          "start": 7.005,
+          "end": 8.81,
+          "mid": "/m/09x0r",
+          "index": 0
+        }
+      ],
+      "expected": [
+        0,
+        398,
+        409,
+        500
+      ],
+      "source_url": "https://www.youtube.com/watch?v=M2Xd3b0-rAI",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "GAohd8KvONo",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\GAohd8KvONo.flac",
+      "sha256": "ceed439945927874f3d8d8b953822234296b21b38a7451ac5d9bf4b1364cd7aa",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.007,
+          "end": 10.0,
+          "mid": "/m/096m7z",
+          "index": 507
+        },
+        {
+          "start": 0.014,
+          "end": 10.0,
+          "mid": "/m/07szfh9",
+          "index": 513
+        }
+      ],
+      "expected": [
+        507,
+        513
+      ],
+      "source_url": "https://www.youtube.com/watch?v=GAohd8KvONo",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "6tIrKWJt6OE",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\6tIrKWJt6OE.flac",
+      "sha256": "1ad6a9fd9f6e395fde3d9b0a72fb8259feabb550c116c692e1099b1613d6e913",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 3.646,
+          "mid": "/m/0l14jd",
+          "index": 25
+        },
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        },
+        {
+          "start": 4.717,
+          "end": 8.236,
+          "mid": "/m/0l14jd",
+          "index": 25
+        },
+        {
+          "start": 8.339,
+          "end": 10.0,
+          "mid": "/m/0l14jd",
+          "index": 25
+        }
+      ],
+      "expected": [
+        25,
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=6tIrKWJt6OE",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "6zTszR6wgys",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\6zTszR6wgys.flac",
+      "sha256": "b5cf5fe5642cca0db4c7411511b6b1351447aadba92765524fd346eb3f74afd5",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 8.93,
+          "mid": "/m/07rwm0c",
+          "index": 486
+        },
+        {
+          "start": 1.006,
+          "end": 1.18,
+          "mid": "/m/06wzb",
+          "index": 290
+        },
+        {
+          "start": 2.643,
+          "end": 2.834,
+          "mid": "/m/06wzb",
+          "index": 290
+        },
+        {
+          "start": 2.921,
+          "end": 3.048,
+          "mid": "/m/06wzb",
+          "index": 290
+        },
+        {
+          "start": 3.904,
+          "end": 4.089,
+          "mid": "/m/06wzb",
+          "index": 290
+        },
+        {
+          "start": 6.397,
+          "end": 6.593,
+          "mid": "/m/06wzb",
+          "index": 290
+        },
+        {
+          "start": 9.109,
+          "end": 10.0,
+          "mid": "/m/06hck5",
+          "index": 397
+        }
+      ],
+      "expected": [
+        290,
+        397,
+        486
+      ],
+      "source_url": "https://www.youtube.com/watch?v=6zTszR6wgys",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    },
+    {
+      "dataset": "AudioSetStrong",
+      "source_id": "Fy51z2RwH3E",
+      "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fy51z2RwH3E.flac",
+      "sha256": "0d452f261923d54f9f5eba7c83de8b17db267136045a0823b5291f7c86283582",
+      "duration_seconds": 10.0,
+      "group": "temporal",
+      "events": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "mid": "/m/04rlf",
+          "index": 132
+        }
+      ],
+      "expected": [
+        132
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Fy51z2RwH3E",
+      "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners"
+    }
+  ],
+  "configs": [
+    {
+      "name": "baseline",
+      "window": 0.975,
+      "hop": 0.5,
+      "aggregation": "mean",
+      "padding": "zero"
+    },
+    {
+      "name": "context_0.495",
+      "window": 0.495,
+      "hop": 0.5,
+      "aggregation": "mean",
+      "padding": "zero"
+    },
+    {
+      "name": "context_1.455",
+      "window": 1.455,
+      "hop": 0.5,
+      "aggregation": "mean",
+      "padding": "zero"
+    },
+    {
+      "name": "context_1.935",
+      "window": 1.935,
+      "hop": 0.5,
+      "aggregation": "mean",
+      "padding": "zero"
+    },
+    {
+      "name": "context_2.895",
+      "window": 2.895,
+      "hop": 0.5,
+      "aggregation": "mean",
+      "padding": "zero"
+    },
+    {
+      "name": "hop_0.25",
+      "window": 0.975,
+      "hop": 0.25,
+      "aggregation": "mean",
+      "padding": "zero"
+    },
+    {
+      "name": "hop_1.0",
+      "window": 0.975,
+      "hop": 1.0,
+      "aggregation": "mean",
+      "padding": "zero"
+    },
+    {
+      "name": "max_2.895",
+      "window": 2.895,
+      "hop": 0.5,
+      "aggregation": "max",
+      "padding": "zero"
+    },
+    {
+      "name": "last_2.895",
+      "window": 2.895,
+      "hop": 0.5,
+      "aggregation": "last",
+      "padding": "zero"
+    },
+    {
+      "name": "reflect_short",
+      "window": 0.975,
+      "hop": 0.5,
+      "aggregation": "mean",
+      "padding": "reflect"
+    },
+    {
+      "name": "repeat_short",
+      "window": 0.975,
+      "hop": 0.5,
+      "aggregation": "mean",
+      "padding": "repeat"
+    }
+  ],
+  "labels": [
+    {
+      "index": "0",
+      "mid": "/m/09x0r",
+      "display_name": "Speech"
+    },
+    {
+      "index": "1",
+      "mid": "/m/0ytgt",
+      "display_name": "Child speech, kid speaking"
+    },
+    {
+      "index": "2",
+      "mid": "/m/01h8n0",
+      "display_name": "Conversation"
+    },
+    {
+      "index": "3",
+      "mid": "/m/02qldy",
+      "display_name": "Narration, monologue"
+    },
+    {
+      "index": "4",
+      "mid": "/m/0261r1",
+      "display_name": "Babbling"
+    },
+    {
+      "index": "5",
+      "mid": "/m/0brhx",
+      "display_name": "Speech synthesizer"
+    },
+    {
+      "index": "6",
+      "mid": "/m/07p6fty",
+      "display_name": "Shout"
+    },
+    {
+      "index": "7",
+      "mid": "/m/07q4ntr",
+      "display_name": "Bellow"
+    },
+    {
+      "index": "8",
+      "mid": "/m/07rwj3x",
+      "display_name": "Whoop"
+    },
+    {
+      "index": "9",
+      "mid": "/m/07sr1lc",
+      "display_name": "Yell"
+    },
+    {
+      "index": "10",
+      "mid": "/t/dd00135",
+      "display_name": "Children shouting"
+    },
+    {
+      "index": "11",
+      "mid": "/m/03qc9zr",
+      "display_name": "Screaming"
+    },
+    {
+      "index": "12",
+      "mid": "/m/02rtxlg",
+      "display_name": "Whispering"
+    },
+    {
+      "index": "13",
+      "mid": "/m/01j3sz",
+      "display_name": "Laughter"
+    },
+    {
+      "index": "14",
+      "mid": "/t/dd00001",
+      "display_name": "Baby laughter"
+    },
+    {
+      "index": "15",
+      "mid": "/m/07r660_",
+      "display_name": "Giggle"
+    },
+    {
+      "index": "16",
+      "mid": "/m/07s04w4",
+      "display_name": "Snicker"
+    },
+    {
+      "index": "17",
+      "mid": "/m/07sq110",
+      "display_name": "Belly laugh"
+    },
+    {
+      "index": "18",
+      "mid": "/m/07rgt08",
+      "display_name": "Chuckle, chortle"
+    },
+    {
+      "index": "19",
+      "mid": "/m/0463cq4",
+      "display_name": "Crying, sobbing"
+    },
+    {
+      "index": "20",
+      "mid": "/t/dd00002",
+      "display_name": "Baby cry, infant cry"
+    },
+    {
+      "index": "21",
+      "mid": "/m/07qz6j3",
+      "display_name": "Whimper"
+    },
+    {
+      "index": "22",
+      "mid": "/m/07qw_06",
+      "display_name": "Wail, moan"
+    },
+    {
+      "index": "23",
+      "mid": "/m/07plz5l",
+      "display_name": "Sigh"
+    },
+    {
+      "index": "24",
+      "mid": "/m/015lz1",
+      "display_name": "Singing"
+    },
+    {
+      "index": "25",
+      "mid": "/m/0l14jd",
+      "display_name": "Choir"
+    },
+    {
+      "index": "26",
+      "mid": "/m/01swy6",
+      "display_name": "Yodeling"
+    },
+    {
+      "index": "27",
+      "mid": "/m/02bk07",
+      "display_name": "Chant"
+    },
+    {
+      "index": "28",
+      "mid": "/m/01c194",
+      "display_name": "Mantra"
+    },
+    {
+      "index": "29",
+      "mid": "/t/dd00005",
+      "display_name": "Child singing"
+    },
+    {
+      "index": "30",
+      "mid": "/t/dd00006",
+      "display_name": "Synthetic singing"
+    },
+    {
+      "index": "31",
+      "mid": "/m/06bxc",
+      "display_name": "Rapping"
+    },
+    {
+      "index": "32",
+      "mid": "/m/02fxyj",
+      "display_name": "Humming"
+    },
+    {
+      "index": "33",
+      "mid": "/m/07s2xch",
+      "display_name": "Groan"
+    },
+    {
+      "index": "34",
+      "mid": "/m/07r4k75",
+      "display_name": "Grunt"
+    },
+    {
+      "index": "35",
+      "mid": "/m/01w250",
+      "display_name": "Whistling"
+    },
+    {
+      "index": "36",
+      "mid": "/m/0lyf6",
+      "display_name": "Breathing"
+    },
+    {
+      "index": "37",
+      "mid": "/m/07mzm6",
+      "display_name": "Wheeze"
+    },
+    {
+      "index": "38",
+      "mid": "/m/01d3sd",
+      "display_name": "Snoring"
+    },
+    {
+      "index": "39",
+      "mid": "/m/07s0dtb",
+      "display_name": "Gasp"
+    },
+    {
+      "index": "40",
+      "mid": "/m/07pyy8b",
+      "display_name": "Pant"
+    },
+    {
+      "index": "41",
+      "mid": "/m/07q0yl5",
+      "display_name": "Snort"
+    },
+    {
+      "index": "42",
+      "mid": "/m/01b_21",
+      "display_name": "Cough"
+    },
+    {
+      "index": "43",
+      "mid": "/m/0dl9sf8",
+      "display_name": "Throat clearing"
+    },
+    {
+      "index": "44",
+      "mid": "/m/01hsr_",
+      "display_name": "Sneeze"
+    },
+    {
+      "index": "45",
+      "mid": "/m/07ppn3j",
+      "display_name": "Sniff"
+    },
+    {
+      "index": "46",
+      "mid": "/m/06h7j",
+      "display_name": "Run"
+    },
+    {
+      "index": "47",
+      "mid": "/m/07qv_x_",
+      "display_name": "Shuffle"
+    },
+    {
+      "index": "48",
+      "mid": "/m/07pbtc8",
+      "display_name": "Walk, footsteps"
+    },
+    {
+      "index": "49",
+      "mid": "/m/03cczk",
+      "display_name": "Chewing, mastication"
+    },
+    {
+      "index": "50",
+      "mid": "/m/07pdhp0",
+      "display_name": "Biting"
+    },
+    {
+      "index": "51",
+      "mid": "/m/0939n_",
+      "display_name": "Gargling"
+    },
+    {
+      "index": "52",
+      "mid": "/m/01g90h",
+      "display_name": "Stomach rumble"
+    },
+    {
+      "index": "53",
+      "mid": "/m/03q5_w",
+      "display_name": "Burping, eructation"
+    },
+    {
+      "index": "54",
+      "mid": "/m/02p3nc",
+      "display_name": "Hiccup"
+    },
+    {
+      "index": "55",
+      "mid": "/m/02_nn",
+      "display_name": "Fart"
+    },
+    {
+      "index": "56",
+      "mid": "/m/0k65p",
+      "display_name": "Hands"
+    },
+    {
+      "index": "57",
+      "mid": "/m/025_jnm",
+      "display_name": "Finger snapping"
+    },
+    {
+      "index": "58",
+      "mid": "/m/0l15bq",
+      "display_name": "Clapping"
+    },
+    {
+      "index": "59",
+      "mid": "/m/01jg02",
+      "display_name": "Heart sounds, heartbeat"
+    },
+    {
+      "index": "60",
+      "mid": "/m/01jg1z",
+      "display_name": "Heart murmur"
+    },
+    {
+      "index": "61",
+      "mid": "/m/053hz1",
+      "display_name": "Cheering"
+    },
+    {
+      "index": "62",
+      "mid": "/m/028ght",
+      "display_name": "Applause"
+    },
+    {
+      "index": "63",
+      "mid": "/m/07rkbfh",
+      "display_name": "Chatter"
+    },
+    {
+      "index": "64",
+      "mid": "/m/03qtwd",
+      "display_name": "Crowd"
+    },
+    {
+      "index": "65",
+      "mid": "/m/07qfr4h",
+      "display_name": "Hubbub, speech noise, speech babble"
+    },
+    {
+      "index": "66",
+      "mid": "/t/dd00013",
+      "display_name": "Children playing"
+    },
+    {
+      "index": "67",
+      "mid": "/m/0jbk",
+      "display_name": "Animal"
+    },
+    {
+      "index": "68",
+      "mid": "/m/068hy",
+      "display_name": "Domestic animals, pets"
+    },
+    {
+      "index": "69",
+      "mid": "/m/0bt9lr",
+      "display_name": "Dog"
+    },
+    {
+      "index": "70",
+      "mid": "/m/05tny_",
+      "display_name": "Bark"
+    },
+    {
+      "index": "71",
+      "mid": "/m/07r_k2n",
+      "display_name": "Yip"
+    },
+    {
+      "index": "72",
+      "mid": "/m/07qf0zm",
+      "display_name": "Howl"
+    },
+    {
+      "index": "73",
+      "mid": "/m/07rc7d9",
+      "display_name": "Bow-wow"
+    },
+    {
+      "index": "74",
+      "mid": "/m/0ghcn6",
+      "display_name": "Growling"
+    },
+    {
+      "index": "75",
+      "mid": "/t/dd00136",
+      "display_name": "Whimper (dog)"
+    },
+    {
+      "index": "76",
+      "mid": "/m/01yrx",
+      "display_name": "Cat"
+    },
+    {
+      "index": "77",
+      "mid": "/m/02yds9",
+      "display_name": "Purr"
+    },
+    {
+      "index": "78",
+      "mid": "/m/07qrkrw",
+      "display_name": "Meow"
+    },
+    {
+      "index": "79",
+      "mid": "/m/07rjwbb",
+      "display_name": "Hiss"
+    },
+    {
+      "index": "80",
+      "mid": "/m/07r81j2",
+      "display_name": "Caterwaul"
+    },
+    {
+      "index": "81",
+      "mid": "/m/0ch8v",
+      "display_name": "Livestock, farm animals, working animals"
+    },
+    {
+      "index": "82",
+      "mid": "/m/03k3r",
+      "display_name": "Horse"
+    },
+    {
+      "index": "83",
+      "mid": "/m/07rv9rh",
+      "display_name": "Clip-clop"
+    },
+    {
+      "index": "84",
+      "mid": "/m/07q5rw0",
+      "display_name": "Neigh, whinny"
+    },
+    {
+      "index": "85",
+      "mid": "/m/01xq0k1",
+      "display_name": "Cattle, bovinae"
+    },
+    {
+      "index": "86",
+      "mid": "/m/07rpkh9",
+      "display_name": "Moo"
+    },
+    {
+      "index": "87",
+      "mid": "/m/0239kh",
+      "display_name": "Cowbell"
+    },
+    {
+      "index": "88",
+      "mid": "/m/068zj",
+      "display_name": "Pig"
+    },
+    {
+      "index": "89",
+      "mid": "/t/dd00018",
+      "display_name": "Oink"
+    },
+    {
+      "index": "90",
+      "mid": "/m/03fwl",
+      "display_name": "Goat"
+    },
+    {
+      "index": "91",
+      "mid": "/m/07q0h5t",
+      "display_name": "Bleat"
+    },
+    {
+      "index": "92",
+      "mid": "/m/07bgp",
+      "display_name": "Sheep"
+    },
+    {
+      "index": "93",
+      "mid": "/m/025rv6n",
+      "display_name": "Fowl"
+    },
+    {
+      "index": "94",
+      "mid": "/m/09b5t",
+      "display_name": "Chicken, rooster"
+    },
+    {
+      "index": "95",
+      "mid": "/m/07st89h",
+      "display_name": "Cluck"
+    },
+    {
+      "index": "96",
+      "mid": "/m/07qn5dc",
+      "display_name": "Crowing, cock-a-doodle-doo"
+    },
+    {
+      "index": "97",
+      "mid": "/m/01rd7k",
+      "display_name": "Turkey"
+    },
+    {
+      "index": "98",
+      "mid": "/m/07svc2k",
+      "display_name": "Gobble"
+    },
+    {
+      "index": "99",
+      "mid": "/m/09ddx",
+      "display_name": "Duck"
+    },
+    {
+      "index": "100",
+      "mid": "/m/07qdb04",
+      "display_name": "Quack"
+    },
+    {
+      "index": "101",
+      "mid": "/m/0dbvp",
+      "display_name": "Goose"
+    },
+    {
+      "index": "102",
+      "mid": "/m/07qwf61",
+      "display_name": "Honk"
+    },
+    {
+      "index": "103",
+      "mid": "/m/01280g",
+      "display_name": "Wild animals"
+    },
+    {
+      "index": "104",
+      "mid": "/m/0cdnk",
+      "display_name": "Roaring cats (lions, tigers)"
+    },
+    {
+      "index": "105",
+      "mid": "/m/04cvmfc",
+      "display_name": "Roar"
+    },
+    {
+      "index": "106",
+      "mid": "/m/015p6",
+      "display_name": "Bird"
+    },
+    {
+      "index": "107",
+      "mid": "/m/020bb7",
+      "display_name": "Bird vocalization, bird call, bird song"
+    },
+    {
+      "index": "108",
+      "mid": "/m/07pggtn",
+      "display_name": "Chirp, tweet"
+    },
+    {
+      "index": "109",
+      "mid": "/m/07sx8x_",
+      "display_name": "Squawk"
+    },
+    {
+      "index": "110",
+      "mid": "/m/0h0rv",
+      "display_name": "Pigeon, dove"
+    },
+    {
+      "index": "111",
+      "mid": "/m/07r_25d",
+      "display_name": "Coo"
+    },
+    {
+      "index": "112",
+      "mid": "/m/04s8yn",
+      "display_name": "Crow"
+    },
+    {
+      "index": "113",
+      "mid": "/m/07r5c2p",
+      "display_name": "Caw"
+    },
+    {
+      "index": "114",
+      "mid": "/m/09d5_",
+      "display_name": "Owl"
+    },
+    {
+      "index": "115",
+      "mid": "/m/07r_80w",
+      "display_name": "Hoot"
+    },
+    {
+      "index": "116",
+      "mid": "/m/05_wcq",
+      "display_name": "Bird flight, flapping wings"
+    },
+    {
+      "index": "117",
+      "mid": "/m/01z5f",
+      "display_name": "Canidae, dogs, wolves"
+    },
+    {
+      "index": "118",
+      "mid": "/m/06hps",
+      "display_name": "Rodents, rats, mice"
+    },
+    {
+      "index": "119",
+      "mid": "/m/04rmv",
+      "display_name": "Mouse"
+    },
+    {
+      "index": "120",
+      "mid": "/m/07r4gkf",
+      "display_name": "Patter"
+    },
+    {
+      "index": "121",
+      "mid": "/m/03vt0",
+      "display_name": "Insect"
+    },
+    {
+      "index": "122",
+      "mid": "/m/09xqv",
+      "display_name": "Cricket"
+    },
+    {
+      "index": "123",
+      "mid": "/m/09f96",
+      "display_name": "Mosquito"
+    },
+    {
+      "index": "124",
+      "mid": "/m/0h2mp",
+      "display_name": "Fly, housefly"
+    },
+    {
+      "index": "125",
+      "mid": "/m/07pjwq1",
+      "display_name": "Buzz"
+    },
+    {
+      "index": "126",
+      "mid": "/m/01h3n",
+      "display_name": "Bee, wasp, etc."
+    },
+    {
+      "index": "127",
+      "mid": "/m/09ld4",
+      "display_name": "Frog"
+    },
+    {
+      "index": "128",
+      "mid": "/m/07st88b",
+      "display_name": "Croak"
+    },
+    {
+      "index": "129",
+      "mid": "/m/078jl",
+      "display_name": "Snake"
+    },
+    {
+      "index": "130",
+      "mid": "/m/07qn4z3",
+      "display_name": "Rattle"
+    },
+    {
+      "index": "131",
+      "mid": "/m/032n05",
+      "display_name": "Whale vocalization"
+    },
+    {
+      "index": "132",
+      "mid": "/m/04rlf",
+      "display_name": "Music"
+    },
+    {
+      "index": "133",
+      "mid": "/m/04szw",
+      "display_name": "Musical instrument"
+    },
+    {
+      "index": "134",
+      "mid": "/m/0fx80y",
+      "display_name": "Plucked string instrument"
+    },
+    {
+      "index": "135",
+      "mid": "/m/0342h",
+      "display_name": "Guitar"
+    },
+    {
+      "index": "136",
+      "mid": "/m/02sgy",
+      "display_name": "Electric guitar"
+    },
+    {
+      "index": "137",
+      "mid": "/m/018vs",
+      "display_name": "Bass guitar"
+    },
+    {
+      "index": "138",
+      "mid": "/m/042v_gx",
+      "display_name": "Acoustic guitar"
+    },
+    {
+      "index": "139",
+      "mid": "/m/06w87",
+      "display_name": "Steel guitar, slide guitar"
+    },
+    {
+      "index": "140",
+      "mid": "/m/01glhc",
+      "display_name": "Tapping (guitar technique)"
+    },
+    {
+      "index": "141",
+      "mid": "/m/07s0s5r",
+      "display_name": "Strum"
+    },
+    {
+      "index": "142",
+      "mid": "/m/018j2",
+      "display_name": "Banjo"
+    },
+    {
+      "index": "143",
+      "mid": "/m/0jtg0",
+      "display_name": "Sitar"
+    },
+    {
+      "index": "144",
+      "mid": "/m/04rzd",
+      "display_name": "Mandolin"
+    },
+    {
+      "index": "145",
+      "mid": "/m/01bns_",
+      "display_name": "Zither"
+    },
+    {
+      "index": "146",
+      "mid": "/m/07xzm",
+      "display_name": "Ukulele"
+    },
+    {
+      "index": "147",
+      "mid": "/m/05148p4",
+      "display_name": "Keyboard (musical)"
+    },
+    {
+      "index": "148",
+      "mid": "/m/05r5c",
+      "display_name": "Piano"
+    },
+    {
+      "index": "149",
+      "mid": "/m/01s0ps",
+      "display_name": "Electric piano"
+    },
+    {
+      "index": "150",
+      "mid": "/m/013y1f",
+      "display_name": "Organ"
+    },
+    {
+      "index": "151",
+      "mid": "/m/03xq_f",
+      "display_name": "Electronic organ"
+    },
+    {
+      "index": "152",
+      "mid": "/m/03gvt",
+      "display_name": "Hammond organ"
+    },
+    {
+      "index": "153",
+      "mid": "/m/0l14qv",
+      "display_name": "Synthesizer"
+    },
+    {
+      "index": "154",
+      "mid": "/m/01v1d8",
+      "display_name": "Sampler"
+    },
+    {
+      "index": "155",
+      "mid": "/m/03q5t",
+      "display_name": "Harpsichord"
+    },
+    {
+      "index": "156",
+      "mid": "/m/0l14md",
+      "display_name": "Percussion"
+    },
+    {
+      "index": "157",
+      "mid": "/m/02hnl",
+      "display_name": "Drum kit"
+    },
+    {
+      "index": "158",
+      "mid": "/m/0cfdd",
+      "display_name": "Drum machine"
+    },
+    {
+      "index": "159",
+      "mid": "/m/026t6",
+      "display_name": "Drum"
+    },
+    {
+      "index": "160",
+      "mid": "/m/06rvn",
+      "display_name": "Snare drum"
+    },
+    {
+      "index": "161",
+      "mid": "/m/03t3fj",
+      "display_name": "Rimshot"
+    },
+    {
+      "index": "162",
+      "mid": "/m/02k_mr",
+      "display_name": "Drum roll"
+    },
+    {
+      "index": "163",
+      "mid": "/m/0bm02",
+      "display_name": "Bass drum"
+    },
+    {
+      "index": "164",
+      "mid": "/m/011k_j",
+      "display_name": "Timpani"
+    },
+    {
+      "index": "165",
+      "mid": "/m/01p970",
+      "display_name": "Tabla"
+    },
+    {
+      "index": "166",
+      "mid": "/m/01qbl",
+      "display_name": "Cymbal"
+    },
+    {
+      "index": "167",
+      "mid": "/m/03qtq",
+      "display_name": "Hi-hat"
+    },
+    {
+      "index": "168",
+      "mid": "/m/01sm1g",
+      "display_name": "Wood block"
+    },
+    {
+      "index": "169",
+      "mid": "/m/07brj",
+      "display_name": "Tambourine"
+    },
+    {
+      "index": "170",
+      "mid": "/m/05r5wn",
+      "display_name": "Rattle (instrument)"
+    },
+    {
+      "index": "171",
+      "mid": "/m/0xzly",
+      "display_name": "Maraca"
+    },
+    {
+      "index": "172",
+      "mid": "/m/0mbct",
+      "display_name": "Gong"
+    },
+    {
+      "index": "173",
+      "mid": "/m/016622",
+      "display_name": "Tubular bells"
+    },
+    {
+      "index": "174",
+      "mid": "/m/0j45pbj",
+      "display_name": "Mallet percussion"
+    },
+    {
+      "index": "175",
+      "mid": "/m/0dwsp",
+      "display_name": "Marimba, xylophone"
+    },
+    {
+      "index": "176",
+      "mid": "/m/0dwtp",
+      "display_name": "Glockenspiel"
+    },
+    {
+      "index": "177",
+      "mid": "/m/0dwt5",
+      "display_name": "Vibraphone"
+    },
+    {
+      "index": "178",
+      "mid": "/m/0l156b",
+      "display_name": "Steelpan"
+    },
+    {
+      "index": "179",
+      "mid": "/m/05pd6",
+      "display_name": "Orchestra"
+    },
+    {
+      "index": "180",
+      "mid": "/m/01kcd",
+      "display_name": "Brass instrument"
+    },
+    {
+      "index": "181",
+      "mid": "/m/0319l",
+      "display_name": "French horn"
+    },
+    {
+      "index": "182",
+      "mid": "/m/07gql",
+      "display_name": "Trumpet"
+    },
+    {
+      "index": "183",
+      "mid": "/m/07c6l",
+      "display_name": "Trombone"
+    },
+    {
+      "index": "184",
+      "mid": "/m/0l14_3",
+      "display_name": "Bowed string instrument"
+    },
+    {
+      "index": "185",
+      "mid": "/m/02qmj0d",
+      "display_name": "String section"
+    },
+    {
+      "index": "186",
+      "mid": "/m/07y_7",
+      "display_name": "Violin, fiddle"
+    },
+    {
+      "index": "187",
+      "mid": "/m/0d8_n",
+      "display_name": "Pizzicato"
+    },
+    {
+      "index": "188",
+      "mid": "/m/01xqw",
+      "display_name": "Cello"
+    },
+    {
+      "index": "189",
+      "mid": "/m/02fsn",
+      "display_name": "Double bass"
+    },
+    {
+      "index": "190",
+      "mid": "/m/085jw",
+      "display_name": "Wind instrument, woodwind instrument"
+    },
+    {
+      "index": "191",
+      "mid": "/m/0l14j_",
+      "display_name": "Flute"
+    },
+    {
+      "index": "192",
+      "mid": "/m/06ncr",
+      "display_name": "Saxophone"
+    },
+    {
+      "index": "193",
+      "mid": "/m/01wy6",
+      "display_name": "Clarinet"
+    },
+    {
+      "index": "194",
+      "mid": "/m/03m5k",
+      "display_name": "Harp"
+    },
+    {
+      "index": "195",
+      "mid": "/m/0395lw",
+      "display_name": "Bell"
+    },
+    {
+      "index": "196",
+      "mid": "/m/03w41f",
+      "display_name": "Church bell"
+    },
+    {
+      "index": "197",
+      "mid": "/m/027m70_",
+      "display_name": "Jingle bell"
+    },
+    {
+      "index": "198",
+      "mid": "/m/0gy1t2s",
+      "display_name": "Bicycle bell"
+    },
+    {
+      "index": "199",
+      "mid": "/m/07n_g",
+      "display_name": "Tuning fork"
+    },
+    {
+      "index": "200",
+      "mid": "/m/0f8s22",
+      "display_name": "Chime"
+    },
+    {
+      "index": "201",
+      "mid": "/m/026fgl",
+      "display_name": "Wind chime"
+    },
+    {
+      "index": "202",
+      "mid": "/m/0150b9",
+      "display_name": "Change ringing (campanology)"
+    },
+    {
+      "index": "203",
+      "mid": "/m/03qjg",
+      "display_name": "Harmonica"
+    },
+    {
+      "index": "204",
+      "mid": "/m/0mkg",
+      "display_name": "Accordion"
+    },
+    {
+      "index": "205",
+      "mid": "/m/0192l",
+      "display_name": "Bagpipes"
+    },
+    {
+      "index": "206",
+      "mid": "/m/02bxd",
+      "display_name": "Didgeridoo"
+    },
+    {
+      "index": "207",
+      "mid": "/m/0l14l2",
+      "display_name": "Shofar"
+    },
+    {
+      "index": "208",
+      "mid": "/m/07kc_",
+      "display_name": "Theremin"
+    },
+    {
+      "index": "209",
+      "mid": "/m/0l14t7",
+      "display_name": "Singing bowl"
+    },
+    {
+      "index": "210",
+      "mid": "/m/01hgjl",
+      "display_name": "Scratching (performance technique)"
+    },
+    {
+      "index": "211",
+      "mid": "/m/064t9",
+      "display_name": "Pop music"
+    },
+    {
+      "index": "212",
+      "mid": "/m/0glt670",
+      "display_name": "Hip hop music"
+    },
+    {
+      "index": "213",
+      "mid": "/m/02cz_7",
+      "display_name": "Beatboxing"
+    },
+    {
+      "index": "214",
+      "mid": "/m/06by7",
+      "display_name": "Rock music"
+    },
+    {
+      "index": "215",
+      "mid": "/m/03lty",
+      "display_name": "Heavy metal"
+    },
+    {
+      "index": "216",
+      "mid": "/m/05r6t",
+      "display_name": "Punk rock"
+    },
+    {
+      "index": "217",
+      "mid": "/m/0dls3",
+      "display_name": "Grunge"
+    },
+    {
+      "index": "218",
+      "mid": "/m/0dl5d",
+      "display_name": "Progressive rock"
+    },
+    {
+      "index": "219",
+      "mid": "/m/07sbbz2",
+      "display_name": "Rock and roll"
+    },
+    {
+      "index": "220",
+      "mid": "/m/05w3f",
+      "display_name": "Psychedelic rock"
+    },
+    {
+      "index": "221",
+      "mid": "/m/06j6l",
+      "display_name": "Rhythm and blues"
+    },
+    {
+      "index": "222",
+      "mid": "/m/0gywn",
+      "display_name": "Soul music"
+    },
+    {
+      "index": "223",
+      "mid": "/m/06cqb",
+      "display_name": "Reggae"
+    },
+    {
+      "index": "224",
+      "mid": "/m/01lyv",
+      "display_name": "Country"
+    },
+    {
+      "index": "225",
+      "mid": "/m/015y_n",
+      "display_name": "Swing music"
+    },
+    {
+      "index": "226",
+      "mid": "/m/0gg8l",
+      "display_name": "Bluegrass"
+    },
+    {
+      "index": "227",
+      "mid": "/m/02x8m",
+      "display_name": "Funk"
+    },
+    {
+      "index": "228",
+      "mid": "/m/02w4v",
+      "display_name": "Folk music"
+    },
+    {
+      "index": "229",
+      "mid": "/m/06j64v",
+      "display_name": "Middle Eastern music"
+    },
+    {
+      "index": "230",
+      "mid": "/m/03_d0",
+      "display_name": "Jazz"
+    },
+    {
+      "index": "231",
+      "mid": "/m/026z9",
+      "display_name": "Disco"
+    },
+    {
+      "index": "232",
+      "mid": "/m/0ggq0m",
+      "display_name": "Classical music"
+    },
+    {
+      "index": "233",
+      "mid": "/m/05lls",
+      "display_name": "Opera"
+    },
+    {
+      "index": "234",
+      "mid": "/m/02lkt",
+      "display_name": "Electronic music"
+    },
+    {
+      "index": "235",
+      "mid": "/m/03mb9",
+      "display_name": "House music"
+    },
+    {
+      "index": "236",
+      "mid": "/m/07gxw",
+      "display_name": "Techno"
+    },
+    {
+      "index": "237",
+      "mid": "/m/07s72n",
+      "display_name": "Dubstep"
+    },
+    {
+      "index": "238",
+      "mid": "/m/0283d",
+      "display_name": "Drum and bass"
+    },
+    {
+      "index": "239",
+      "mid": "/m/0m0jc",
+      "display_name": "Electronica"
+    },
+    {
+      "index": "240",
+      "mid": "/m/08cyft",
+      "display_name": "Electronic dance music"
+    },
+    {
+      "index": "241",
+      "mid": "/m/0fd3y",
+      "display_name": "Ambient music"
+    },
+    {
+      "index": "242",
+      "mid": "/m/07lnk",
+      "display_name": "Trance music"
+    },
+    {
+      "index": "243",
+      "mid": "/m/0g293",
+      "display_name": "Music of Latin America"
+    },
+    {
+      "index": "244",
+      "mid": "/m/0ln16",
+      "display_name": "Salsa music"
+    },
+    {
+      "index": "245",
+      "mid": "/m/0326g",
+      "display_name": "Flamenco"
+    },
+    {
+      "index": "246",
+      "mid": "/m/0155w",
+      "display_name": "Blues"
+    },
+    {
+      "index": "247",
+      "mid": "/m/05fw6t",
+      "display_name": "Music for children"
+    },
+    {
+      "index": "248",
+      "mid": "/m/02v2lh",
+      "display_name": "New-age music"
+    },
+    {
+      "index": "249",
+      "mid": "/m/0y4f8",
+      "display_name": "Vocal music"
+    },
+    {
+      "index": "250",
+      "mid": "/m/0z9c",
+      "display_name": "A capella"
+    },
+    {
+      "index": "251",
+      "mid": "/m/0164x2",
+      "display_name": "Music of Africa"
+    },
+    {
+      "index": "252",
+      "mid": "/m/0145m",
+      "display_name": "Afrobeat"
+    },
+    {
+      "index": "253",
+      "mid": "/m/02mscn",
+      "display_name": "Christian music"
+    },
+    {
+      "index": "254",
+      "mid": "/m/016cjb",
+      "display_name": "Gospel music"
+    },
+    {
+      "index": "255",
+      "mid": "/m/028sqc",
+      "display_name": "Music of Asia"
+    },
+    {
+      "index": "256",
+      "mid": "/m/015vgc",
+      "display_name": "Carnatic music"
+    },
+    {
+      "index": "257",
+      "mid": "/m/0dq0md",
+      "display_name": "Music of Bollywood"
+    },
+    {
+      "index": "258",
+      "mid": "/m/06rqw",
+      "display_name": "Ska"
+    },
+    {
+      "index": "259",
+      "mid": "/m/02p0sh1",
+      "display_name": "Traditional music"
+    },
+    {
+      "index": "260",
+      "mid": "/m/05rwpb",
+      "display_name": "Independent music"
+    },
+    {
+      "index": "261",
+      "mid": "/m/074ft",
+      "display_name": "Song"
+    },
+    {
+      "index": "262",
+      "mid": "/m/025td0t",
+      "display_name": "Background music"
+    },
+    {
+      "index": "263",
+      "mid": "/m/02cjck",
+      "display_name": "Theme music"
+    },
+    {
+      "index": "264",
+      "mid": "/m/03r5q_",
+      "display_name": "Jingle (music)"
+    },
+    {
+      "index": "265",
+      "mid": "/m/0l14gg",
+      "display_name": "Soundtrack music"
+    },
+    {
+      "index": "266",
+      "mid": "/m/07pkxdp",
+      "display_name": "Lullaby"
+    },
+    {
+      "index": "267",
+      "mid": "/m/01z7dr",
+      "display_name": "Video game music"
+    },
+    {
+      "index": "268",
+      "mid": "/m/0140xf",
+      "display_name": "Christmas music"
+    },
+    {
+      "index": "269",
+      "mid": "/m/0ggx5q",
+      "display_name": "Dance music"
+    },
+    {
+      "index": "270",
+      "mid": "/m/04wptg",
+      "display_name": "Wedding music"
+    },
+    {
+      "index": "271",
+      "mid": "/t/dd00031",
+      "display_name": "Happy music"
+    },
+    {
+      "index": "272",
+      "mid": "/t/dd00033",
+      "display_name": "Sad music"
+    },
+    {
+      "index": "273",
+      "mid": "/t/dd00034",
+      "display_name": "Tender music"
+    },
+    {
+      "index": "274",
+      "mid": "/t/dd00035",
+      "display_name": "Exciting music"
+    },
+    {
+      "index": "275",
+      "mid": "/t/dd00036",
+      "display_name": "Angry music"
+    },
+    {
+      "index": "276",
+      "mid": "/t/dd00037",
+      "display_name": "Scary music"
+    },
+    {
+      "index": "277",
+      "mid": "/m/03m9d0z",
+      "display_name": "Wind"
+    },
+    {
+      "index": "278",
+      "mid": "/m/09t49",
+      "display_name": "Rustling leaves"
+    },
+    {
+      "index": "279",
+      "mid": "/t/dd00092",
+      "display_name": "Wind noise (microphone)"
+    },
+    {
+      "index": "280",
+      "mid": "/m/0jb2l",
+      "display_name": "Thunderstorm"
+    },
+    {
+      "index": "281",
+      "mid": "/m/0ngt1",
+      "display_name": "Thunder"
+    },
+    {
+      "index": "282",
+      "mid": "/m/0838f",
+      "display_name": "Water"
+    },
+    {
+      "index": "283",
+      "mid": "/m/06mb1",
+      "display_name": "Rain"
+    },
+    {
+      "index": "284",
+      "mid": "/m/07r10fb",
+      "display_name": "Raindrop"
+    },
+    {
+      "index": "285",
+      "mid": "/t/dd00038",
+      "display_name": "Rain on surface"
+    },
+    {
+      "index": "286",
+      "mid": "/m/0j6m2",
+      "display_name": "Stream"
+    },
+    {
+      "index": "287",
+      "mid": "/m/0j2kx",
+      "display_name": "Waterfall"
+    },
+    {
+      "index": "288",
+      "mid": "/m/05kq4",
+      "display_name": "Ocean"
+    },
+    {
+      "index": "289",
+      "mid": "/m/034srq",
+      "display_name": "Waves, surf"
+    },
+    {
+      "index": "290",
+      "mid": "/m/06wzb",
+      "display_name": "Steam"
+    },
+    {
+      "index": "291",
+      "mid": "/m/07swgks",
+      "display_name": "Gurgling"
+    },
+    {
+      "index": "292",
+      "mid": "/m/02_41",
+      "display_name": "Fire"
+    },
+    {
+      "index": "293",
+      "mid": "/m/07pzfmf",
+      "display_name": "Crackle"
+    },
+    {
+      "index": "294",
+      "mid": "/m/07yv9",
+      "display_name": "Vehicle"
+    },
+    {
+      "index": "295",
+      "mid": "/m/019jd",
+      "display_name": "Boat, Water vehicle"
+    },
+    {
+      "index": "296",
+      "mid": "/m/0hsrw",
+      "display_name": "Sailboat, sailing ship"
+    },
+    {
+      "index": "297",
+      "mid": "/m/056ks2",
+      "display_name": "Rowboat, canoe, kayak"
+    },
+    {
+      "index": "298",
+      "mid": "/m/02rlv9",
+      "display_name": "Motorboat, speedboat"
+    },
+    {
+      "index": "299",
+      "mid": "/m/06q74",
+      "display_name": "Ship"
+    },
+    {
+      "index": "300",
+      "mid": "/m/012f08",
+      "display_name": "Motor vehicle (road)"
+    },
+    {
+      "index": "301",
+      "mid": "/m/0k4j",
+      "display_name": "Car"
+    },
+    {
+      "index": "302",
+      "mid": "/m/0912c9",
+      "display_name": "Vehicle horn, car horn, honking"
+    },
+    {
+      "index": "303",
+      "mid": "/m/07qv_d5",
+      "display_name": "Toot"
+    },
+    {
+      "index": "304",
+      "mid": "/m/02mfyn",
+      "display_name": "Car alarm"
+    },
+    {
+      "index": "305",
+      "mid": "/m/04gxbd",
+      "display_name": "Power windows, electric windows"
+    },
+    {
+      "index": "306",
+      "mid": "/m/07rknqz",
+      "display_name": "Skidding"
+    },
+    {
+      "index": "307",
+      "mid": "/m/0h9mv",
+      "display_name": "Tire squeal"
+    },
+    {
+      "index": "308",
+      "mid": "/t/dd00134",
+      "display_name": "Car passing by"
+    },
+    {
+      "index": "309",
+      "mid": "/m/0ltv",
+      "display_name": "Race car, auto racing"
+    },
+    {
+      "index": "310",
+      "mid": "/m/07r04",
+      "display_name": "Truck"
+    },
+    {
+      "index": "311",
+      "mid": "/m/0gvgw0",
+      "display_name": "Air brake"
+    },
+    {
+      "index": "312",
+      "mid": "/m/05x_td",
+      "display_name": "Air horn, truck horn"
+    },
+    {
+      "index": "313",
+      "mid": "/m/02rhddq",
+      "display_name": "Reversing beeps"
+    },
+    {
+      "index": "314",
+      "mid": "/m/03cl9h",
+      "display_name": "Ice cream truck, ice cream van"
+    },
+    {
+      "index": "315",
+      "mid": "/m/01bjv",
+      "display_name": "Bus"
+    },
+    {
+      "index": "316",
+      "mid": "/m/03j1ly",
+      "display_name": "Emergency vehicle"
+    },
+    {
+      "index": "317",
+      "mid": "/m/04qvtq",
+      "display_name": "Police car (siren)"
+    },
+    {
+      "index": "318",
+      "mid": "/m/012n7d",
+      "display_name": "Ambulance (siren)"
+    },
+    {
+      "index": "319",
+      "mid": "/m/012ndj",
+      "display_name": "Fire engine, fire truck (siren)"
+    },
+    {
+      "index": "320",
+      "mid": "/m/04_sv",
+      "display_name": "Motorcycle"
+    },
+    {
+      "index": "321",
+      "mid": "/m/0btp2",
+      "display_name": "Traffic noise, roadway noise"
+    },
+    {
+      "index": "322",
+      "mid": "/m/06d_3",
+      "display_name": "Rail transport"
+    },
+    {
+      "index": "323",
+      "mid": "/m/07jdr",
+      "display_name": "Train"
+    },
+    {
+      "index": "324",
+      "mid": "/m/04zmvq",
+      "display_name": "Train whistle"
+    },
+    {
+      "index": "325",
+      "mid": "/m/0284vy3",
+      "display_name": "Train horn"
+    },
+    {
+      "index": "326",
+      "mid": "/m/01g50p",
+      "display_name": "Railroad car, train wagon"
+    },
+    {
+      "index": "327",
+      "mid": "/t/dd00048",
+      "display_name": "Train wheels squealing"
+    },
+    {
+      "index": "328",
+      "mid": "/m/0195fx",
+      "display_name": "Subway, metro, underground"
+    },
+    {
+      "index": "329",
+      "mid": "/m/0k5j",
+      "display_name": "Aircraft"
+    },
+    {
+      "index": "330",
+      "mid": "/m/014yck",
+      "display_name": "Aircraft engine"
+    },
+    {
+      "index": "331",
+      "mid": "/m/04229",
+      "display_name": "Jet engine"
+    },
+    {
+      "index": "332",
+      "mid": "/m/02l6bg",
+      "display_name": "Propeller, airscrew"
+    },
+    {
+      "index": "333",
+      "mid": "/m/09ct_",
+      "display_name": "Helicopter"
+    },
+    {
+      "index": "334",
+      "mid": "/m/0cmf2",
+      "display_name": "Fixed-wing aircraft, airplane"
+    },
+    {
+      "index": "335",
+      "mid": "/m/0199g",
+      "display_name": "Bicycle"
+    },
+    {
+      "index": "336",
+      "mid": "/m/06_fw",
+      "display_name": "Skateboard"
+    },
+    {
+      "index": "337",
+      "mid": "/m/02mk9",
+      "display_name": "Engine"
+    },
+    {
+      "index": "338",
+      "mid": "/t/dd00065",
+      "display_name": "Light engine (high frequency)"
+    },
+    {
+      "index": "339",
+      "mid": "/m/08j51y",
+      "display_name": "Dental drill, dentist's drill"
+    },
+    {
+      "index": "340",
+      "mid": "/m/01yg9g",
+      "display_name": "Lawn mower"
+    },
+    {
+      "index": "341",
+      "mid": "/m/01j4z9",
+      "display_name": "Chainsaw"
+    },
+    {
+      "index": "342",
+      "mid": "/t/dd00066",
+      "display_name": "Medium engine (mid frequency)"
+    },
+    {
+      "index": "343",
+      "mid": "/t/dd00067",
+      "display_name": "Heavy engine (low frequency)"
+    },
+    {
+      "index": "344",
+      "mid": "/m/01h82_",
+      "display_name": "Engine knocking"
+    },
+    {
+      "index": "345",
+      "mid": "/t/dd00130",
+      "display_name": "Engine starting"
+    },
+    {
+      "index": "346",
+      "mid": "/m/07pb8fc",
+      "display_name": "Idling"
+    },
+    {
+      "index": "347",
+      "mid": "/m/07q2z82",
+      "display_name": "Accelerating, revving, vroom"
+    },
+    {
+      "index": "348",
+      "mid": "/m/02dgv",
+      "display_name": "Door"
+    },
+    {
+      "index": "349",
+      "mid": "/m/03wwcy",
+      "display_name": "Doorbell"
+    },
+    {
+      "index": "350",
+      "mid": "/m/07r67yg",
+      "display_name": "Ding-dong"
+    },
+    {
+      "index": "351",
+      "mid": "/m/02y_763",
+      "display_name": "Sliding door"
+    },
+    {
+      "index": "352",
+      "mid": "/m/07rjzl8",
+      "display_name": "Slam"
+    },
+    {
+      "index": "353",
+      "mid": "/m/07r4wb8",
+      "display_name": "Knock"
+    },
+    {
+      "index": "354",
+      "mid": "/m/07qcpgn",
+      "display_name": "Tap"
+    },
+    {
+      "index": "355",
+      "mid": "/m/07q6cd_",
+      "display_name": "Squeak"
+    },
+    {
+      "index": "356",
+      "mid": "/m/0642b4",
+      "display_name": "Cupboard open or close"
+    },
+    {
+      "index": "357",
+      "mid": "/m/0fqfqc",
+      "display_name": "Drawer open or close"
+    },
+    {
+      "index": "358",
+      "mid": "/m/04brg2",
+      "display_name": "Dishes, pots, and pans"
+    },
+    {
+      "index": "359",
+      "mid": "/m/023pjk",
+      "display_name": "Cutlery, silverware"
+    },
+    {
+      "index": "360",
+      "mid": "/m/07pn_8q",
+      "display_name": "Chopping (food)"
+    },
+    {
+      "index": "361",
+      "mid": "/m/0dxrf",
+      "display_name": "Frying (food)"
+    },
+    {
+      "index": "362",
+      "mid": "/m/0fx9l",
+      "display_name": "Microwave oven"
+    },
+    {
+      "index": "363",
+      "mid": "/m/02pjr4",
+      "display_name": "Blender"
+    },
+    {
+      "index": "364",
+      "mid": "/m/02jz0l",
+      "display_name": "Water tap, faucet"
+    },
+    {
+      "index": "365",
+      "mid": "/m/0130jx",
+      "display_name": "Sink (filling or washing)"
+    },
+    {
+      "index": "366",
+      "mid": "/m/03dnzn",
+      "display_name": "Bathtub (filling or washing)"
+    },
+    {
+      "index": "367",
+      "mid": "/m/03wvsk",
+      "display_name": "Hair dryer"
+    },
+    {
+      "index": "368",
+      "mid": "/m/01jt3m",
+      "display_name": "Toilet flush"
+    },
+    {
+      "index": "369",
+      "mid": "/m/012xff",
+      "display_name": "Toothbrush"
+    },
+    {
+      "index": "370",
+      "mid": "/m/04fgwm",
+      "display_name": "Electric toothbrush"
+    },
+    {
+      "index": "371",
+      "mid": "/m/0d31p",
+      "display_name": "Vacuum cleaner"
+    },
+    {
+      "index": "372",
+      "mid": "/m/01s0vc",
+      "display_name": "Zipper (clothing)"
+    },
+    {
+      "index": "373",
+      "mid": "/m/03v3yw",
+      "display_name": "Keys jangling"
+    },
+    {
+      "index": "374",
+      "mid": "/m/0242l",
+      "display_name": "Coin (dropping)"
+    },
+    {
+      "index": "375",
+      "mid": "/m/01lsmm",
+      "display_name": "Scissors"
+    },
+    {
+      "index": "376",
+      "mid": "/m/02g901",
+      "display_name": "Electric shaver, electric razor"
+    },
+    {
+      "index": "377",
+      "mid": "/m/05rj2",
+      "display_name": "Shuffling cards"
+    },
+    {
+      "index": "378",
+      "mid": "/m/0316dw",
+      "display_name": "Typing"
+    },
+    {
+      "index": "379",
+      "mid": "/m/0c2wf",
+      "display_name": "Typewriter"
+    },
+    {
+      "index": "380",
+      "mid": "/m/01m2v",
+      "display_name": "Computer keyboard"
+    },
+    {
+      "index": "381",
+      "mid": "/m/081rb",
+      "display_name": "Writing"
+    },
+    {
+      "index": "382",
+      "mid": "/m/07pp_mv",
+      "display_name": "Alarm"
+    },
+    {
+      "index": "383",
+      "mid": "/m/07cx4",
+      "display_name": "Telephone"
+    },
+    {
+      "index": "384",
+      "mid": "/m/07pp8cl",
+      "display_name": "Telephone bell ringing"
+    },
+    {
+      "index": "385",
+      "mid": "/m/01hnzm",
+      "display_name": "Ringtone"
+    },
+    {
+      "index": "386",
+      "mid": "/m/02c8p",
+      "display_name": "Telephone dialing, DTMF"
+    },
+    {
+      "index": "387",
+      "mid": "/m/015jpf",
+      "display_name": "Dial tone"
+    },
+    {
+      "index": "388",
+      "mid": "/m/01z47d",
+      "display_name": "Busy signal"
+    },
+    {
+      "index": "389",
+      "mid": "/m/046dlr",
+      "display_name": "Alarm clock"
+    },
+    {
+      "index": "390",
+      "mid": "/m/03kmc9",
+      "display_name": "Siren"
+    },
+    {
+      "index": "391",
+      "mid": "/m/0dgbq",
+      "display_name": "Civil defense siren"
+    },
+    {
+      "index": "392",
+      "mid": "/m/030rvx",
+      "display_name": "Buzzer"
+    },
+    {
+      "index": "393",
+      "mid": "/m/01y3hg",
+      "display_name": "Smoke detector, smoke alarm"
+    },
+    {
+      "index": "394",
+      "mid": "/m/0c3f7m",
+      "display_name": "Fire alarm"
+    },
+    {
+      "index": "395",
+      "mid": "/m/04fq5q",
+      "display_name": "Foghorn"
+    },
+    {
+      "index": "396",
+      "mid": "/m/0l156k",
+      "display_name": "Whistle"
+    },
+    {
+      "index": "397",
+      "mid": "/m/06hck5",
+      "display_name": "Steam whistle"
+    },
+    {
+      "index": "398",
+      "mid": "/t/dd00077",
+      "display_name": "Mechanisms"
+    },
+    {
+      "index": "399",
+      "mid": "/m/02bm9n",
+      "display_name": "Ratchet, pawl"
+    },
+    {
+      "index": "400",
+      "mid": "/m/01x3z",
+      "display_name": "Clock"
+    },
+    {
+      "index": "401",
+      "mid": "/m/07qjznt",
+      "display_name": "Tick"
+    },
+    {
+      "index": "402",
+      "mid": "/m/07qjznl",
+      "display_name": "Tick-tock"
+    },
+    {
+      "index": "403",
+      "mid": "/m/0l7xg",
+      "display_name": "Gears"
+    },
+    {
+      "index": "404",
+      "mid": "/m/05zc1",
+      "display_name": "Pulleys"
+    },
+    {
+      "index": "405",
+      "mid": "/m/0llzx",
+      "display_name": "Sewing machine"
+    },
+    {
+      "index": "406",
+      "mid": "/m/02x984l",
+      "display_name": "Mechanical fan"
+    },
+    {
+      "index": "407",
+      "mid": "/m/025wky1",
+      "display_name": "Air conditioning"
+    },
+    {
+      "index": "408",
+      "mid": "/m/024dl",
+      "display_name": "Cash register"
+    },
+    {
+      "index": "409",
+      "mid": "/m/01m4t",
+      "display_name": "Printer"
+    },
+    {
+      "index": "410",
+      "mid": "/m/0dv5r",
+      "display_name": "Camera"
+    },
+    {
+      "index": "411",
+      "mid": "/m/07bjf",
+      "display_name": "Single-lens reflex camera"
+    },
+    {
+      "index": "412",
+      "mid": "/m/07k1x",
+      "display_name": "Tools"
+    },
+    {
+      "index": "413",
+      "mid": "/m/03l9g",
+      "display_name": "Hammer"
+    },
+    {
+      "index": "414",
+      "mid": "/m/03p19w",
+      "display_name": "Jackhammer"
+    },
+    {
+      "index": "415",
+      "mid": "/m/01b82r",
+      "display_name": "Sawing"
+    },
+    {
+      "index": "416",
+      "mid": "/m/02p01q",
+      "display_name": "Filing (rasp)"
+    },
+    {
+      "index": "417",
+      "mid": "/m/023vsd",
+      "display_name": "Sanding"
+    },
+    {
+      "index": "418",
+      "mid": "/m/0_ksk",
+      "display_name": "Power tool"
+    },
+    {
+      "index": "419",
+      "mid": "/m/01d380",
+      "display_name": "Drill"
+    },
+    {
+      "index": "420",
+      "mid": "/m/014zdl",
+      "display_name": "Explosion"
+    },
+    {
+      "index": "421",
+      "mid": "/m/032s66",
+      "display_name": "Gunshot, gunfire"
+    },
+    {
+      "index": "422",
+      "mid": "/m/04zjc",
+      "display_name": "Machine gun"
+    },
+    {
+      "index": "423",
+      "mid": "/m/02z32qm",
+      "display_name": "Fusillade"
+    },
+    {
+      "index": "424",
+      "mid": "/m/0_1c",
+      "display_name": "Artillery fire"
+    },
+    {
+      "index": "425",
+      "mid": "/m/073cg4",
+      "display_name": "Cap gun"
+    },
+    {
+      "index": "426",
+      "mid": "/m/0g6b5",
+      "display_name": "Fireworks"
+    },
+    {
+      "index": "427",
+      "mid": "/g/122z_qxw",
+      "display_name": "Firecracker"
+    },
+    {
+      "index": "428",
+      "mid": "/m/07qsvvw",
+      "display_name": "Burst, pop"
+    },
+    {
+      "index": "429",
+      "mid": "/m/07pxg6y",
+      "display_name": "Eruption"
+    },
+    {
+      "index": "430",
+      "mid": "/m/07qqyl4",
+      "display_name": "Boom"
+    },
+    {
+      "index": "431",
+      "mid": "/m/083vt",
+      "display_name": "Wood"
+    },
+    {
+      "index": "432",
+      "mid": "/m/07pczhz",
+      "display_name": "Chop"
+    },
+    {
+      "index": "433",
+      "mid": "/m/07pl1bw",
+      "display_name": "Splinter"
+    },
+    {
+      "index": "434",
+      "mid": "/m/07qs1cx",
+      "display_name": "Crack"
+    },
+    {
+      "index": "435",
+      "mid": "/m/039jq",
+      "display_name": "Glass"
+    },
+    {
+      "index": "436",
+      "mid": "/m/07q7njn",
+      "display_name": "Chink, clink"
+    },
+    {
+      "index": "437",
+      "mid": "/m/07rn7sz",
+      "display_name": "Shatter"
+    },
+    {
+      "index": "438",
+      "mid": "/m/04k94",
+      "display_name": "Liquid"
+    },
+    {
+      "index": "439",
+      "mid": "/m/07rrlb6",
+      "display_name": "Splash, splatter"
+    },
+    {
+      "index": "440",
+      "mid": "/m/07p6mqd",
+      "display_name": "Slosh"
+    },
+    {
+      "index": "441",
+      "mid": "/m/07qlwh6",
+      "display_name": "Squish"
+    },
+    {
+      "index": "442",
+      "mid": "/m/07r5v4s",
+      "display_name": "Drip"
+    },
+    {
+      "index": "443",
+      "mid": "/m/07prgkl",
+      "display_name": "Pour"
+    },
+    {
+      "index": "444",
+      "mid": "/m/07pqc89",
+      "display_name": "Trickle, dribble"
+    },
+    {
+      "index": "445",
+      "mid": "/t/dd00088",
+      "display_name": "Gush"
+    },
+    {
+      "index": "446",
+      "mid": "/m/07p7b8y",
+      "display_name": "Fill (with liquid)"
+    },
+    {
+      "index": "447",
+      "mid": "/m/07qlf79",
+      "display_name": "Spray"
+    },
+    {
+      "index": "448",
+      "mid": "/m/07ptzwd",
+      "display_name": "Pump (liquid)"
+    },
+    {
+      "index": "449",
+      "mid": "/m/07ptfmf",
+      "display_name": "Stir"
+    },
+    {
+      "index": "450",
+      "mid": "/m/0dv3j",
+      "display_name": "Boiling"
+    },
+    {
+      "index": "451",
+      "mid": "/m/0790c",
+      "display_name": "Sonar"
+    },
+    {
+      "index": "452",
+      "mid": "/m/0dl83",
+      "display_name": "Arrow"
+    },
+    {
+      "index": "453",
+      "mid": "/m/07rqsjt",
+      "display_name": "Whoosh, swoosh, swish"
+    },
+    {
+      "index": "454",
+      "mid": "/m/07qnq_y",
+      "display_name": "Thump, thud"
+    },
+    {
+      "index": "455",
+      "mid": "/m/07rrh0c",
+      "display_name": "Thunk"
+    },
+    {
+      "index": "456",
+      "mid": "/m/0b_fwt",
+      "display_name": "Electronic tuner"
+    },
+    {
+      "index": "457",
+      "mid": "/m/02rr_",
+      "display_name": "Effects unit"
+    },
+    {
+      "index": "458",
+      "mid": "/m/07m2kt",
+      "display_name": "Chorus effect"
+    },
+    {
+      "index": "459",
+      "mid": "/m/018w8",
+      "display_name": "Basketball bounce"
+    },
+    {
+      "index": "460",
+      "mid": "/m/07pws3f",
+      "display_name": "Bang"
+    },
+    {
+      "index": "461",
+      "mid": "/m/07ryjzk",
+      "display_name": "Slap, smack"
+    },
+    {
+      "index": "462",
+      "mid": "/m/07rdhzs",
+      "display_name": "Whack, thwack"
+    },
+    {
+      "index": "463",
+      "mid": "/m/07pjjrj",
+      "display_name": "Smash, crash"
+    },
+    {
+      "index": "464",
+      "mid": "/m/07pc8lb",
+      "display_name": "Breaking"
+    },
+    {
+      "index": "465",
+      "mid": "/m/07pqn27",
+      "display_name": "Bouncing"
+    },
+    {
+      "index": "466",
+      "mid": "/m/07rbp7_",
+      "display_name": "Whip"
+    },
+    {
+      "index": "467",
+      "mid": "/m/07pyf11",
+      "display_name": "Flap"
+    },
+    {
+      "index": "468",
+      "mid": "/m/07qb_dv",
+      "display_name": "Scratch"
+    },
+    {
+      "index": "469",
+      "mid": "/m/07qv4k0",
+      "display_name": "Scrape"
+    },
+    {
+      "index": "470",
+      "mid": "/m/07pdjhy",
+      "display_name": "Rub"
+    },
+    {
+      "index": "471",
+      "mid": "/m/07s8j8t",
+      "display_name": "Roll"
+    },
+    {
+      "index": "472",
+      "mid": "/m/07plct2",
+      "display_name": "Crushing"
+    },
+    {
+      "index": "473",
+      "mid": "/t/dd00112",
+      "display_name": "Crumpling, crinkling"
+    },
+    {
+      "index": "474",
+      "mid": "/m/07qcx4z",
+      "display_name": "Tearing"
+    },
+    {
+      "index": "475",
+      "mid": "/m/02fs_r",
+      "display_name": "Beep, bleep"
+    },
+    {
+      "index": "476",
+      "mid": "/m/07qwdck",
+      "display_name": "Ping"
+    },
+    {
+      "index": "477",
+      "mid": "/m/07phxs1",
+      "display_name": "Ding"
+    },
+    {
+      "index": "478",
+      "mid": "/m/07rv4dm",
+      "display_name": "Clang"
+    },
+    {
+      "index": "479",
+      "mid": "/m/07s02z0",
+      "display_name": "Squeal"
+    },
+    {
+      "index": "480",
+      "mid": "/m/07qh7jl",
+      "display_name": "Creak"
+    },
+    {
+      "index": "481",
+      "mid": "/m/07qwyj0",
+      "display_name": "Rustle"
+    },
+    {
+      "index": "482",
+      "mid": "/m/07s34ls",
+      "display_name": "Whir"
+    },
+    {
+      "index": "483",
+      "mid": "/m/07qmpdm",
+      "display_name": "Clatter"
+    },
+    {
+      "index": "484",
+      "mid": "/m/07p9k1k",
+      "display_name": "Sizzle"
+    },
+    {
+      "index": "485",
+      "mid": "/m/07qc9xj",
+      "display_name": "Clicking"
+    },
+    {
+      "index": "486",
+      "mid": "/m/07rwm0c",
+      "display_name": "Clickety-clack"
+    },
+    {
+      "index": "487",
+      "mid": "/m/07phhsh",
+      "display_name": "Rumble"
+    },
+    {
+      "index": "488",
+      "mid": "/m/07qyrcz",
+      "display_name": "Plop"
+    },
+    {
+      "index": "489",
+      "mid": "/m/07qfgpx",
+      "display_name": "Jingle, tinkle"
+    },
+    {
+      "index": "490",
+      "mid": "/m/07rcgpl",
+      "display_name": "Hum"
+    },
+    {
+      "index": "491",
+      "mid": "/m/07p78v5",
+      "display_name": "Zing"
+    },
+    {
+      "index": "492",
+      "mid": "/t/dd00121",
+      "display_name": "Boing"
+    },
+    {
+      "index": "493",
+      "mid": "/m/07s12q4",
+      "display_name": "Crunch"
+    },
+    {
+      "index": "494",
+      "mid": "/m/028v0c",
+      "display_name": "Silence"
+    },
+    {
+      "index": "495",
+      "mid": "/m/01v_m0",
+      "display_name": "Sine wave"
+    },
+    {
+      "index": "496",
+      "mid": "/m/0b9m1",
+      "display_name": "Harmonic"
+    },
+    {
+      "index": "497",
+      "mid": "/m/0hdsk",
+      "display_name": "Chirp tone"
+    },
+    {
+      "index": "498",
+      "mid": "/m/0c1dj",
+      "display_name": "Sound effect"
+    },
+    {
+      "index": "499",
+      "mid": "/m/07pt_g0",
+      "display_name": "Pulse"
+    },
+    {
+      "index": "500",
+      "mid": "/t/dd00125",
+      "display_name": "Inside, small room"
+    },
+    {
+      "index": "501",
+      "mid": "/t/dd00126",
+      "display_name": "Inside, large room or hall"
+    },
+    {
+      "index": "502",
+      "mid": "/t/dd00127",
+      "display_name": "Inside, public space"
+    },
+    {
+      "index": "503",
+      "mid": "/t/dd00128",
+      "display_name": "Outside, urban or manmade"
+    },
+    {
+      "index": "504",
+      "mid": "/t/dd00129",
+      "display_name": "Outside, rural or natural"
+    },
+    {
+      "index": "505",
+      "mid": "/m/01b9nn",
+      "display_name": "Reverberation"
+    },
+    {
+      "index": "506",
+      "mid": "/m/01jnbd",
+      "display_name": "Echo"
+    },
+    {
+      "index": "507",
+      "mid": "/m/096m7z",
+      "display_name": "Noise"
+    },
+    {
+      "index": "508",
+      "mid": "/m/06_y0by",
+      "display_name": "Environmental noise"
+    },
+    {
+      "index": "509",
+      "mid": "/m/07rgkc5",
+      "display_name": "Static"
+    },
+    {
+      "index": "510",
+      "mid": "/m/06xkwv",
+      "display_name": "Mains hum"
+    },
+    {
+      "index": "511",
+      "mid": "/m/0g12c5",
+      "display_name": "Distortion"
+    },
+    {
+      "index": "512",
+      "mid": "/m/08p9q4",
+      "display_name": "Sidetone"
+    },
+    {
+      "index": "513",
+      "mid": "/m/07szfh9",
+      "display_name": "Cacophony"
+    },
+    {
+      "index": "514",
+      "mid": "/m/0chx_",
+      "display_name": "White noise"
+    },
+    {
+      "index": "515",
+      "mid": "/m/0cj0r",
+      "display_name": "Pink noise"
+    },
+    {
+      "index": "516",
+      "mid": "/m/07p_0gm",
+      "display_name": "Throbbing"
+    },
+    {
+      "index": "517",
+      "mid": "/m/01jwx6",
+      "display_name": "Vibration"
+    },
+    {
+      "index": "518",
+      "mid": "/m/07c52",
+      "display_name": "Television"
+    },
+    {
+      "index": "519",
+      "mid": "/m/06bz3",
+      "display_name": "Radio"
+    },
+    {
+      "index": "520",
+      "mid": "/m/07hvw1",
+      "display_name": "Field recording"
+    }
+  ],
+  "vocabulary": [
+    {
+      "name": "Accelerating_and_revving_and_vroom",
+      "mid": "/m/07q2z82",
+      "index": 347
+    },
+    {
+      "name": "Accordion",
+      "mid": "/m/0mkg",
+      "index": 204
+    },
+    {
+      "name": "Acoustic_guitar",
+      "mid": "/m/042v_gx",
+      "index": 138
+    },
+    {
+      "name": "Aircraft",
+      "mid": "/m/0k5j",
+      "index": 329
+    },
+    {
+      "name": "Alarm",
+      "mid": "/m/07pp_mv",
+      "index": 382
+    },
+    {
+      "name": "Animal",
+      "mid": "/m/0jbk",
+      "index": 67
+    },
+    {
+      "name": "Applause",
+      "mid": "/m/028ght",
+      "index": 62
+    },
+    {
+      "name": "Bark",
+      "mid": "/m/05tny_",
+      "index": 70
+    },
+    {
+      "name": "Bass_drum",
+      "mid": "/m/0bm02",
+      "index": 163
+    },
+    {
+      "name": "Bass_guitar",
+      "mid": "/m/018vs",
+      "index": 137
+    },
+    {
+      "name": "Bathtub_(filling_or_washing)",
+      "mid": "/m/03dnzn",
+      "index": 366
+    },
+    {
+      "name": "Bell",
+      "mid": "/m/0395lw",
+      "index": 195
+    },
+    {
+      "name": "Bicycle",
+      "mid": "/m/0199g",
+      "index": 335
+    },
+    {
+      "name": "Bicycle_bell",
+      "mid": "/m/0gy1t2s",
+      "index": 198
+    },
+    {
+      "name": "Bird",
+      "mid": "/m/015p6",
+      "index": 106
+    },
+    {
+      "name": "Bird_vocalization_and_bird_call_and_bird_song",
+      "mid": "/m/020bb7",
+      "index": 107
+    },
+    {
+      "name": "Boat_and_Water_vehicle",
+      "mid": "/m/019jd",
+      "index": 295
+    },
+    {
+      "name": "Boiling",
+      "mid": "/m/0dv3j",
+      "index": 450
+    },
+    {
+      "name": "Boom",
+      "mid": "/m/07qqyl4",
+      "index": 430
+    },
+    {
+      "name": "Bowed_string_instrument",
+      "mid": "/m/0l14_3",
+      "index": 184
+    },
+    {
+      "name": "Brass_instrument",
+      "mid": "/m/01kcd",
+      "index": 180
+    },
+    {
+      "name": "Breathing",
+      "mid": "/m/0lyf6",
+      "index": 36
+    },
+    {
+      "name": "Burping_and_eructation",
+      "mid": "/m/03q5_w",
+      "index": 53
+    },
+    {
+      "name": "Bus",
+      "mid": "/m/01bjv",
+      "index": 315
+    },
+    {
+      "name": "Buzz",
+      "mid": "/m/07pjwq1",
+      "index": 125
+    },
+    {
+      "name": "Camera",
+      "mid": "/m/0dv5r",
+      "index": 410
+    },
+    {
+      "name": "Car",
+      "mid": "/m/0k4j",
+      "index": 301
+    },
+    {
+      "name": "Car_passing_by",
+      "mid": "/t/dd00134",
+      "index": 308
+    },
+    {
+      "name": "Cat",
+      "mid": "/m/01yrx",
+      "index": 76
+    },
+    {
+      "name": "Chatter",
+      "mid": "/m/07rkbfh",
+      "index": 63
+    },
+    {
+      "name": "Cheering",
+      "mid": "/m/053hz1",
+      "index": 61
+    },
+    {
+      "name": "Chewing_and_mastication",
+      "mid": "/m/03cczk",
+      "index": 49
+    },
+    {
+      "name": "Chicken_and_rooster",
+      "mid": "/m/09b5t",
+      "index": 94
+    },
+    {
+      "name": "Child_speech_and_kid_speaking",
+      "mid": "/m/0ytgt",
+      "index": 1
+    },
+    {
+      "name": "Chime",
+      "mid": "/m/0f8s22",
+      "index": 200
+    },
+    {
+      "name": "Chink_and_clink",
+      "mid": "/m/07q7njn",
+      "index": 436
+    },
+    {
+      "name": "Chirp_and_tweet",
+      "mid": "/m/07pggtn",
+      "index": 108
+    },
+    {
+      "name": "Chuckle_and_chortle",
+      "mid": "/m/07rgt08",
+      "index": 18
+    },
+    {
+      "name": "Church_bell",
+      "mid": "/m/03w41f",
+      "index": 196
+    },
+    {
+      "name": "Clapping",
+      "mid": "/m/0l15bq",
+      "index": 58
+    },
+    {
+      "name": "Clock",
+      "mid": "/m/01x3z",
+      "index": 400
+    },
+    {
+      "name": "Coin_(dropping)",
+      "mid": "/m/0242l",
+      "index": 374
+    },
+    {
+      "name": "Computer_keyboard",
+      "mid": "/m/01m2v",
+      "index": 380
+    },
+    {
+      "name": "Conversation",
+      "mid": "/m/01h8n0",
+      "index": 2
+    },
+    {
+      "name": "Cough",
+      "mid": "/m/01b_21",
+      "index": 42
+    },
+    {
+      "name": "Cowbell",
+      "mid": "/m/0239kh",
+      "index": 87
+    },
+    {
+      "name": "Crack",
+      "mid": "/m/07qs1cx",
+      "index": 434
+    },
+    {
+      "name": "Crackle",
+      "mid": "/m/07pzfmf",
+      "index": 293
+    },
+    {
+      "name": "Cricket",
+      "mid": "/m/09xqv",
+      "index": 122
+    },
+    {
+      "name": "Crow",
+      "mid": "/m/04s8yn",
+      "index": 112
+    },
+    {
+      "name": "Crowd",
+      "mid": "/m/03qtwd",
+      "index": 64
+    },
+    {
+      "name": "Crumpling_and_crinkling",
+      "mid": "/t/dd00112",
+      "index": 473
+    },
+    {
+      "name": "Crushing",
+      "mid": "/m/07plct2",
+      "index": 472
+    },
+    {
+      "name": "Crying_and_sobbing",
+      "mid": "/m/0463cq4",
+      "index": 19
+    },
+    {
+      "name": "Cupboard_open_or_close",
+      "mid": "/m/0642b4",
+      "index": 356
+    },
+    {
+      "name": "Cutlery_and_silverware",
+      "mid": "/m/023pjk",
+      "index": 359
+    },
+    {
+      "name": "Cymbal",
+      "mid": "/m/01qbl",
+      "index": 166
+    },
+    {
+      "name": "Dishes_and_pots_and_pans",
+      "mid": "/m/04brg2",
+      "index": 358
+    },
+    {
+      "name": "Dog",
+      "mid": "/m/0bt9lr",
+      "index": 69
+    },
+    {
+      "name": "Domestic_animals_and_pets",
+      "mid": "/m/068hy",
+      "index": 68
+    },
+    {
+      "name": "Door",
+      "mid": "/m/02dgv",
+      "index": 348
+    },
+    {
+      "name": "Doorbell",
+      "mid": "/m/03wwcy",
+      "index": 349
+    },
+    {
+      "name": "Drawer_open_or_close",
+      "mid": "/m/0fqfqc",
+      "index": 357
+    },
+    {
+      "name": "Drill",
+      "mid": "/m/01d380",
+      "index": 419
+    },
+    {
+      "name": "Drip",
+      "mid": "/m/07r5v4s",
+      "index": 442
+    },
+    {
+      "name": "Drum",
+      "mid": "/m/026t6",
+      "index": 159
+    },
+    {
+      "name": "Drum_kit",
+      "mid": "/m/02hnl",
+      "index": 157
+    },
+    {
+      "name": "Electric_guitar",
+      "mid": "/m/02sgy",
+      "index": 136
+    },
+    {
+      "name": "Engine",
+      "mid": "/m/02mk9",
+      "index": 337
+    },
+    {
+      "name": "Engine_starting",
+      "mid": "/t/dd00130",
+      "index": 345
+    },
+    {
+      "name": "Explosion",
+      "mid": "/m/014zdl",
+      "index": 420
+    },
+    {
+      "name": "Fart",
+      "mid": "/m/02_nn",
+      "index": 55
+    },
+    {
+      "name": "Fill_(with_liquid)",
+      "mid": "/m/07p7b8y",
+      "index": 446
+    },
+    {
+      "name": "Finger_snapping",
+      "mid": "/m/025_jnm",
+      "index": 57
+    },
+    {
+      "name": "Fire",
+      "mid": "/m/02_41",
+      "index": 292
+    },
+    {
+      "name": "Fireworks",
+      "mid": "/m/0g6b5",
+      "index": 426
+    },
+    {
+      "name": "Fixed-wing_aircraft_and_airplane",
+      "mid": "/m/0cmf2",
+      "index": 334
+    },
+    {
+      "name": "Fowl",
+      "mid": "/m/025rv6n",
+      "index": 93
+    },
+    {
+      "name": "Frog",
+      "mid": "/m/09ld4",
+      "index": 127
+    },
+    {
+      "name": "Frying_(food)",
+      "mid": "/m/0dxrf",
+      "index": 361
+    },
+    {
+      "name": "Gasp",
+      "mid": "/m/07s0dtb",
+      "index": 39
+    },
+    {
+      "name": "Giggle",
+      "mid": "/m/07r660_",
+      "index": 15
+    },
+    {
+      "name": "Glass",
+      "mid": "/m/039jq",
+      "index": 435
+    },
+    {
+      "name": "Glockenspiel",
+      "mid": "/m/0dwtp",
+      "index": 176
+    },
+    {
+      "name": "Gong",
+      "mid": "/m/0mbct",
+      "index": 172
+    },
+    {
+      "name": "Growling",
+      "mid": "/m/0ghcn6",
+      "index": 74
+    },
+    {
+      "name": "Guitar",
+      "mid": "/m/0342h",
+      "index": 135
+    },
+    {
+      "name": "Gunshot_and_gunfire",
+      "mid": "/m/032s66",
+      "index": 421
+    },
+    {
+      "name": "Gurgling",
+      "mid": "/m/07swgks",
+      "index": 291
+    },
+    {
+      "name": "Hammer",
+      "mid": "/m/03l9g",
+      "index": 413
+    },
+    {
+      "name": "Hands",
+      "mid": "/m/0k65p",
+      "index": 56
+    },
+    {
+      "name": "Harmonica",
+      "mid": "/m/03qjg",
+      "index": 203
+    },
+    {
+      "name": "Harp",
+      "mid": "/m/03m5k",
+      "index": 194
+    },
+    {
+      "name": "Hi-hat",
+      "mid": "/m/03qtq",
+      "index": 167
+    },
+    {
+      "name": "Hiss",
+      "mid": "/m/07rjwbb",
+      "index": 79
+    },
+    {
+      "name": "Idling",
+      "mid": "/m/07pb8fc",
+      "index": 346
+    },
+    {
+      "name": "Insect",
+      "mid": "/m/03vt0",
+      "index": 121
+    },
+    {
+      "name": "Keyboard_(musical)",
+      "mid": "/m/05148p4",
+      "index": 147
+    },
+    {
+      "name": "Keys_jangling",
+      "mid": "/m/03v3yw",
+      "index": 373
+    },
+    {
+      "name": "Knock",
+      "mid": "/m/07r4wb8",
+      "index": 353
+    },
+    {
+      "name": "Laughter",
+      "mid": "/m/01j3sz",
+      "index": 13
+    },
+    {
+      "name": "Liquid",
+      "mid": "/m/04k94",
+      "index": 438
+    },
+    {
+      "name": "Livestock_and_farm_animals_and_working_animals",
+      "mid": "/m/0ch8v",
+      "index": 81
+    },
+    {
+      "name": "Mallet_percussion",
+      "mid": "/m/0j45pbj",
+      "index": 174
+    },
+    {
+      "name": "Marimba_and_xylophone",
+      "mid": "/m/0dwsp",
+      "index": 175
+    },
+    {
+      "name": "Mechanical_fan",
+      "mid": "/m/02x984l",
+      "index": 406
+    },
+    {
+      "name": "Mechanisms",
+      "mid": "/t/dd00077",
+      "index": 398
+    },
+    {
+      "name": "Meow",
+      "mid": "/m/07qrkrw",
+      "index": 78
+    },
+    {
+      "name": "Microwave_oven",
+      "mid": "/m/0fx9l",
+      "index": 362
+    },
+    {
+      "name": "Motor_vehicle_(road)",
+      "mid": "/m/012f08",
+      "index": 300
+    },
+    {
+      "name": "Motorcycle",
+      "mid": "/m/04_sv",
+      "index": 320
+    },
+    {
+      "name": "Music",
+      "mid": "/m/04rlf",
+      "index": 132
+    },
+    {
+      "name": "Musical_instrument",
+      "mid": "/m/04szw",
+      "index": 133
+    },
+    {
+      "name": "Ocean",
+      "mid": "/m/05kq4",
+      "index": 288
+    },
+    {
+      "name": "Organ",
+      "mid": "/m/013y1f",
+      "index": 150
+    },
+    {
+      "name": "Percussion",
+      "mid": "/m/0l14md",
+      "index": 156
+    },
+    {
+      "name": "Piano",
+      "mid": "/m/05r5c",
+      "index": 148
+    },
+    {
+      "name": "Plucked_string_instrument",
+      "mid": "/m/0fx80y",
+      "index": 134
+    },
+    {
+      "name": "Pour",
+      "mid": "/m/07prgkl",
+      "index": 443
+    },
+    {
+      "name": "Power_tool",
+      "mid": "/m/0_ksk",
+      "index": 418
+    },
+    {
+      "name": "Printer",
+      "mid": "/m/01m4t",
+      "index": 409
+    },
+    {
+      "name": "Purr",
+      "mid": "/m/02yds9",
+      "index": 77
+    },
+    {
+      "name": "Race_car_and_auto_racing",
+      "mid": "/m/0ltv",
+      "index": 309
+    },
+    {
+      "name": "Rail_transport",
+      "mid": "/m/06d_3",
+      "index": 322
+    },
+    {
+      "name": "Rain",
+      "mid": "/m/06mb1",
+      "index": 283
+    },
+    {
+      "name": "Raindrop",
+      "mid": "/m/07r10fb",
+      "index": 284
+    },
+    {
+      "name": "Ratchet_and_pawl",
+      "mid": "/m/02bm9n",
+      "index": 399
+    },
+    {
+      "name": "Rattle",
+      "mid": "/m/07qn4z3",
+      "index": 130
+    },
+    {
+      "name": "Rattle_(instrument)",
+      "mid": "/m/05r5wn",
+      "index": 170
+    },
+    {
+      "name": "Ringtone",
+      "mid": "/m/01hnzm",
+      "index": 385
+    },
+    {
+      "name": "Run",
+      "mid": "/m/06h7j",
+      "index": 46
+    },
+    {
+      "name": "Sawing",
+      "mid": "/m/01b82r",
+      "index": 415
+    },
+    {
+      "name": "Scissors",
+      "mid": "/m/01lsmm",
+      "index": 375
+    },
+    {
+      "name": "Scratching_(performance_technique)",
+      "mid": "/m/01hgjl",
+      "index": 210
+    },
+    {
+      "name": "Screaming",
+      "mid": "/m/03qc9zr",
+      "index": 11
+    },
+    {
+      "name": "Shatter",
+      "mid": "/m/07rn7sz",
+      "index": 437
+    },
+    {
+      "name": "Shout",
+      "mid": "/m/07p6fty",
+      "index": 6
+    },
+    {
+      "name": "Sigh",
+      "mid": "/m/07plz5l",
+      "index": 23
+    },
+    {
+      "name": "Singing",
+      "mid": "/m/015lz1",
+      "index": 24
+    },
+    {
+      "name": "Sink_(filling_or_washing)",
+      "mid": "/m/0130jx",
+      "index": 365
+    },
+    {
+      "name": "Siren",
+      "mid": "/m/03kmc9",
+      "index": 390
+    },
+    {
+      "name": "Skateboard",
+      "mid": "/m/06_fw",
+      "index": 336
+    },
+    {
+      "name": "Slam",
+      "mid": "/m/07rjzl8",
+      "index": 352
+    },
+    {
+      "name": "Sliding_door",
+      "mid": "/m/02y_763",
+      "index": 351
+    },
+    {
+      "name": "Snare_drum",
+      "mid": "/m/06rvn",
+      "index": 160
+    },
+    {
+      "name": "Sneeze",
+      "mid": "/m/01hsr_",
+      "index": 44
+    },
+    {
+      "name": "Speech",
+      "mid": "/m/09x0r",
+      "index": 0
+    },
+    {
+      "name": "Speech_synthesizer",
+      "mid": "/m/0brhx",
+      "index": 5
+    },
+    {
+      "name": "Splash_and_splatter",
+      "mid": "/m/07rrlb6",
+      "index": 439
+    },
+    {
+      "name": "Squeak",
+      "mid": "/m/07q6cd_",
+      "index": 355
+    },
+    {
+      "name": "Stream",
+      "mid": "/m/0j6m2",
+      "index": 286
+    },
+    {
+      "name": "Strum",
+      "mid": "/m/07s0s5r",
+      "index": 141
+    },
+    {
+      "name": "Subway_and_metro_and_underground",
+      "mid": "/m/0195fx",
+      "index": 328
+    },
+    {
+      "name": "Tabla",
+      "mid": "/m/01p970",
+      "index": 165
+    },
+    {
+      "name": "Tambourine",
+      "mid": "/m/07brj",
+      "index": 169
+    },
+    {
+      "name": "Tap",
+      "mid": "/m/07qcpgn",
+      "index": 354
+    },
+    {
+      "name": "Tearing",
+      "mid": "/m/07qcx4z",
+      "index": 474
+    },
+    {
+      "name": "Telephone",
+      "mid": "/m/07cx4",
+      "index": 383
+    },
+    {
+      "name": "Thump_and_thud",
+      "mid": "/m/07qnq_y",
+      "index": 454
+    },
+    {
+      "name": "Thunder",
+      "mid": "/m/0ngt1",
+      "index": 281
+    },
+    {
+      "name": "Thunderstorm",
+      "mid": "/m/0jb2l",
+      "index": 280
+    },
+    {
+      "name": "Tick",
+      "mid": "/m/07qjznt",
+      "index": 401
+    },
+    {
+      "name": "Tick-tock",
+      "mid": "/m/07qjznl",
+      "index": 402
+    },
+    {
+      "name": "Toilet_flush",
+      "mid": "/m/01jt3m",
+      "index": 368
+    },
+    {
+      "name": "Tools",
+      "mid": "/m/07k1x",
+      "index": 412
+    },
+    {
+      "name": "Traffic_noise_and_roadway_noise",
+      "mid": "/m/0btp2",
+      "index": 321
+    },
+    {
+      "name": "Train",
+      "mid": "/m/07jdr",
+      "index": 323
+    },
+    {
+      "name": "Trickle_and_dribble",
+      "mid": "/m/07pqc89",
+      "index": 444
+    },
+    {
+      "name": "Truck",
+      "mid": "/m/07r04",
+      "index": 310
+    },
+    {
+      "name": "Trumpet",
+      "mid": "/m/07gql",
+      "index": 182
+    },
+    {
+      "name": "Typewriter",
+      "mid": "/m/0c2wf",
+      "index": 379
+    },
+    {
+      "name": "Typing",
+      "mid": "/m/0316dw",
+      "index": 378
+    },
+    {
+      "name": "Vehicle",
+      "mid": "/m/07yv9",
+      "index": 294
+    },
+    {
+      "name": "Vehicle_horn_and_car_horn_and_honking",
+      "mid": "/m/0912c9",
+      "index": 302
+    },
+    {
+      "name": "Walk_and_footsteps",
+      "mid": "/m/07pbtc8",
+      "index": 48
+    },
+    {
+      "name": "Water",
+      "mid": "/m/0838f",
+      "index": 282
+    },
+    {
+      "name": "Water_tap_and_faucet",
+      "mid": "/m/02jz0l",
+      "index": 364
+    },
+    {
+      "name": "Waves_and_surf",
+      "mid": "/m/034srq",
+      "index": 289
+    },
+    {
+      "name": "Whispering",
+      "mid": "/m/02rtxlg",
+      "index": 12
+    },
+    {
+      "name": "Whoosh_and_swoosh_and_swish",
+      "mid": "/m/07rqsjt",
+      "index": 453
+    },
+    {
+      "name": "Wild_animals",
+      "mid": "/m/01280g",
+      "index": 103
+    },
+    {
+      "name": "Wind",
+      "mid": "/m/03m9d0z",
+      "index": 277
+    },
+    {
+      "name": "Wind_chime",
+      "mid": "/m/026fgl",
+      "index": 201
+    },
+    {
+      "name": "Wind_instrument_and_woodwind_instrument",
+      "mid": "/m/085jw",
+      "index": 190
+    },
+    {
+      "name": "Wood",
+      "mid": "/m/083vt",
+      "index": 431
+    },
+    {
+      "name": "Writing",
+      "mid": "/m/081rb",
+      "index": 381
+    },
+    {
+      "name": "Yell",
+      "mid": "/m/07sr1lc",
+      "index": 9
+    },
+    {
+      "name": "Zipper_(clothing)",
+      "mid": "/m/01s0vc",
+      "index": 372
+    }
+  ],
+  "target_strong_coverage": {
+    "Speech": 55,
+    "Music": 138,
+    "Water": 20,
+    "Rain": 3,
+    "Bird vocalization, bird call, bird song": 16,
+    "Computer keyboard": 0,
+    "Door": 3,
+    "Walk, footsteps": 5,
+    "Vacuum cleaner": 0,
+    "Cough": 1
+  },
+  "protocol": {
+    "threshold": 0.3,
+    "rate": 16000,
+    "patch_shape": [
+      96,
+      64
+    ],
+    "internal_patch_hop_seconds": 0.48,
+    "bootstrap_draws": 2000,
+    "seed": 20261212,
+    "temporal_grid_seconds": 0.1,
+    "temporal_negatives": "Only within-record annotated classes; absence in their intervals is conditional negative, not exhaustive 521-class truth",
+    "readiness": "Full window end plus measured processing; EOF for short clips; no output before readiness; causal hold until next output",
+    "tail": "Drop incomplete tail except short clip; no end flush; clip score equal mean of external window scores",
+    "cache": "Unique (source,start,window,padding) computed once, all patches invoked; aggregation and hop reuse identical scores; replay calls reported separately",
+    "event_groups": "short <1s, medium 1..3s, long >=3s; intermittent if class has multiple annotated intervals in same source",
+    "inference": "One call per patch for every model including FP32; 2 threads; no model conversion or training",
+    "latency": "Warm runtime; excludes decoding, disk IO, initialization; resampling measured separately per record; E2E frontend plus invocation plus aggregation",
+    "independence": "All sources reused from prior evaluated FSD eval or Strong test; no blind independent confirmation; no parameter selection"
+  }
+}

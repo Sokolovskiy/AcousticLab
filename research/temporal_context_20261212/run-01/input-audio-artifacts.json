@@ -1,0 +1,947 @@
+[
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/393509.wav",
+    "sha256": "eac70656ff5599c4959aeadfbfd1d92964e357341a21dc142646fb0fe0fdb41a",
+    "source_id": "393509",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/393509/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/408810.wav",
+    "sha256": "1fcfb55be360cf5b31327ce5e881c221596bae8e9c5c15d88c10c0184e160c9a",
+    "source_id": "408810",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/408810/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/121556.wav",
+    "sha256": "ff311b3fe48471fb8ddf16102be80877ac80e31bcb7d4626ada4b155e1b8692e",
+    "source_id": "121556",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/121556/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/205597.wav",
+    "sha256": "d58126c1fcdf7e3e373cd7b10f925b25a51d78058481c34c0a18959ae2a4caac",
+    "source_id": "205597",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/205597/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/2538.wav",
+    "sha256": "e834b615e20f42bfbfd1f384d9127d25a53fb41c2a210fcd8739702373b3cee2",
+    "source_id": "2538",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/2538/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/365060.wav",
+    "sha256": "da699d13dba183a18207a4cc161cccf87c9930089cfe5955354f3c5c5cf78062",
+    "source_id": "365060",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/365060/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/161214.wav",
+    "sha256": "e4bafabbb8f57889435aa8aa41a9f5f4aa35840436330c154ddffed3b38a7f91",
+    "source_id": "161214",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/161214/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/335082.wav",
+    "sha256": "d0c9e3d161262cacc4f2d72b37263639c779efdb0b1a103941ddf27281ba0c52",
+    "source_id": "335082",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/335082/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/185258.wav",
+    "sha256": "d26437e514ab755c34838bca02e3af1e77c158846cf608412836e2fbeecf93a9",
+    "source_id": "185258",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/185258/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/94213.wav",
+    "sha256": "31d4c6ec83bc1eebc956f870a27ad6113c16edb4f65a916679ecb3b79bc1924a",
+    "source_id": "94213",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/94213/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/424791.wav",
+    "sha256": "07d5562d795a8b4522c8ed9d72e05528842bbb6d23f348664761b111a421ad8c",
+    "source_id": "424791",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/424791/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/338404.wav",
+    "sha256": "b25d28c1238ac49d64a70f6d5480fd09d1137e8c152e8a304481073a9c1768ee",
+    "source_id": "338404",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/338404/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/152717.wav",
+    "sha256": "e1c88a6c1ca931941b3f1b9fc599ca776f925182a3623fb90df53d3785b5479f",
+    "source_id": "152717",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/152717/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/96926.wav",
+    "sha256": "c7c0545dba6b8dce785b000fd5a9a11d9b98b153094b5527b6c446509b4cce66",
+    "source_id": "96926",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/96926/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/72718.wav",
+    "sha256": "a035f9ef602735dadd424e555e8797baf0162e1d92d3b122a8dfe669181d1a1c",
+    "source_id": "72718",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/72718/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/332563.wav",
+    "sha256": "a87f6fe84555341369d9bb7a5d532895ae5496d41bfc9e64380d5d760de5ead5",
+    "source_id": "332563",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/332563/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/323559.wav",
+    "sha256": "885bea1676a9ab2383e7b89c9df119f161ababfb78d4015f59902834256d9a02",
+    "source_id": "323559",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/323559/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/397621.wav",
+    "sha256": "db0b127c5f0a9c038be8c38b37a26ed551524e890e1238f7506f09561294c99c",
+    "source_id": "397621",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/397621/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/41864.wav",
+    "sha256": "18c5596661e90c380b2567fc80805ab2101bc2fd232abed255176c5ccf549024",
+    "source_id": "41864",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/41864/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/85087.wav",
+    "sha256": "26ed53fcd5f70246b9b8fa55fa5036044948665cf91899dd6b57d586095a85f8",
+    "source_id": "85087",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/85087/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/218999.wav",
+    "sha256": "71024254fcb687c487a8d761ef9ed0024528b8dd3150424f028be646f8ab100f",
+    "source_id": "218999",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/218999/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/214006.wav",
+    "sha256": "ea3a994c17b393a3f9d4d3981397a776d7cf66ea9c6a03d7d6231676528340e7",
+    "source_id": "214006",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/214006/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/118984.wav",
+    "sha256": "df0d7e89441551498e07571979814538439d4141ea34451250c2d68c3f390789",
+    "source_id": "118984",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/118984/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/147345.wav",
+    "sha256": "62ece1c22290b9eda813d6f145c235d93e9139e3de6209282aacf6ed3401a531",
+    "source_id": "147345",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/147345/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/380812.wav",
+    "sha256": "5a3f74e3a2118b8a2790f1976321cc1e2d9ad6031a57fea1349b219259e79186",
+    "source_id": "380812",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/380812/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/75105.wav",
+    "sha256": "eb4d413b0f149d831c77119ac5247bc0a9067046acc2a46131e50a1550891f8b",
+    "source_id": "75105",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/75105/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/380133.wav",
+    "sha256": "7d162ccdfce3f54b6bb3912801013621b24cedd3732ea6c9c3b8827ddc33b2f5",
+    "source_id": "380133",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/380133/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/425684.wav",
+    "sha256": "d9d392e1e12b37f8cd76760b17892d54d90dcde648da640f3787a22e57dae2e5",
+    "source_id": "425684",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/425684/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/318686.wav",
+    "sha256": "4beefb5669d25654ff6daa4bbb728c74594a6a2bedabcc5c9f3ef6cb8d41b54e",
+    "source_id": "318686",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/318686/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/387909.wav",
+    "sha256": "2b2a1cc39e97f49111c75e84bd1241f62cf2abc280a2707b708f28d03a5a3fa7",
+    "source_id": "387909",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/387909/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/122491.wav",
+    "sha256": "871068272a4790fd879e3dd6dc46d1f0f37ade7d1ae590d1bd7be54299b7c8f5",
+    "source_id": "122491",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/122491/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/255811.wav",
+    "sha256": "0defd73e6651cb840653111c8f6be919ac295af83d53154a0bb0050de935ae8a",
+    "source_id": "255811",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/255811/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/325230.wav",
+    "sha256": "c3e4c830862065a49ef1027b0048084744b7b6a42a7cdf5547bad9c72877a46b",
+    "source_id": "325230",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/325230/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/117238.wav",
+    "sha256": "828a53de5ee7c195a68ab20c353ee25cd4390cc7b98a14e5f716665fdc9ebe5d",
+    "source_id": "117238",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/117238/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/91352.wav",
+    "sha256": "66e43b504e13a5855b942b17c946ee0d4d18439bfc61875b0db1d3a32b50add7",
+    "source_id": "91352",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/91352/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/336792.wav",
+    "sha256": "39a6c656db8fe2b9107bd30a3a4051f1c6321c0be5da9766c857828846211be7",
+    "source_id": "336792",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/336792/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/354023.wav",
+    "sha256": "2bfb05e2cfbb924552738187df3d75cb3a7d42431d6c42df625829c4c15bd5d4",
+    "source_id": "354023",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/354023/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/240229.wav",
+    "sha256": "1e8eba140e99013cabc2ff91a99a453accf9917e9a4e579c290d93a49c80d66c",
+    "source_id": "240229",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/240229/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/37244.wav",
+    "sha256": "6eae42eb2a53dbe51c5fe687ed88da3bb175f1b2bd0f464b71cb8c98d89e6791",
+    "source_id": "37244",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/37244/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/347562.wav",
+    "sha256": "e928e8afb8f5cceb93cbe6c56e367a247e4bfe6bc4ce9b2078adfdff7f67cdec",
+    "source_id": "347562",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/347562/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/278107.wav",
+    "sha256": "d913b3b45ab9cb38b91d25f5398f55a15a768829c942a7f249db33e64cc3d388",
+    "source_id": "278107",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/278107/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/178559.wav",
+    "sha256": "f5ba416fb51f1f187919cf246bd1a4d18af749d69d17cd95dab6e218b70fd270",
+    "source_id": "178559",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/178559/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/410868.wav",
+    "sha256": "89dddedf5368248a957e1644afacd43a506a4463ffa345d46fd88b8543675732",
+    "source_id": "410868",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/410868/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/327914.wav",
+    "sha256": "0e5c206c231747ad80853f2d135a25906aaf03b21a73ec3d78c67ae00530bb6e",
+    "source_id": "327914",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/327914/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/434790.wav",
+    "sha256": "041895e824a9cb15b3100c9ae0218ef03937d588b77da918a10196b8bbd7d489",
+    "source_id": "434790",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/434790/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/218418.wav",
+    "sha256": "3df909604b228762c1408ce08e634dbe58e6b2778eff2ae3ac79d5f18a600d16",
+    "source_id": "218418",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/218418/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/400869.wav",
+    "sha256": "965e1e3cde7088fe14c66b137ddde826d5b6440ce7b38e309b229c3dcb8051ac",
+    "source_id": "400869",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/400869/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/323793.wav",
+    "sha256": "63f237e3f0f7c6156e8d2e1a3e9a4f518ad6c0926df244d153a370f9dfdc2b96",
+    "source_id": "323793",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/323793/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/408703.wav",
+    "sha256": "0d7f384d8f39fd6c7cd4f34a6864a2537b03e425878070b2b953262d7fe82556",
+    "source_id": "408703",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/408703/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/128607.wav",
+    "sha256": "1177c782d2e53a77b6531c498a5dcf123ad3923705fff5f9fc8850ef60ff6011",
+    "source_id": "128607",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/128607/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/339159.wav",
+    "sha256": "beca2f248b7c89a43b82cea6592e1c74779919a295e9bff08325107bf55c7bc9",
+    "source_id": "339159",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/339159/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/191732.wav",
+    "sha256": "74daee030456ca0daee7fd1cbc662dd000769668ddf8dd9c778d8db2fd0c4b3b",
+    "source_id": "191732",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/191732/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/400590.wav",
+    "sha256": "857930cd13afe539a14ea0fa18df63c84cd1abda1bc32b347ff33ef7a44fa270",
+    "source_id": "400590",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/400590/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/14576.wav",
+    "sha256": "69f73d68c1290fd7aac1c2d59d76528a30cbd13865b7b5c23fd97e9f32939481",
+    "source_id": "14576",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/14576/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/331907.wav",
+    "sha256": "bb4da1df5e14e42a6821bd3b29caf7a797fe764f572b4040747f28875686776a",
+    "source_id": "331907",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/331907/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/141533.wav",
+    "sha256": "e249c5d2a6cff699e94ca08d8305c98e99fded1ae6bfe4596fc04488cf70429a",
+    "source_id": "141533",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/141533/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/348857.wav",
+    "sha256": "1afb8b41acf2998206f050c651f45c02a90eee43f681e80d7da72ad796f8ed1e",
+    "source_id": "348857",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/348857/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/253760.wav",
+    "sha256": "5fb6a3bdf26b4375aa2fcccc596d5221a0249b45342af4b98c9604487bfd1d1a",
+    "source_id": "253760",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/253760/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/321456.wav",
+    "sha256": "2be0dfeb137cd9d6fd3a68da0850e6b3f3d3be359e5494636f422aa30eab9c69",
+    "source_id": "321456",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/321456/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/85757.wav",
+    "sha256": "222ed482669cf65822b8140a5c34633cbdd6fc5a6e1a18d539d846fff4cfc4a3",
+    "source_id": "85757",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/85757/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/404684.wav",
+    "sha256": "06d8800fb1ee01c83e934c354cd2fdbe8c598da659221da5bf6561bb7dfd8110",
+    "source_id": "404684",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/404684/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/223048.wav",
+    "sha256": "84a66df60287ef61594b17bf03651bf2c47d7e8d1d0b7d920104ddd81cae49f8",
+    "source_id": "223048",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/223048/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/104953.wav",
+    "sha256": "071e682bf93830b9d051340ad1360afe440c1990dd235993a64f2ff1a1f1dee4",
+    "source_id": "104953",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/104953/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/147321.wav",
+    "sha256": "5614581ac7a7569a3daf91ce736d1d4c949f74fa04993e23ead185b32f791418",
+    "source_id": "147321",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/147321/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\FSD50K.eval_audio.zip!/FSD50K.eval_audio/418366.wav",
+    "sha256": "08b4baebef85caab4ae3f131898cbe78cbf185002d10fd50a9fdb3947946ca16",
+    "source_id": "418366",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://freesound.org/s/418366/; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fx2yDgMqYJA.flac",
+    "sha256": "c9ad78321d506167cbd6479ce6203d4454603735b070f8bb2e650ec6ae9bf6fa",
+    "source_id": "Fx2yDgMqYJA",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=Fx2yDgMqYJA; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LweDKxCcXAI.flac",
+    "sha256": "3d32c44b164ee08126dfcfc75a29b579188703208b18ad4829d23f2b8b76001c",
+    "source_id": "LweDKxCcXAI",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=LweDKxCcXAI; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G98iAL8N1IM.flac",
+    "sha256": "24f4cef0cc7323894bb5e66cad93e87e6f42c862b4cead5993e8cad727c8dcfc",
+    "source_id": "G98iAL8N1IM",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=G98iAL8N1IM; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\GFg6BowJgh0.flac",
+    "sha256": "f53f5e2ad5628c418b588d1618d554ec33e29c124d695c6e7a50655155bb6f28",
+    "source_id": "GFg6BowJgh0",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=GFg6BowJgh0; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\71KE7B1vvdI.flac",
+    "sha256": "d524e2387af5219d020d90d25be1de6fc75aa2d237c8c1ed37292e2841a79981",
+    "source_id": "71KE7B1vvdI",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=71KE7B1vvdI; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FzG8ZQAhKrE.flac",
+    "sha256": "46b20602008fc9de06050a56f34fee87d77a136110869e779becb7577e450856",
+    "source_id": "FzG8ZQAhKrE",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=FzG8ZQAhKrE; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G2XmUYSvXIM.flac",
+    "sha256": "618d77056d7d9c8805ab1e71354bb46df40fcfa534fdcc9b782561d7fe4aef57",
+    "source_id": "G2XmUYSvXIM",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=G2XmUYSvXIM; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3T8XhCkaA8M.flac",
+    "sha256": "409ae134690d15810d0263fc73fa9b6cb706d3665cecb207e053dcec038204d7",
+    "source_id": "3T8XhCkaA8M",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=3T8XhCkaA8M; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LtFHLdluyzM.flac",
+    "sha256": "495319f4e6f3fddf8270c1e56b0bd9f95bbc54e75ee718f01f13862e455c9333",
+    "source_id": "LtFHLdluyzM",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=LtFHLdluyzM; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fz99QvWup20.flac",
+    "sha256": "0f019d8d1486ddeeacc5096e2369736ca582465710310c7ca24dbf1ccec3799b",
+    "source_id": "Fz99QvWup20",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=Fz99QvWup20; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fz1SAYd7js0.flac",
+    "sha256": "514b07bffe067c13bdc3faf631d3823632d568bcfaccb3b736c678cbedf72c7d",
+    "source_id": "Fz1SAYd7js0",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=Fz1SAYd7js0; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LvHVrKhkKBE.flac",
+    "sha256": "e0ba4c7e2f8bce891ddef5290699e1d6e29779d89e7a2d5b5371fff352d55992",
+    "source_id": "LvHVrKhkKBE",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=LvHVrKhkKBE; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3V-q5MJSzAk.flac",
+    "sha256": "f773ebd152a87e2f6787b41a127b364357a52a6715a0abf6044f6c52c8d40bd6",
+    "source_id": "3V-q5MJSzAk",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=3V-q5MJSzAk; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\LpJtRZl0uC4.flac",
+    "sha256": "545d0bed4f5311239d45787d9dae419c25f2a876618d37b9e637a9cfafd666ce",
+    "source_id": "LpJtRZl0uC4",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=LpJtRZl0uC4; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\MVDR9JeJA6o.flac",
+    "sha256": "e0147807c695dfc1eae8c2a3aa750c93aa77e2e3b1135335d36de07151f16231",
+    "source_id": "MVDR9JeJA6o",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=MVDR9JeJA6o; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\G6A9NKeK8ko.flac",
+    "sha256": "1632b4529085ac0164e0609f2264b2eb60e1f51f5a8b0f94f33135fba31e2b02",
+    "source_id": "G6A9NKeK8ko",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=G6A9NKeK8ko; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fz2VI-6exXU.flac",
+    "sha256": "ad95f3ca17df30fcb3ae7cc19251e8d9604787c75c3252dc0ea09d2fee9ff39e",
+    "source_id": "Fz2VI-6exXU",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=Fz2VI-6exXU; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\7Gua0-UrKIw.flac",
+    "sha256": "263a810965981ab673151e2e2d6dc8034975879e68c9a0c2e47831af5eb58b4e",
+    "source_id": "7Gua0-UrKIw",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=7Gua0-UrKIw; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3aM1Kt1sO5s.flac",
+    "sha256": "5ab61790f0343466f9e9357dd9b6948c311cfda6b0750f361b11557f0b861e80",
+    "source_id": "3aM1Kt1sO5s",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=3aM1Kt1sO5s; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FtTzkBlkLJ4.flac",
+    "sha256": "797637f1e99ed02d1b2de78c84e822799b508a2a1da1b4e0f7213754f6596c62",
+    "source_id": "FtTzkBlkLJ4",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=FtTzkBlkLJ4; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2wIrHCaxBNU.flac",
+    "sha256": "126f6efa6f45f98f12bb6d160b25a08e65e15635a6ededfd7fe8f1bd0d1fcab5",
+    "source_id": "2wIrHCaxBNU",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=2wIrHCaxBNU; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\3XJo4kA5mVI.flac",
+    "sha256": "4e6387456e1c4b89d31b81ca0b848ca19cfebe9a275797013a6d91139a2fce68",
+    "source_id": "3XJo4kA5mVI",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=3XJo4kA5mVI; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\7GjdyxNBxZQ.flac",
+    "sha256": "f52baa8e7079082ec2953b3b022fa86fb571c25fba97c0c42a199dfc69a37a52",
+    "source_id": "7GjdyxNBxZQ",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=7GjdyxNBxZQ; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FujRXXHxYtA.flac",
+    "sha256": "43dfedd913865c6b2a9322fabba46e3cc021136c397511c25eb3b126ef12cd19",
+    "source_id": "FujRXXHxYtA",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=FujRXXHxYtA; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fs462T7ODUQ.flac",
+    "sha256": "02c19b1e32fca6ad984146be439d1b7b626a59a2086b4b66931404bbbbd8fe71",
+    "source_id": "Fs462T7ODUQ",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=Fs462T7ODUQ; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\-22tna7KHzI.flac",
+    "sha256": "2a670683cb6c0facbc9e5cd4eae86bb262b5ab875b22c6e27a5d18e30e204ef9",
+    "source_id": "-22tna7KHzI",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=-22tna7KHzI; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2qO-OQtOBK0.flac",
+    "sha256": "ce1cceb1b866475cb1086ef6ca48c1e70df1e51b5ef8bd571874be12ba2fa60e",
+    "source_id": "2qO-OQtOBK0",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=2qO-OQtOBK0; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\FrlIx-FwBO0.flac",
+    "sha256": "7200a3083cda135f2d428c0488cfa79383b19b3dddb0d7efb3d45f7c3b4e2b5a",
+    "source_id": "FrlIx-FwBO0",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=FrlIx-FwBO0; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2mkJkrFeqjc.flac",
+    "sha256": "9cad5374569c7d23996b9c8b4c506c876cb17d4e66b6e93eaf52958ecc677887",
+    "source_id": "2mkJkrFeqjc",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=2mkJkrFeqjc; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\2wGvpfAkly0.flac",
+    "sha256": "5aa86975a019860f93c8a28693c715ad04e9396192c97cab197e24d3cec2a455",
+    "source_id": "2wGvpfAkly0",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=2wGvpfAkly0; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\-1OlgJWehn8.flac",
+    "sha256": "db801779777edf30fc5ad0b3e984095a35516f9d3d640b9f71fc6a7c3733dd46",
+    "source_id": "-1OlgJWehn8",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=-1OlgJWehn8; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M5sptjrboqA.flac",
+    "sha256": "8d2b1d4c1bfba52baa494854452962ba14a6bf459fd4b448698682fc80f1379b",
+    "source_id": "M5sptjrboqA",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=M5sptjrboqA; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M2iOUwFHv9Q.flac",
+    "sha256": "f0a7f7f97953fda427e3ef63c395d62fdd69d58d9752faca42e96c3f6f1199eb",
+    "source_id": "M2iOUwFHv9Q",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=M2iOUwFHv9Q; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M61BBJpvvx8.flac",
+    "sha256": "cf8f1bc8f2792ba3ac19f6c00892162d0b9739482d3d81a1f109bfd2e7d57256",
+    "source_id": "M61BBJpvvx8",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=M61BBJpvvx8; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\GFJNgqcX7u0.flac",
+    "sha256": "664f36d6d062516d2ad31f97a017264f026556e87f81e39c398fd0539f464137",
+    "source_id": "GFJNgqcX7u0",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=GFJNgqcX7u0; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\M2Xd3b0-rAI.flac",
+    "sha256": "e40906bde6d802fdbc6e00c0a7b985eb77f85f77f12e803c16b87bf35ef8fa33",
+    "source_id": "M2Xd3b0-rAI",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=M2Xd3b0-rAI; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\GAohd8KvONo.flac",
+    "sha256": "ceed439945927874f3d8d8b953822234296b21b38a7451ac5d9bf4b1364cd7aa",
+    "source_id": "GAohd8KvONo",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=GAohd8KvONo; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\6tIrKWJt6OE.flac",
+    "sha256": "1ad6a9fd9f6e395fde3d9b0a72fb8259feabb550c116c692e1099b1613d6e913",
+    "source_id": "6tIrKWJt6OE",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=6tIrKWJt6OE; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\6zTszR6wgys.flac",
+    "sha256": "b5cf5fe5642cca0db4c7411511b6b1351447aadba92765524fd346eb3f74afd5",
+    "source_id": "6zTszR6wgys",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=6zTszR6wgys; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\validation\\audioset-strong-live\\test\\Fy51z2RwH3E.flac",
+    "sha256": "0d452f261923d54f9f5eba7c83de8b17db267136045a0823b5291f7c86283582",
+    "source_id": "Fy51z2RwH3E",
+    "purpose": "Immutable labeled audio input",
+    "restore": "https://www.youtube.com/watch?v=Fy51z2RwH3E; exact SHA-256 required; local split archive uses scripts.fsd50k_data.open_eval",
+    "license": "AudioSet annotations CC BY 4.0; underlying YouTube audio rights retained by owners",
+    "backup_status": "Existing local corpus only; independent backup unconfirmed"
+  }
+]
