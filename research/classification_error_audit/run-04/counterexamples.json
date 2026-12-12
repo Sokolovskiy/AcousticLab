@@ -1,0 +1,2065 @@
+[
+  {
+    "category": "Speech",
+    "dataset": "FSD50K",
+    "source_index": 57,
+    "source_id": "186147",
+    "expected": [
+      "Computer keyboard",
+      "Speech",
+      "Typing"
+    ],
+    "source_url": "https://freesound.org/s/186147/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "ca4186daace3cb7fa87fd9289986c4bef6ee5ba8a788958848cdeb75c03dc31c",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0057.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.01679743081331253,
+        "target_rank": 20,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.516779899597168
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.4402657747268677
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.09710313379764557
+          },
+          {
+            "label": "Chewing, mastication",
+            "score": 0.053777165710926056
+          },
+          {
+            "label": "Crackle",
+            "score": 0.050613146275281906
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 0.016797468066215515,
+        "target_rank": 21,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.5167796611785889
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.4402656555175781
+          },
+          {
+            "label": "Drone",
+            "score": 0.13252797722816467
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.09710311889648438
+          },
+          {
+            "label": "Chewing, mastication",
+            "score": 0.05377707630395889
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.016758399084210396,
+        "target_rank": 21,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.516188383102417
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.43970975279808044
+          },
+          {
+            "label": "Drone",
+            "score": 0.1325320601463318
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.09721920639276505
+          },
+          {
+            "label": "Chewing, mastication",
+            "score": 0.05408063158392906
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.02300347201526165,
+        "target_rank": 49,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.3268229067325592
+          },
+          {
+            "label": "Scrape",
+            "score": 0.1712239533662796
+          },
+          {
+            "label": "Crackle",
+            "score": 0.1618923544883728
+          },
+          {
+            "label": "Rattle",
+            "score": 0.1475694477558136
+          },
+          {
+            "label": "Keys jangling",
+            "score": 0.1421440988779068
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.01572502963244915,
+        "target_rank": 21,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.5196024775505066
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.4371286928653717
+          },
+          {
+            "label": "Drone",
+            "score": 0.1353861540555954
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.10052490234375
+          },
+          {
+            "label": "Chewing, mastication",
+            "score": 0.0514305979013443
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.00542534701526165,
+        "target_rank": 67,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.5868055820465088
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.4800347089767456
+          },
+          {
+            "label": "Drone",
+            "score": 0.1725260466337204
+          },
+          {
+            "label": "Chewing, mastication",
+            "score": 0.0789930522441864
+          },
+          {
+            "label": "Animal",
+            "score": 0.0625
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Music",
+    "dataset": "FSD50K",
+    "source_index": 486,
+    "source_id": "330035",
+    "expected": [
+      "Bass drum",
+      "Keyboard (musical)",
+      "Musical instrument",
+      "Music",
+      "Drum",
+      "Percussion"
+    ],
+    "source_url": "https://freesound.org/s/330035/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "47ce1fb2d2129a319c642c394d76fe832f15be405a11d1a550890fcb9c1ed1b6",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0486.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.8925032019615173,
+        "target_rank": 1,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.8925032019615173
+          },
+          {
+            "label": "Drum machine",
+            "score": 0.07951156049966812
+          },
+          {
+            "label": "Synthesizer",
+            "score": 0.05661943554878235
+          },
+          {
+            "label": "Electronic music",
+            "score": 0.050314366817474365
+          },
+          {
+            "label": "Sound effect",
+            "score": 0.047759607434272766
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 0.8925032019615173,
+        "target_rank": 1,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.8925032019615173
+          },
+          {
+            "label": "Drone",
+            "score": 0.28184759616851807
+          },
+          {
+            "label": "Drum machine",
+            "score": 0.07951203733682632
+          },
+          {
+            "label": "Synthesizer",
+            "score": 0.05661943554878235
+          },
+          {
+            "label": "Electronic music",
+            "score": 0.05031440779566765
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.893164873123169,
+        "target_rank": 1,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.893164873123169
+          },
+          {
+            "label": "Drone",
+            "score": 0.28178247809410095
+          },
+          {
+            "label": "Drum machine",
+            "score": 0.07926256209611893
+          },
+          {
+            "label": "Synthesizer",
+            "score": 0.05662992596626282
+          },
+          {
+            "label": "Electronic music",
+            "score": 0.05061689019203186
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.421875,
+        "target_rank": 1,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.421875
+          },
+          {
+            "label": "Drone",
+            "score": 0.421875
+          },
+          {
+            "label": "Pulse",
+            "score": 0.1640625
+          },
+          {
+            "label": "Sound effect",
+            "score": 0.125
+          },
+          {
+            "label": "Drum machine",
+            "score": 0.0625
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.00016276041666666666
+      },
+      "extended_int16x8": {
+        "target_score": 0.90350341796875,
+        "target_rank": 1,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.90350341796875
+          },
+          {
+            "label": "Drone",
+            "score": 0.2857666015625
+          },
+          {
+            "label": "Drum machine",
+            "score": 0.08428955078125
+          },
+          {
+            "label": "Synthesizer",
+            "score": 0.060211181640625
+          },
+          {
+            "label": "Electronic music",
+            "score": 0.053375244140625
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.22265625,
+        "target_rank": 5,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Pulse",
+        "top5": [
+          {
+            "label": "Pulse",
+            "score": 0.5390625
+          },
+          {
+            "label": "Heart sounds, heartbeat",
+            "score": 0.34765625
+          },
+          {
+            "label": "Hum",
+            "score": 0.34765625
+          },
+          {
+            "label": "Drone",
+            "score": 0.28125
+          },
+          {
+            "label": "Music",
+            "score": 0.22265625
+          }
+        ],
+        "accepted_count": 3,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "dataset": "FSD50K",
+    "source_index": 246,
+    "source_id": "154835",
+    "expected": [
+      "Chirp, tweet",
+      "Traffic noise, roadway noise",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Wild animals",
+      "Animal",
+      "Motor vehicle (road)",
+      "Vehicle"
+    ],
+    "source_url": "https://freesound.org/s/154835/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "ed0e457ac95dd9b720a354d5ad74e73c8afe4345c720ba3a1ba4c069ecd6b71a",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0246.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.08910947293043137,
+        "target_rank": 7,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Animal",
+        "top5": [
+          {
+            "label": "Animal",
+            "score": 0.1696881800889969
+          },
+          {
+            "label": "Silence",
+            "score": 0.16513216495513916
+          },
+          {
+            "label": "Bird",
+            "score": 0.14064161479473114
+          },
+          {
+            "label": "Wild animals",
+            "score": 0.13165365159511566
+          },
+          {
+            "label": "Environmental noise",
+            "score": 0.128712996840477
+          }
+        ],
+        "accepted_count": 6,
+        "top5_omitted_accepted": 1
+      },
+      "extended_fp32": {
+        "target_score": 0.08910948038101196,
+        "target_rank": 8,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.4904710352420807
+          },
+          {
+            "label": "Animal",
+            "score": 0.16968819499015808
+          },
+          {
+            "label": "Silence",
+            "score": 0.16513203084468842
+          },
+          {
+            "label": "Bird",
+            "score": 0.14064165949821472
+          },
+          {
+            "label": "Wild animals",
+            "score": 0.13165366649627686
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.08912811428308487,
+        "target_rank": 8,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.49064046144485474
+          },
+          {
+            "label": "Animal",
+            "score": 0.16982337832450867
+          },
+          {
+            "label": "Silence",
+            "score": 0.16508229076862335
+          },
+          {
+            "label": "Bird",
+            "score": 0.14066380262374878
+          },
+          {
+            "label": "Wild animals",
+            "score": 0.13171404600143433
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.0370163694024086,
+        "target_rank": 10,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.5130208134651184
+          },
+          {
+            "label": "Outside, rural or natural",
+            "score": 0.1296502947807312
+          },
+          {
+            "label": "Animal",
+            "score": 0.1271391361951828
+          },
+          {
+            "label": "Environmental noise",
+            "score": 0.0948660746216774
+          },
+          {
+            "label": "Silence",
+            "score": 0.0845424085855484
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.0834365114569664,
+        "target_rank": 8,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.4971858561038971
+          },
+          {
+            "label": "Silence",
+            "score": 0.175569087266922
+          },
+          {
+            "label": "Animal",
+            "score": 0.1675364226102829
+          },
+          {
+            "label": "Bird",
+            "score": 0.1321280300617218
+          },
+          {
+            "label": "Environmental noise",
+            "score": 0.1294730007648468
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.0420386902987957,
+        "target_rank": 11,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.4759114682674408
+          },
+          {
+            "label": "Silence",
+            "score": 0.3216145932674408
+          },
+          {
+            "label": "Environmental noise",
+            "score": 0.1401599645614624
+          },
+          {
+            "label": "Outside, rural or natural",
+            "score": 0.1073288694024086
+          },
+          {
+            "label": "Animal",
+            "score": 0.1001674085855484
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Water",
+    "dataset": "FSD50K",
+    "source_index": 329,
+    "source_id": "137749",
+    "expected": [
+      "Stream",
+      "Splash, splatter",
+      "Thump, thud",
+      "Water",
+      "Liquid"
+    ],
+    "source_url": "https://freesound.org/s/137749/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "3c076701750a704d2cf027655628d7471730455cb9b55dce9f44ef939d648e7a",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0329.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.43764781951904297,
+        "target_rank": 4,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Liquid",
+        "top5": [
+          {
+            "label": "Liquid",
+            "score": 0.5534462332725525
+          },
+          {
+            "label": "Pour",
+            "score": 0.5416089296340942
+          },
+          {
+            "label": "Trickle, dribble",
+            "score": 0.5335052013397217
+          },
+          {
+            "label": "Water",
+            "score": 0.43764781951904297
+          },
+          {
+            "label": "Splash, splatter",
+            "score": 0.32013407349586487
+          }
+        ],
+        "accepted_count": 6,
+        "top5_omitted_accepted": 1
+      },
+      "extended_fp32": {
+        "target_score": 0.4376477599143982,
+        "target_rank": 4,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Liquid",
+        "top5": [
+          {
+            "label": "Liquid",
+            "score": 0.5534462332725525
+          },
+          {
+            "label": "Pour",
+            "score": 0.541608989238739
+          },
+          {
+            "label": "Trickle, dribble",
+            "score": 0.5335053205490112
+          },
+          {
+            "label": "Water",
+            "score": 0.4376477599143982
+          },
+          {
+            "label": "Splash, splatter",
+            "score": 0.3201338052749634
+          }
+        ],
+        "accepted_count": 5,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.43825817108154297,
+        "target_rank": 4,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Liquid",
+        "top5": [
+          {
+            "label": "Liquid",
+            "score": 0.5535585880279541
+          },
+          {
+            "label": "Pour",
+            "score": 0.5417078137397766
+          },
+          {
+            "label": "Trickle, dribble",
+            "score": 0.533584713935852
+          },
+          {
+            "label": "Water",
+            "score": 0.43825817108154297
+          },
+          {
+            "label": "Splash, splatter",
+            "score": 0.31998658180236816
+          }
+        ],
+        "accepted_count": 5,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.32216283679008484,
+        "target_rank": 5,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Liquid",
+        "top5": [
+          {
+            "label": "Liquid",
+            "score": 0.5625
+          },
+          {
+            "label": "Pour",
+            "score": 0.4817022979259491
+          },
+          {
+            "label": "Trickle, dribble",
+            "score": 0.4502467215061188
+          },
+          {
+            "label": "Splash, splatter",
+            "score": 0.3542352020740509
+          },
+          {
+            "label": "Water",
+            "score": 0.32216283679008484
+          }
+        ],
+        "accepted_count": 6,
+        "top5_omitted_accepted": 1,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.44016146659851074,
+        "target_rank": 4,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Liquid",
+        "top5": [
+          {
+            "label": "Liquid",
+            "score": 0.5912202596664429
+          },
+          {
+            "label": "Pour",
+            "score": 0.5536627769470215
+          },
+          {
+            "label": "Trickle, dribble",
+            "score": 0.5214425921440125
+          },
+          {
+            "label": "Water",
+            "score": 0.44016146659851074
+          },
+          {
+            "label": "Splash, splatter",
+            "score": 0.3189922273159027
+          }
+        ],
+        "accepted_count": 5,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.5653783082962036,
+        "target_rank": 3,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Trickle, dribble",
+        "top5": [
+          {
+            "label": "Trickle, dribble",
+            "score": 0.6274670958518982
+          },
+          {
+            "label": "Pour",
+            "score": 0.6229440569877625
+          },
+          {
+            "label": "Water",
+            "score": 0.5653783082962036
+          },
+          {
+            "label": "Liquid",
+            "score": 0.5111019611358643
+          },
+          {
+            "label": "Drone",
+            "score": 0.28844571113586426
+          }
+        ],
+        "accepted_count": 4,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Walk, footsteps",
+    "dataset": "FSD50K",
+    "source_index": 157,
+    "source_id": "118984",
+    "expected": [
+      "Walk, footsteps",
+      "Run"
+    ],
+    "source_url": "https://freesound.org/s/118984/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "df0d7e89441551498e07571979814538439d4141ea34451250c2d68c3f390789",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0157.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.22932767868041992,
+        "target_rank": 1,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Walk, footsteps",
+        "top5": [
+          {
+            "label": "Walk, footsteps",
+            "score": 0.22932767868041992
+          },
+          {
+            "label": "Explosion",
+            "score": 0.21854807436466217
+          },
+          {
+            "label": "Fireworks",
+            "score": 0.2154218703508377
+          },
+          {
+            "label": "Run",
+            "score": 0.10607742518186569
+          },
+          {
+            "label": "Door",
+            "score": 0.09115942567586899
+          }
+        ],
+        "accepted_count": 4,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 0.2293277233839035,
+        "target_rank": 2,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.2599981427192688
+          },
+          {
+            "label": "Walk, footsteps",
+            "score": 0.2293277233839035
+          },
+          {
+            "label": "Explosion",
+            "score": 0.21854834258556366
+          },
+          {
+            "label": "Fireworks",
+            "score": 0.2154221534729004
+          },
+          {
+            "label": "Run",
+            "score": 0.10607736557722092
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.22982442378997803,
+        "target_rank": 2,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.26023629307746887
+          },
+          {
+            "label": "Walk, footsteps",
+            "score": 0.22982442378997803
+          },
+          {
+            "label": "Explosion",
+            "score": 0.2178027480840683
+          },
+          {
+            "label": "Fireworks",
+            "score": 0.2150304913520813
+          },
+          {
+            "label": "Run",
+            "score": 0.10630512982606888
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.1282552033662796,
+        "target_rank": 6,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.4938150942325592
+          },
+          {
+            "label": "Explosion",
+            "score": 0.1995442658662796
+          },
+          {
+            "label": "Fireworks",
+            "score": 0.1634114533662796
+          },
+          {
+            "label": "Crackle",
+            "score": 0.1328125
+          },
+          {
+            "label": "Fire",
+            "score": 0.12890625
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.20131683349609375,
+        "target_rank": 4,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.2644551694393158
+          },
+          {
+            "label": "Fireworks",
+            "score": 0.22599029541015625
+          },
+          {
+            "label": "Explosion",
+            "score": 0.224578857421875
+          },
+          {
+            "label": "Walk, footsteps",
+            "score": 0.20131683349609375
+          },
+          {
+            "label": "Run",
+            "score": 0.1000722274184227
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.2457682341337204,
+        "target_rank": 2,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.2669270932674408
+          },
+          {
+            "label": "Walk, footsteps",
+            "score": 0.2457682341337204
+          },
+          {
+            "label": "Run",
+            "score": 0.2242838591337204
+          },
+          {
+            "label": "Explosion",
+            "score": 0.1337890625
+          },
+          {
+            "label": "Inside, large room or hall",
+            "score": 0.1276041716337204
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Computer keyboard",
+    "dataset": "FSD50K",
+    "source_index": 41,
+    "source_id": "424752",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "source_url": "https://freesound.org/s/424752/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "dc7e7afedd87ad94fec88bc46c376c32569f84f3fc5d7c09f9cecd189de4ed28",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0041.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.5974851250648499,
+        "target_rank": 2,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.6653361916542053
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.5974851250648499
+          },
+          {
+            "label": "Crumpling, crinkling",
+            "score": 0.14180536568164825
+          },
+          {
+            "label": "Tearing",
+            "score": 0.09739654511213303
+          },
+          {
+            "label": "Scratch",
+            "score": 0.08425566554069519
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 0.5974853038787842,
+        "target_rank": 2,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.6653363108634949
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.5974853038787842
+          },
+          {
+            "label": "Crumpling, crinkling",
+            "score": 0.14180544018745422
+          },
+          {
+            "label": "Tearing",
+            "score": 0.09739645570516586
+          },
+          {
+            "label": "Scratch",
+            "score": 0.0842554047703743
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.5960206389427185,
+        "target_rank": 2,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.6638932824134827
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.5960206389427185
+          },
+          {
+            "label": "Crumpling, crinkling",
+            "score": 0.1427188217639923
+          },
+          {
+            "label": "Tearing",
+            "score": 0.09787777811288834
+          },
+          {
+            "label": "Scratch",
+            "score": 0.08435557782649994
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.10703124850988388,
+        "target_rank": 13,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Patter",
+        "top5": [
+          {
+            "label": "Patter",
+            "score": 0.2841145694255829
+          },
+          {
+            "label": "Rodents, rats, mice",
+            "score": 0.2822916805744171
+          },
+          {
+            "label": "Scrape",
+            "score": 0.25442707538604736
+          },
+          {
+            "label": "Scissors",
+            "score": 0.24062499403953552
+          },
+          {
+            "label": "Scratch",
+            "score": 0.2291666716337204
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.6022278070449829,
+        "target_rank": 2,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.6773396730422974
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.6022278070449829
+          },
+          {
+            "label": "Crumpling, crinkling",
+            "score": 0.12933145463466644
+          },
+          {
+            "label": "Tearing",
+            "score": 0.08267618715763092
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.08031006157398224
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.6229166388511658,
+        "target_rank": 2,
+        "target_accepted": true,
+        "target_visible": true,
+        "top1": "Typing",
+        "top5": [
+          {
+            "label": "Typing",
+            "score": 0.73046875
+          },
+          {
+            "label": "Computer keyboard",
+            "score": 0.6229166388511658
+          },
+          {
+            "label": "Crumpling, crinkling",
+            "score": 0.1953125
+          },
+          {
+            "label": "Silence",
+            "score": 0.09973958134651184
+          },
+          {
+            "label": "Tearing",
+            "score": 0.06614582985639572
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Vacuum cleaner",
+    "dataset": "ESC-50",
+    "source_index": 574,
+    "source_id": "159346",
+    "expected": [
+      "Vacuum cleaner"
+    ],
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-159346-A-36.wav",
+    "license": "ESC-50 attribution and individual source licenses; see upstream LICENSE",
+    "audio_sha256": "5327e7573883e6dfbcfd2d0ee1106a9fb3a2121e108fe9d7b8c1313c4df73819",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0574.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.03206358850002289,
+        "target_rank": 12,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Vehicle",
+        "top5": [
+          {
+            "label": "Vehicle",
+            "score": 0.5565494894981384
+          },
+          {
+            "label": "Aircraft",
+            "score": 0.4843999147415161
+          },
+          {
+            "label": "Jet engine",
+            "score": 0.4284546375274658
+          },
+          {
+            "label": "Fixed-wing aircraft, airplane",
+            "score": 0.332773357629776
+          },
+          {
+            "label": "Aircraft engine",
+            "score": 0.1694250851869583
+          }
+        ],
+        "accepted_count": 4,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 0.03206353634595871,
+        "target_rank": 13,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.5857251286506653
+          },
+          {
+            "label": "Vehicle",
+            "score": 0.556549608707428
+          },
+          {
+            "label": "Aircraft",
+            "score": 0.48439979553222656
+          },
+          {
+            "label": "Jet engine",
+            "score": 0.42845419049263
+          },
+          {
+            "label": "Fixed-wing aircraft, airplane",
+            "score": 0.3327731490135193
+          }
+        ],
+        "accepted_count": 4,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.03219113126397133,
+        "target_rank": 13,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.5860605239868164
+          },
+          {
+            "label": "Vehicle",
+            "score": 0.5566901564598083
+          },
+          {
+            "label": "Aircraft",
+            "score": 0.48480141162872314
+          },
+          {
+            "label": "Jet engine",
+            "score": 0.42811253666877747
+          },
+          {
+            "label": "Fixed-wing aircraft, airplane",
+            "score": 0.3322502374649048
+          }
+        ],
+        "accepted_count": 4,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.0386284738779068,
+        "target_rank": 11,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.7391493320465088
+          },
+          {
+            "label": "Aircraft",
+            "score": 0.4253472089767456
+          },
+          {
+            "label": "Vehicle",
+            "score": 0.421875
+          },
+          {
+            "label": "Fixed-wing aircraft, airplane",
+            "score": 0.2604166567325592
+          },
+          {
+            "label": "Jet engine",
+            "score": 0.1974826455116272
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.0281507708132267,
+        "target_rank": 13,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Vehicle",
+        "top5": [
+          {
+            "label": "Vehicle",
+            "score": 0.5752292275428772
+          },
+          {
+            "label": "Drone",
+            "score": 0.5687798261642456
+          },
+          {
+            "label": "Aircraft",
+            "score": 0.4929029643535614
+          },
+          {
+            "label": "Jet engine",
+            "score": 0.4047139585018158
+          },
+          {
+            "label": "Fixed-wing aircraft, airplane",
+            "score": 0.3265414834022522
+          }
+        ],
+        "accepted_count": 4,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.0603298619389534,
+        "target_rank": 10,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.7799479365348816
+          },
+          {
+            "label": "Jet engine",
+            "score": 0.3641493022441864
+          },
+          {
+            "label": "Vehicle",
+            "score": 0.3237847089767456
+          },
+          {
+            "label": "Aircraft",
+            "score": 0.2942708432674408
+          },
+          {
+            "label": "Fixed-wing aircraft, airplane",
+            "score": 0.2404513955116272
+          }
+        ],
+        "accepted_count": 3,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Printer",
+    "dataset": "FSD50K",
+    "source_index": 80,
+    "source_id": "209526",
+    "expected": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "source_url": "https://freesound.org/s/209526/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "f4333d9cd5d662d999826c9bd84eca14009ae8507f1d08891727d781ba340c52",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0080.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.05167198181152344,
+        "target_rank": 5,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Inside, small room",
+        "top5": [
+          {
+            "label": "Inside, small room",
+            "score": 0.19655010104179382
+          },
+          {
+            "label": "Speech",
+            "score": 0.0749066174030304
+          },
+          {
+            "label": "Sliding door",
+            "score": 0.07166294008493423
+          },
+          {
+            "label": "Mechanisms",
+            "score": 0.07008906453847885
+          },
+          {
+            "label": "Printer",
+            "score": 0.05167198181152344
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 0.05167195200920105,
+        "target_rank": 6,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.48772937059402466
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.1965501308441162
+          },
+          {
+            "label": "Speech",
+            "score": 0.07490666210651398
+          },
+          {
+            "label": "Sliding door",
+            "score": 0.07166299968957901
+          },
+          {
+            "label": "Mechanisms",
+            "score": 0.07008908689022064
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.051647625863552094,
+        "target_rank": 6,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.48756369948387146
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.19667628407478333
+          },
+          {
+            "label": "Speech",
+            "score": 0.07486092299222946
+          },
+          {
+            "label": "Sliding door",
+            "score": 0.07136514037847519
+          },
+          {
+            "label": "Mechanisms",
+            "score": 0.06996269524097443
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.078125,
+        "target_rank": 5,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.567187488079071
+          },
+          {
+            "label": "Mechanisms",
+            "score": 0.13242188096046448
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.12519530951976776
+          },
+          {
+            "label": "Sliding door",
+            "score": 0.08261718600988388
+          },
+          {
+            "label": "Printer",
+            "score": 0.078125
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.05265960842370987,
+        "target_rank": 6,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.5032073855400085
+          },
+          {
+            "label": "Inside, small room",
+            "score": 0.20304259657859802
+          },
+          {
+            "label": "Speech",
+            "score": 0.07457580417394638
+          },
+          {
+            "label": "Mechanisms",
+            "score": 0.07248993217945099
+          },
+          {
+            "label": "Sliding door",
+            "score": 0.07233886420726776
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.16152343153953552,
+        "target_rank": 3,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.587109386920929
+          },
+          {
+            "label": "Mechanisms",
+            "score": 0.21992187201976776
+          },
+          {
+            "label": "Printer",
+            "score": 0.16152343153953552
+          },
+          {
+            "label": "Sliding door",
+            "score": 0.13261719048023224
+          },
+          {
+            "label": "Mouse",
+            "score": 0.12890625
+          }
+        ],
+        "accepted_count": 0,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Door",
+    "dataset": "FSD50K",
+    "source_index": 307,
+    "source_id": "323559",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "source_url": "https://freesound.org/s/323559/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "audio_sha256": "885bea1676a9ab2383e7b89c9df119f161ababfb78d4015f59902834256d9a02",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0307.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 4.472649948183971e-07,
+        "target_rank": 295,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.5423539280891418
+          },
+          {
+            "label": "Brass instrument",
+            "score": 0.09951245784759521
+          },
+          {
+            "label": "Musical instrument",
+            "score": 0.09774934500455856
+          },
+          {
+            "label": "Trombone",
+            "score": 0.06079048663377762
+          },
+          {
+            "label": "Effects unit",
+            "score": 0.05062711983919144
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 4.4726297687702754e-07,
+        "target_rank": 296,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.5423537492752075
+          },
+          {
+            "label": "Drone",
+            "score": 0.5023038387298584
+          },
+          {
+            "label": "Brass instrument",
+            "score": 0.09951228648424149
+          },
+          {
+            "label": "Musical instrument",
+            "score": 0.09774918854236603
+          },
+          {
+            "label": "Trombone",
+            "score": 0.06079041585326195
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 4.4754858663509367e-07,
+        "target_rank": 297,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.539797306060791
+          },
+          {
+            "label": "Drone",
+            "score": 0.5028337240219116
+          },
+          {
+            "label": "Brass instrument",
+            "score": 0.0992446094751358
+          },
+          {
+            "label": "Musical instrument",
+            "score": 0.09732328355312347
+          },
+          {
+            "label": "Trombone",
+            "score": 0.0607464425265789
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.0,
+        "target_rank": 377,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.4248046875
+          },
+          {
+            "label": "Music",
+            "score": 0.35546875
+          },
+          {
+            "label": "Foghorn",
+            "score": 0.1103515625
+          },
+          {
+            "label": "Musical instrument",
+            "score": 0.099609375
+          },
+          {
+            "label": "Didgeridoo",
+            "score": 0.0654296875
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 3.0517578125e-05,
+        "target_rank": 385,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Music",
+        "top5": [
+          {
+            "label": "Music",
+            "score": 0.5170249938964844
+          },
+          {
+            "label": "Drone",
+            "score": 0.4998664855957031
+          },
+          {
+            "label": "Musical instrument",
+            "score": 0.0989990234375
+          },
+          {
+            "label": "Brass instrument",
+            "score": 0.08607864379882812
+          },
+          {
+            "label": "Effects unit",
+            "score": 0.057155609130859375
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.0,
+        "target_rank": 368,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.51953125
+          },
+          {
+            "label": "Music",
+            "score": 0.40625
+          },
+          {
+            "label": "Foghorn",
+            "score": 0.259765625
+          },
+          {
+            "label": "Brass instrument",
+            "score": 0.17236328125
+          },
+          {
+            "label": "Musical instrument",
+            "score": 0.17138671875
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  },
+  {
+    "category": "Sawing",
+    "dataset": "FSD50K",
+    "source_index": 1,
+    "source_id": "22717",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "source_url": "https://freesound.org/s/22717/",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "audio_sha256": "fd49ef692115994e921704ed5a2adafc40a4fe3ef7a869c057179418283233eb",
+    "raw_npz": "research\\independent_extended_20261212\\run-01\\windows\\0001.npz",
+    "models": {
+      "Original_FP32": {
+        "target_score": 0.03356106951832771,
+        "target_rank": 10,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Tools",
+        "top5": [
+          {
+            "label": "Tools",
+            "score": 0.28909996151924133
+          },
+          {
+            "label": "Electric shaver, electric razor",
+            "score": 0.23427729308605194
+          },
+          {
+            "label": "Power tool",
+            "score": 0.11505482345819473
+          },
+          {
+            "label": "Wood",
+            "score": 0.10054709762334824
+          },
+          {
+            "label": "Aircraft",
+            "score": 0.06456295400857925
+          }
+        ],
+        "accepted_count": 3,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp32": {
+        "target_score": 0.0335610993206501,
+        "target_rank": 11,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.9225216507911682
+          },
+          {
+            "label": "Tools",
+            "score": 0.2891000807285309
+          },
+          {
+            "label": "Electric shaver, electric razor",
+            "score": 0.23427748680114746
+          },
+          {
+            "label": "Power tool",
+            "score": 0.11505492031574249
+          },
+          {
+            "label": "Wood",
+            "score": 0.100547194480896
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_fp16": {
+        "target_score": 0.033477913588285446,
+        "target_rank": 11,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.9225063323974609
+          },
+          {
+            "label": "Tools",
+            "score": 0.28890374302864075
+          },
+          {
+            "label": "Electric shaver, electric razor",
+            "score": 0.2342826873064041
+          },
+          {
+            "label": "Power tool",
+            "score": 0.11508575081825256
+          },
+          {
+            "label": "Wood",
+            "score": 0.10026650130748749
+          }
+        ],
+        "accepted_count": 1,
+        "top5_omitted_accepted": 0
+      },
+      "extended_int8": {
+        "target_score": 0.03675426170229912,
+        "target_rank": 12,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.9000355005264282
+          },
+          {
+            "label": "Tools",
+            "score": 0.31143465638160706
+          },
+          {
+            "label": "Power tool",
+            "score": 0.15012429654598236
+          },
+          {
+            "label": "Electric shaver, electric razor",
+            "score": 0.12411221861839294
+          },
+          {
+            "label": "Drill",
+            "score": 0.12136008590459824
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_int16x8": {
+        "target_score": 0.03369764983654022,
+        "target_rank": 11,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.9253047704696655
+          },
+          {
+            "label": "Tools",
+            "score": 0.3077753186225891
+          },
+          {
+            "label": "Electric shaver, electric razor",
+            "score": 0.18898218870162964
+          },
+          {
+            "label": "Power tool",
+            "score": 0.1283271163702011
+          },
+          {
+            "label": "Wood",
+            "score": 0.10319449752569199
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      },
+      "extended_qat_int8": {
+        "target_score": 0.04181462898850441,
+        "target_rank": 11,
+        "target_accepted": false,
+        "target_visible": false,
+        "top1": "Drone",
+        "top5": [
+          {
+            "label": "Drone",
+            "score": 0.9306640625
+          },
+          {
+            "label": "Tools",
+            "score": 0.30832740664482117
+          },
+          {
+            "label": "Electric shaver, electric razor",
+            "score": 0.2798295319080353
+          },
+          {
+            "label": "Wood",
+            "score": 0.14417614042758942
+          },
+          {
+            "label": "Power tool",
+            "score": 0.12393465638160706
+          }
+        ],
+        "accepted_count": 2,
+        "top5_omitted_accepted": 0,
+        "input_clipped_fraction": 0.0
+      }
+    }
+  }
+]

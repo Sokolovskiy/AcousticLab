@@ -1,0 +1,53 @@
+[
+  {
+    "path": "reports\\baseline-recovery-20261212\\gui-final\\sessions\\62121f06-898f-4487-b42e-617d70216783.jsonl",
+    "sha256": "98f5cfc4d0c66f33e68994c3052016856d2b18ddb75236896d34624a9f9b657d",
+    "events": {
+      "application_start": 1,
+      "models_loaded": 1,
+      "capture_configuration": 1,
+      "capture_started": 1,
+      "effective_thresholds": 1,
+      "display_changed": 2,
+      "file_pause": 2,
+      "capture_stop_requested": 1,
+      "application_closed": 1
+    },
+    "contains_score_vectors": false,
+    "contains_pcm": false
+  },
+  {
+    "path": "reports\\baseline-recovery-20261212\\gui-final\\sessions\\f375d77c-625c-48a4-b555-5ae671b802a6.jsonl",
+    "sha256": "d95ac0bd3f2d3760e46ec6d456166b952f577276ae21e31439c90ed1cb6724eb",
+    "events": {
+      "application_start": 1,
+      "models_loaded": 1,
+      "capture_configuration": 1,
+      "capture_started": 1,
+      "effective_thresholds": 1,
+      "display_changed": 2,
+      "file_pause": 2,
+      "capture_stop_requested": 1,
+      "application_closed": 1
+    },
+    "contains_score_vectors": false,
+    "contains_pcm": false
+  },
+  {
+    "path": "reports\\baseline-recovery-20261212\\session-example\\f7792a42-c60d-494f-89be-1ce5e018b2cd.jsonl",
+    "sha256": "7dab6b76eb3a4d8c496eed21c5ada417981f032f6858b6edb9b3f515e3cea819",
+    "events": {
+      "application_start": 1,
+      "models_loaded": 1,
+      "capture_configuration": 1,
+      "capture_started": 1,
+      "effective_thresholds": 1,
+      "display_changed": 2,
+      "file_pause": 2,
+      "capture_stop_requested": 1,
+      "application_closed": 1
+    },
+    "contains_score_vectors": false,
+    "contains_pcm": false
+  }
+]

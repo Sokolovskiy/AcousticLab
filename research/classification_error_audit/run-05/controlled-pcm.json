@@ -1,0 +1,38 @@
+{
+  "rates": [
+    {
+      "rate": 16000,
+      "windows": 3,
+      "live_offline_mel_max_abs": 0.0,
+      "pcm16_max_abs": 3.0512921512126923e-05
+    },
+    {
+      "rate": 32000,
+      "windows": 3,
+      "live_offline_mel_max_abs": 0.0,
+      "pcm16_max_abs": 3.0512921512126923e-05
+    },
+    {
+      "rate": 44100,
+      "windows": 3,
+      "live_offline_mel_max_abs": 0.0,
+      "pcm16_max_abs": 3.0510127544403076e-05
+    },
+    {
+      "rate": 48000,
+      "windows": 3,
+      "live_offline_mel_max_abs": 0.0,
+      "pcm16_max_abs": 3.0513852834701538e-05
+    },
+    {
+      "rate": 96000,
+      "windows": 3,
+      "live_offline_mel_max_abs": 0.0,
+      "pcm16_max_abs": 3.0513852834701538e-05
+    }
+  ],
+  "antiphase_cancels": true,
+  "overflow_epoch_reset": true,
+  "gap_resets_buffer": true,
+  "queue_drop_accounting": true
+}

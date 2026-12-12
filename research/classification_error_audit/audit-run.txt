@@ -1,0 +1,8 @@
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Traceback (most recent call last):
+  File "C:\Projects\AcousticLab\research\classification_error_audit\audit.py", line 240, in <module>
+    main()
+  File "C:\Projects\AcousticLab\research\classification_error_audit\audit.py", line 66, in main
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'

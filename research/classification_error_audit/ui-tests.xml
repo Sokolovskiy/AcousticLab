@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="6" time="4.668" timestamp="2026-12-12T18:48:25.673518+02:00" hostname="Sokolovskyi"><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_old_session_is_rejected" time="1.244" /><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_stopped_session_is_not_displayed" time="0.367" /><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_capture_old_epoch_is_not_displayed" time="0.327" /><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_file_old_epoch_can_be_displayed_observed_gap" time="0.315" /><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_disabled_panel_can_receive_queued_result_observed_gap" time="0.344"><failure message="ZeroDivisionError: division by zero">window = &lt;src.ui.main_window.MainWindow(0x1c245ba9b30) at 0x000001C24640B900&gt;
+
+    def test_disabled_panel_can_receive_queued_result_observed_gap(window):
+        p = prediction(window)
+        window.receive(window.session,p)
+        window.panels[0].enable.setChecked(False)
+        assert window.panels[0].prediction is p
+        late = prediction(window)
+&gt;       window.receive(window.session,late)
+
+research\classification_error_audit\test_ui_diagnostics.py:79:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\ui\main_window.py:638: in receive
+    self.panels[index].set_prediction(prediction)
+src\ui\widgets.py:214: in set_prediction
+    self.refresh()
+src\ui\widgets.py:261: in refresh
+    self.update_age(p.completed)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;src.ui.widgets.ModelPanel(0x1c24605d040, name="card") at 0x000001C246580680&gt;
+now = 1
+
+    def update_age(self, now):
+        if self.prediction is None:
+            return
+        p = self.prediction
+&gt;       hz = ((len(self.completed_times) - 1) / (self.completed_times[-1] - self.completed_times[0])
+              if len(self.completed_times) &gt; 1 else 0)
+E       ZeroDivisionError: division by zero
+
+src\ui\widgets.py:267: ZeroDivisionError</failure></testcase><testcase classname="research.classification_error_audit.test_ui_diagnostics" name="test_topk_can_hide_accepted_multilabel_without_mutating_scores" time="0.572" /></testsuite></testsuites>

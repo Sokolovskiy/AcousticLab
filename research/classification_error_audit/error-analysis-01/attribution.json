@@ -1,0 +1,2832 @@
+[
+  {
+    "model": "Original_FP32",
+    "source_index": 460,
+    "source_id": "407597",
+    "dataset": "FSD50K",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Tick-tock": 0.0,
+      "Clock": 0.0,
+      "Mechanisms": 0.0
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Silence"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0460.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 547,
+    "source_id": "160036",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Squeak": 4.558713953883853e-06
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0547.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 549,
+    "source_id": "191497",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Crying, sobbing",
+    "general_top1": "Crying, sobbing",
+    "raw_top1": "Crying, sobbing",
+    "positive_scores": {
+      "Squeak": 2.5011677280417643e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0549.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 307,
+    "source_id": "323559",
+    "dataset": "FSD50K",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Squeak": 3.9347263511638197e-13,
+      "Door": 4.472649948183971e-07
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0307.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 23,
+    "source_id": "114399",
+    "dataset": "FSD50K",
+    "expected": [
+      "Power tool",
+      "Wood",
+      "Tools"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Vehicle",
+    "general_top1": "Vehicle",
+    "raw_top1": "Vehicle",
+    "positive_scores": {
+      "Power tool": 6.538521688526089e-07,
+      "Wood": 1.7361259097015136e-07,
+      "Tools": 1.0554123036854435e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Vehicle"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0023.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 548,
+    "source_id": "177779",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Squeak": 0.00016636779764667153
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0548.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 299,
+    "source_id": "426769",
+    "dataset": "FSD50K",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Bird",
+    "general_top1": "Bird",
+    "raw_top1": "Bird",
+    "positive_scores": {
+      "Drawer open or close": 5.719991895603016e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Bird"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0299.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 470,
+    "source_id": "33853",
+    "dataset": "FSD50K",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Dishes, pots, and pans": 2.710921478410455e-07
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0470.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 317,
+    "source_id": "352987",
+    "dataset": "FSD50K",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Inside, small room",
+    "general_top1": "Inside, small room",
+    "raw_top1": "Inside, small room",
+    "positive_scores": {
+      "Squeak": 0.00010307336924597621,
+      "Door": 0.0007030368433333933
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0317.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 291,
+    "source_id": "133823",
+    "dataset": "FSD50K",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Cupboard open or close": 0.00017944736464414746
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Silence"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0291.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 456,
+    "source_id": "266949",
+    "dataset": "FSD50K",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Dishes, pots, and pans": 2.3358983526122756e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0456.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 321,
+    "source_id": "369456",
+    "dataset": "FSD50K",
+    "expected": [
+      "Bathtub (filling or washing)",
+      "Water tap, faucet"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Tools",
+    "general_top1": "Tools",
+    "raw_top1": "Tools",
+    "positive_scores": {
+      "Bathtub (filling or washing)": 0.0002036688383668661,
+      "Water tap, faucet": 0.0005188703071326017
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0321.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 120,
+    "source_id": "69294",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Door",
+    "general_top1": "Door",
+    "raw_top1": "Door",
+    "positive_scores": {
+      "Run": 0.001058297697454691
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0120.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 130,
+    "source_id": "147345",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Run": 0.0018448684131726623
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0130.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 341,
+    "source_id": "55816",
+    "dataset": "FSD50K",
+    "expected": [
+      "Drip",
+      "Liquid"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Drip": 0.0012349678436294198,
+      "Liquid": 0.002698201686143875
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0341.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 460,
+    "source_id": "407597",
+    "dataset": "FSD50K",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Tick-tock": 0.0,
+      "Clock": 0.0,
+      "Mechanisms": 0.0
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Silence"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0460.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 547,
+    "source_id": "160036",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 4.558791715680854e-06
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0547.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 549,
+    "source_id": "191497",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Crying, sobbing",
+    "general_top1": "Crying, sobbing",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 2.5011333491420373e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0549.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 307,
+    "source_id": "323559",
+    "dataset": "FSD50K",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Squeak": 3.934675935762799e-13,
+      "Door": 4.4726297687702754e-07
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0307.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 23,
+    "source_id": "114399",
+    "dataset": "FSD50K",
+    "expected": [
+      "Power tool",
+      "Wood",
+      "Tools"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Vehicle",
+    "general_top1": "Vehicle",
+    "raw_top1": "Vehicle",
+    "positive_scores": {
+      "Power tool": 6.538483035001263e-07,
+      "Wood": 1.7361158199946658e-07,
+      "Tools": 1.0554076652624644e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Vehicle"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0023.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 548,
+    "source_id": "177779",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 0.00016636893269605935
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0548.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 299,
+    "source_id": "426769",
+    "dataset": "FSD50K",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Bird",
+    "general_top1": "Bird",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Drawer open or close": 5.719991895603016e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Bird"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0299.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 470,
+    "source_id": "33853",
+    "dataset": "FSD50K",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Dishes, pots, and pans": 2.710893056701025e-07
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Drone",
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0470.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 317,
+    "source_id": "352987",
+    "dataset": "FSD50K",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Inside, small room",
+    "general_top1": "Inside, small room",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 0.00010307390766683966,
+      "Door": 0.0007030356791801751
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0317.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 291,
+    "source_id": "133823",
+    "dataset": "FSD50K",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Cupboard open or close": 0.00017944704450201243
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Silence"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0291.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 145,
+    "source_id": "430007",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Knock",
+    "general_top1": "Knock",
+    "raw_top1": "Knock",
+    "positive_scores": {
+      "Run": 0.0009065849590115249
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0145.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 478,
+    "source_id": "408642",
+    "dataset": "FSD50K",
+    "expected": [
+      "Laughter"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Laughter": 0.00218817126005888
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0478.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 519,
+    "source_id": "425150",
+    "dataset": "FSD50K",
+    "expected": [
+      "Singing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Singing": 0.0004595725331455469
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0519.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 84,
+    "source_id": "138203",
+    "dataset": "FSD50K",
+    "expected": [
+      "Mechanical fan",
+      "Mechanisms"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Vehicle",
+    "general_top1": "Vehicle",
+    "raw_top1": "Vehicle",
+    "positive_scores": {
+      "Mechanical fan": 3.929393278667703e-05,
+      "Mechanisms": 0.000644566142000258
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Vehicle"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0084.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 347,
+    "source_id": "327006",
+    "dataset": "FSD50K",
+    "expected": [
+      "Ocean",
+      "Water"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Ocean": 0.0011346925748512149,
+      "Water": 0.002515805419534445
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0347.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 68,
+    "source_id": "241209",
+    "dataset": "FSD50K",
+    "expected": [
+      "Typewriter",
+      "Bell",
+      "Typing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Coin (dropping)",
+    "raw_top1": "Coin (dropping)",
+    "positive_scores": {
+      "Typewriter": 0.06325604766607285,
+      "Bell": 0.0,
+      "Typing": 0.08354334533214569
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Coin (dropping)",
+      "Keys jangling",
+      "Camera"
+    ],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0068.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 57,
+    "source_id": "186147",
+    "dataset": "FSD50K",
+    "expected": [
+      "Computer keyboard",
+      "Speech",
+      "Typing"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Scrape",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Computer keyboard": 0.0418836809694767,
+      "Speech": 0.02300347201526165,
+      "Typing": 0.0492621511220932
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0057.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 252,
+    "source_id": "188041",
+    "dataset": "FSD50K",
+    "expected": [
+      "Crow",
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Crow",
+    "general_top1": "Groan",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Crow": 0.0625,
+      "Bird": 0.02734375,
+      "Wild animals": 0.03515625,
+      "Animal": 0.0390625
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Groan",
+      "Screaming"
+    ],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0252.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 51,
+    "source_id": "233476",
+    "dataset": "FSD50K",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Crackle",
+    "raw_top1": "Crackle",
+    "positive_scores": {
+      "Computer keyboard": 0.099609375,
+      "Typing": 0.1142578125
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Crackle",
+      "Fire",
+      "Scrape"
+    ],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0051.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 58,
+    "source_id": "407709",
+    "dataset": "FSD50K",
+    "expected": [
+      "Typewriter",
+      "Typing"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Coin (dropping)",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Typewriter": 0.1297743022441864,
+      "Typing": 0.1338975727558136
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0058.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 41,
+    "source_id": "424752",
+    "dataset": "FSD50K",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Patter",
+    "raw_top1": "Patter",
+    "positive_scores": {
+      "Computer keyboard": 0.10703124850988388,
+      "Typing": 0.1223958358168602
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0041.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 54,
+    "source_id": "170547",
+    "dataset": "FSD50K",
+    "expected": [
+      "Typewriter",
+      "Bell",
+      "Typing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Camera",
+    "raw_top1": "Camera",
+    "positive_scores": {
+      "Typewriter": 0.0934012308716774,
+      "Bell": 0.0006277901702560484,
+      "Typing": 0.1552036851644516
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Camera",
+      "Single-lens reflex camera",
+      "Mechanisms"
+    ],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0054.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 61,
+    "source_id": "99692",
+    "dataset": "FSD50K",
+    "expected": [
+      "Typewriter",
+      "Typing"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typewriter",
+    "general_top1": "Camera",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Typewriter": 0.19623766839504242,
+      "Typing": 0.20610608160495758
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0061.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 43,
+    "source_id": "146771",
+    "dataset": "FSD50K",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Rodents, rats, mice",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Computer keyboard": 0.1383463591337204,
+      "Typing": 0.1627604216337204
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0043.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 72,
+    "source_id": "62458",
+    "dataset": "FSD50K",
+    "expected": [
+      "Computer keyboard",
+      "Sigh",
+      "Speech",
+      "Typing"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Keys jangling",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Computer keyboard": 0.07958984375,
+      "Sigh": 0.0,
+      "Speech": 0.0283203125,
+      "Typing": 0.08642578125
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "format_export_regression_against_extended_fp32",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0072.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 145,
+    "source_id": "430007",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Knock",
+    "general_top1": "Knock",
+    "raw_top1": "Knock",
+    "positive_scores": {
+      "Run": 0.0021484375465661287
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Knock"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0145.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 519,
+    "source_id": "425150",
+    "dataset": "FSD50K",
+    "expected": [
+      "Singing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Singing": 0.0015869140625
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0519.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 464,
+    "source_id": "326647",
+    "dataset": "FSD50K",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Hiccup",
+    "general_top1": "Cough",
+    "raw_top1": "Cough",
+    "positive_scores": {
+      "Tick-tock": 0.0028782894369214773,
+      "Clock": 0.0028782894369214773,
+      "Mechanisms": 0.004317434038966894
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Cough"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0464.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 473,
+    "source_id": "195477",
+    "dataset": "FSD50K",
+    "expected": [
+      "Clapping",
+      "Hands"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Sound effect",
+    "general_top1": "Crack",
+    "raw_top1": "Crack",
+    "positive_scores": {
+      "Clapping": 0.0,
+      "Hands": 0.01953125
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Crack",
+      "Breaking",
+      "Scrape",
+      "Wood",
+      "Zipper (clothing)"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0473.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 414,
+    "source_id": "275157",
+    "dataset": "FSD50K",
+    "expected": [
+      "Chatter",
+      "Laughter"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Chatter": 0.0013786765048280358,
+      "Laughter": 0.006204043980687857
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0414.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 460,
+    "source_id": "407597",
+    "dataset": "FSD50K",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Tick-tock": 0.0,
+      "Clock": 0.0,
+      "Mechanisms": 0.0
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Silence"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0460.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 547,
+    "source_id": "160036",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 4.655249995266786e-06
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0547.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 549,
+    "source_id": "191497",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Crying, sobbing",
+    "general_top1": "Crying, sobbing",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 2.4647490135976113e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0549.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 307,
+    "source_id": "323559",
+    "dataset": "FSD50K",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Squeak": 4.1852044291128265e-13,
+      "Door": 4.4754858663509367e-07
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0307.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 23,
+    "source_id": "114399",
+    "dataset": "FSD50K",
+    "expected": [
+      "Power tool",
+      "Wood",
+      "Tools"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Vehicle",
+    "general_top1": "Vehicle",
+    "raw_top1": "Vehicle",
+    "positive_scores": {
+      "Power tool": 6.607481282117078e-07,
+      "Wood": 1.762119268278184e-07,
+      "Tools": 1.0581762580841314e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Vehicle"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0023.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 548,
+    "source_id": "177779",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 0.00016966719704214483
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0548.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 299,
+    "source_id": "426769",
+    "dataset": "FSD50K",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Bird",
+    "general_top1": "Bird",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Drawer open or close": 5.8607300161384046e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0299.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 470,
+    "source_id": "33853",
+    "dataset": "FSD50K",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Dishes, pots, and pans": 2.8182222422401537e-07
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Drone",
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0470.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 317,
+    "source_id": "352987",
+    "dataset": "FSD50K",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Inside, small room",
+    "general_top1": "Inside, small room",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 0.00010311901132808998,
+      "Door": 0.0007077989866957068
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0317.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 291,
+    "source_id": "133823",
+    "dataset": "FSD50K",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Cupboard open or close": 0.00018228031694889069
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Silence"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0291.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 145,
+    "source_id": "430007",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Knock",
+    "general_top1": "Knock",
+    "raw_top1": "Knock",
+    "positive_scores": {
+      "Run": 0.0009074033005163074
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0145.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 478,
+    "source_id": "408642",
+    "dataset": "FSD50K",
+    "expected": [
+      "Laughter"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Laughter": 0.002170781372115016
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0478.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 519,
+    "source_id": "425150",
+    "dataset": "FSD50K",
+    "expected": [
+      "Singing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Singing": 0.0004585330607369542
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0519.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 84,
+    "source_id": "138203",
+    "dataset": "FSD50K",
+    "expected": [
+      "Mechanical fan",
+      "Mechanisms"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Vehicle",
+    "general_top1": "Vehicle",
+    "raw_top1": "Vehicle",
+    "positive_scores": {
+      "Mechanical fan": 3.892803579219617e-05,
+      "Mechanisms": 0.0006396683165803552
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Vehicle"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0084.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 347,
+    "source_id": "327006",
+    "dataset": "FSD50K",
+    "expected": [
+      "Ocean",
+      "Water"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Ocean": 0.0011364564998075366,
+      "Water": 0.0025133832823485136
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0347.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 533,
+    "source_id": "72195",
+    "dataset": "ESC-50",
+    "expected": [
+      "Alarm clock"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Alarm clock",
+    "general_top1": "Alarm clock",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Alarm clock": 0.6798468828201294
+    },
+    "above_0_3_positives": [
+      "Alarm clock"
+    ],
+    "visible_top5": [
+      "Alarm clock",
+      "Alarm"
+    ],
+    "observations": [
+      "additional_output_displaces_positive_raw_top1",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0533.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 484,
+    "source_id": "52347",
+    "dataset": "FSD50K",
+    "expected": [
+      "Electric guitar",
+      "Strum",
+      "Guitar",
+      "Plucked string instrument",
+      "Musical instrument",
+      "Music"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Electric guitar": 0.0433451347053051,
+      "Strum": 0.0230738315731287,
+      "Guitar": 0.0761210098862648,
+      "Plucked string instrument": 0.06764984130859375,
+      "Musical instrument": 0.05685170367360115,
+      "Music": 0.5839970707893372
+    },
+    "above_0_3_positives": [
+      "Music"
+    ],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "additional_output_displaces_positive_raw_top1",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0484.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 390,
+    "source_id": "120010",
+    "dataset": "FSD50K",
+    "expected": [
+      "Bicycle bell",
+      "Bicycle",
+      "Vehicle",
+      "Alarm",
+      "Bell"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Bicycle bell",
+    "general_top1": "Bicycle bell",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Bicycle bell": 0.7557701468467712,
+      "Bicycle": 0.000274658203125,
+      "Vehicle": 3.0517578125e-05,
+      "Alarm": 0.15297992527484894,
+      "Bell": 0.26486676931381226
+    },
+    "above_0_3_positives": [
+      "Bicycle bell"
+    ],
+    "visible_top5": [
+      "Drone",
+      "Bicycle bell",
+      "Ding"
+    ],
+    "observations": [
+      "additional_output_displaces_positive_raw_top1",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0390.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 547,
+    "source_id": "160036",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 3.0517578125e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0547.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 298,
+    "source_id": "206143",
+    "dataset": "FSD50K",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Sewing machine",
+    "general_top1": "Sewing machine",
+    "raw_top1": "Sewing machine",
+    "positive_scores": {
+      "Drawer open or close": 3.0517578125e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Sewing machine",
+      "Mechanisms"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0298.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 460,
+    "source_id": "407597",
+    "dataset": "FSD50K",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Silence",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Tick-tock": 3.0517578125e-05,
+      "Clock": 3.0517578125e-05,
+      "Mechanisms": 3.0517578125e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Silence"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0460.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 307,
+    "source_id": "323559",
+    "dataset": "FSD50K",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Music",
+    "positive_scores": {
+      "Squeak": 3.0517578125e-05,
+      "Door": 3.0517578125e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0307.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 470,
+    "source_id": "33853",
+    "dataset": "FSD50K",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Dishes, pots, and pans": 3.0517578125e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Drone",
+      "Music"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0470.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 549,
+    "source_id": "191497",
+    "dataset": "ESC-50",
+    "expected": [
+      "Squeak"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Crying, sobbing",
+    "general_top1": "Crying, sobbing",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Squeak": 4.069010537932627e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0549.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 23,
+    "source_id": "114399",
+    "dataset": "FSD50K",
+    "expected": [
+      "Power tool",
+      "Wood",
+      "Tools"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Vehicle",
+    "general_top1": "Vehicle",
+    "raw_top1": "Vehicle",
+    "positive_scores": {
+      "Power tool": 3.0517578125e-05,
+      "Wood": 3.0517578125e-05,
+      "Tools": 3.467906572041102e-05
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Vehicle"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0023.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 145,
+    "source_id": "430007",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Knock",
+    "general_top1": "Knock",
+    "raw_top1": "Knock",
+    "positive_scores": {
+      "Run": 0.0009521484607830644
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0145.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 478,
+    "source_id": "408642",
+    "dataset": "FSD50K",
+    "expected": [
+      "Laughter"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Laughter": 0.001857757568359375
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0478.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 84,
+    "source_id": "138203",
+    "dataset": "FSD50K",
+    "expected": [
+      "Mechanical fan",
+      "Mechanisms"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Vehicle",
+    "general_top1": "Vehicle",
+    "raw_top1": "Vehicle",
+    "positive_scores": {
+      "Mechanical fan": 3.487723370199092e-05,
+      "Mechanisms": 0.0005318777984939516
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Vehicle"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0084.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 519,
+    "source_id": "425150",
+    "dataset": "FSD50K",
+    "expected": [
+      "Singing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Singing": 0.0004892349243164062
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0519.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 347,
+    "source_id": "327006",
+    "dataset": "FSD50K",
+    "expected": [
+      "Ocean",
+      "Water"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Ocean": 0.0009948730003088713,
+      "Water": 0.0022460937034338713
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0347.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 486,
+    "source_id": "330035",
+    "dataset": "FSD50K",
+    "expected": [
+      "Bass drum",
+      "Keyboard (musical)",
+      "Musical instrument",
+      "Music",
+      "Drum",
+      "Percussion"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Pulse",
+    "raw_top1": "Pulse",
+    "positive_scores": {
+      "Bass drum": 0.0078125,
+      "Keyboard (musical)": 0.02734375,
+      "Musical instrument": 0.03125,
+      "Music": 0.22265625,
+      "Drum": 0.0078125,
+      "Percussion": 0.015625
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Pulse",
+      "Heart sounds, heartbeat",
+      "Hum"
+    ],
+    "observations": [
+      "qat_training_and_integer_export_regression",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0486.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 272,
+    "source_id": "56720",
+    "dataset": "FSD50K",
+    "expected": [
+      "Skateboard",
+      "Bird vocalization, bird call, bird song",
+      "Vehicle",
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Skateboard",
+    "general_top1": "Chop",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Skateboard": 0.1015625,
+      "Bird vocalization, bird call, bird song": 0.0,
+      "Vehicle": 0.06640625,
+      "Bird": 0.00390625,
+      "Wild animals": 0.00390625,
+      "Animal": 0.03515625
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "qat_training_and_integer_export_regression",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0272.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 404,
+    "source_id": "78520",
+    "dataset": "FSD50K",
+    "expected": [
+      "Whispering",
+      "Speech"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Cough",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Whispering": 0.0052083334885537624,
+      "Speech": 0.1220703125
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "qat_training_and_integer_export_regression",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0404.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 54,
+    "source_id": "170547",
+    "dataset": "FSD50K",
+    "expected": [
+      "Typewriter",
+      "Bell",
+      "Typing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Typing",
+    "general_top1": "Camera",
+    "raw_top1": "Camera",
+    "positive_scores": {
+      "Typewriter": 0.2245396226644516,
+      "Bell": 0.0005580357392318547,
+      "Typing": 0.390625
+    },
+    "above_0_3_positives": [
+      "Typing"
+    ],
+    "visible_top5": [
+      "Camera",
+      "Single-lens reflex camera",
+      "Mechanisms",
+      "Typing"
+    ],
+    "observations": [
+      "qat_training_and_integer_export_regression"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0054.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 329,
+    "source_id": "137749",
+    "dataset": "FSD50K",
+    "expected": [
+      "Stream",
+      "Splash, splatter",
+      "Thump, thud",
+      "Water",
+      "Liquid"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Liquid",
+    "general_top1": "Trickle, dribble",
+    "raw_top1": "Trickle, dribble",
+    "positive_scores": {
+      "Stream": 0.25308388471603394,
+      "Splash, splatter": 0.2397203892469406,
+      "Thump, thud": 0.0,
+      "Water": 0.5653783082962036,
+      "Liquid": 0.5111019611358643
+    },
+    "above_0_3_positives": [
+      "Water",
+      "Liquid"
+    ],
+    "visible_top5": [
+      "Trickle, dribble",
+      "Pour",
+      "Water",
+      "Liquid"
+    ],
+    "observations": [
+      "qat_training_and_integer_export_regression"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0329.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 251,
+    "source_id": "243449",
+    "dataset": "FSD50K",
+    "expected": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Wild animals",
+    "general_top1": "Insect",
+    "raw_top1": "Insect",
+    "positive_scores": {
+      "Chirp, tweet": 0.197265625,
+      "Bird vocalization, bird call, bird song": 0.2493489533662796,
+      "Bird": 0.2384982705116272,
+      "Wild animals": 0.5212673544883728,
+      "Animal": 0.5379774570465088
+    },
+    "above_0_3_positives": [
+      "Wild animals",
+      "Animal"
+    ],
+    "visible_top5": [
+      "Insect",
+      "Cricket",
+      "Animal",
+      "Wild animals"
+    ],
+    "observations": [
+      "qat_training_and_integer_export_regression"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0251.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 234,
+    "source_id": "39436",
+    "dataset": "FSD50K",
+    "expected": [
+      "Cricket",
+      "Insect",
+      "Wild animals",
+      "Animal"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Insect",
+    "general_top1": "Buzz",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Cricket": 0.2371651828289032,
+      "Insect": 0.3655133843421936,
+      "Wild animals": 0.1702008992433548,
+      "Animal": 0.15234375
+    },
+    "above_0_3_positives": [
+      "Insect"
+    ],
+    "visible_top5": [
+      "Buzz",
+      "Insect"
+    ],
+    "observations": [
+      "qat_training_and_integer_export_regression",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0234.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 214,
+    "source_id": "100030",
+    "dataset": "FSD50K",
+    "expected": [
+      "Meow",
+      "Cat",
+      "Domestic animals, pets",
+      "Animal"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Cat",
+    "general_top1": "Crying, sobbing",
+    "raw_top1": "Crying, sobbing",
+    "positive_scores": {
+      "Meow": 0.0859375,
+      "Cat": 0.421875,
+      "Domestic animals, pets": 0.421875,
+      "Animal": 0.1015625
+    },
+    "above_0_3_positives": [
+      "Cat",
+      "Domestic animals, pets"
+    ],
+    "visible_top5": [
+      "Crying, sobbing",
+      "Baby cry, infant cry",
+      "Domestic animals, pets",
+      "Cat"
+    ],
+    "observations": [
+      "qat_training_and_integer_export_regression"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0214.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 516,
+    "source_id": "336398",
+    "dataset": "FSD50K",
+    "expected": [
+      "Electric guitar",
+      "Guitar",
+      "Plucked string instrument",
+      "Musical instrument",
+      "Music"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Silence",
+    "raw_top1": "Silence",
+    "positive_scores": {
+      "Electric guitar": 0.0361328125,
+      "Guitar": 0.0986328125,
+      "Plucked string instrument": 0.1044921875,
+      "Musical instrument": 0.142578125,
+      "Music": 0.2568359375
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "qat_training_and_integer_export_regression",
+      "no_annotated_positive_above_0.3",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0516.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 507,
+    "source_id": "30862",
+    "dataset": "FSD50K",
+    "expected": [
+      "Piano",
+      "Keyboard (musical)",
+      "Musical instrument",
+      "Music"
+    ],
+    "historical_status": "ambiguous_or_incomplete",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Music",
+    "general_top1": "Music",
+    "raw_top1": "Drone",
+    "positive_scores": {
+      "Piano": 0.05078125,
+      "Keyboard (musical)": 0.0494791679084301,
+      "Musical instrument": 0.0763888880610466,
+      "Music": 0.4900173544883728
+    },
+    "above_0_3_positives": [
+      "Music"
+    ],
+    "visible_top5": [
+      "Music"
+    ],
+    "observations": [
+      "additional_output_displaces_positive_raw_top1",
+      "top1_negative_not_established_by_annotation_scope"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0507.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 299,
+    "source_id": "426769",
+    "dataset": "FSD50K",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Bird",
+    "general_top1": "Bird",
+    "raw_top1": "Bird",
+    "positive_scores": {
+      "Drawer open or close": 0.0
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Bird",
+      "Animal",
+      "Pigeon, dove",
+      "Wild animals"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0299.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 519,
+    "source_id": "425150",
+    "dataset": "FSD50K",
+    "expected": [
+      "Singing"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Speech",
+    "general_top1": "Speech",
+    "raw_top1": "Speech",
+    "positive_scores": {
+      "Singing": 0.0015869140625
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Speech"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0519.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 120,
+    "source_id": "69294",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Door",
+    "general_top1": "Door",
+    "raw_top1": "Door",
+    "positive_scores": {
+      "Run": 0.0068359375
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0120.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 286,
+    "source_id": "421033",
+    "dataset": "FSD50K",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Knock",
+    "general_top1": "Knock",
+    "raw_top1": "Knock",
+    "positive_scores": {
+      "Cupboard open or close": 0.01328125037252903
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Knock",
+      "Door"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0286.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 145,
+    "source_id": "430007",
+    "dataset": "FSD50K",
+    "expected": [
+      "Run"
+    ],
+    "historical_status": "confirmed_against_exhaustive_vocabulary",
+    "excluded_from_prior_final_metrics": false,
+    "original_top1": "Knock",
+    "general_top1": "Knock",
+    "raw_top1": "Knock",
+    "positive_scores": {
+      "Run": 0.0185546875
+    },
+    "above_0_3_positives": [],
+    "visible_top5": [
+      "Knock",
+      "Door",
+      "Bouncing"
+    ],
+    "observations": [
+      "original_fp32_top1_misses_direct_annotation",
+      "no_annotated_positive_above_0.3"
+    ],
+    "confirmed_preprocessing_cause": false,
+    "confirmed_postprocessing_corruption": false,
+    "historical_ui_cause": "Not assignable without synchronized session evidence",
+    "raw_npz": "windows/0145.npz"
+  }
+]

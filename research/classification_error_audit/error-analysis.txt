@@ -1,0 +1,54 @@
+{
+  "Original_FP32": {
+    "cases": 15,
+    "observations": {
+      "original_fp32_top1_misses_direct_annotation": 15,
+      "no_annotated_positive_above_0.3": 15,
+      "top1_negative_not_established_by_annotation_scope": 6
+    }
+  },
+  "extended_fp32": {
+    "cases": 15,
+    "observations": {
+      "original_fp32_top1_misses_direct_annotation": 15,
+      "no_annotated_positive_above_0.3": 15,
+      "top1_negative_not_established_by_annotation_scope": 8
+    }
+  },
+  "extended_int8": {
+    "cases": 15,
+    "observations": {
+      "format_export_regression_against_extended_fp32": 10,
+      "no_annotated_positive_above_0.3": 15,
+      "top1_negative_not_established_by_annotation_scope": 7,
+      "original_fp32_top1_misses_direct_annotation": 5
+    }
+  },
+  "extended_fp16": {
+    "cases": 15,
+    "observations": {
+      "original_fp32_top1_misses_direct_annotation": 15,
+      "no_annotated_positive_above_0.3": 15,
+      "top1_negative_not_established_by_annotation_scope": 8
+    }
+  },
+  "extended_int16x8": {
+    "cases": 15,
+    "observations": {
+      "additional_output_displaces_positive_raw_top1": 3,
+      "top1_negative_not_established_by_annotation_scope": 8,
+      "original_fp32_top1_misses_direct_annotation": 12,
+      "no_annotated_positive_above_0.3": 12
+    }
+  },
+  "extended_qat_int8": {
+    "cases": 15,
+    "observations": {
+      "qat_training_and_integer_export_regression": 9,
+      "no_annotated_positive_above_0.3": 9,
+      "top1_negative_not_established_by_annotation_scope": 6,
+      "additional_output_displaces_positive_raw_top1": 1,
+      "original_fp32_top1_misses_direct_annotation": 5
+    }
+  }
+}

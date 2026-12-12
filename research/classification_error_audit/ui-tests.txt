@@ -1,0 +1,40 @@
+....F.                                                                   [100%]
+================================== FAILURES ===================================
+_________ test_disabled_panel_can_receive_queued_result_observed_gap __________
+
+window = <src.ui.main_window.MainWindow(0x1c245ba9b30) at 0x000001C24640B900>
+
+    def test_disabled_panel_can_receive_queued_result_observed_gap(window):
+        p = prediction(window)
+        window.receive(window.session,p)
+        window.panels[0].enable.setChecked(False)
+        assert window.panels[0].prediction is p
+        late = prediction(window)
+>       window.receive(window.session,late)
+
+research\classification_error_audit\test_ui_diagnostics.py:79:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\ui\main_window.py:638: in receive
+    self.panels[index].set_prediction(prediction)
+src\ui\widgets.py:214: in set_prediction
+    self.refresh()
+src\ui\widgets.py:261: in refresh
+    self.update_age(p.completed)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <src.ui.widgets.ModelPanel(0x1c24605d040, name="card") at 0x000001C246580680>
+now = 1
+
+    def update_age(self, now):
+        if self.prediction is None:
+            return
+        p = self.prediction
+>       hz = ((len(self.completed_times) - 1) / (self.completed_times[-1] - self.completed_times[0])
+              if len(self.completed_times) > 1 else 0)
+E       ZeroDivisionError: division by zero
+
+src\ui\widgets.py:267: ZeroDivisionError
+- generated xml file: C:\Projects\AcousticLab\research\classification_error_audit\ui-tests.xml -
+=========================== short test summary info ===========================
+FAILED research/classification_error_audit/test_ui_diagnostics.py::test_disabled_panel_can_receive_queued_result_observed_gap
+1 failed, 5 passed in 4.66s

@@ -1,0 +1,1113 @@
+[
+  {
+    "category": "Speech",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 1.3825099029803165e-08,
+      "max_abs": 1.5497207641601562e-06,
+      "rmse": 1.1242498391342603e-07
+    },
+    "score_sum": 1.6353098154067993,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Speech",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.7515408992767334,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Speech",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.750063419342041,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Speech",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.8515625,
+    "visible": []
+  },
+  {
+    "category": "Speech",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.855316162109375,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Speech",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.34375,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Music",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 1.9493977638012015e-07,
+      "max_abs": 2.2351741790771484e-05,
+      "rmse": 1.241311967146784e-06
+    },
+    "score_sum": 1.5010766983032227,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Music",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.7828866243362427,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Music",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.7820918560028076,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Music",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.2265625,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Music",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.80511474609375,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Music",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.75,
+    "visible": [
+      "Pulse",
+      "Heart sounds, heartbeat",
+      "Hum"
+    ]
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 4.2117503581562536e-08,
+      "max_abs": 1.2069940567016602e-06,
+      "rmse": 1.4008760615955144e-07
+    },
+    "score_sum": 3.7047128677368164,
+    "visible": [
+      "Animal",
+      "Bird",
+      "Wild animals",
+      "Bird vocalization, bird call, bird song",
+      "Noise"
+    ]
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.223382472991943,
+    "visible": []
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.188944339752197,
+    "visible": []
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.234375,
+    "visible": []
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.7039794921875,
+    "visible": []
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 7.85546875,
+    "visible": [
+      "Silence"
+    ]
+  },
+  {
+    "category": "Water",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 3.631277398696917e-08,
+      "max_abs": 4.4405460357666016e-06,
+      "rmse": 3.431086546253765e-07
+    },
+    "score_sum": 2.53292179107666,
+    "visible": [
+      "Liquid",
+      "Pour",
+      "Trickle, dribble",
+      "Water",
+      "Splash, splatter"
+    ]
+  },
+  {
+    "category": "Water",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.632411479949951,
+    "visible": [
+      "Liquid",
+      "Pour",
+      "Trickle, dribble",
+      "Water",
+      "Splash, splatter"
+    ]
+  },
+  {
+    "category": "Water",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.6317481994628906,
+    "visible": [
+      "Liquid",
+      "Pour",
+      "Trickle, dribble",
+      "Water",
+      "Splash, splatter"
+    ]
+  },
+  {
+    "category": "Water",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.05859375,
+    "visible": [
+      "Liquid",
+      "Pour",
+      "Trickle, dribble",
+      "Splash, splatter",
+      "Water"
+    ]
+  },
+  {
+    "category": "Water",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.82733154296875,
+    "visible": [
+      "Liquid",
+      "Pour",
+      "Trickle, dribble",
+      "Water",
+      "Splash, splatter"
+    ]
+  },
+  {
+    "category": "Water",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.1328125,
+    "visible": [
+      "Trickle, dribble",
+      "Pour",
+      "Water",
+      "Liquid"
+    ]
+  },
+  {
+    "category": "Walk, footsteps",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 2.3022498082198306e-08,
+      "max_abs": 3.725290298461914e-06,
+      "rmse": 2.0880046417089674e-07
+    },
+    "score_sum": 1.3953670263290405,
+    "visible": [
+      "Walk, footsteps",
+      "Explosion",
+      "Door",
+      "Tap"
+    ]
+  },
+  {
+    "category": "Walk, footsteps",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.5038113594055176,
+    "visible": []
+  },
+  {
+    "category": "Walk, footsteps",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.5063660144805908,
+    "visible": []
+  },
+  {
+    "category": "Walk, footsteps",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.3828125,
+    "visible": []
+  },
+  {
+    "category": "Walk, footsteps",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.357147216796875,
+    "visible": []
+  },
+  {
+    "category": "Walk, footsteps",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.59765625,
+    "visible": []
+  },
+  {
+    "category": "Computer keyboard",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 6.883106872309108e-09,
+      "max_abs": 1.3113021850585938e-06,
+      "rmse": 6.522415218219664e-08
+    },
+    "score_sum": 1.7169864177703857,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Computer keyboard",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.7280158996582031,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Computer keyboard",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.7254968881607056,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Computer keyboard",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.99609375,
+    "visible": []
+  },
+  {
+    "category": "Computer keyboard",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.698516845703125,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Computer keyboard",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.00390625,
+    "visible": [
+      "Typing",
+      "Computer keyboard"
+    ]
+  },
+  {
+    "category": "Vacuum cleaner",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 3.350721508765131e-08,
+      "max_abs": 3.5762786865234375e-06,
+      "rmse": 2.1577581278833088e-07
+    },
+    "score_sum": 3.190556526184082,
+    "visible": [
+      "Vehicle",
+      "Aircraft",
+      "Jet engine",
+      "Fixed-wing aircraft, airplane"
+    ]
+  },
+  {
+    "category": "Vacuum cleaner",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.772372007369995,
+    "visible": [
+      "Vehicle",
+      "Aircraft",
+      "Jet engine",
+      "Fixed-wing aircraft, airplane"
+    ]
+  },
+  {
+    "category": "Vacuum cleaner",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.7750141620635986,
+    "visible": [
+      "Vehicle",
+      "Aircraft",
+      "Jet engine",
+      "Fixed-wing aircraft, airplane"
+    ]
+  },
+  {
+    "category": "Vacuum cleaner",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.86328125,
+    "visible": [
+      "Aircraft",
+      "Vehicle"
+    ]
+  },
+  {
+    "category": "Vacuum cleaner",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.696624755859375,
+    "visible": [
+      "Vehicle",
+      "Aircraft",
+      "Jet engine",
+      "Fixed-wing aircraft, airplane"
+    ]
+  },
+  {
+    "category": "Vacuum cleaner",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.0546875,
+    "visible": [
+      "Drone",
+      "Jet engine",
+      "Vehicle"
+    ]
+  },
+  {
+    "category": "Printer",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 3.552655927854228e-08,
+      "max_abs": 4.135072231292725e-06,
+      "rmse": 2.1524545075995043e-07
+    },
+    "score_sum": 1.4875725507736206,
+    "visible": [
+      "Speech",
+      "Mechanisms"
+    ]
+  },
+  {
+    "category": "Printer",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.9575845003128052,
+    "visible": []
+  },
+  {
+    "category": "Printer",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.9576308727264404,
+    "visible": []
+  },
+  {
+    "category": "Printer",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.2734375,
+    "visible": []
+  },
+  {
+    "category": "Printer",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.871337890625,
+    "visible": []
+  },
+  {
+    "category": "Printer",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 4.1484375,
+    "visible": []
+  },
+  {
+    "category": "Door",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 8.789168365697006e-09,
+      "max_abs": 7.301568984985352e-07,
+      "rmse": 5.062326834334969e-08
+    },
+    "score_sum": 1.6880476474761963,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Door",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.03885555267334,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Door",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.0370304584503174,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Door",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 3.6484375,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Door",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.967529296875,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Door",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.953125,
+    "visible": [
+      "Music"
+    ]
+  },
+  {
+    "category": "Sawing",
+    "model": "Original_FP32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 5.383690437654523e-08,
+      "max_abs": 1.0818243026733398e-05,
+      "rmse": 6.368219411900863e-07
+    },
+    "score_sum": 0.8696794509887695,
+    "visible": [
+      "Tools",
+      "Power tool",
+      "Music"
+    ]
+  },
+  {
+    "category": "Sawing",
+    "model": "extended_fp32",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.8310707807540894,
+    "visible": [
+      "Drone"
+    ]
+  },
+  {
+    "category": "Sawing",
+    "model": "extended_fp16",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.8260743618011475,
+    "visible": [
+      "Drone"
+    ]
+  },
+  {
+    "category": "Sawing",
+    "model": "extended_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.59375,
+    "visible": [
+      "Drone",
+      "Tools"
+    ]
+  },
+  {
+    "category": "Sawing",
+    "model": "extended_int16x8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 1.985687255859375,
+    "visible": [
+      "Drone",
+      "Tools"
+    ]
+  },
+  {
+    "category": "Sawing",
+    "model": "extended_qat_int8",
+    "worker_vs_direct": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "current_vs_historical": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "rmse": 0.0
+    },
+    "score_sum": 2.8125,
+    "visible": [
+      "Drone",
+      "Tools"
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "path": "research\\classification_error_audit\\run-05\\replay-tensors.npz",
+    "bytes": 803160,
+    "sha256": "c6880da6169f3319d343997748c96f9572a106dd6d386ef3eedbfdfb141cb964",
+    "purpose": "Replay tensors",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Run audit.py with a fresh directory and exact dependencies"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\errors\\ambiguous-counterexamples.json",
+    "bytes": 101881,
+    "sha256": "c736ebad7e480adbbbe91ba4f4e3a259477eb85f4607910e6ddf45a1527c2480",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\errors\\confirmed-counterexamples.json",
+    "bytes": 135477,
+    "sha256": "2d072f41cdc75750a35cab6dca8bd6189d8b9038dc943b8365b582ecad081a45",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\errors\\counterexamples.json",
+    "bytes": 237355,
+    "sha256": "3fe050a1dc05b9de8aee55d1be6565d8b71dc1469afcefda09b2aa34da8f5fcf",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\errors\\numerical-deviations.json",
+    "bytes": 38226,
+    "sha256": "d0405df7c7956deb17c7620fd0aaed65f68832e53af37bace47530dcd78f112a",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\metrics.json",
+    "bytes": 119214,
+    "sha256": "5039de821624d022b8185aadcfff65090ca0f1003e1db747cffbfd2b3dd14aef",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\plan.json",
+    "bytes": 592771,
+    "sha256": "8c1af785381edf18b4491b1b1f0e0b662bb758eac2d87fc018293a7c4609c677",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0001.npz",
+    "bytes": 978638,
+    "sha256": "9be68487b3b0b67ffa9bdb114c32717a18059f6e0cc4c56f5040b2f71ed4f38d",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0041.npz",
+    "bytes": 334167,
+    "sha256": "dfc6bdc0c45288c60eddd7af92be27800ef26340368adce9e34e44ff78b22cc1",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0057.npz",
+    "bytes": 414751,
+    "sha256": "edd4265229540fc68c88bf63b0f65ec31047fe4b8073965c181ed7d772281991",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0080.npz",
+    "bytes": 465388,
+    "sha256": "2e9aa38b9b06fde33b06318aa15bea0592552eaa9df1a7ee22fcaac58996eb4f",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0157.npz",
+    "bytes": 281048,
+    "sha256": "fd9be9bf6775f2461fe7cf048e67dfab293ef837a314f9c66742b884fd333d29",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0246.npz",
+    "bytes": 924833,
+    "sha256": "631a379ef429d1877af43432497e8cb0a17944211375a1c96d45b37c58fa6eb7",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0307.npz",
+    "bytes": 192812,
+    "sha256": "24758c04d490fe1126e41102bf428f1fbf8afb22e4624e0d5bcfb3294c263f2e",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0329.npz",
+    "bytes": 414260,
+    "sha256": "0c33178baf9deb2a278baa9470dda43b23f1fd5a76b1bb432f93c4756a5833b9",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0486.npz",
+    "bytes": 27643,
+    "sha256": "24542fcccab1c2d0421b6d069be3438faeac3893fb80c8363ac9bfff931aefaf",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  },
+  {
+    "path": "research\\independent_extended_20261212\\run-01\\windows\\0574.npz",
+    "bytes": 206351,
+    "sha256": "c035a01ed0463345183298f1a78799bad2d36cc3bcb0f9d2c8d2a38bb0a2cc79",
+    "purpose": "Existing audit input; retained in original location",
+    "backup_status": "Independent backup unconfirmed",
+    "restore": "Exact local artifact required; see original study manifests"
+  }
+]

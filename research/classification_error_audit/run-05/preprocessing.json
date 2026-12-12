@@ -1,0 +1,202 @@
+[
+  {
+    "category": "Speech",
+    "source_index": 57,
+    "windows": 18,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.4017203587476008e-06,
+      "max_abs": 1.0013580322265625e-05,
+      "rmse": 1.83737221810815e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 1.3866409427536607e-08,
+      "max_abs": 1.5497207641601562e-06,
+      "rmse": 1.1245991855701705e-07
+    },
+    "peak": 0.86932373046875,
+    "rms": 0.022089539095759392
+  },
+  {
+    "category": "Music",
+    "source_index": 486,
+    "windows": 1,
+    "short_clip_requires_finish": true,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.808071677563324e-05,
+      "max_abs": 0.0009489059448242188,
+      "rmse": 6.327702567879534e-05
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 1.9493977638012015e-07,
+      "max_abs": 2.2351741790771484e-05,
+      "rmse": 1.241311967146784e-06
+    },
+    "peak": 0.80633544921875,
+    "rms": 0.19127807021141052
+  },
+  {
+    "category": "Bird vocalization, bird call, bird song",
+    "source_index": 246,
+    "windows": 42,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.3460715611775715e-06,
+      "max_abs": 8.58306884765625e-06,
+      "rmse": 1.7346510698106452e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 4.196962988704057e-08,
+      "max_abs": 1.2069940567016602e-06,
+      "rmse": 1.393495721568029e-07
+    },
+    "peak": 0.0150146484375,
+    "rms": 0.0015298350481316447
+  },
+  {
+    "category": "Water",
+    "source_index": 329,
+    "windows": 19,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.4208198232760576e-06,
+      "max_abs": 1.7404556274414062e-05,
+      "rmse": 1.8844811538501395e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 3.659152682551774e-08,
+      "max_abs": 4.470348358154297e-06,
+      "rmse": 3.4542596928501074e-07
+    },
+    "peak": 0.966033935546875,
+    "rms": 0.03638523072004318
+  },
+  {
+    "category": "Walk, footsteps",
+    "source_index": 157,
+    "windows": 12,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.4770595318699027e-06,
+      "max_abs": 1.33514404296875e-05,
+      "rmse": 1.930087265461818e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 2.2994425442901984e-08,
+      "max_abs": 3.769993782043457e-06,
+      "rmse": 2.0992090661158227e-07
+    },
+    "peak": 0.48516845703125,
+    "rms": 0.014908506534993649
+  },
+  {
+    "category": "Computer keyboard",
+    "source_index": 41,
+    "windows": 15,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.617886179398435e-06,
+      "max_abs": 4.1484832763671875e-05,
+      "rmse": 2.463472443354942e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 6.81657084517571e-09,
+      "max_abs": 1.3113021850585938e-06,
+      "rmse": 6.488348822233167e-08
+    },
+    "peak": 0.126251220703125,
+    "rms": 0.0255983117967844
+  },
+  {
+    "category": "Vacuum cleaner",
+    "source_index": 574,
+    "windows": 9,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.5689780047030884e-06,
+      "max_abs": 1.6510486602783203e-05,
+      "rmse": 2.131768858831046e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 3.363081263562214e-08,
+      "max_abs": 3.5762786865234375e-06,
+      "rmse": 2.1625143649595345e-07
+    },
+    "peak": 0.435302734375,
+    "rms": 0.0985446646809578
+  },
+  {
+    "category": "Printer",
+    "source_index": 80,
+    "windows": 20,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.2795413226740493e-06,
+      "max_abs": 1.239776611328125e-05,
+      "rmse": 1.7361998793901742e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 3.571954907500412e-08,
+      "max_abs": 4.135072231292725e-06,
+      "rmse": 2.1625365898853658e-07
+    },
+    "peak": 0.4549560546875,
+    "rms": 0.013079448603093624
+  },
+  {
+    "category": "Door",
+    "source_index": 307,
+    "windows": 8,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 2.606739821923535e-06,
+      "max_abs": 8.344650268554688e-05,
+      "rmse": 4.857456954353327e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 8.891417377340852e-09,
+      "max_abs": 7.450580596923828e-07,
+      "rmse": 5.109800387219434e-08
+    },
+    "peak": 0.5592041015625,
+    "rms": 0.06603498756885529
+  },
+  {
+    "category": "Sawing",
+    "source_index": 1,
+    "windows": 44,
+    "short_clip_requires_finish": false,
+    "pcm_buffer_max_abs": 0.0,
+    "historical_mel_max_abs": 0.0,
+    "official_vs_numpy_mel": {
+      "mae": 1.8100788328941537e-06,
+      "max_abs": 1.990795135498047e-05,
+      "rmse": 2.43179614850938e-06
+    },
+    "official_vs_numpy_fp32_scores": {
+      "mae": 5.382888506925063e-08,
+      "max_abs": 1.0818243026733398e-05,
+      "rmse": 6.368286090229955e-07
+    },
+    "peak": 0.999969482421875,
+    "rms": 0.45650437474250793
+  }
+]

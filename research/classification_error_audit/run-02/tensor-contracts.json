@@ -1,0 +1,192 @@
+{
+  "Original_FP32": {
+    "input_dtype": "float32",
+    "output_dtype": "float32",
+    "activation": "sigmoid",
+    "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744"
+  },
+  "extended_fp32": {
+    "input": {
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "output": {
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "logistic_count": 1,
+    "softmax_count": 0,
+    "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff"
+  },
+  "extended_fp16": {
+    "input": {
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "output": {
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "logistic_count": 1,
+    "softmax_count": 0,
+    "sha256": "2ec32e4a2c058c6a11a0643bbaf102ea926b0c832d6ce5b44f26acda6e202037"
+  },
+  "extended_int8": {
+    "input": {
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.04186844080686569,
+        37
+      ],
+      "scales": [
+        0.04186844080686569
+      ],
+      "zero_points": [
+        37
+      ]
+    },
+    "output": {
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.00390625,
+        -128
+      ],
+      "scales": [
+        0.00390625
+      ],
+      "zero_points": [
+        -128
+      ]
+    },
+    "logistic_count": 1,
+    "softmax_count": 0,
+    "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7"
+  },
+  "extended_int16x8": {
+    "input": {
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "int16",
+      "quantization": [
+        0.00021081439626868814,
+        0
+      ],
+      "scales": [
+        0.00021081439626868814
+      ],
+      "zero_points": [
+        0
+      ]
+    },
+    "output": {
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "int16",
+      "quantization": [
+        3.0517578125e-05,
+        0
+      ],
+      "scales": [
+        3.0517578125e-05
+      ],
+      "zero_points": [
+        0
+      ]
+    },
+    "logistic_count": 1,
+    "softmax_count": 0,
+    "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80"
+  },
+  "extended_qat_int8": {
+    "input": {
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.04731453210115433,
+        18
+      ],
+      "scales": [
+        0.04731453210115433
+      ],
+      "zero_points": [
+        18
+      ]
+    },
+    "output": {
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.00390625,
+        -128
+      ],
+      "scales": [
+        0.00390625
+      ],
+      "zero_points": [
+        -128
+      ]
+    },
+    "logistic_count": 1,
+    "softmax_count": 0,
+    "sha256": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871"
+  }
+}
