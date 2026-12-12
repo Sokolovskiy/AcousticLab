@@ -1,0 +1,62 @@
+[
+  {
+    "a": "DRONE_011",
+    "b": "DRONE_009",
+    "split_a": "train",
+    "split_b": "train",
+    "lag_samples": -42080,
+    "rate": 16000,
+    "overlap_seconds": 7.3700625,
+    "correlation": 0.9999988852954566
+  },
+  {
+    "a": "HELICOPTER_012",
+    "b": "HELICOPTER_005",
+    "split_a": "train",
+    "split_b": "train",
+    "lag_samples": 84440,
+    "rate": 16000,
+    "overlap_seconds": 4.7225625,
+    "correlation": 0.985147843086127
+  },
+  {
+    "a": "BACKGROUND_027",
+    "b": "BACKGROUND_005",
+    "split_a": "train",
+    "split_b": "test",
+    "lag_samples": -55171,
+    "rate": 16000,
+    "overlap_seconds": 6.551875,
+    "correlation": 0.9912179269675223
+  },
+  {
+    "a": "BACKGROUND_016",
+    "b": "BACKGROUND_008",
+    "split_a": "validation",
+    "split_b": "train",
+    "lag_samples": 40542,
+    "rate": 16000,
+    "overlap_seconds": 7.4661875,
+    "correlation": 0.9960244824416611
+  },
+  {
+    "a": "HELICOPTER_007",
+    "b": "HELICOPTER_001",
+    "split_a": "train",
+    "split_b": "test",
+    "lag_samples": 106998,
+    "rate": 16000,
+    "overlap_seconds": 3.3126875,
+    "correlation": 0.9797630564249872
+  },
+  {
+    "a": "HELICOPTER_009",
+    "b": "HELICOPTER_003",
+    "split_a": "validation",
+    "split_b": "train",
+    "lag_samples": -61022,
+    "rate": 16000,
+    "overlap_seconds": 6.1861875,
+    "correlation": 0.99700645569667
+  }
+]

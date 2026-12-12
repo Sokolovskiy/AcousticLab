@@ -1,0 +1,1231 @@
+{
+  "settings": {
+    "sample_rate": 48000,
+    "window_seconds": 0.975,
+    "hop_seconds": 0.5,
+    "plot_fps": 20,
+    "torch_threads": 2,
+    "tflite_threads": 2,
+    "queue_size": 1,
+    "threshold": 0.3,
+    "live_calibration": true,
+    "yamnet_live_threshold": 0.085,
+    "efficientat_live_threshold": 0.3,
+    "playback": true,
+    "cache_dir": "C:\\Projects\\AcousticLab\\models",
+    "yamnet_variant": "improved"
+  },
+  "models": {
+    "fp32": {
+      "filename": "yamnet_extended_fp32.tflite",
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "bytes": 14938916,
+      "drone_threshold": 0.781,
+      "calibration_patches": 0,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.float32'>",
+      "output_dtype": "<class 'numpy.float32'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.0,
+        0
+      ],
+      "output_quantization": [
+        0.0,
+        0
+      ],
+      "float_tensors": 103,
+      "pc_patch_inference_ms": {
+        "mean": 8.95114000037817,
+        "p95": 23.852290000650097
+      },
+      "parameters": 3752394,
+      "precision": "FP32",
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "checkpoint": "Frozen Google YAMNet + trained Drone column",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "model_id": "extended_fp32",
+      "version": "V1/V2",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_fp32.tflite",
+      "creation_date": "2026-12-11T15:16:31.177416+00:00",
+      "creation_date_source": "filesystem creation timestamp; original export date unverified",
+      "number_of_classes": 522,
+      "status": "BASELINE",
+      "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+      "manifest_path": "research/yamnet_extended/models/model_metadata.json"
+    },
+    "int8": {
+      "filename": "yamnet_extended_int8.tflite",
+      "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+      "bytes": 4045200,
+      "drone_threshold": 0.768,
+      "calibration_patches": 1080,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.int8'>",
+      "output_dtype": "<class 'numpy.int8'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.04186844080686569,
+        37
+      ],
+      "output_quantization": [
+        0.00390625,
+        -128
+      ],
+      "float_tensors": 0,
+      "pc_patch_inference_ms": {
+        "mean": 10.57441333347621,
+        "p95": 15.800039996975073
+      },
+      "parameters": 3752394,
+      "precision": "INT8",
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "checkpoint": "Frozen Google YAMNet + trained Drone column",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "model_id": "extended_int8",
+      "version": "V1/V2",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_int8.tflite",
+      "creation_date": "2026-12-11T15:18:32.292240+00:00",
+      "creation_date_source": "filesystem creation timestamp; original export date unverified",
+      "number_of_classes": 522,
+      "status": "BASELINE",
+      "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+      "manifest_path": "research/yamnet_extended/models/model_metadata.json"
+    }
+  },
+  "recordings": [
+    {
+      "name": "speech",
+      "url": "https://www.youtube.com/watch?v=hnpCeH2Snl4",
+      "source": {
+        "id": "hnpCeH2Snl4",
+        "title": "Трамп накричав на Зеленського і оголосив \"перемирʼя\". Головні деталі",
+        "channel": "STERNENKO",
+        "upload_date": "20261212",
+        "duration": 1023,
+        "license": null
+      },
+      "source_start": 0,
+      "source_end": 30.0,
+      "duration": 30.0,
+      "rate": 48000,
+      "channels": 2,
+      "windows": 60,
+      "final_window": [
+        29.5,
+        30.0
+      ],
+      "media_sha256": "2be140967cc8ceda9f1de8ff998240a66ac63400d86d605d9e3ca29229e8f379",
+      "decoded_sha256": "490c1d072245cc686b9ebfa45cce26139095b3449b06461bfb97235ba8f559f1",
+      "pcm_sha256": "c2adc443ca8e34cfb2e0d6e88bceafea053b9ceb8e4bdf539dfe252616dc8143",
+      "features_identical": true,
+      "feature_sha256": [
+        "b193bbc1e0d465bc547c575b6ecdab68f9dffeb2c43e2501ef52ceb5b873cc4e",
+        "7176384a33172cd4352aac455dcb24cab4054454da8e7b61f0c1d92f38a7f8ae",
+        "eef6d35632820243a6ddff53fd5530274151ce8e98e3f5ee9076719896f9ce86",
+        "10db9804d73947e60a677defe1c3bafb91798eeb0b368e440747ab01733e3cd6",
+        "4e6da9c1013452c7c2233f885391140b9f75335db9f077dbac538b2b4c0a0fc0",
+        "8ac6b9882e1211650fc5b9a7c17ea18f61c36ee8d56360383fab4d4841fdc7e0",
+        "1eeeba7b5df34521407bd8362544596306c66e7f545b9bb449e5ab64a528c7e1",
+        "b7102eb488469d095bf4fa009b961c175d23ee6a4ed256549c0604be9432574d",
+        "e03daf626acd6e1909794aea83cb79440779ff26faa197a218006c418fc7200a",
+        "c115cbc1a5982acf32f6588b52eec758af7b94b66badf48768a344ab757ff4df",
+        "d22e4d5b3ab1aad338a600d4fce7c93f61753ac7de6fb14b25e56285dcb0e954",
+        "b145fbc76c7f1f75ccd0eb903cd4639f4bde5b6fa1d0717342900f1d01b66508",
+        "faf08a4a5592a7a8d5439a4c6f11197713ab8d134b4452bdc2303977d3472c6e",
+        "d950706cab3554a07e3e12c9afb8daef363d545babbe2ac27521df3f83d3447a",
+        "b8e63d62559ba90000b91223481a43800bd4059cf6ecd603b73bcaf40510cd43",
+        "4c2dca7c936f1f91a2d919325494881511416cdfd80a10ab52a00b7f2c0806f1",
+        "bd0b8fa4c85cdc26c3a2f02d7744721db172684f317f98451bb772443128a9af",
+        "1e8fd3dd85c1af55dff62032231669f3204d0c3699f8f00182e835120fd2ac2f",
+        "b086ce392103b08cb3988cc6dfa89a628d9018f05f327150eb0e8d6500e36dcb",
+        "ed758b3187d83179a9bf011e65510fa603c764ee86ae775fc1e53239a900511a",
+        "466cc135014629f5b19a260b0c7bda19305a8c3151c2cb8f0eefd28cd89ca9e8",
+        "dfceb18b25d37bbacdabdf0e14175b35451ac4db029e8a5e46564de060029be6",
+        "3bfa13a285d91403f1f8d1bfe93ef8784ab9315983220156e948e3e7b2f15842",
+        "442873233a89eba71caf687de03a1695ed2fcc67c26810919a63c95f93dc1275",
+        "1b29745462d4b8ef2d0d5050e113ba6bbba366c08412c51f9ad455dfe412e865",
+        "d880735ca155595494e671d9a9594616a316a7d28e2283ec88508677da56c30c",
+        "dd7f164e4a93adbd9b8106e473e2d9dc98c7933017147436527723bedf65a9ca",
+        "2956a6023c8a228ccf2a51f697b203610890a7913a7f8f3218d190dab198fa1e",
+        "3b11c8f510e9ee3a59e4486f142c295a013a8fbf515d847d562a8769ea56626a",
+        "23c66b4a46cb309d1cb1549377cae1c7e2c66d3db31ff51f484bc6c0eebc1a65",
+        "4e6ec53ffa1eb93aab4411d6cc5dc6fb6a9e082b5c5838ae180b851c430fe7f6",
+        "09904aa1b4a7026371746264ff223cdad9ccd39cf12876f35fd928efc5664d28",
+        "0505871d7c3af40fead59cb32fe359fee375630dfa738b1f4d9e63aea717c2b9",
+        "2e0a54337fe7ecabf0897d0185afd66565924c7063c77d4bacf496cc13466244",
+        "431891dd7e4edc35f2df668221571cca374edb5044ce3c822e22d9b7e0bb4437",
+        "fc30db9c727c41653942ce2dace6cca9638a281cb93a90e61194451abe955032",
+        "21028e9d6c1f0ebda9181627323d21a346b18d8a32b27cc1ce9b6ce8e612dd99",
+        "390b92646368ea5d66fddd78cef3333b390481b221e63ee40112f58e25c5f713",
+        "a43c8fd734c13e8eb73bef751e0d363a1e8409c4fd06bd8972326f1da36b4b59",
+        "731ad0bfc67130ad8eab5566aa79853f2a8e23d6c8000b2c6906d50bae2791e3",
+        "865ca788c7b2007c72118e7a96182014bfd2b8d2b744cda3e58af2bfc1bf01b7",
+        "49766d47818dde994fe969e2105da5d02c5c43663cab98635c54ad5186a7059e",
+        "b44982f9218eacb3dbf7fb50912c47d4f62b38283c2c5b77e328f72909262136",
+        "2a7d399bea2669c5f0a7e11897f737e91c390e7b87163f47ffbe58486e5e5083",
+        "d0b714bb5bd7081e7fcdb704b9f8893848c67730249897574136574851bcdce1",
+        "6130a7fcb7afb72b41b5d71771e73d00dd5764dda05de0ec19cfe9147f9f8a4a",
+        "0ce723c92ace5de9f9bdfeff265d64382d6818b57989df39c120c651f72e95e8",
+        "80cad2131ae59eb93cf95827eef46556ced2af632c9219556cbc755d39e6e0f4",
+        "ee247db94da6802153375f625e551d735108328de8e106f402088b5ac1d42a48",
+        "fb024f2ebcdf3aa708fc922d006ab8c6bca3b06d7944ce9af1cc81ec08e6f4c2",
+        "4f6b0732d6e6f38cb2c8666c4f5929b5c4f873ba2bbdd654b505b539b0abd97a",
+        "d9004a9654541850cd1ba0bc79ed9f1581e8791ede79dbae9a379579ee3faafa",
+        "3a70effc60a0e7196a7da38d8f679771263635256f92f534ce1a220b11a39253",
+        "027e6b74db6fa9db2ae859aeb9e3d251e287c10697a9ab423d21fb963074e587",
+        "e024b6d5ac1c4536551006a7875b7854caf17ee846e0bcc5c2e055ce94565c24",
+        "86550064a7b00e5769d2c37310b226b4d9f905ba42ada3e5f2953526da66ed83",
+        "4af00a287bc0771cd6cec8cc7a6050587eec886d4a8fbe7816612b8cb7256153",
+        "5e4186a27aa00a204137c641363b42e2a5ae425cc7e29c47d30a61cbe1dde214",
+        "0575bf681876bc155ba59b6f71ea3cc9bde602bb1ef11210d7e4c63c65f91f6f",
+        "c3fb7359a9b3eb5dcbc8bff08685aa8af5588eba060a334dc7240182f4d31125"
+      ],
+      "acoustic_content_verified": false,
+      "mean_absolute_difference": 0.0015486489282920957,
+      "max_absolute_difference": 0.6210426092147827,
+      "max_difference_location": {
+        "start": 10.0,
+        "end": 10.975,
+        "index": 0,
+        "name": "Speech",
+        "fp32": 0.9569801092147827,
+        "int8": 0.3359375
+      },
+      "changed_window_class_decisions": 10,
+      "top1_disagreements": 7,
+      "models": {
+        "fp32": {
+          "timing": {
+            "preprocessing_ms_mean": 1.956861665530596,
+            "inference_ms_mean": 6.792175003890104
+          },
+          "top5_window_mean": [
+            {
+              "index": 0,
+              "name": "Speech",
+              "score": 0.7334357500076294
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.32069677114486694
+            },
+            {
+              "index": 132,
+              "name": "Music",
+              "score": 0.01635526306927204
+            },
+            {
+              "index": 454,
+              "name": "Thump, thud",
+              "score": 0.014917799271643162
+            },
+            {
+              "index": 500,
+              "name": "Inside, small room",
+              "score": 0.010909083299338818
+            }
+          ],
+          "classes": [
+            {
+              "index": 0,
+              "name": "Speech",
+              "mean": 0.7334357500076294,
+              "max": 0.9999874234199524,
+              "above": 44,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 132,
+              "name": "Music",
+              "mean": 0.01635526306927204,
+              "max": 0.20079006254673004,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 454,
+              "name": "Thump, thud",
+              "mean": 0.014917799271643162,
+              "max": 0.6233416199684143,
+              "above": 1,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 500,
+              "name": "Inside, small room",
+              "mean": 0.010909083299338818,
+              "max": 0.08416253328323364,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.32069677114486694,
+              "max": 0.8614313006401062,
+              "above": 3,
+              "threshold": 0.781000018119812
+            }
+          ]
+        },
+        "int8": {
+          "timing": {
+            "preprocessing_ms_mean": 2.1381349996469603,
+            "inference_ms_mean": 10.89209666630874
+          },
+          "top5_window_mean": [
+            {
+              "index": 0,
+              "name": "Speech",
+              "score": 0.6473307013511658
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.3671223819255829
+            },
+            {
+              "index": 132,
+              "name": "Music",
+              "score": 0.02799479104578495
+            },
+            {
+              "index": 500,
+              "name": "Inside, small room",
+              "score": 0.02005208283662796
+            },
+            {
+              "index": 3,
+              "name": "Narration, monologue",
+              "score": 0.01829427108168602
+            }
+          ],
+          "classes": [
+            {
+              "index": 0,
+              "name": "Speech",
+              "mean": 0.6473307013511658,
+              "max": 0.99609375,
+              "above": 43,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 3,
+              "name": "Narration, monologue",
+              "mean": 0.01829427108168602,
+              "max": 0.421875,
+              "above": 1,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 132,
+              "name": "Music",
+              "mean": 0.02799479104578495,
+              "max": 0.34765625,
+              "above": 1,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 500,
+              "name": "Inside, small room",
+              "mean": 0.02005208283662796,
+              "max": 0.12109375,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.3671223819255829,
+              "max": 0.7890625,
+              "above": 1,
+              "threshold": 0.7680000066757202
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "diesel",
+      "url": "https://www.youtube.com/watch?v=2Y33bTlAA-E",
+      "source": {
+        "id": "2Y33bTlAA-E",
+        "title": "CUMMINS DIESEL ENGINE SOUND IDLING For Sleeping 12 Hours",
+        "channel": "Randall's Relaxation",
+        "upload_date": "20140512",
+        "duration": 43140,
+        "license": null
+      },
+      "source_start": 9965,
+      "source_end": 9995.0,
+      "duration": 30.0,
+      "rate": 48000,
+      "channels": 2,
+      "windows": 60,
+      "final_window": [
+        29.5,
+        30.0
+      ],
+      "media_sha256": "a92d1d2e91e772eb6945a6cb7e733b93dfd9ab72eb5984e3a1e15d06c02a8bd1",
+      "decoded_sha256": "bfc231c3a47fe4465688cf9a3a69d3da0e48addd0d7aa1b4e414dc308adc6ce9",
+      "pcm_sha256": "bc017c767c0b5f9d8c1c834ac1251bc578383b32468ffab07cf7023ad527c54a",
+      "features_identical": true,
+      "feature_sha256": [
+        "7e78542e583674510fdd76f0f24878fc4a0c2e5f4d8a7097c3c9dc3482834612",
+        "e8133d8d5f7d0615d836b0f401ed0661bace8d37f249e2d16b4b6172e3666dd4",
+        "7e6ec703c525eed6d9874b944949259cffc36204c9b6c069c85a1b92648af385",
+        "2b88deed1a96b47a39b1732c8589937de304d8e356731ee16d1c43831b4de97e",
+        "01c0592bb9d712ec903fcd9d14eaccb7ec0e862d7262194faa848254cbacd8b9",
+        "988c84d9cb98d2431117ba54985dedf126914cd9d155369584a99d3317c40fc8",
+        "d3375f7be9267841d13227515f9fe9fdcd6f6f6e8b6ed60b7ba42a4a38f8e3a6",
+        "321e7ca8ea1ab8ac61b785c5b60b09485a7783a41fa9db0100b61b6d658d2649",
+        "10d0ebb0882a9d70260b1bcec7892b1054ec93fb4f7b499b1caed01e8b315905",
+        "efd17552f2ef8f028f4b4c0c80419f9fd9de8acaa11b9b38b535136bc92f4fb4",
+        "6db8922fb82775e4f9676c5840cbe43862e03c1174252b27e1707d6f9bc67055",
+        "e72d696ffe01e6bce6c86727f2335189eac2abfd83f4f6f6f19d3dafb052ffd7",
+        "b20b3d4661e65da88e2aad565b09f5d6420bc68ab2b5951ad4d3a3c5290a5a6a",
+        "9085f05ee50c8fdf7b72093ddc39b4e4cb8b34bf3ddfb4a117acf1a9e45220a5",
+        "b2bb7d22ef2b4625cc1e716780160094e77969abeeaf2f6e36df510479b51cfa",
+        "1f48adaf87e41577fd97213cd4d2eb822c20b434034096dfa765027869ab85da",
+        "7ec12873033e31579871e4adecfd7d0fc046f74f5c152c27b1f688ff4c3ae2b5",
+        "fd582884f043b66802dc72761830e15fac27ee745f88b3e78e5a47505219c961",
+        "ff1dcee7a6d7c5ede0ee2300800f971d4006f43f5caa6e2747ada034e5775318",
+        "dcf62e7a8ba34a45107a28560285a7c67f1065d16a8be842800b9efc98ffd6db",
+        "eb8c24abce698ec0a128cdcd2c85a55d48135eaa6f91fd3514d36ac1024f868d",
+        "180226b4b562e9c500d1231a4e0c111550e3392e17ea03660933d9ce84ab406c",
+        "0a7c86abb0a7699e5affde0222f76041e87f2af3170803d62e2023283f779ad7",
+        "85c33ad4ac34212e9c1985690e0983156cda2c0bd03d83cfb669b1f5a6623739",
+        "b63e687a6bca305aaadcf1579a758f749645753fddeeb1d47097b7d694fde2fb",
+        "d3844a47a94044837cd4d08f149b3e91575fe9048855c9dbd65f0ce8ad44ed56",
+        "c31e0004ba1d8e8d37cd4f819017b41f496ad57735fd10f2af370d066d3847a2",
+        "e462a1be8c3b00e2c3f65c1b12a4aabd05905a0ac18ecb09a6894bf127673392",
+        "e0abaa061e5b1f48c18f0d677290529df220f0aa07da3e83f9f25e792422c512",
+        "90534a5025b68b8bbe1cf887a28fb62f621a5f3e048fba8afbb6dd8da99d72b8",
+        "9d6efb917ed486de9e5c968236c9c7db225c6f48b708bdce1614b347e45fa0ca",
+        "b9d0d5f5075021ea71ef923d65be2aed2356266dcdfd1546672f356deed0f03d",
+        "91939758a541bb51126b76baeb54104b62a63d0c139caaafde55f76e4ae5d235",
+        "048453847b6d34ed4bf31ae712a59497a52372be52a8b3dc117f5ad66b9c7d6a",
+        "5ea5d8fa42f4c185b06351d84aa0c5f37e515592a002b9b6fe9a59981be34af4",
+        "cef1f80871d6579fbe7a2bdc80a33456677849ca83ed9c2e9f8c83dd9984aecf",
+        "570599da188c9cec7e4ac041a125257d739cfffe7eec424c0f22c376c2bcf49d",
+        "f609e929d69cfa22646ce5f50647baff9a145bbe59e7a4b5682eb071c33d3573",
+        "a1eafef720c46a5d4b32b9e014562b706acf2dca3f1570b8ba3038a8442d774e",
+        "d83c65c18dd6eeeaede11c68bfc9cab7e5dbc1c2f1e1cc6c14b7d09114a86b23",
+        "0570bd87630bc3dc9e05870bf0ef4b333925eec9788b0ff57b7c0cbf37fa0c41",
+        "32e17eafb0bafd5df936dfb3c85c768708d2e56677a57b5a0c9af6a4bc2cc92a",
+        "b74241de6311f106c0c628aaa829b2433c7936c73005b3d5d1fec3c66b5a27bf",
+        "007e9a6e0904478117f7ea37c3a3052dc5e6dddfdb854dfa36fc37f6a94a71bf",
+        "a89c9cd44dbfc8f83a1cbc2bbd4926589dec3df080a0df5c8e7640e6c1cd64f9",
+        "5780d29f33a0e78ade829360d81f272655a121da40552a60a42f807f9fdb31ef",
+        "5e59d25ba98d6480d46c0ac44cf4faf7504fa7f82a307ca792e5b4c68cb1d2bc",
+        "eb6b46f552ea5727ef4dbe8094f4f1343a118501a074a7ae98654dcde448007a",
+        "edbd6a79ee35b67759335240d222e00e4dd039c3f2d1072d30a568dd9ac5e787",
+        "343c18fa52cd2e7ed1c18583cea50f988d3b163293769042705c799b9aab98cf",
+        "dd3d620ef44eebd3d83d201c9ac35ed1368f03fbe1cbe702d4defc6a496e1c3c",
+        "3380e0dca41f470da733c55f06df6989fda3385b3205f18d4b54ef07df0f0020",
+        "3fdf2f43fd864fbc8bb0e11a7c1ff74858dc7a3b4ce013cdd7ca1e55768b2989",
+        "a247e12bac14ef31e4c61901efd37e95b43c2bed4e1301423b928b3505b69d15",
+        "8b089f9a2b360e96a2e078847b32e50f577336706454aaefb534f4e61c9e441a",
+        "17809fa92b315b44a64c491b28a9e4d2903efe40aa6bf990e77c096d42aec572",
+        "6608bec639aafdbcaccf37160659eb4ee000545d8e4d2414b43d42edc08cf8a0",
+        "2bf278de878e4a1a60ece9d5dd53e4d0029a2a25120a626438306b8f351a0cb5",
+        "2daaf3658b02992d259f1742bb31c37db10d418ef03a12adcd0e1e1c855c71f5",
+        "006b0f83d255a27e731141e3e67d954aaf9b17533e603d3e6a0f57bbbf37ce8d"
+      ],
+      "acoustic_content_verified": false,
+      "mean_absolute_difference": 0.00412176875397563,
+      "max_absolute_difference": 0.5279837846755981,
+      "max_difference_location": {
+        "start": 9972.5,
+        "end": 9973.475,
+        "index": 337,
+        "name": "Engine",
+        "fp32": 0.6412650346755981,
+        "int8": 0.11328125
+      },
+      "changed_window_class_decisions": 130,
+      "top1_disagreements": 43,
+      "models": {
+        "fp32": {
+          "timing": {
+            "preprocessing_ms_mean": 1.9675483349904728,
+            "inference_ms_mean": 6.244538333460999
+          },
+          "top5_window_mean": [
+            {
+              "index": 337,
+              "name": "Engine",
+              "score": 0.46962735056877136
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.4383842349052429
+            },
+            {
+              "index": 346,
+              "name": "Idling",
+              "score": 0.3862009644508362
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.26665765047073364
+            },
+            {
+              "index": 517,
+              "name": "Vibration",
+              "score": 0.17129115760326385
+            }
+          ],
+          "classes": [
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "mean": 0.4383842349052429,
+              "max": 0.7544947266578674,
+              "above": 46,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 337,
+              "name": "Engine",
+              "mean": 0.46962735056877136,
+              "max": 0.6826793551445007,
+              "above": 55,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 343,
+              "name": "Heavy engine (low frequency)",
+              "mean": 0.16648457944393158,
+              "max": 0.24302701652050018,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 346,
+              "name": "Idling",
+              "mean": 0.3862009644508362,
+              "max": 0.5929611921310425,
+              "above": 51,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 517,
+              "name": "Vibration",
+              "mean": 0.17129115760326385,
+              "max": 0.45112526416778564,
+              "above": 8,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.26665765047073364,
+              "max": 0.38256701827049255,
+              "above": 0,
+              "threshold": 0.781000018119812
+            }
+          ]
+        },
+        "int8": {
+          "timing": {
+            "preprocessing_ms_mean": 2.1262383360105255,
+            "inference_ms_mean": 10.253454998019151
+          },
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.4403645694255829
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.43118488788604736
+            },
+            {
+              "index": 337,
+              "name": "Engine",
+              "score": 0.13782551884651184
+            },
+            {
+              "index": 300,
+              "name": "Motor vehicle (road)",
+              "score": 0.10332031548023224
+            },
+            {
+              "index": 346,
+              "name": "Idling",
+              "score": 0.09817708283662796
+            }
+          ],
+          "classes": [
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "mean": 0.43118488788604736,
+              "max": 0.609375,
+              "above": 55,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 300,
+              "name": "Motor vehicle (road)",
+              "mean": 0.10332031548023224,
+              "max": 0.171875,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 337,
+              "name": "Engine",
+              "mean": 0.13782551884651184,
+              "max": 0.34765625,
+              "above": 1,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 343,
+              "name": "Heavy engine (low frequency)",
+              "mean": 0.04694010317325592,
+              "max": 0.09375,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 346,
+              "name": "Idling",
+              "mean": 0.09817708283662796,
+              "max": 0.2578125,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.4403645694255829,
+              "max": 0.69140625,
+              "above": 0,
+              "threshold": 0.7680000066757202
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "drone",
+      "url": "https://www.youtube.com/watch?v=QO91wfmHPMo",
+      "source": {
+        "id": "QO91wfmHPMo",
+        "title": "Drone Noise Test - DJI Avata vs DJI FPV vs DJI Mavic 3 vs DJI Air 2S compared",
+        "channel": "Illuminationsfromtheattic",
+        "upload_date": "20220825",
+        "duration": 69,
+        "license": null
+      },
+      "source_start": 0,
+      "source_end": 30.0,
+      "duration": 30.0,
+      "rate": 48000,
+      "channels": 2,
+      "windows": 60,
+      "final_window": [
+        29.5,
+        30.0
+      ],
+      "media_sha256": "e0eb280a339314c8b9b0ea534f8cc0f09e734895384198770bdac1de23f16495",
+      "decoded_sha256": "93e0d92413e73e5b0ff3a44cf1506b419c2688da232b0271e3345f17e7dd24f0",
+      "pcm_sha256": "a1bdc8709490c7d689216230ba455f206dc66bc9952426ee75c574a0a1142c9f",
+      "features_identical": true,
+      "feature_sha256": [
+        "8c5e4ed1178e064d1ec52bc2d19ba06803bba612d6e1e7c4419e4f0dbfba7e61",
+        "a6dc8a78d913f589c028842bd71e10c5b84ec21554b2a3641c9b3e255d14c2f3",
+        "0fa120bc9eb4e4519c94cd41e7fd6fd39f3586637997fd8618e4680813783054",
+        "ece96a309112996a78eb3c96a0b5c319916afccf9c4d53a24c7fdfa353d29d7a",
+        "286452613ff6bfd8fff280c15c51a22530199b732611f829399d6155d4145fe5",
+        "2567fd929175c2e516e63a16be209722ea842424cbbb664435a17470646af181",
+        "496030c7c231d7b36434d25173d20c74abfdcf976b6a6ceaa7b7625289916189",
+        "13153f4304ae1a08f999ff57b2dfddb65bf48cb90f80ef32038a7f49c3b22e55",
+        "2679e245dad06837b11934ed0a3aa375da1b11827fdbd5589dd5989aa16ff18e",
+        "4404195cdfa506d4fcc09e46074d268192ec099d4bf07714d31f4ff6d3038a47",
+        "bc27aec232aec1ae9cbf6c3983c032a6874c8dc0610332d16036c003b948041c",
+        "50afc21e24fdb7a27d0cc4b0316f77c1ff6f54ccfc9b349c5d71c8723ebc46a0",
+        "5f3c7106f32aea0b438c385e654c406ac6912304edab7c7008602c16f2993f31",
+        "c2ff77b981c67d57b7bfbf968fb4aa2edaa1f2bb4b3aaf441d32eb3d5fbd9f30",
+        "5e863295ee700ede65f40736187461989d1213b04d105777652194b794bb1d34",
+        "e1a3e5995439dcd715518599216b452e3f3124219400fc8ce30bde163a632866",
+        "dfd23ac127aae99d00b44ba10311837b16ecb8dab9a9fbc4ba55f6bfa954fccd",
+        "e509b62bd7317e59355ba625bd1b4f6eb44ddbf9a529ba03dcf04a77a11d29e2",
+        "be68ac29398382c474d7798647b61dee2efe6e889edcb71a548725ca944b1b85",
+        "3086ca9724ef712b3e8770f1e0ed3a81019092dd2eaca22924734aa5567f3744",
+        "5dc60ef41ed7bd3f940c75aacd98997de90d6fd1ed750f5df7fe5d7090f78553",
+        "d9b29755e7895b77a50d0954aed8ac90b032155a0f538e94922b64ef6225db62",
+        "41b6b904432743cdc88fc628e9f380a026cafe6f95c04e6a88f848a2ab652d26",
+        "f5923c6a36550c3b7c6034d48a7830abfcac472db9eed1d977ec376b873c51a7",
+        "87585ac45d995b1376ba81bb3ecc605a1fb21e6c706bf40dfc2651ab0265c5b7",
+        "0f62d23a21ecc575258e6063bba2f0ceea5aabaf6a43402d4cd8d8cfcc6d5794",
+        "e0f6747e7b858100ffd14f35a1b49a53c9e5ec6cf6b1d2df88dff85fdf78b5ff",
+        "0eb7d6d514ee607df808edb9d29d544bde938411d0ad957088051b40d37b2420",
+        "c04af1a429e8167800100a4779288f963db2629e94436d39c73080872673192d",
+        "737c67e5e4fc58a72a24717606de8a886895b22ef85722e65be471ac76b4ccbb",
+        "b35e1c2a643a5e432dc1707c79b5dda26c5129f4a0689b14758b2b6c40b1c985",
+        "a19ca55bf8a04e28ee66f3aedeaf4da606b47d27c82eaf3d8d0b22069f24b40c",
+        "cb3d4840d81b0a6b76290c42ceb6803a9151d007cff1acfa136629ac70abef05",
+        "573e9c22aceeed08c2d73584f3a832cf994417c6bd44e7ecdd51586020301c4a",
+        "a0b29ef29749383ec3eef29118d8e6e83bc4538b104ed6eeacfee0d1843e0a8e",
+        "62e2a5bc51e7506ff1fcd16b210df24de4343a12c25ae5eb0bdc12df09f24cb0",
+        "334a0812afcdd0020387100deaba0493e04d8584b81328ffe695bb50b1f76ba1",
+        "62c1bd3bc993db2099f3c11359789218d2033603df4ced5619d488714a70658b",
+        "d424771fd03260bed9160a7c3f23647e9a7ead79eda43b94d26a0cf4b2c75eac",
+        "498e8fc0285b27bbec387921e842d4aae653d3f2408e59a20489341d935f4151",
+        "cdf086f0777256dabf083e790159d82d2a84fe19df6a0da07fc9afa0c3b4768e",
+        "d7c070b64b268e3d9ca624166f1e09dc7c77fa010a9207e55a667f0086870a25",
+        "0fcfbb0ef36acd1c87cc1c3fc92ce15309d3db1a23c57a69190bf1ac54c9a470",
+        "2703e391694181723000e53ac857fcfda16f4255c7ad9fe2137d2c1fa910170c",
+        "05855ea5a1a535d1c400b1c385857e84a0568a15781cf8766a01d3b933962cf2",
+        "63ae87be072eb3a25697382547003d1c253ef9d79fe987b72dd0a9a1c742a674",
+        "99dc5340aa178cf4b6da7911f5b4c0475c437eeccc80da19103fcb000557f189",
+        "f15fae8d0769fde16bc48590388fc6cfd3e742cf936754f558c2e9e34d7fa651",
+        "396bcc6dd8a81bc8013c7af55b4afef7a7c5eec596247d838c846ec49d213cd6",
+        "14aed85bcf2668c514836c7e7bb1648389a90611774f7e14ce265dbd568afd82",
+        "e4eb1aa1506887592a2ec3abf4790820c4691d1637d72872829a43c347d21aa5",
+        "f12ef968125f001938357ce927908664fb5aa6866a2ca9b9dd03c8ca4efc57cf",
+        "c9ca24efc68f454894531a6489822e5f9757f33a97490a09744d36a680b432de",
+        "da7f6c5fa7e3da0b188bca16b0f40aa6bfb051354c245227266e2e1f9b5714d0",
+        "ade2b12212a0513efa232896c7bca851bdde0755f72bf7389cb02c798a317863",
+        "7fa505cbf14fed0373aeb9c5df45d9f2ef958f4bd2f1b141b55a5dfb8f8d750c",
+        "6ba11f8d83aacd603a407c4ad7a0e7f98259c1a6a59852602c7b94ad8b1b48b6",
+        "13b50826b3f308923e1520f9241f928fead8bb3bf99ae69d7dbf6ae7737b6f68",
+        "c75444e63820d3edfbc7ddcd62733951717a44de467ff07a1c6fedb37e27acb2",
+        "cdb8dbd8a4445d928a0ec1fd10b268ac73504a3f22d2352050f12af964a9f584"
+      ],
+      "acoustic_content_verified": false,
+      "mean_absolute_difference": 0.0050230612978339195,
+      "max_absolute_difference": 0.879519522190094,
+      "max_difference_location": {
+        "start": 11.0,
+        "end": 11.975,
+        "index": 319,
+        "name": "Fire engine, fire truck (siren)",
+        "fp32": 0.887332022190094,
+        "int8": 0.0078125
+      },
+      "changed_window_class_decisions": 123,
+      "top1_disagreements": 11,
+      "models": {
+        "fp32": {
+          "timing": {
+            "preprocessing_ms_mean": 1.9910866661424127,
+            "inference_ms_mean": 6.655090000519219
+          },
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.8513509631156921
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.289264976978302
+            },
+            {
+              "index": 419,
+              "name": "Drill",
+              "score": 0.2397795468568802
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "score": 0.23560728132724762
+            },
+            {
+              "index": 390,
+              "name": "Siren",
+              "score": 0.14211304485797882
+            }
+          ],
+          "classes": [
+            {
+              "index": 390,
+              "name": "Siren",
+              "mean": 0.14211304485797882,
+              "max": 0.9855175018310547,
+              "above": 10,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "mean": 0.289264976978302,
+              "max": 0.8929742574691772,
+              "above": 24,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "mean": 0.23560728132724762,
+              "max": 0.8886356949806213,
+              "above": 19,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 419,
+              "name": "Drill",
+              "mean": 0.2397795468568802,
+              "max": 0.8847170472145081,
+              "above": 21,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.8513509631156921,
+              "max": 0.9895610213279724,
+              "above": 48,
+              "threshold": 0.781000018119812
+            }
+          ]
+        },
+        "int8": {
+          "timing": {
+            "preprocessing_ms_mean": 2.106790001077267,
+            "inference_ms_mean": 10.645958332558317
+          },
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.8426432013511658
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.23802083730697632
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "score": 0.19329427182674408
+            },
+            {
+              "index": 419,
+              "name": "Drill",
+              "score": 0.18710938096046448
+            },
+            {
+              "index": 382,
+              "name": "Alarm",
+              "score": 0.12200520932674408
+            }
+          ],
+          "classes": [
+            {
+              "index": 382,
+              "name": "Alarm",
+              "mean": 0.12200520932674408,
+              "max": 0.99609375,
+              "above": 6,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "mean": 0.23802083730697632,
+              "max": 0.71875,
+              "above": 22,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "mean": 0.19329427182674408,
+              "max": 0.578125,
+              "above": 16,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 419,
+              "name": "Drill",
+              "mean": 0.18710938096046448,
+              "max": 0.578125,
+              "above": 17,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.8426432013511658,
+              "max": 0.98046875,
+              "above": 49,
+              "threshold": 0.7680000066757202
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "nature",
+      "url": "https://www.youtube.com/watch?v=eKFTSSKCzWA",
+      "source": {
+        "id": "eKFTSSKCzWA",
+        "title": "Relaxing Nature Sounds for Sleeping - Natural Calm Forest Waterfall Music Meditation Sound for Study",
+        "channel": "johnnielawson",
+        "upload_date": "20130702",
+        "duration": 30003,
+        "license": null
+      },
+      "source_start": 283,
+      "source_end": 313.0,
+      "duration": 30.0,
+      "rate": 48000,
+      "channels": 2,
+      "windows": 60,
+      "final_window": [
+        29.5,
+        30.0
+      ],
+      "media_sha256": "a713872875aab3e708b63cbda314a2f20a426a357b3dc8df9cd5e083e9da3a25",
+      "decoded_sha256": "59b4580b6c35320cd6b7db993baad8aa8c486d9de1b31e4000aaf4ea1b9dca4a",
+      "pcm_sha256": "c1eb8b17c469713c4e843815fd94fbfb29a3e6977d58ee352ef9c30d4b57857a",
+      "features_identical": true,
+      "feature_sha256": [
+        "bff307d04f4993e515a805f7b944a836273aa7d2d73432fdea6e6682e9e4b22a",
+        "1e0030cdc0b14073cadf0b9199c36961623c5a0e6637484498925ca9da26bf66",
+        "0aa74adba1583e93be275cf24d32c33f5adc7a456c3de224f6ed2fef10a1dc4b",
+        "0c8b71b4bb164033abcb1dcb09d61ccb034cbd4aeac8a90f409a1fafe3a84a11",
+        "e46b641cf5921736fcbcb2dec1eaf054a69f868684cf3d83c265d68b7bbfab7d",
+        "18f170ce7b663408db647f236e212788424d6ef49e4e4bb4980394fe1738b948",
+        "46fe7a7f2b57a0181b1ee15f40f24dd50b66c13775c3153ef0beb2cbb5f85d8d",
+        "2b5196faab68c246fc5a0b9203547dfe426c1a834d510261ca53f1974e875247",
+        "7d85e3269e32ed65ba8c5f7a945efe7af467e57b95e98850df98570cc037e433",
+        "c5932bea7c0e27dac6da1b6f33262b1a6ad55e8fe5099216b1b3ee9b2b48408d",
+        "c7305772ff5853496692dbf957e551fd63f76731c0e0d185161b259f035075b5",
+        "0caa31c09cddee242d024abd3ce152e3ab2acbfcd930472bb6d4834de00a3c7d",
+        "39c35732d72ba47a6ee5931b17e788af69fcb8e61ee75a7cdd84ceae45488850",
+        "f6a2b4f77c350b44fe427ba32fc9631a244d6318979f64f718b41ab0689ee2bd",
+        "c617b5db906edc5aedd81db6c878f8d4b7bded05843289a51f5ea77ef39f4509",
+        "f088156f4b033b4f48e4ad56f905eab5554a67a51742f6684afbdee23d58b496",
+        "9b3c2e9d6ff716ce5b5e5d3a22ff89211651201c7c737831ceba689eb8abdd76",
+        "ee5328200548490ee65ad53da2f0cc6f1b94f6c0ffd27c3b29dee32599a085f3",
+        "7934cef0708ce67747553e43c08d9bcd5ddc240547281c5db59def9faeb00bc6",
+        "083a87451c3c5cacf0bea1c0711ae573b84edcc8f8f61087c547c7a8b7fb2f24",
+        "72d6ebc7461b10a86c0f868f0ccfdd434cdfd3a09fa39a6f0f23a90a9e95507d",
+        "e98ed4af053c0fc5a40f3f5ea1e08fed45aa3ae86e6255541a245cbaf351c200",
+        "1ea94ee034cedd95d6810c5f1fcd700cbaf45228eab59ea3c6833caa2f52a41b",
+        "e8285e599e3c04bb085046c8b389fcae0fc6fd4a20cee8ac5bda705476d5429e",
+        "38ac94343324ab1d30b2282cad088470a31520f7d9fc1ee64e2f301c106d6f27",
+        "1dea41f4f11db1a16d0f841a483732a32979350685755658371247ff5e86e603",
+        "2caf61b00168b47553f079a84066b4a2186b17ff035520ca96bd60ffe1d1c640",
+        "224512b0ae13b86ac7829171fc1ddf2d173d898a2d7f4f4a14385e4d39e1b628",
+        "6f5f26b546ff7eef85a485c9287c7edff35f31c6824c39d15121dd4348e05b76",
+        "7de4bcb974f191b64ba0f2a398f02465bea8112c4dbc5d17fa73b62cac0e799c",
+        "2705e7d2a7bd79c8963c25dc5b85ba2468ee46b4ad018e1879a9a3e895786871",
+        "f9738f26b3d145b08660720568a1dba7b06b63cac78243ce1ef889fc43df28c7",
+        "ed9845d17640eb9c23670f410ffb97ac3ee2dbe9c0ae10e701a45e7807a18349",
+        "310f7a06cb4331fd92ccff7451fbb7931e16cf2b8bd6c42089a7492552c0f165",
+        "18b2662088d26a63011a64500bc793028b8a159c04dcc019c7fd190ccd8fb8fc",
+        "cb794dcd46daea2f5ee0a3f0bacc62b0a4473434ab67bbe89a0c1fa8df0ecc98",
+        "abaddcb962764a05af221b0cdcf0496ec7d328c5528302a4db15a2977908e538",
+        "9a41442876a768a72732a2cb1d1e86145b35d3f0a0ab5cc5a3e18c75b0797fb5",
+        "c67fb9e7ac0f9721210ac8ff4f63887ceb5f655eef35e0a92615808f5a63008e",
+        "5feab4fa1c969d4dbfdd846626c9eeb4c928a9b8c99f8a002cf8e3881ab7eebd",
+        "4764cb31275000a3059a27e445c40f77c80ef547de9b74e3490ea0795c3338c6",
+        "000431f973be46bc9fd1d092eafaa46dfba1ca790f353d6fa4e5ab0570663607",
+        "25452dc15ada894a5e14917678db78ede0ea4cdb3986e620e663190293e0c37a",
+        "5644cf6a1a71cb08eac88da73b1a52b59490b112c40589aab8dc7e77be9c80b1",
+        "710cc8c690e042ec44f8665b313fa779d86c46431306e5596809c7cb4ab64507",
+        "5e7462580b5324476634c7f071188593f904da828969f594e9d2baa4b8b59931",
+        "df42bf8172296f43a1d886c17f778d005d6e6daa9202adb3e9da44e92e2140f6",
+        "b137357063e4051127016c4f9050c764585b3df114eba0b568a7efdf5d42c7c7",
+        "2bf83cfcc7f69b76906165a091c71747d378f7689a225efe00032a3faad83774",
+        "e1b50bb272a57eea2f5d8be8300225ec712f4fa1e8f184fecedb48df038069e1",
+        "7f2071c2cf486ae59ed95aeedf5fbb935ad19c2ff0a0496a9a8e58e1cc0f45cd",
+        "42c98d0e712dcd86b9a771a7fd0b3c2d97a4a5d692b4bca53701262fd1c6fee0",
+        "891ec0dec7ad955389edfc5b4a9fd1182852f506ae3583428f3ba78567a34a8b",
+        "e9df246fd1eeed2b93377a2443bea5897e93e8bebfa8354c74531f45926235f3",
+        "2d29501e4cb180594db060466ff04d3429058623e61abdb580a6ff8bbfad48ac",
+        "5732432528127156b12dfeec18bf32b907269c5eabcaf2d598b8e53705431dc3",
+        "5bd1e6b66211e989a390d8518f8e7d879cf69154f955f76872a1925200a0c7c7",
+        "a179005b98b87a04e61314c409a914e596436d9694d4f5fdceaef041ff9fdfa3",
+        "52ed7de91672c4cfb43bc8fe6ef9fabf8dac5f698b365db5fef43184e19d7901",
+        "7b42f68d760e1ea6c3b0982bb59040c8d9e4ede8c5958022b1f3a197b4924caf"
+      ],
+      "acoustic_content_verified": false,
+      "mean_absolute_difference": 0.004422807600349188,
+      "max_absolute_difference": 0.6961274743080139,
+      "max_difference_location": {
+        "start": 300.5,
+        "end": 301.475,
+        "index": 286,
+        "name": "Stream",
+        "fp32": 0.8172212243080139,
+        "int8": 0.12109375
+      },
+      "changed_window_class_decisions": 130,
+      "top1_disagreements": 36,
+      "models": {
+        "fp32": {
+          "timing": {
+            "preprocessing_ms_mean": 1.9773500001368423,
+            "inference_ms_mean": 6.3266000007085195
+          },
+          "top5_window_mean": [
+            {
+              "index": 504,
+              "name": "Outside, rural or natural",
+              "score": 0.31018802523612976
+            },
+            {
+              "index": 67,
+              "name": "Animal",
+              "score": 0.28007227182388306
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.27247241139411926
+            },
+            {
+              "index": 106,
+              "name": "Bird",
+              "score": 0.22253841161727905
+            },
+            {
+              "index": 103,
+              "name": "Wild animals",
+              "score": 0.2093532532453537
+            }
+          ],
+          "classes": [
+            {
+              "index": 67,
+              "name": "Animal",
+              "mean": 0.28007227182388306,
+              "max": 0.9237962365150452,
+              "above": 27,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 103,
+              "name": "Wild animals",
+              "mean": 0.2093532532453537,
+              "max": 0.7991098165512085,
+              "above": 16,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 106,
+              "name": "Bird",
+              "mean": 0.22253841161727905,
+              "max": 0.8473849296569824,
+              "above": 18,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 107,
+              "name": "Bird vocalization, bird call, bird song",
+              "mean": 0.15048226714134216,
+              "max": 0.6684024930000305,
+              "above": 11,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 282,
+              "name": "Water",
+              "mean": 0.1399170309305191,
+              "max": 0.7397579550743103,
+              "above": 12,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 286,
+              "name": "Stream",
+              "mean": 0.19605888426303864,
+              "max": 0.8833038210868835,
+              "above": 15,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 287,
+              "name": "Waterfall",
+              "mean": 0.012539939023554325,
+              "max": 0.12066926062107086,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 504,
+              "name": "Outside, rural or natural",
+              "mean": 0.31018802523612976,
+              "max": 0.6040815114974976,
+              "above": 31,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.27247241139411926,
+              "max": 0.4874362349510193,
+              "above": 0,
+              "threshold": 0.781000018119812
+            }
+          ]
+        },
+        "int8": {
+          "timing": {
+            "preprocessing_ms_mean": 2.073095003531004,
+            "inference_ms_mean": 10.04252833178422
+          },
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.36243489384651184
+            },
+            {
+              "index": 67,
+              "name": "Animal",
+              "score": 0.3091796934604645
+            },
+            {
+              "index": 504,
+              "name": "Outside, rural or natural",
+              "score": 0.24082031846046448
+            },
+            {
+              "index": 103,
+              "name": "Wild animals",
+              "score": 0.19348958134651184
+            },
+            {
+              "index": 106,
+              "name": "Bird",
+              "score": 0.17792968451976776
+            }
+          ],
+          "classes": [
+            {
+              "index": 67,
+              "name": "Animal",
+              "mean": 0.3091796934604645,
+              "max": 0.5625,
+              "above": 34,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 103,
+              "name": "Wild animals",
+              "mean": 0.19348958134651184,
+              "max": 0.4375,
+              "above": 10,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 106,
+              "name": "Bird",
+              "mean": 0.17792968451976776,
+              "max": 0.421875,
+              "above": 10,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 107,
+              "name": "Bird vocalization, bird call, bird song",
+              "mean": 0.0843098983168602,
+              "max": 0.29296875,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 282,
+              "name": "Water",
+              "mean": 0.10000000149011612,
+              "max": 0.546875,
+              "above": 4,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 286,
+              "name": "Stream",
+              "mean": 0.12389323115348816,
+              "max": 0.5625,
+              "above": 6,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 287,
+              "name": "Waterfall",
+              "mean": 0.013020833022892475,
+              "max": 0.22265625,
+              "above": 0,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 504,
+              "name": "Outside, rural or natural",
+              "mean": 0.24082031846046448,
+              "max": 0.5,
+              "above": 15,
+              "threshold": 0.30000001192092896
+            },
+            {
+              "index": 521,
+              "name": "Drone",
+              "mean": 0.36243489384651184,
+              "max": 0.578125,
+              "above": 0,
+              "threshold": 0.7680000066757202
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "integrity_unchanged": true,
+  "software_errors": 0,
+  "verified_acoustic_ground_truth": false
+}

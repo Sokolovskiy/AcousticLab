@@ -1,0 +1,26 @@
+{
+  "records": 89,
+  "seconds": 890.0031065759633,
+  "processed_format": "mono 16000 Hz FLOAT WAV",
+  "exact_duplicates_excluded": 1,
+  "manifest_sha256": "e41aeb2c7071ff5ee3c807447dcf217e0562760e6e3cde9f542bceeaa9c2fe6f",
+  "counts": {
+    "train": {
+      "Background": 18,
+      "Drone": 18,
+      "Helicopter": 18
+    },
+    "validation": {
+      "Background": 6,
+      "Drone": 6,
+      "Helicopter": 6
+    },
+    "test": {
+      "Background": 5,
+      "Drone": 6,
+      "Helicopter": 6
+    }
+  },
+  "limitation": "Source provides clip IDs, not parent session IDs. Clip-disjoint pilot; parent-session independence cannot be certified.",
+  "labels": "Drone-vs-explicit Background/Helicopter source categories only; no negatives inferred for original 521 classes."
+}

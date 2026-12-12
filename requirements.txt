@@ -1,0 +1,14 @@
+numpy==1.26.4
+scipy==1.13.1
+PySide6==6.8.3
+pyqtgraph==0.13.7
+sounddevice==0.5.1
+soundfile==0.13.1
+PyAudioWPatch==0.2.12.7; sys_platform == 'win32'
+tensorflow-cpu==2.15.1
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+psutil==6.1.1
+scikit-learn==1.6.1
+pytest==8.3.5

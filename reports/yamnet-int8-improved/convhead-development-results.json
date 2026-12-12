@@ -1,0 +1,30 @@
+[
+  {
+    "recipe": "convhead_activation_bounded",
+    "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-convhead_activation_bounded",
+    "model_sha256": "30df9d9f3d7b32369dd43d8d5b3d13d45171afa8d251bb87abf6525bdc1fe63c",
+    "bytes": 4057112,
+    "threshold": 0.101,
+    "validation_f1": 0.38935859656853294,
+    "validation_precision": 0.4631765168392085,
+    "validation_recall": 0.33583543161195306,
+    "validation_scores_sha256": "d3cc9e30212020e2a1af3b83f5cb87a6b4253b5b85da507e2f8ecd4c12f76420",
+    "top5_union_mae": 0.09534873813390732,
+    "all_score_mae": 0.002990039996802807,
+    "top1_agreement": 0.7195636363636364
+  },
+  {
+    "recipe": "convhead_real_bounded",
+    "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-convhead_real_bounded",
+    "model_sha256": "0c6bfca0fa206220350460d0abc6afdefefe658af4d58a36cf03baedd820d60d",
+    "bytes": 4058784,
+    "threshold": 0.003,
+    "validation_f1": 0.11612671632414968,
+    "validation_precision": 0.15678513731825525,
+    "validation_recall": 0.09221340681267519,
+    "validation_scores_sha256": "2e885ccf8db68755e45ea9ac39bc0a30cc977e7d267dd574bd85f9f553d15bab",
+    "top5_union_mae": 0.13259334862232208,
+    "all_score_mae": 0.0031395077239722013,
+    "top1_agreement": 0.22516363636363637
+  }
+]

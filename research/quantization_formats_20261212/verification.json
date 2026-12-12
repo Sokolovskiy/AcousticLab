@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "protected_files": 6573,
+  "changed_paths": [],
+  "test_clips": 40,
+  "test_sources": 40,
+  "categories": 20,
+  "windows": 360,
+  "source_disjoint": true,
+  "model_hashes_verified": true,
+  "reference_export_atol": 2e-05,
+  "independent_classification_matches": true,
+  "qat_smoke_passed": true,
+  "qat_optimizer_steps": 0,
+  "local_report_links_verified": 30,
+  "environment": {
+    "tensorflow-intel": "2.15.1",
+    "keras": "2.15.0",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "soundfile": "0.13.1",
+    "flatbuffers": "25.12.19"
+  },
+  "report_sha256": "153e3e6980dd56b0c720830b8640b9542a3d79543a44280d258b8841b6598260"
+}

@@ -1,0 +1,3084 @@
+[
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 103,
+    "mid": "/m/01280g",
+    "name": "Wild animals",
+    "support": 525,
+    "delta": {
+      "precision": -0.09560386473429949,
+      "recall": 0.026666666666666672,
+      "f1": -0.011679736663762208
+    },
+    "candidate_metrics": {
+      "precision": 0.3743961352657005,
+      "recall": 0.29523809523809524,
+      "f1": 0.3301384451544196
+    },
+    "baseline_metrics": {
+      "precision": 0.47,
+      "recall": 0.26857142857142857,
+      "f1": 0.3418181818181818
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 300,
+    "mid": "/m/012f08",
+    "name": "Motor vehicle (road)",
+    "support": 206,
+    "delta": {
+      "precision": 0.020290745290745288,
+      "recall": -0.1699029126213592,
+      "f1": -0.024080567885377213
+    },
+    "candidate_metrics": {
+      "precision": 0.22635135135135134,
+      "recall": 0.32524271844660196,
+      "f1": 0.26693227091633465
+    },
+    "baseline_metrics": {
+      "precision": 0.20606060606060606,
+      "recall": 0.49514563106796117,
+      "f1": 0.29101283880171186
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 420,
+    "mid": "/m/014zdl",
+    "name": "Explosion",
+    "support": 127,
+    "delta": {
+      "precision": 0.018450968587314542,
+      "recall": -0.10236220472440938,
+      "f1": -0.025890115932731494
+    },
+    "candidate_metrics": {
+      "precision": 0.45695364238410596,
+      "recall": 0.5433070866141733,
+      "f1": 0.49640287769784175
+    },
+    "baseline_metrics": {
+      "precision": 0.4385026737967914,
+      "recall": 0.6456692913385826,
+      "f1": 0.5222929936305732
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 24,
+    "mid": "/m/015lz1",
+    "name": "Singing",
+    "support": 793,
+    "delta": {
+      "precision": -0.041223285343825466,
+      "recall": -0.1034047919293821,
+      "f1": -0.1461296083740677
+    },
+    "candidate_metrics": {
+      "precision": 0.6981132075471698,
+      "recall": 0.09331651954602774,
+      "f1": 0.1646273637374861
+    },
+    "baseline_metrics": {
+      "precision": 0.7393364928909952,
+      "recall": 0.19672131147540983,
+      "f1": 0.3107569721115538
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 106,
+    "mid": "/m/015p6",
+    "name": "Bird",
+    "support": 304,
+    "delta": {
+      "precision": -0.03270976515123675,
+      "recall": -0.006578947368421045,
+      "f1": -0.013621587214985575
+    },
+    "candidate_metrics": {
+      "precision": 0.40828402366863903,
+      "recall": 0.22697368421052633,
+      "f1": 0.2917547568710359
+    },
+    "baseline_metrics": {
+      "precision": 0.4409937888198758,
+      "recall": 0.23355263157894737,
+      "f1": 0.3053763440860215
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 295,
+    "mid": "/m/019jd",
+    "name": "Boat, Water vehicle",
+    "support": 94,
+    "delta": {
+      "precision": -0.02379862700228834,
+      "recall": 0.0,
+      "f1": -0.022604764388801962
+    },
+    "candidate_metrics": {
+      "precision": 0.11304347826086956,
+      "recall": 0.2765957446808511,
+      "f1": 0.16049382716049382
+    },
+    "baseline_metrics": {
+      "precision": 0.1368421052631579,
+      "recall": 0.2765957446808511,
+      "f1": 0.18309859154929578
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 42,
+    "mid": "/m/01b_21",
+    "name": "Cough",
+    "support": 14,
+    "delta": {
+      "precision": -0.21753246753246752,
+      "recall": -0.21428571428571427,
+      "f1": -0.2394088669950739
+    },
+    "candidate_metrics": {
+      "precision": 0.06818181818181818,
+      "recall": 0.21428571428571427,
+      "f1": 0.10344827586206896
+    },
+    "baseline_metrics": {
+      "precision": 0.2857142857142857,
+      "recall": 0.42857142857142855,
+      "f1": 0.34285714285714286
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 13,
+    "mid": "/m/01j3sz",
+    "name": "Laughter",
+    "support": 231,
+    "delta": {
+      "precision": 0.07779816513761462,
+      "recall": -0.06926406926406928,
+      "f1": -0.05882352941176466
+    },
+    "candidate_metrics": {
+      "precision": 0.72,
+      "recall": 0.23376623376623376,
+      "f1": 0.35294117647058826
+    },
+    "baseline_metrics": {
+      "precision": 0.6422018348623854,
+      "recall": 0.30303030303030304,
+      "f1": 0.4117647058823529
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 35,
+    "mid": "/m/01w250",
+    "name": "Whistling",
+    "support": 3,
+    "delta": {
+      "precision": -0.3333333333333333,
+      "recall": -0.6666666666666666,
+      "f1": -0.4444444444444444
+    },
+    "candidate_metrics": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "baseline_metrics": {
+      "precision": 0.3333333333333333,
+      "recall": 0.6666666666666666,
+      "f1": 0.4444444444444444
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 400,
+    "mid": "/m/01x3z",
+    "name": "Clock",
+    "support": 97,
+    "delta": {
+      "precision": -0.0026052974381241822,
+      "recall": 0.030927835051546393,
+      "f1": 0.019871794871794878
+    },
+    "candidate_metrics": {
+      "precision": 0.061224489795918366,
+      "recall": 0.061855670103092786,
+      "f1": 0.06153846153846154
+    },
+    "baseline_metrics": {
+      "precision": 0.06382978723404255,
+      "recall": 0.030927835051546393,
+      "f1": 0.041666666666666664
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 76,
+    "mid": "/m/01yrx",
+    "name": "Cat",
+    "support": 123,
+    "delta": {
+      "precision": -0.13358941527955615,
+      "recall": -0.04878048780487804,
+      "f1": -0.07440135275186821
+    },
+    "candidate_metrics": {
+      "precision": 0.5633802816901409,
+      "recall": 0.3252032520325203,
+      "f1": 0.41237113402061853
+    },
+    "baseline_metrics": {
+      "precision": 0.696969696969697,
+      "recall": 0.37398373983739835,
+      "f1": 0.48677248677248675
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 117,
+    "mid": "/m/01z5f",
+    "name": "Canidae, dogs, wolves",
+    "support": 39,
+    "delta": {
+      "precision": -0.04225352112676055,
+      "recall": -0.07692307692307693,
+      "f1": -0.054545454545454564
+    },
+    "candidate_metrics": {
+      "precision": 0.11267605633802817,
+      "recall": 0.20512820512820512,
+      "f1": 0.14545454545454545
+    },
+    "baseline_metrics": {
+      "precision": 0.15492957746478872,
+      "recall": 0.28205128205128205,
+      "f1": 0.2
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 107,
+    "mid": "/m/020bb7",
+    "name": "Bird vocalization, bird call, bird song",
+    "support": 271,
+    "delta": {
+      "precision": -0.009398496240601462,
+      "recall": -0.01845018450184502,
+      "f1": -0.02954833262980161
+    },
+    "candidate_metrics": {
+      "precision": 0.4642857142857143,
+      "recall": 0.04797047970479705,
+      "f1": 0.08695652173913043
+    },
+    "baseline_metrics": {
+      "precision": 0.47368421052631576,
+      "recall": 0.06642066420664207,
+      "f1": 0.11650485436893204
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 93,
+    "mid": "/m/025rv6n",
+    "name": "Fowl",
+    "support": 53,
+    "delta": {
+      "precision": -0.0153868381131258,
+      "recall": 0.05660377358490565,
+      "f1": -0.003703703703703709
+    },
+    "candidate_metrics": {
+      "precision": 0.25984251968503935,
+      "recall": 0.6226415094339622,
+      "f1": 0.36666666666666664
+    },
+    "baseline_metrics": {
+      "precision": 0.27522935779816515,
+      "recall": 0.5660377358490566,
+      "f1": 0.37037037037037035
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 325,
+    "mid": "/m/0284vy3",
+    "name": "Train horn",
+    "support": 45,
+    "delta": {
+      "precision": 0.09161793372319693,
+      "recall": -0.13333333333333341,
+      "f1": -0.01995862236826096
+    },
+    "candidate_metrics": {
+      "precision": 0.6842105263157895,
+      "recall": 0.5777777777777777,
+      "f1": 0.6265060240963856
+    },
+    "baseline_metrics": {
+      "precision": 0.5925925925925926,
+      "recall": 0.7111111111111111,
+      "f1": 0.6464646464646465
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 348,
+    "mid": "/m/02dgv",
+    "name": "Door",
+    "support": 151,
+    "delta": {
+      "precision": -0.052014105520141046,
+      "recall": 0.006622516556291397,
+      "f1": -0.026382808252496642
+    },
+    "candidate_metrics": {
+      "precision": 0.15346534653465346,
+      "recall": 0.2052980132450331,
+      "f1": 0.17563739376770537
+    },
+    "baseline_metrics": {
+      "precision": 0.2054794520547945,
+      "recall": 0.1986754966887417,
+      "f1": 0.20202020202020202
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 337,
+    "mid": "/m/02mk9",
+    "name": "Engine",
+    "support": 468,
+    "delta": {
+      "precision": 0.03299252513102502,
+      "recall": -0.1388888888888889,
+      "f1": -0.10338323056048893
+    },
+    "candidate_metrics": {
+      "precision": 0.5728155339805825,
+      "recall": 0.25213675213675213,
+      "f1": 0.35014836795252224
+    },
+    "baseline_metrics": {
+      "precision": 0.5398230088495575,
+      "recall": 0.391025641025641,
+      "f1": 0.45353159851301117
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 298,
+    "mid": "/m/02rlv9",
+    "name": "Motorboat, speedboat",
+    "support": 56,
+    "delta": {
+      "precision": -0.025496064737833946,
+      "recall": -0.0357142857142857,
+      "f1": -0.030003947887879995
+    },
+    "candidate_metrics": {
+      "precision": 0.09278350515463918,
+      "recall": 0.16071428571428573,
+      "f1": 0.11764705882352941
+    },
+    "baseline_metrics": {
+      "precision": 0.11827956989247312,
+      "recall": 0.19642857142857142,
+      "f1": 0.1476510067114094
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 12,
+    "mid": "/m/02rtxlg",
+    "name": "Whispering",
+    "support": 16,
+    "delta": {
+      "precision": -0.2222222222222222,
+      "recall": -0.125,
+      "f1": -0.16
+    },
+    "candidate_metrics": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "baseline_metrics": {
+      "precision": 0.2222222222222222,
+      "recall": 0.125,
+      "f1": 0.16
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 421,
+    "mid": "/m/032s66",
+    "name": "Gunshot, gunfire",
+    "support": 72,
+    "delta": {
+      "precision": 0.12064676616915421,
+      "recall": -0.19444444444444442,
+      "f1": -0.0028477218225420042
+    },
+    "candidate_metrics": {
+      "precision": 0.5373134328358209,
+      "recall": 0.5,
+      "f1": 0.5179856115107914
+    },
+    "baseline_metrics": {
+      "precision": 0.4166666666666667,
+      "recall": 0.6944444444444444,
+      "f1": 0.5208333333333334
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 435,
+    "mid": "/m/039jq",
+    "name": "Glass",
+    "support": 49,
+    "delta": {
+      "precision": -0.06508444962143274,
+      "recall": 0.12244897959183676,
+      "f1": -0.06205607476635515
+    },
+    "candidate_metrics": {
+      "precision": 0.07352941176470588,
+      "recall": 0.40816326530612246,
+      "f1": 0.12461059190031153
+    },
+    "baseline_metrics": {
+      "precision": 0.13861386138613863,
+      "recall": 0.2857142857142857,
+      "f1": 0.18666666666666668
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 82,
+    "mid": "/m/03k3r",
+    "name": "Horse",
+    "support": 29,
+    "delta": {
+      "precision": -0.029268292682926828,
+      "recall": -0.20689655172413793,
+      "f1": -0.07659574468085106
+    },
+    "candidate_metrics": {
+      "precision": 0.17073170731707318,
+      "recall": 0.2413793103448276,
+      "f1": 0.2
+    },
+    "baseline_metrics": {
+      "precision": 0.2,
+      "recall": 0.4482758620689655,
+      "f1": 0.2765957446808511
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 390,
+    "mid": "/m/03kmc9",
+    "name": "Siren",
+    "support": 31,
+    "delta": {
+      "precision": -0.0004761904761904634,
+      "recall": -0.03225806451612906,
+      "f1": -0.005578342904019706
+    },
+    "candidate_metrics": {
+      "precision": 0.10666666666666667,
+      "recall": 0.25806451612903225,
+      "f1": 0.1509433962264151
+    },
+    "baseline_metrics": {
+      "precision": 0.10714285714285714,
+      "recall": 0.2903225806451613,
+      "f1": 0.1565217391304348
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 277,
+    "mid": "/m/03m9d0z",
+    "name": "Wind",
+    "support": 255,
+    "delta": {
+      "precision": -0.014166473452353334,
+      "recall": 0.0431372549019608,
+      "f1": 0.020457830201874194
+    },
+    "candidate_metrics": {
+      "precision": 0.3700440528634361,
+      "recall": 0.32941176470588235,
+      "f1": 0.34854771784232363
+    },
+    "baseline_metrics": {
+      "precision": 0.38421052631578945,
+      "recall": 0.28627450980392155,
+      "f1": 0.32808988764044944
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 64,
+    "mid": "/m/03qtwd",
+    "name": "Crowd",
+    "support": 208,
+    "delta": {
+      "precision": 0.12222222222222212,
+      "recall": -0.10576923076923075,
+      "f1": -0.13902826294061607
+    },
+    "candidate_metrics": {
+      "precision": 0.8888888888888888,
+      "recall": 0.11538461538461539,
+      "f1": 0.20425531914893616
+    },
+    "baseline_metrics": {
+      "precision": 0.7666666666666667,
+      "recall": 0.22115384615384615,
+      "f1": 0.34328358208955223
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 121,
+    "mid": "/m/03vt0",
+    "name": "Insect",
+    "support": 123,
+    "delta": {
+      "precision": -0.13951734539969832,
+      "recall": 0.040650406504065026,
+      "f1": -0.020393029291805725
+    },
+    "candidate_metrics": {
+      "precision": 0.11538461538461539,
+      "recall": 0.14634146341463414,
+      "f1": 0.12903225806451613
+    },
+    "baseline_metrics": {
+      "precision": 0.2549019607843137,
+      "recall": 0.10569105691056911,
+      "f1": 0.14942528735632185
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 19,
+    "mid": "/m/0463cq4",
+    "name": "Crying, sobbing",
+    "support": 14,
+    "delta": {
+      "precision": -0.009868421052631582,
+      "recall": 0.0,
+      "f1": -0.013675213675213668
+    },
+    "candidate_metrics": {
+      "precision": 0.05263157894736842,
+      "recall": 0.2857142857142857,
+      "f1": 0.08888888888888889
+    },
+    "baseline_metrics": {
+      "precision": 0.0625,
+      "recall": 0.2857142857142857,
+      "f1": 0.10256410256410256
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 438,
+    "mid": "/m/04k94",
+    "name": "Liquid",
+    "support": 289,
+    "delta": {
+      "precision": -0.042842653796383745,
+      "recall": 0.0726643598615917,
+      "f1": -0.0051492312330418955
+    },
+    "candidate_metrics": {
+      "precision": 0.2716049382716049,
+      "recall": 0.45674740484429066,
+      "f1": 0.3406451612903226
+    },
+    "baseline_metrics": {
+      "precision": 0.31444759206798867,
+      "recall": 0.38408304498269896,
+      "f1": 0.34579439252336447
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 132,
+    "mid": "/m/04rlf",
+    "name": "Music",
+    "support": 2484,
+    "delta": {
+      "precision": -0.023077624410334563,
+      "recall": -0.01328502415458932,
+      "f1": -0.017943311149198227
+    },
+    "candidate_metrics": {
+      "precision": 0.8474504846186263,
+      "recall": 0.8095813204508857,
+      "f1": 0.828083178917027
+    },
+    "baseline_metrics": {
+      "precision": 0.8705281090289608,
+      "recall": 0.822866344605475,
+      "f1": 0.8460264900662252
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 70,
+    "mid": "/m/05tny_",
+    "name": "Bark",
+    "support": 44,
+    "delta": {
+      "precision": -0.04537815126050426,
+      "recall": -0.022727272727272707,
+      "f1": -0.031807854592664664
+    },
+    "candidate_metrics": {
+      "precision": 0.5428571428571428,
+      "recall": 0.4318181818181818,
+      "f1": 0.4810126582278481
+    },
+    "baseline_metrics": {
+      "precision": 0.5882352941176471,
+      "recall": 0.45454545454545453,
+      "f1": 0.5128205128205128
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 68,
+    "mid": "/m/068hy",
+    "name": "Domestic animals, pets",
+    "support": 216,
+    "delta": {
+      "precision": -0.008239700374531811,
+      "recall": -0.06018518518518523,
+      "f1": -0.030293124114634418
+    },
+    "candidate_metrics": {
+      "precision": 0.4,
+      "recall": 0.4444444444444444,
+      "f1": 0.42105263157894735
+    },
+    "baseline_metrics": {
+      "precision": 0.40823970037453183,
+      "recall": 0.5046296296296297,
+      "f1": 0.45134575569358176
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 31,
+    "mid": "/m/06bxc",
+    "name": "Rapping",
+    "support": 18,
+    "delta": {
+      "precision": -0.2857142857142857,
+      "recall": -0.3333333333333333,
+      "f1": -0.3076923076923077
+    },
+    "candidate_metrics": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "baseline_metrics": {
+      "precision": 0.2857142857142857,
+      "recall": 0.3333333333333333,
+      "f1": 0.3076923076923077
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 322,
+    "mid": "/m/06d_3",
+    "name": "Rail transport",
+    "support": 119,
+    "delta": {
+      "precision": 0.1083637643539091,
+      "recall": -0.12605042016806722,
+      "f1": 0.018378964489021432
+    },
+    "candidate_metrics": {
+      "precision": 0.4957983193277311,
+      "recall": 0.4957983193277311,
+      "f1": 0.4957983193277311
+    },
+    "baseline_metrics": {
+      "precision": 0.387434554973822,
+      "recall": 0.6218487394957983,
+      "f1": 0.4774193548387097
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 283,
+    "mid": "/m/06mb1",
+    "name": "Rain",
+    "support": 76,
+    "delta": {
+      "precision": -0.04344328238133549,
+      "recall": -0.13157894736842107,
+      "f1": -0.07534391534391532
+    },
+    "candidate_metrics": {
+      "precision": 0.36363636363636365,
+      "recall": 0.47368421052631576,
+      "f1": 0.4114285714285714
+    },
+    "baseline_metrics": {
+      "precision": 0.40707964601769914,
+      "recall": 0.6052631578947368,
+      "f1": 0.48677248677248675
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 290,
+    "mid": "/m/06wzb",
+    "name": "Steam",
+    "support": 58,
+    "delta": {
+      "precision": 0.02460474308300395,
+      "recall": -0.051724137931034475,
+      "f1": 0.005938712487132791
+    },
+    "candidate_metrics": {
+      "precision": 0.2159090909090909,
+      "recall": 0.3275862068965517,
+      "f1": 0.2602739726027397
+    },
+    "baseline_metrics": {
+      "precision": 0.19130434782608696,
+      "recall": 0.3793103448275862,
+      "f1": 0.2543352601156069
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 383,
+    "mid": "/m/07cx4",
+    "name": "Telephone",
+    "support": 10,
+    "delta": {
+      "precision": -0.0527859237536657,
+      "recall": -0.19999999999999996,
+      "f1": -0.08394781622234826
+    },
+    "candidate_metrics": {
+      "precision": 0.12903225806451613,
+      "recall": 0.4,
+      "f1": 0.1951219512195122
+    },
+    "baseline_metrics": {
+      "precision": 0.18181818181818182,
+      "recall": 0.6,
+      "f1": 0.27906976744186046
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 323,
+    "mid": "/m/07jdr",
+    "name": "Train",
+    "support": 97,
+    "delta": {
+      "precision": 0.08992839645750894,
+      "recall": -0.134020618556701,
+      "f1": 0.021730382293762562
+    },
+    "candidate_metrics": {
+      "precision": 0.4396551724137931,
+      "recall": 0.5257731958762887,
+      "f1": 0.4788732394366197
+    },
+    "baseline_metrics": {
+      "precision": 0.34972677595628415,
+      "recall": 0.6597938144329897,
+      "f1": 0.45714285714285713
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 412,
+    "mid": "/m/07k1x",
+    "name": "Tools",
+    "support": 170,
+    "delta": {
+      "precision": -0.08421442687747033,
+      "recall": 0.09999999999999998,
+      "f1": -0.053369703582469535
+    },
+    "candidate_metrics": {
+      "precision": 0.16875,
+      "recall": 0.4764705882352941,
+      "f1": 0.24923076923076923
+    },
+    "baseline_metrics": {
+      "precision": 0.25296442687747034,
+      "recall": 0.3764705882352941,
+      "f1": 0.30260047281323876
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 6,
+    "mid": "/m/07p6fty",
+    "name": "Shout",
+    "support": 179,
+    "delta": {
+      "precision": 0.05387205387205385,
+      "recall": -0.08938547486033518,
+      "f1": -0.11957380479576368
+    },
+    "candidate_metrics": {
+      "precision": 0.5909090909090909,
+      "recall": 0.07262569832402235,
+      "f1": 0.12935323383084577
+    },
+    "baseline_metrics": {
+      "precision": 0.5370370370370371,
+      "recall": 0.16201117318435754,
+      "f1": 0.24892703862660945
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 346,
+    "mid": "/m/07pb8fc",
+    "name": "Idling",
+    "support": 53,
+    "delta": {
+      "precision": 0.12629663330300273,
+      "recall": -0.4150943396226415,
+      "f1": -0.05108225108225112
+    },
+    "candidate_metrics": {
+      "precision": 0.34285714285714286,
+      "recall": 0.22641509433962265,
+      "f1": 0.2727272727272727
+    },
+    "baseline_metrics": {
+      "precision": 0.21656050955414013,
+      "recall": 0.6415094339622641,
+      "f1": 0.3238095238095238
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 108,
+    "mid": "/m/07pggtn",
+    "name": "Chirp, tweet",
+    "support": 180,
+    "delta": {
+      "precision": -0.16969696969696968,
+      "recall": -0.03888888888888889,
+      "f1": -0.06681898959126684
+    },
+    "candidate_metrics": {
+      "precision": 0.4666666666666667,
+      "recall": 0.03888888888888889,
+      "f1": 0.07179487179487179
+    },
+    "baseline_metrics": {
+      "precision": 0.6363636363636364,
+      "recall": 0.07777777777777778,
+      "f1": 0.13861386138613863
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 382,
+    "mid": "/m/07pp_mv",
+    "name": "Alarm",
+    "support": 175,
+    "delta": {
+      "precision": -0.08002556921953002,
+      "recall": -0.03999999999999998,
+      "f1": -0.06069195760696677
+    },
+    "candidate_metrics": {
+      "precision": 0.35602094240837695,
+      "recall": 0.38857142857142857,
+      "f1": 0.37158469945355194
+    },
+    "baseline_metrics": {
+      "precision": 0.436046511627907,
+      "recall": 0.42857142857142855,
+      "f1": 0.4322766570605187
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 444,
+    "mid": "/m/07pqc89",
+    "name": "Trickle, dribble",
+    "support": 47,
+    "delta": {
+      "precision": -0.06507936507936507,
+      "recall": 0.021276595744680826,
+      "f1": -0.05830977595882031
+    },
+    "candidate_metrics": {
+      "precision": 0.19047619047619047,
+      "recall": 0.5106382978723404,
+      "f1": 0.2774566473988439
+    },
+    "baseline_metrics": {
+      "precision": 0.25555555555555554,
+      "recall": 0.48936170212765956,
+      "f1": 0.3357664233576642
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 443,
+    "mid": "/m/07prgkl",
+    "name": "Pour",
+    "support": 81,
+    "delta": {
+      "precision": -0.034394021873608155,
+      "recall": 0.037037037037037035,
+      "f1": -0.018045352922389013
+    },
+    "candidate_metrics": {
+      "precision": 0.15568862275449102,
+      "recall": 0.32098765432098764,
+      "f1": 0.20967741935483872
+    },
+    "baseline_metrics": {
+      "precision": 0.19008264462809918,
+      "recall": 0.2839506172839506,
+      "f1": 0.22772277227722773
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 347,
+    "mid": "/m/07q2z82",
+    "name": "Accelerating, revving, vroom",
+    "support": 82,
+    "delta": {
+      "precision": 0.05392156862745098,
+      "recall": -0.03658536585365853,
+      "f1": -0.023103212576896792
+    },
+    "candidate_metrics": {
+      "precision": 0.25,
+      "recall": 0.08536585365853659,
+      "f1": 0.12727272727272726
+    },
+    "baseline_metrics": {
+      "precision": 0.19607843137254902,
+      "recall": 0.12195121951219512,
+      "f1": 0.15037593984962405
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 436,
+    "mid": "/m/07q7njn",
+    "name": "Chink, clink",
+    "support": 35,
+    "delta": {
+      "precision": -0.05029838022165389,
+      "recall": 0.2,
+      "f1": -0.019933554817275767
+    },
+    "candidate_metrics": {
+      "precision": 0.08695652173913043,
+      "recall": 0.4,
+      "f1": 0.14285714285714285
+    },
+    "baseline_metrics": {
+      "precision": 0.13725490196078433,
+      "recall": 0.2,
+      "f1": 0.16279069767441862
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 485,
+    "mid": "/m/07qc9xj",
+    "name": "Clicking",
+    "support": 196,
+    "delta": {
+      "precision": 0.1279661016949153,
+      "recall": -0.0510204081632653,
+      "f1": -0.06568627450980392
+    },
+    "candidate_metrics": {
+      "precision": 0.45,
+      "recall": 0.04591836734693878,
+      "f1": 0.08333333333333333
+    },
+    "baseline_metrics": {
+      "precision": 0.3220338983050847,
+      "recall": 0.09693877551020408,
+      "f1": 0.14901960784313725
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 354,
+    "mid": "/m/07qcpgn",
+    "name": "Tap",
+    "support": 89,
+    "delta": {
+      "precision": -0.03312629399585923,
+      "recall": -0.02247191011235955,
+      "f1": -0.02736782584110828
+    },
+    "candidate_metrics": {
+      "precision": 0.11904761904761904,
+      "recall": 0.056179775280898875,
+      "f1": 0.07633587786259542
+    },
+    "baseline_metrics": {
+      "precision": 0.15217391304347827,
+      "recall": 0.07865168539325842,
+      "f1": 0.1037037037037037
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 65,
+    "mid": "/m/07qfr4h",
+    "name": "Hubbub, speech noise, speech babble",
+    "support": 89,
+    "delta": {
+      "precision": -0.4,
+      "recall": -0.02247191011235955,
+      "f1": -0.0425531914893617
+    },
+    "candidate_metrics": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "baseline_metrics": {
+      "precision": 0.4,
+      "recall": 0.02247191011235955,
+      "f1": 0.0425531914893617
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 454,
+    "mid": "/m/07qnq_y",
+    "name": "Thump, thud",
+    "support": 53,
+    "delta": {
+      "precision": -0.07051282051282053,
+      "recall": -0.07547169811320754,
+      "f1": -0.07317303158887319
+    },
+    "candidate_metrics": {
+      "precision": 0.08333333333333333,
+      "recall": 0.07547169811320754,
+      "f1": 0.07920792079207921
+    },
+    "baseline_metrics": {
+      "precision": 0.15384615384615385,
+      "recall": 0.1509433962264151,
+      "f1": 0.1523809523809524
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 78,
+    "mid": "/m/07qrkrw",
+    "name": "Meow",
+    "support": 9,
+    "delta": {
+      "precision": -0.05833333333333332,
+      "recall": 0.11111111111111116,
+      "f1": -0.030303030303030276
+    },
+    "candidate_metrics": {
+      "precision": 0.20833333333333334,
+      "recall": 0.5555555555555556,
+      "f1": 0.30303030303030304
+    },
+    "baseline_metrics": {
+      "precision": 0.26666666666666666,
+      "recall": 0.4444444444444444,
+      "f1": 0.3333333333333333
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 310,
+    "mid": "/m/07r04",
+    "name": "Truck",
+    "support": 113,
+    "delta": {
+      "precision": 0.2050597508263412,
+      "recall": -0.19469026548672563,
+      "f1": -0.03866595801222428
+    },
+    "candidate_metrics": {
+      "precision": 0.45652173913043476,
+      "recall": 0.18584070796460178,
+      "f1": 0.2641509433962264
+    },
+    "baseline_metrics": {
+      "precision": 0.25146198830409355,
+      "recall": 0.3805309734513274,
+      "f1": 0.3028169014084507
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 15,
+    "mid": "/m/07r660_",
+    "name": "Giggle",
+    "support": 25,
+    "delta": {
+      "precision": 0.0009523809523809545,
+      "recall": -0.08000000000000002,
+      "f1": -0.029253731343283573
+    },
+    "candidate_metrics": {
+      "precision": 0.12,
+      "recall": 0.12,
+      "f1": 0.12
+    },
+    "baseline_metrics": {
+      "precision": 0.11904761904761904,
+      "recall": 0.2,
+      "f1": 0.14925373134328357
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 79,
+    "mid": "/m/07rjwbb",
+    "name": "Hiss",
+    "support": 10,
+    "delta": {
+      "precision": -0.0034782608695652154,
+      "recall": -0.09999999999999998,
+      "f1": -0.007007007007007016
+    },
+    "candidate_metrics": {
+      "precision": 0.04,
+      "recall": 0.5,
+      "f1": 0.07407407407407407
+    },
+    "baseline_metrics": {
+      "precision": 0.043478260869565216,
+      "recall": 0.6,
+      "f1": 0.08108108108108109
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 83,
+    "mid": "/m/07rv9rh",
+    "name": "Clip-clop",
+    "support": 14,
+    "delta": {
+      "precision": 0.057142857142857134,
+      "recall": -0.14285714285714285,
+      "f1": 0.047619047619047616
+    },
+    "candidate_metrics": {
+      "precision": 0.14285714285714285,
+      "recall": 0.2857142857142857,
+      "f1": 0.19047619047619047
+    },
+    "baseline_metrics": {
+      "precision": 0.08571428571428572,
+      "recall": 0.42857142857142855,
+      "f1": 0.14285714285714285
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 294,
+    "mid": "/m/07yv9",
+    "name": "Vehicle",
+    "support": 502,
+    "delta": {
+      "precision": -0.020922746781115886,
+      "recall": -0.11952191235059761,
+      "f1": -0.04558552985038178
+    },
+    "candidate_metrics": {
+      "precision": 0.3540772532188841,
+      "recall": 0.6573705179282868,
+      "f1": 0.4602510460251046
+    },
+    "baseline_metrics": {
+      "precision": 0.375,
+      "recall": 0.7768924302788844,
+      "f1": 0.5058365758754864
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 282,
+    "mid": "/m/0838f",
+    "name": "Water",
+    "support": 399,
+    "delta": {
+      "precision": -0.042725716730851515,
+      "recall": -0.07017543859649128,
+      "f1": -0.05433691093492776
+    },
+    "candidate_metrics": {
+      "precision": 0.4105263157894737,
+      "recall": 0.48872180451127817,
+      "f1": 0.4462242562929062
+    },
+    "baseline_metrics": {
+      "precision": 0.4532520325203252,
+      "recall": 0.5588972431077694,
+      "f1": 0.500561167227834
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 94,
+    "mid": "/m/09b5t",
+    "name": "Chicken, rooster",
+    "support": 39,
+    "delta": {
+      "precision": -0.0051282051282051655,
+      "recall": 0.02564102564102566,
+      "f1": 0.0028490028490028574
+    },
+    "candidate_metrics": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5897435897435898,
+      "f1": 0.42592592592592593
+    },
+    "baseline_metrics": {
+      "precision": 0.3384615384615385,
+      "recall": 0.5641025641025641,
+      "f1": 0.4230769230769231
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 0,
+    "mid": "/m/09x0r",
+    "name": "Speech",
+    "support": 1674,
+    "delta": {
+      "precision": 0.025485306387318052,
+      "recall": -0.04062126642771813,
+      "f1": -0.00519771763857646
+    },
+    "candidate_metrics": {
+      "precision": 0.7669565217391304,
+      "recall": 0.7903225806451613,
+      "f1": 0.7784642541924095
+    },
+    "baseline_metrics": {
+      "precision": 0.7414712153518124,
+      "recall": 0.8309438470728794,
+      "f1": 0.783661971830986
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 418,
+    "mid": "/m/0_ksk",
+    "name": "Power tool",
+    "support": 55,
+    "delta": {
+      "precision": -0.09026980482204364,
+      "recall": 0.0,
+      "f1": -0.10123322670851187
+    },
+    "candidate_metrics": {
+      "precision": 0.16346153846153846,
+      "recall": 0.6181818181818182,
+      "f1": 0.2585551330798479
+    },
+    "baseline_metrics": {
+      "precision": 0.2537313432835821,
+      "recall": 0.6181818181818182,
+      "f1": 0.35978835978835977
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 69,
+    "mid": "/m/0bt9lr",
+    "name": "Dog",
+    "support": 132,
+    "delta": {
+      "precision": -0.00621657754010696,
+      "recall": -0.022727272727272707,
+      "f1": -0.012513976090135048
+    },
+    "candidate_metrics": {
+      "precision": 0.3176470588235294,
+      "recall": 0.4090909090909091,
+      "f1": 0.3576158940397351
+    },
+    "baseline_metrics": {
+      "precision": 0.32386363636363635,
+      "recall": 0.4318181818181818,
+      "f1": 0.37012987012987014
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 321,
+    "mid": "/m/0btp2",
+    "name": "Traffic noise, roadway noise",
+    "support": 37,
+    "delta": {
+      "precision": 0.01995841995841996,
+      "recall": -0.10810810810810811,
+      "f1": -0.026497085320614733
+    },
+    "candidate_metrics": {
+      "precision": 0.1891891891891892,
+      "recall": 0.1891891891891892,
+      "f1": 0.1891891891891892
+    },
+    "baseline_metrics": {
+      "precision": 0.16923076923076924,
+      "recall": 0.2972972972972973,
+      "f1": 0.21568627450980393
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 498,
+    "mid": "/m/0c1dj",
+    "name": "Sound effect",
+    "support": 316,
+    "delta": {
+      "precision": -0.0062893081761006275,
+      "recall": -0.0031645569620253056,
+      "f1": -0.00421052631578947
+    },
+    "candidate_metrics": {
+      "precision": 0.2893081761006289,
+      "recall": 0.14556962025316456,
+      "f1": 0.1936842105263158
+    },
+    "baseline_metrics": {
+      "precision": 0.29559748427672955,
+      "recall": 0.14873417721518986,
+      "f1": 0.19789473684210526
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 104,
+    "mid": "/m/0cdnk",
+    "name": "Roaring cats (lions, tigers)",
+    "support": 39,
+    "delta": {
+      "precision": -0.04090909090909092,
+      "recall": 0.07692307692307693,
+      "f1": 0.03308147845619766
+    },
+    "candidate_metrics": {
+      "precision": 0.1590909090909091,
+      "recall": 0.1794871794871795,
+      "f1": 0.1686746987951807
+    },
+    "baseline_metrics": {
+      "precision": 0.2,
+      "recall": 0.10256410256410256,
+      "f1": 0.13559322033898305
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 81,
+    "mid": "/m/0ch8v",
+    "name": "Livestock, farm animals, working animals",
+    "support": 142,
+    "delta": {
+      "precision": -0.029643588396238374,
+      "recall": -0.02816901408450706,
+      "f1": -0.03102193633746908
+    },
+    "candidate_metrics": {
+      "precision": 0.23236514522821577,
+      "recall": 0.39436619718309857,
+      "f1": 0.2924281984334204
+    },
+    "baseline_metrics": {
+      "precision": 0.26200873362445415,
+      "recall": 0.4225352112676056,
+      "f1": 0.32345013477088946
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 452,
+    "mid": "/m/0dl83",
+    "name": "Arrow",
+    "support": 78,
+    "delta": {
+      "precision": -0.04494757229680091,
+      "recall": 0.038461538461538464,
+      "f1": -0.02148327583253809
+    },
+    "candidate_metrics": {
+      "precision": 0.10559006211180125,
+      "recall": 0.21794871794871795,
+      "f1": 0.14225941422594143
+    },
+    "baseline_metrics": {
+      "precision": 0.15053763440860216,
+      "recall": 0.1794871794871795,
+      "f1": 0.16374269005847952
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 74,
+    "mid": "/m/0ghcn6",
+    "name": "Growling",
+    "support": 39,
+    "delta": {
+      "precision": -0.026232114467408585,
+      "recall": 0.0,
+      "f1": -0.011896178803172286
+    },
+    "candidate_metrics": {
+      "precision": 0.2972972972972973,
+      "recall": 0.28205128205128205,
+      "f1": 0.2894736842105263
+    },
+    "baseline_metrics": {
+      "precision": 0.3235294117647059,
+      "recall": 0.28205128205128205,
+      "f1": 0.3013698630136986
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 67,
+    "mid": "/m/0jbk",
+    "name": "Animal",
+    "support": 792,
+    "delta": {
+      "precision": -0.0686265901934216,
+      "recall": -0.015151515151515138,
+      "f1": -0.03697681971827599
+    },
+    "candidate_metrics": {
+      "precision": 0.45973645680819913,
+      "recall": 0.39646464646464646,
+      "f1": 0.4257627118644068
+    },
+    "baseline_metrics": {
+      "precision": 0.5283630470016207,
+      "recall": 0.4116161616161616,
+      "f1": 0.4627395315826828
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 56,
+    "mid": "/m/0k65p",
+    "name": "Hands",
+    "support": 103,
+    "delta": {
+      "precision": -0.24536585365853653,
+      "recall": -0.06796116504854369,
+      "f1": -0.1111111111111111
+    },
+    "candidate_metrics": {
+      "precision": 0.34,
+      "recall": 0.1650485436893204,
+      "f1": 0.2222222222222222
+    },
+    "baseline_metrics": {
+      "precision": 0.5853658536585366,
+      "recall": 0.23300970873786409,
+      "f1": 0.3333333333333333
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 58,
+    "mid": "/m/0l15bq",
+    "name": "Clapping",
+    "support": 78,
+    "delta": {
+      "precision": 0.019230769230769273,
+      "recall": -0.051282051282051266,
+      "f1": -0.05926216640502352
+    },
+    "candidate_metrics": {
+      "precision": 0.75,
+      "recall": 0.19230769230769232,
+      "f1": 0.30612244897959184
+    },
+    "baseline_metrics": {
+      "precision": 0.7307692307692307,
+      "recall": 0.24358974358974358,
+      "f1": 0.36538461538461536
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 36,
+    "mid": "/m/0lyf6",
+    "name": "Breathing",
+    "support": 188,
+    "delta": {
+      "precision": -0.17527821939586644,
+      "recall": 0.03723404255319149,
+      "f1": -0.010416666666666657
+    },
+    "candidate_metrics": {
+      "precision": 0.23648648648648649,
+      "recall": 0.18617021276595744,
+      "f1": 0.20833333333333334
+    },
+    "baseline_metrics": {
+      "precision": 0.4117647058823529,
+      "recall": 0.14893617021276595,
+      "f1": 0.21875
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 1,
+    "mid": "/m/0ytgt",
+    "name": "Child speech, kid speaking",
+    "support": 85,
+    "delta": {
+      "precision": 0.053410893707033336,
+      "recall": -0.05882352941176469,
+      "f1": -0.009388948745574888
+    },
+    "candidate_metrics": {
+      "precision": 0.3114754098360656,
+      "recall": 0.2235294117647059,
+      "f1": 0.2602739726027397
+    },
+    "baseline_metrics": {
+      "precision": 0.25806451612903225,
+      "recall": 0.2823529411764706,
+      "f1": 0.2696629213483146
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 29,
+    "mid": "/t/dd00005",
+    "name": "Child singing",
+    "support": 38,
+    "delta": {
+      "precision": 0.015151515151515138,
+      "recall": -0.02631578947368418,
+      "f1": -0.009527754763877405
+    },
+    "candidate_metrics": {
+      "precision": 0.5,
+      "recall": 0.39473684210526316,
+      "f1": 0.4411764705882353
+    },
+    "baseline_metrics": {
+      "precision": 0.48484848484848486,
+      "recall": 0.42105263157894735,
+      "f1": 0.4507042253521127
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 285,
+    "mid": "/t/dd00038",
+    "name": "Rain on surface",
+    "support": 76,
+    "delta": {
+      "precision": -0.1388888888888889,
+      "recall": -0.2368421052631579,
+      "f1": -0.1852340145023072
+    },
+    "candidate_metrics": {
+      "precision": 0.3611111111111111,
+      "recall": 0.34210526315789475,
+      "f1": 0.35135135135135137
+    },
+    "baseline_metrics": {
+      "precision": 0.5,
+      "recall": 0.5789473684210527,
+      "f1": 0.5365853658536586
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 342,
+    "mid": "/t/dd00066",
+    "name": "Medium engine (mid frequency)",
+    "support": 120,
+    "delta": {
+      "precision": -0.031525851197982346,
+      "recall": -0.21666666666666667,
+      "f1": -0.18227102909543758
+    },
+    "candidate_metrics": {
+      "precision": 0.23076923076923078,
+      "recall": 0.05,
+      "f1": 0.0821917808219178
+    },
+    "baseline_metrics": {
+      "precision": 0.26229508196721313,
+      "recall": 0.26666666666666666,
+      "f1": 0.2644628099173554
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 398,
+    "mid": "/t/dd00077",
+    "name": "Mechanisms",
+    "support": 975,
+    "delta": {
+      "precision": -0.12691771269177127,
+      "recall": 0.09743589743589744,
+      "f1": 0.07664252484121309
+    },
+    "candidate_metrics": {
+      "precision": 0.3333333333333333,
+      "recall": 0.21025641025641026,
+      "f1": 0.2578616352201258
+    },
+    "baseline_metrics": {
+      "precision": 0.4602510460251046,
+      "recall": 0.11282051282051282,
+      "f1": 0.1812191103789127
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "original_fp32",
+    "index": 279,
+    "mid": "/t/dd00092",
+    "name": "Wind noise (microphone)",
+    "support": 202,
+    "delta": {
+      "precision": -0.018184146497630893,
+      "recall": 0.039603960396039584,
+      "f1": 0.02486837683432286
+    },
+    "candidate_metrics": {
+      "precision": 0.43795620437956206,
+      "recall": 0.297029702970297,
+      "f1": 0.35398230088495575
+    },
+    "baseline_metrics": {
+      "precision": 0.45614035087719296,
+      "recall": 0.25742574257425743,
+      "f1": 0.3291139240506329
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 103,
+    "mid": "/m/01280g",
+    "name": "Wild animals",
+    "support": 525,
+    "delta": {
+      "precision": -0.051585737846082,
+      "recall": 0.026666666666666672,
+      "f1": 0.0006991928179709839
+    },
+    "candidate_metrics": {
+      "precision": 0.3743961352657005,
+      "recall": 0.29523809523809524,
+      "f1": 0.3301384451544196
+    },
+    "baseline_metrics": {
+      "precision": 0.4259818731117825,
+      "recall": 0.26857142857142857,
+      "f1": 0.3294392523364486
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 300,
+    "mid": "/m/012f08",
+    "name": "Motor vehicle (road)",
+    "support": 206,
+    "delta": {
+      "precision": -0.02647883732789394,
+      "recall": 0.0,
+      "f1": -0.01756879065479061
+    },
+    "candidate_metrics": {
+      "precision": 0.22635135135135134,
+      "recall": 0.32524271844660196,
+      "f1": 0.26693227091633465
+    },
+    "baseline_metrics": {
+      "precision": 0.2528301886792453,
+      "recall": 0.32524271844660196,
+      "f1": 0.28450106157112526
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 420,
+    "mid": "/m/014zdl",
+    "name": "Explosion",
+    "support": 127,
+    "delta": {
+      "precision": -0.034117786187322585,
+      "recall": 0.11023622047244097,
+      "f1": 0.03615183167273717
+    },
+    "candidate_metrics": {
+      "precision": 0.45695364238410596,
+      "recall": 0.5433070866141733,
+      "f1": 0.49640287769784175
+    },
+    "baseline_metrics": {
+      "precision": 0.49107142857142855,
+      "recall": 0.4330708661417323,
+      "f1": 0.4602510460251046
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 295,
+    "mid": "/m/019jd",
+    "name": "Boat, Water vehicle",
+    "support": 94,
+    "delta": {
+      "precision": -0.01690002456398919,
+      "recall": 0.031914893617021295,
+      "f1": -0.009247870256480356
+    },
+    "candidate_metrics": {
+      "precision": 0.11304347826086956,
+      "recall": 0.2765957446808511,
+      "f1": 0.16049382716049382
+    },
+    "baseline_metrics": {
+      "precision": 0.12994350282485875,
+      "recall": 0.24468085106382978,
+      "f1": 0.16974169741697417
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 42,
+    "mid": "/m/01b_21",
+    "name": "Cough",
+    "support": 14,
+    "delta": {
+      "precision": -0.05681818181818182,
+      "recall": -0.14285714285714288,
+      "f1": -0.08173690932311621
+    },
+    "candidate_metrics": {
+      "precision": 0.06818181818181818,
+      "recall": 0.21428571428571427,
+      "f1": 0.10344827586206896
+    },
+    "baseline_metrics": {
+      "precision": 0.125,
+      "recall": 0.35714285714285715,
+      "f1": 0.18518518518518517
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 35,
+    "mid": "/m/01w250",
+    "name": "Whistling",
+    "support": 3,
+    "delta": {
+      "precision": -1.0,
+      "recall": -0.3333333333333333,
+      "f1": -0.5
+    },
+    "candidate_metrics": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "baseline_metrics": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 76,
+    "mid": "/m/01yrx",
+    "name": "Cat",
+    "support": 123,
+    "delta": {
+      "precision": -0.08476786645800727,
+      "recall": 0.04065040650406504,
+      "f1": 0.01689090803191795
+    },
+    "candidate_metrics": {
+      "precision": 0.5633802816901409,
+      "recall": 0.3252032520325203,
+      "f1": 0.41237113402061853
+    },
+    "baseline_metrics": {
+      "precision": 0.6481481481481481,
+      "recall": 0.2845528455284553,
+      "f1": 0.3954802259887006
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 117,
+    "mid": "/m/01z5f",
+    "name": "Canidae, dogs, wolves",
+    "support": 39,
+    "delta": {
+      "precision": -0.0658953722334004,
+      "recall": -0.051282051282051266,
+      "f1": -0.06507177033492823
+    },
+    "candidate_metrics": {
+      "precision": 0.11267605633802817,
+      "recall": 0.20512820512820512,
+      "f1": 0.14545454545454545
+    },
+    "baseline_metrics": {
+      "precision": 0.17857142857142858,
+      "recall": 0.2564102564102564,
+      "f1": 0.21052631578947367
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 325,
+    "mid": "/m/0284vy3",
+    "name": "Train horn",
+    "support": 45,
+    "delta": {
+      "precision": 0.05921052631578949,
+      "recall": -0.0888888888888889,
+      "f1": -0.018655266226195066
+    },
+    "candidate_metrics": {
+      "precision": 0.6842105263157895,
+      "recall": 0.5777777777777777,
+      "f1": 0.6265060240963856
+    },
+    "baseline_metrics": {
+      "precision": 0.625,
+      "recall": 0.6666666666666666,
+      "f1": 0.6451612903225806
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 337,
+    "mid": "/m/02mk9",
+    "name": "Engine",
+    "support": 468,
+    "delta": {
+      "precision": -0.006971700061970676,
+      "recall": 0.019230769230769218,
+      "f1": 0.01783129478179052
+    },
+    "candidate_metrics": {
+      "precision": 0.5728155339805825,
+      "recall": 0.25213675213675213,
+      "f1": 0.35014836795252224
+    },
+    "baseline_metrics": {
+      "precision": 0.5797872340425532,
+      "recall": 0.2329059829059829,
+      "f1": 0.3323170731707317
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 82,
+    "mid": "/m/03k3r",
+    "name": "Horse",
+    "support": 29,
+    "delta": {
+      "precision": 0.03436807095343683,
+      "recall": -0.06896551724137931,
+      "f1": 0.01052631578947369
+    },
+    "candidate_metrics": {
+      "precision": 0.17073170731707318,
+      "recall": 0.2413793103448276,
+      "f1": 0.2
+    },
+    "baseline_metrics": {
+      "precision": 0.13636363636363635,
+      "recall": 0.3103448275862069,
+      "f1": 0.18947368421052632
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 390,
+    "mid": "/m/03kmc9",
+    "name": "Siren",
+    "support": 31,
+    "delta": {
+      "precision": -0.013333333333333322,
+      "recall": 0.06451612903225806,
+      "f1": 0.0027952480782669487
+    },
+    "candidate_metrics": {
+      "precision": 0.10666666666666667,
+      "recall": 0.25806451612903225,
+      "f1": 0.1509433962264151
+    },
+    "baseline_metrics": {
+      "precision": 0.12,
+      "recall": 0.1935483870967742,
+      "f1": 0.14814814814814814
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 277,
+    "mid": "/m/03m9d0z",
+    "name": "Wind",
+    "support": 255,
+    "delta": {
+      "precision": -0.04813776531838204,
+      "recall": 0.05882352941176472,
+      "f1": 0.019976289270895065
+    },
+    "candidate_metrics": {
+      "precision": 0.3700440528634361,
+      "recall": 0.32941176470588235,
+      "f1": 0.34854771784232363
+    },
+    "baseline_metrics": {
+      "precision": 0.41818181818181815,
+      "recall": 0.27058823529411763,
+      "f1": 0.32857142857142857
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 64,
+    "mid": "/m/03qtwd",
+    "name": "Crowd",
+    "support": 208,
+    "delta": {
+      "precision": 0.11965811965811957,
+      "recall": -0.028846153846153827,
+      "f1": -0.03865966060814885
+    },
+    "candidate_metrics": {
+      "precision": 0.8888888888888888,
+      "recall": 0.11538461538461539,
+      "f1": 0.20425531914893616
+    },
+    "baseline_metrics": {
+      "precision": 0.7692307692307693,
+      "recall": 0.14423076923076922,
+      "f1": 0.242914979757085
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 121,
+    "mid": "/m/03vt0",
+    "name": "Insect",
+    "support": 123,
+    "delta": {
+      "precision": -0.040578687367678196,
+      "recall": 0.008130081300812997,
+      "f1": -0.017519466073414897
+    },
+    "candidate_metrics": {
+      "precision": 0.11538461538461539,
+      "recall": 0.14634146341463414,
+      "f1": 0.12903225806451613
+    },
+    "baseline_metrics": {
+      "precision": 0.1559633027522936,
+      "recall": 0.13821138211382114,
+      "f1": 0.14655172413793102
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 19,
+    "mid": "/m/0463cq4",
+    "name": "Crying, sobbing",
+    "support": 14,
+    "delta": {
+      "precision": -0.005339435545385206,
+      "recall": 0.0,
+      "f1": -0.0074966532797858115
+    },
+    "candidate_metrics": {
+      "precision": 0.05263157894736842,
+      "recall": 0.2857142857142857,
+      "f1": 0.08888888888888889
+    },
+    "baseline_metrics": {
+      "precision": 0.057971014492753624,
+      "recall": 0.2857142857142857,
+      "f1": 0.0963855421686747
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 438,
+    "mid": "/m/04k94",
+    "name": "Liquid",
+    "support": 289,
+    "delta": {
+      "precision": -0.054540614289042,
+      "recall": 0.03806228373702425,
+      "f1": -0.026021505376344067
+    },
+    "candidate_metrics": {
+      "precision": 0.2716049382716049,
+      "recall": 0.45674740484429066,
+      "f1": 0.3406451612903226
+    },
+    "baseline_metrics": {
+      "precision": 0.3261455525606469,
+      "recall": 0.4186851211072664,
+      "f1": 0.36666666666666664
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 132,
+    "mid": "/m/04rlf",
+    "name": "Music",
+    "support": 2484,
+    "delta": {
+      "precision": -0.027938923481062194,
+      "recall": 0.017713365539452575,
+      "f1": -0.003453494090793763
+    },
+    "candidate_metrics": {
+      "precision": 0.8474504846186263,
+      "recall": 0.8095813204508857,
+      "f1": 0.828083178917027
+    },
+    "baseline_metrics": {
+      "precision": 0.8753894080996885,
+      "recall": 0.7918679549114331,
+      "f1": 0.8315366730078207
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 70,
+    "mid": "/m/05tny_",
+    "name": "Bark",
+    "support": 44,
+    "delta": {
+      "precision": -0.0055299539170506895,
+      "recall": 0.04545454545454547,
+      "f1": 0.0276793248945148
+    },
+    "candidate_metrics": {
+      "precision": 0.5428571428571428,
+      "recall": 0.4318181818181818,
+      "f1": 0.4810126582278481
+    },
+    "baseline_metrics": {
+      "precision": 0.5483870967741935,
+      "recall": 0.38636363636363635,
+      "f1": 0.4533333333333333
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 68,
+    "mid": "/m/068hy",
+    "name": "Domestic animals, pets",
+    "support": 216,
+    "delta": {
+      "precision": -0.043298969072164906,
+      "recall": 0.04629629629629628,
+      "f1": 0.0015404364569961415
+    },
+    "candidate_metrics": {
+      "precision": 0.4,
+      "recall": 0.4444444444444444,
+      "f1": 0.42105263157894735
+    },
+    "baseline_metrics": {
+      "precision": 0.44329896907216493,
+      "recall": 0.39814814814814814,
+      "f1": 0.4195121951219512
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 322,
+    "mid": "/m/06d_3",
+    "name": "Rail transport",
+    "support": 119,
+    "delta": {
+      "precision": 0.08954831932773111,
+      "recall": -0.05042016806722682,
+      "f1": 0.02984849853920063
+    },
+    "candidate_metrics": {
+      "precision": 0.4957983193277311,
+      "recall": 0.4957983193277311,
+      "f1": 0.4957983193277311
+    },
+    "baseline_metrics": {
+      "precision": 0.40625,
+      "recall": 0.5462184873949579,
+      "f1": 0.4659498207885305
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 283,
+    "mid": "/m/06mb1",
+    "name": "Rain",
+    "support": 76,
+    "delta": {
+      "precision": -0.05989304812834223,
+      "recall": 0.0,
+      "f1": -0.03577639751552797
+    },
+    "candidate_metrics": {
+      "precision": 0.36363636363636365,
+      "recall": 0.47368421052631576,
+      "f1": 0.4114285714285714
+    },
+    "baseline_metrics": {
+      "precision": 0.4235294117647059,
+      "recall": 0.47368421052631576,
+      "f1": 0.4472049689440994
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 290,
+    "mid": "/m/06wzb",
+    "name": "Steam",
+    "support": 58,
+    "delta": {
+      "precision": 0.005382775119617239,
+      "recall": -0.017241379310344862,
+      "f1": -0.0011639358939923294
+    },
+    "candidate_metrics": {
+      "precision": 0.2159090909090909,
+      "recall": 0.3275862068965517,
+      "f1": 0.2602739726027397
+    },
+    "baseline_metrics": {
+      "precision": 0.21052631578947367,
+      "recall": 0.3448275862068966,
+      "f1": 0.26143790849673204
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 129,
+    "mid": "/m/078jl",
+    "name": "Snake",
+    "support": 13,
+    "delta": {
+      "precision": -0.0021755660696181137,
+      "recall": 0.07692307692307693,
+      "f1": -0.00337723741979061
+    },
+    "candidate_metrics": {
+      "precision": 0.01486988847583643,
+      "recall": 0.3076923076923077,
+      "f1": 0.028368794326241134
+    },
+    "baseline_metrics": {
+      "precision": 0.017045454545454544,
+      "recall": 0.23076923076923078,
+      "f1": 0.031746031746031744
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 518,
+    "mid": "/m/07c52",
+    "name": "Television",
+    "support": 45,
+    "delta": {
+      "precision": -0.08333333333333334,
+      "recall": -0.022222222222222223,
+      "f1": -0.03625601183869774
+    },
+    "candidate_metrics": {
+      "precision": 0.16666666666666666,
+      "recall": 0.022222222222222223,
+      "f1": 0.0392156862745098
+    },
+    "baseline_metrics": {
+      "precision": 0.25,
+      "recall": 0.044444444444444446,
+      "f1": 0.07547169811320754
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 383,
+    "mid": "/m/07cx4",
+    "name": "Telephone",
+    "support": 10,
+    "delta": {
+      "precision": -0.03763440860215053,
+      "recall": 0.0,
+      "f1": -0.04017216642754662
+    },
+    "candidate_metrics": {
+      "precision": 0.12903225806451613,
+      "recall": 0.4,
+      "f1": 0.1951219512195122
+    },
+    "baseline_metrics": {
+      "precision": 0.16666666666666666,
+      "recall": 0.4,
+      "f1": 0.23529411764705882
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 323,
+    "mid": "/m/07jdr",
+    "name": "Train",
+    "support": 97,
+    "delta": {
+      "precision": 0.06229668184775533,
+      "recall": -0.09278350515463918,
+      "f1": 0.010123239436619691
+    },
+    "candidate_metrics": {
+      "precision": 0.4396551724137931,
+      "recall": 0.5257731958762887,
+      "f1": 0.4788732394366197
+    },
+    "baseline_metrics": {
+      "precision": 0.37735849056603776,
+      "recall": 0.6185567010309279,
+      "f1": 0.46875
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 412,
+    "mid": "/m/07k1x",
+    "name": "Tools",
+    "support": 170,
+    "delta": {
+      "precision": -0.015399184149184147,
+      "recall": 0.0117647058823529,
+      "f1": -0.014542185694105564
+    },
+    "candidate_metrics": {
+      "precision": 0.16875,
+      "recall": 0.4764705882352941,
+      "f1": 0.24923076923076923
+    },
+    "baseline_metrics": {
+      "precision": 0.18414918414918416,
+      "recall": 0.4647058823529412,
+      "f1": 0.2637729549248748
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 108,
+    "mid": "/m/07pggtn",
+    "name": "Chirp, tweet",
+    "support": 180,
+    "delta": {
+      "precision": -0.0039215686274509665,
+      "recall": -0.005555555555555557,
+      "f1": -0.009423402316803331
+    },
+    "candidate_metrics": {
+      "precision": 0.4666666666666667,
+      "recall": 0.03888888888888889,
+      "f1": 0.07179487179487179
+    },
+    "baseline_metrics": {
+      "precision": 0.47058823529411764,
+      "recall": 0.044444444444444446,
+      "f1": 0.08121827411167512
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 382,
+    "mid": "/m/07pp_mv",
+    "name": "Alarm",
+    "support": 175,
+    "delta": {
+      "precision": -0.01017624069021461,
+      "recall": 0.09142857142857141,
+      "f1": 0.04350898967437211
+    },
+    "candidate_metrics": {
+      "precision": 0.35602094240837695,
+      "recall": 0.38857142857142857,
+      "f1": 0.37158469945355194
+    },
+    "baseline_metrics": {
+      "precision": 0.36619718309859156,
+      "recall": 0.29714285714285715,
+      "f1": 0.3280757097791798
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 444,
+    "mid": "/m/07pqc89",
+    "name": "Trickle, dribble",
+    "support": 47,
+    "delta": {
+      "precision": -0.023809523809523808,
+      "recall": 0.0,
+      "f1": -0.024430145053986274
+    },
+    "candidate_metrics": {
+      "precision": 0.19047619047619047,
+      "recall": 0.5106382978723404,
+      "f1": 0.2774566473988439
+    },
+    "baseline_metrics": {
+      "precision": 0.21428571428571427,
+      "recall": 0.5106382978723404,
+      "f1": 0.3018867924528302
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 347,
+    "mid": "/m/07q2z82",
+    "name": "Accelerating, revving, vroom",
+    "support": 82,
+    "delta": {
+      "precision": -0.11842105263157893,
+      "recall": 0.0,
+      "f1": -0.011341134113411366
+    },
+    "candidate_metrics": {
+      "precision": 0.25,
+      "recall": 0.08536585365853659,
+      "f1": 0.12727272727272726
+    },
+    "baseline_metrics": {
+      "precision": 0.3684210526315789,
+      "recall": 0.08536585365853659,
+      "f1": 0.13861386138613863
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 485,
+    "mid": "/m/07qc9xj",
+    "name": "Clicking",
+    "support": 196,
+    "delta": {
+      "precision": 0.06764705882352945,
+      "recall": -0.020408163265306124,
+      "f1": -0.029710144927536236
+    },
+    "candidate_metrics": {
+      "precision": 0.45,
+      "recall": 0.04591836734693878,
+      "f1": 0.08333333333333333
+    },
+    "baseline_metrics": {
+      "precision": 0.38235294117647056,
+      "recall": 0.0663265306122449,
+      "f1": 0.11304347826086956
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 454,
+    "mid": "/m/07qnq_y",
+    "name": "Thump, thud",
+    "support": 53,
+    "delta": {
+      "precision": -0.023809523809523808,
+      "recall": -0.03773584905660378,
+      "f1": -0.030883822327186852
+    },
+    "candidate_metrics": {
+      "precision": 0.08333333333333333,
+      "recall": 0.07547169811320754,
+      "f1": 0.07920792079207921
+    },
+    "baseline_metrics": {
+      "precision": 0.10714285714285714,
+      "recall": 0.11320754716981132,
+      "f1": 0.11009174311926606
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 78,
+    "mid": "/m/07qrkrw",
+    "name": "Meow",
+    "support": 9,
+    "delta": {
+      "precision": -0.05833333333333332,
+      "recall": 0.11111111111111116,
+      "f1": -0.030303030303030276
+    },
+    "candidate_metrics": {
+      "precision": 0.20833333333333334,
+      "recall": 0.5555555555555556,
+      "f1": 0.30303030303030304
+    },
+    "baseline_metrics": {
+      "precision": 0.26666666666666666,
+      "recall": 0.4444444444444444,
+      "f1": 0.3333333333333333
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 310,
+    "mid": "/m/07r04",
+    "name": "Truck",
+    "support": 113,
+    "delta": {
+      "precision": 0.11277173913043476,
+      "recall": -0.00884955752212388,
+      "f1": 0.015563372774757472
+    },
+    "candidate_metrics": {
+      "precision": 0.45652173913043476,
+      "recall": 0.18584070796460178,
+      "f1": 0.2641509433962264
+    },
+    "baseline_metrics": {
+      "precision": 0.34375,
+      "recall": 0.19469026548672566,
+      "f1": 0.24858757062146894
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 79,
+    "mid": "/m/07rjwbb",
+    "name": "Hiss",
+    "support": 10,
+    "delta": {
+      "precision": -0.0008163265306122408,
+      "recall": -0.09999999999999998,
+      "f1": -0.002359046945034207
+    },
+    "candidate_metrics": {
+      "precision": 0.04,
+      "recall": 0.5,
+      "f1": 0.07407407407407407
+    },
+    "baseline_metrics": {
+      "precision": 0.04081632653061224,
+      "recall": 0.6,
+      "f1": 0.07643312101910828
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 437,
+    "mid": "/m/07rn7sz",
+    "name": "Shatter",
+    "support": 13,
+    "delta": {
+      "precision": -0.04875,
+      "recall": -0.07692307692307693,
+      "f1": -0.06081871345029239
+    },
+    "candidate_metrics": {
+      "precision": 0.03125,
+      "recall": 0.07692307692307693,
+      "f1": 0.044444444444444446
+    },
+    "baseline_metrics": {
+      "precision": 0.08,
+      "recall": 0.15384615384615385,
+      "f1": 0.10526315789473684
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 294,
+    "mid": "/m/07yv9",
+    "name": "Vehicle",
+    "support": 502,
+    "delta": {
+      "precision": -0.021879030934121357,
+      "recall": -0.027888446215139417,
+      "f1": -0.02528176978294061
+    },
+    "candidate_metrics": {
+      "precision": 0.3540772532188841,
+      "recall": 0.6573705179282868,
+      "f1": 0.4602510460251046
+    },
+    "baseline_metrics": {
+      "precision": 0.37595628415300547,
+      "recall": 0.6852589641434262,
+      "f1": 0.4855328158080452
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 282,
+    "mid": "/m/0838f",
+    "name": "Water",
+    "support": 399,
+    "delta": {
+      "precision": -0.03720095693779907,
+      "recall": -0.005012531328320802,
+      "f1": -0.023382418319727927
+    },
+    "candidate_metrics": {
+      "precision": 0.4105263157894737,
+      "recall": 0.48872180451127817,
+      "f1": 0.4462242562929062
+    },
+    "baseline_metrics": {
+      "precision": 0.44772727272727275,
+      "recall": 0.49373433583959897,
+      "f1": 0.4696066746126341
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 302,
+    "mid": "/m/0912c9",
+    "name": "Vehicle horn, car horn, honking",
+    "support": 12,
+    "delta": {
+      "precision": -0.0014001400140013914,
+      "recall": 0.0,
+      "f1": -0.002232320816391603
+    },
+    "candidate_metrics": {
+      "precision": 0.06930693069306931,
+      "recall": 0.5833333333333334,
+      "f1": 0.12389380530973451
+    },
+    "baseline_metrics": {
+      "precision": 0.0707070707070707,
+      "recall": 0.5833333333333334,
+      "f1": 0.12612612612612611
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 0,
+    "mid": "/m/09x0r",
+    "name": "Speech",
+    "support": 1674,
+    "delta": {
+      "precision": 0.04242821985233802,
+      "recall": -0.012544802867383575,
+      "f1": 0.01677539049164445
+    },
+    "candidate_metrics": {
+      "precision": 0.7669565217391304,
+      "recall": 0.7903225806451613,
+      "f1": 0.7784642541924095
+    },
+    "baseline_metrics": {
+      "precision": 0.7245283018867924,
+      "recall": 0.8028673835125448,
+      "f1": 0.761688863700765
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 122,
+    "mid": "/m/09xqv",
+    "name": "Cricket",
+    "support": 63,
+    "delta": {
+      "precision": -0.003119429590017826,
+      "recall": 0.0,
+      "f1": -0.0011477291359239215
+    },
+    "candidate_metrics": {
+      "precision": 0.0196078431372549,
+      "recall": 0.015873015873015872,
+      "f1": 0.017543859649122806
+    },
+    "baseline_metrics": {
+      "precision": 0.022727272727272728,
+      "recall": 0.015873015873015872,
+      "f1": 0.018691588785046728
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 418,
+    "mid": "/m/0_ksk",
+    "name": "Power tool",
+    "support": 55,
+    "delta": {
+      "precision": -0.02542735042735042,
+      "recall": 0.0,
+      "f1": -0.03080656904781165
+    },
+    "candidate_metrics": {
+      "precision": 0.16346153846153846,
+      "recall": 0.6181818181818182,
+      "f1": 0.2585551330798479
+    },
+    "baseline_metrics": {
+      "precision": 0.18888888888888888,
+      "recall": 0.6181818181818182,
+      "f1": 0.28936170212765955
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 69,
+    "mid": "/m/0bt9lr",
+    "name": "Dog",
+    "support": 132,
+    "delta": {
+      "precision": -0.044195046439628516,
+      "recall": -0.007575757575757569,
+      "f1": -0.02970804962223672
+    },
+    "candidate_metrics": {
+      "precision": 0.3176470588235294,
+      "recall": 0.4090909090909091,
+      "f1": 0.3576158940397351
+    },
+    "baseline_metrics": {
+      "precision": 0.3618421052631579,
+      "recall": 0.4166666666666667,
+      "f1": 0.3873239436619718
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 321,
+    "mid": "/m/0btp2",
+    "name": "Traffic noise, roadway noise",
+    "support": 37,
+    "delta": {
+      "precision": -0.0608108108108108,
+      "recall": 0.0,
+      "f1": -0.026195426195426197
+    },
+    "candidate_metrics": {
+      "precision": 0.1891891891891892,
+      "recall": 0.1891891891891892,
+      "f1": 0.1891891891891892
+    },
+    "baseline_metrics": {
+      "precision": 0.25,
+      "recall": 0.1891891891891892,
+      "f1": 0.2153846153846154
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 452,
+    "mid": "/m/0dl83",
+    "name": "Arrow",
+    "support": 78,
+    "delta": {
+      "precision": -0.0033842968625577285,
+      "recall": 0.0,
+      "f1": -0.0030397310732038774
+    },
+    "candidate_metrics": {
+      "precision": 0.10559006211180125,
+      "recall": 0.21794871794871795,
+      "f1": 0.14225941422594143
+    },
+    "baseline_metrics": {
+      "precision": 0.10897435897435898,
+      "recall": 0.21794871794871795,
+      "f1": 0.1452991452991453
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 67,
+    "mid": "/m/0jbk",
+    "name": "Animal",
+    "support": 792,
+    "delta": {
+      "precision": -0.0177829230367621,
+      "recall": 0.007575757575757569,
+      "f1": -0.002908130167604328
+    },
+    "candidate_metrics": {
+      "precision": 0.45973645680819913,
+      "recall": 0.39646464646464646,
+      "f1": 0.4257627118644068
+    },
+    "baseline_metrics": {
+      "precision": 0.47751937984496123,
+      "recall": 0.3888888888888889,
+      "f1": 0.4286708420320111
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 301,
+    "mid": "/m/0k4j",
+    "name": "Car",
+    "support": 57,
+    "delta": {
+      "precision": -0.011438820247110404,
+      "recall": 0.12280701754385964,
+      "f1": 0.004791443850267363
+    },
+    "candidate_metrics": {
+      "precision": 0.13471502590673576,
+      "recall": 0.45614035087719296,
+      "f1": 0.208
+    },
+    "baseline_metrics": {
+      "precision": 0.14615384615384616,
+      "recall": 0.3333333333333333,
+      "f1": 0.20320855614973263
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 56,
+    "mid": "/m/0k65p",
+    "name": "Hands",
+    "support": 103,
+    "delta": {
+      "precision": -0.12341463414634146,
+      "recall": -0.01941747572815533,
+      "f1": -0.041666666666666685
+    },
+    "candidate_metrics": {
+      "precision": 0.34,
+      "recall": 0.1650485436893204,
+      "f1": 0.2222222222222222
+    },
+    "baseline_metrics": {
+      "precision": 0.4634146341463415,
+      "recall": 0.18446601941747573,
+      "f1": 0.2638888888888889
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 58,
+    "mid": "/m/0l15bq",
+    "name": "Clapping",
+    "support": 78,
+    "delta": {
+      "precision": -0.13888888888888884,
+      "recall": -0.012820512820512803,
+      "f1": -0.02721088435374147
+    },
+    "candidate_metrics": {
+      "precision": 0.75,
+      "recall": 0.19230769230769232,
+      "f1": 0.30612244897959184
+    },
+    "baseline_metrics": {
+      "precision": 0.8888888888888888,
+      "recall": 0.20512820512820512,
+      "f1": 0.3333333333333333
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 36,
+    "mid": "/m/0lyf6",
+    "name": "Breathing",
+    "support": 188,
+    "delta": {
+      "precision": -0.013513513513513514,
+      "recall": 0.0478723404255319,
+      "f1": 0.030251141552511435
+    },
+    "candidate_metrics": {
+      "precision": 0.23648648648648649,
+      "recall": 0.18617021276595744,
+      "f1": 0.20833333333333334
+    },
+    "baseline_metrics": {
+      "precision": 0.25,
+      "recall": 0.13829787234042554,
+      "f1": 0.1780821917808219
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 1,
+    "mid": "/m/0ytgt",
+    "name": "Child speech, kid speaking",
+    "support": 85,
+    "delta": {
+      "precision": 0.02162033737229746,
+      "recall": -0.011764705882352927,
+      "f1": 0.0005337128624799958
+    },
+    "candidate_metrics": {
+      "precision": 0.3114754098360656,
+      "recall": 0.2235294117647059,
+      "f1": 0.2602739726027397
+    },
+    "baseline_metrics": {
+      "precision": 0.2898550724637681,
+      "recall": 0.23529411764705882,
+      "f1": 0.2597402597402597
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 285,
+    "mid": "/t/dd00038",
+    "name": "Rain on surface",
+    "support": 76,
+    "delta": {
+      "precision": -0.1473634651600753,
+      "recall": -0.05263157894736842,
+      "f1": -0.09309309309309305
+    },
+    "candidate_metrics": {
+      "precision": 0.3611111111111111,
+      "recall": 0.34210526315789475,
+      "f1": 0.35135135135135137
+    },
+    "baseline_metrics": {
+      "precision": 0.5084745762711864,
+      "recall": 0.39473684210526316,
+      "f1": 0.4444444444444444
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 342,
+    "mid": "/t/dd00066",
+    "name": "Medium engine (mid frequency)",
+    "support": 120,
+    "delta": {
+      "precision": -0.002564102564102555,
+      "recall": -0.008333333333333331,
+      "f1": -0.011141552511415534
+    },
+    "candidate_metrics": {
+      "precision": 0.23076923076923078,
+      "recall": 0.05,
+      "f1": 0.0821917808219178
+    },
+    "baseline_metrics": {
+      "precision": 0.23333333333333334,
+      "recall": 0.058333333333333334,
+      "f1": 0.09333333333333334
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 398,
+    "mid": "/t/dd00077",
+    "name": "Mechanisms",
+    "support": 975,
+    "delta": {
+      "precision": -0.08015640273704794,
+      "recall": 0.06564102564102564,
+      "f1": 0.04357592093441151
+    },
+    "candidate_metrics": {
+      "precision": 0.3333333333333333,
+      "recall": 0.21025641025641026,
+      "f1": 0.2578616352201258
+    },
+    "baseline_metrics": {
+      "precision": 0.41348973607038125,
+      "recall": 0.14461538461538462,
+      "f1": 0.21428571428571427
+    }
+  },
+  {
+    "candidate": "int8",
+    "baseline": "improved_int8",
+    "index": 279,
+    "mid": "/t/dd00092",
+    "name": "Wind noise (microphone)",
+    "support": 202,
+    "delta": {
+      "precision": -0.06689816455247677,
+      "recall": 0.039603960396039584,
+      "f1": 0.01299869432757872
+    },
+    "candidate_metrics": {
+      "precision": 0.43795620437956206,
+      "recall": 0.297029702970297,
+      "f1": 0.35398230088495575
+    },
+    "baseline_metrics": {
+      "precision": 0.5048543689320388,
+      "recall": 0.25742574257425743,
+      "f1": 0.34098360655737703
+    }
+  }
+]

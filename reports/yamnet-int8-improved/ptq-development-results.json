@@ -1,0 +1,58 @@
+[
+  {
+    "recipe": "activation_bounded",
+    "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-activation_bounded",
+    "model_sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+    "bytes": 4044176,
+    "threshold": 0.085,
+    "validation_f1": 0.3910623669995089,
+    "validation_precision": 0.4592758731175905,
+    "validation_recall": 0.3404912347379923,
+    "validation_scores_sha256": "ac61c22cf33b8a2dafa5461da3983baf3a1f6e1a301ea3f501d301ebb11a4951",
+    "top5_union_mae": 0.0916006863117218,
+    "all_score_mae": 0.0025345329195261,
+    "top1_agreement": 0.7275636363636364
+  },
+  {
+    "recipe": "real_raw",
+    "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-real_raw",
+    "model_sha256": "6ee5c3ee24eab75c554eb8859212f743272d522bce6b8a5e6ef931ebce80503a",
+    "bytes": 4045416,
+    "threshold": 0.003,
+    "validation_f1": 0.14970581826105905,
+    "validation_precision": 0.17544531698908256,
+    "validation_recall": 0.13055252030975342,
+    "validation_scores_sha256": "34eddb71e851ad51af6634aaafb7a1e83fd1c355cb9f1827ac515e258d9cec88",
+    "top5_union_mae": 0.13429616391658783,
+    "all_score_mae": 0.00313551165163517,
+    "top1_agreement": 0.23825454545454544
+  },
+  {
+    "recipe": "real_bounded",
+    "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-real_bounded",
+    "model_sha256": "04990c3496bdb2cce4390339293a84bb199f650f233b79b6bc5564cc8d81603c",
+    "bytes": 4045456,
+    "threshold": 0.003,
+    "validation_f1": 0.11291686237670268,
+    "validation_precision": 0.16562557413191256,
+    "validation_recall": 0.08565727588008931,
+    "validation_scores_sha256": "dba2ee433fe94dc1d6b49ff9f39b7554d2abd6af5560e0b9f130811f386d4f0c",
+    "top5_union_mae": 0.13124878704547882,
+    "all_score_mae": 0.0031137485057115555,
+    "top1_agreement": 0.2352
+  },
+  {
+    "recipe": "cle_bounded",
+    "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-cle_bounded",
+    "model_sha256": "5fc33dadd44390d6188a37eaca80d1361b70203c5c42575f54a3bf409bd378a5",
+    "bytes": 4044176,
+    "threshold": 0.0,
+    "validation_f1": 0.05773381936273098,
+    "validation_precision": 0.02972497793468667,
+    "validation_recall": 1.0,
+    "validation_scores_sha256": "7320ac667d3b707ec33589495cd132a16946e6dc850ed94d4cd83b83927f093e",
+    "top5_union_mae": 0.133815199136734,
+    "all_score_mae": 0.003214607248082757,
+    "top1_agreement": 0.07723636363636363
+  }
+]

@@ -1,0 +1,543 @@
+{
+  "operators": {
+    "RESHAPE": 1,
+    "CONV_2D": 14,
+    "DEPTHWISE_CONV_2D": 13,
+    "MEAN": 1,
+    "FULLY_CONNECTED": 1,
+    "LOGISTIC": 1
+  },
+  "dtypes": {
+    "<class 'numpy.int8'>": 61,
+    "<class 'numpy.int32'>": 33
+  },
+  "layers": [
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_0/Conv2D",
+      "weight_shape": [
+        32,
+        3,
+        3,
+        1
+      ],
+      "weight_scales": 32,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.04846632108092308,
+      "output_scale": 0.019327370449900627
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_1/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        32
+      ],
+      "weight_scales": 32,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.019327370449900627,
+      "output_scale": 0.01940455287694931
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_2/Conv2D",
+      "weight_shape": [
+        64,
+        1,
+        1,
+        32
+      ],
+      "weight_scales": 64,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.01940455287694931,
+      "output_scale": 0.014962798915803432
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_3/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        64
+      ],
+      "weight_scales": 64,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.014962798915803432,
+      "output_scale": 0.017989302054047585
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_4/Conv2D",
+      "weight_shape": [
+        128,
+        1,
+        1,
+        64
+      ],
+      "weight_scales": 128,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.017989302054047585,
+      "output_scale": 0.01884506642818451
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_5/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        128
+      ],
+      "weight_scales": 128,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.01884506642818451,
+      "output_scale": 0.014067063108086586
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_6/Conv2D",
+      "weight_shape": [
+        128,
+        1,
+        1,
+        128
+      ],
+      "weight_scales": 128,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.014067063108086586,
+      "output_scale": 0.014253762550652027
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_7/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        128
+      ],
+      "weight_scales": 128,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.014253762550652027,
+      "output_scale": 0.01435471884906292
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_8/Conv2D",
+      "weight_shape": [
+        256,
+        1,
+        1,
+        128
+      ],
+      "weight_scales": 256,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.01435471884906292,
+      "output_scale": 0.019266752526164055
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_9/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        256
+      ],
+      "weight_scales": 256,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.019266752526164055,
+      "output_scale": 0.010467673651874065
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_10/Conv2D",
+      "weight_shape": [
+        256,
+        1,
+        1,
+        256
+      ],
+      "weight_scales": 256,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.010467673651874065,
+      "output_scale": 0.014585206285119057
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_11/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        256
+      ],
+      "weight_scales": 256,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.014585206285119057,
+      "output_scale": 0.010105780325829983
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_12/Conv2D",
+      "weight_shape": [
+        512,
+        1,
+        1,
+        256
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.010105780325829983,
+      "output_scale": 0.014407718554139137
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_13/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.014407718554139137,
+      "output_scale": 0.010325205512344837
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_14/Conv2D",
+      "weight_shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.010325205512344837,
+      "output_scale": 0.01583295315504074
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_15/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.01583295315504074,
+      "output_scale": 0.008711587637662888
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_16/Conv2D",
+      "weight_shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.008711587637662888,
+      "output_scale": 0.026137810200452805
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_17/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.026137810200452805,
+      "output_scale": 0.01853640377521515
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_18/Conv2D",
+      "weight_shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.01853640377521515,
+      "output_scale": 0.02542690932750702
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_19/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.02542690932750702,
+      "output_scale": 0.01735701598227024
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_20/Conv2D",
+      "weight_shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.01735701598227024,
+      "output_scale": 0.043204568326473236
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_21/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.043204568326473236,
+      "output_scale": 0.01844666711986065
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_22/Conv2D",
+      "weight_shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.01844666711986065,
+      "output_scale": 0.0670875534415245
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_23/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "weight_scales": 512,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.0670875534415245,
+      "output_scale": 0.03766646236181259
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_24/Conv2D",
+      "weight_shape": [
+        1024,
+        1,
+        1,
+        512
+      ],
+      "weight_scales": 1024,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.03766646236181259,
+      "output_scale": 0.024518195539712906
+    },
+    {
+      "op": "DEPTHWISE_CONV_2D",
+      "weight": "model_3/equalized_25/depthwise",
+      "weight_shape": [
+        1,
+        3,
+        3,
+        1024
+      ],
+      "weight_scales": 1024,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.024518195539712906,
+      "output_scale": 0.020679570734500885
+    },
+    {
+      "op": "CONV_2D",
+      "weight": "model_3/equalized_26/Conv2D",
+      "weight_shape": [
+        1024,
+        1,
+        1,
+        1024
+      ],
+      "weight_scales": 1024,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.020679570734500885,
+      "output_scale": 0.022299526259303093
+    },
+    {
+      "op": "FULLY_CONNECTED",
+      "weight": "model_3/dense_3/MatMul",
+      "weight_shape": [
+        521,
+        1024
+      ],
+      "weight_scales": 1,
+      "weight_zero_points": [
+        0
+      ],
+      "bias_dtype": "<class 'numpy.int32'>",
+      "bias_scale_relative_error": 0.0,
+      "input_scale": 0.019806157797574997,
+      "output_scale": 0.0625
+    }
+  ],
+  "raw_release_quantization_diffs": [
+    {
+      "index": 88,
+      "name": "model_3/dense_3/MatMul;model_3/dense_3/BiasAdd",
+      "release": [
+        0.0625,
+        0
+      ],
+      "raw": [
+        2.862940549850464,
+        101
+      ]
+    }
+  ],
+  "raw_release_constant_buffers_identical": true,
+  "input_quantization": [
+    0.04846632108092308,
+    15
+  ],
+  "output_quantization": [
+    0.00390625,
+    -128
+  ],
+  "tensorflow": "2.15.1",
+  "python": "3.11.9"
+}

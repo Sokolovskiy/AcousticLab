@@ -1,0 +1,59 @@
+{
+  "reason": "Legacy FSD validation manifests use fname; these ESC excerpts share earlier validation first sources despite different PCM",
+  "excluded_source_indices": [
+    521,
+    531,
+    540,
+    556,
+    557
+  ],
+  "excluded_sources": [
+    {
+      "index": 521,
+      "source_id": "234335",
+      "evidence": [
+        "reports\\fsd50k-thresholds\\validation-data.json",
+        "reports\\fsd50k-thresholds\\validation-inference.json"
+      ]
+    },
+    {
+      "index": 531,
+      "source_id": "249937",
+      "evidence": [
+        "reports\\fsd50k-thresholds\\validation-data.json",
+        "reports\\fsd50k-thresholds\\validation-inference.json"
+      ]
+    },
+    {
+      "index": 540,
+      "source_id": "98676",
+      "evidence": [
+        "reports\\fsd50k-thresholds\\validation-data.json",
+        "reports\\fsd50k-thresholds\\validation-inference.json"
+      ]
+    },
+    {
+      "index": 556,
+      "source_id": "260432",
+      "evidence": [
+        "reports\\fsd50k-thresholds\\validation-data.json",
+        "reports\\fsd50k-thresholds\\validation-inference.json"
+      ]
+    },
+    {
+      "index": 557,
+      "source_id": "260434",
+      "evidence": [
+        "reports\\fsd50k-thresholds\\validation-data.json",
+        "reports\\fsd50k-thresholds\\validation-inference.json"
+      ]
+    }
+  ],
+  "excluded_before_source_predictions": true,
+  "plan_unchanged": true,
+  "plan_sha256": "8c1af785381edf18b4491b1b1f0e0b662bb758eac2d87fc018293a7c4609c677",
+  "primary_fsd": 520,
+  "primary_esc": 55,
+  "temporal_diagnostic": 30,
+  "policy": "Excluded sources remain as quarantined raw evidence; exclude from all reported quality/numerical/distribution/error aggregates"
+}

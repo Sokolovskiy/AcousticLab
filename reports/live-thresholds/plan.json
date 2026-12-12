@@ -1,0 +1,1639 @@
+{
+  "version": 1,
+  "source": {
+    "repo": "enyoukai/AudioSet-Strong",
+    "revision": "e73e1318430f2ce3fce12cfd26229b0be203642e",
+    "assets": [
+      {
+        "file": "train-00000-of-00216.parquet",
+        "url": "https://huggingface.co/datasets/enyoukai/AudioSet-Strong/resolve/e73e1318430f2ce3fce12cfd26229b0be203642e/data/train-00000-of-00216.parquet",
+        "sha256": "2a94730e41a90895ff9b545adb3e28db0c5ff184e6516d8a69ace4227a7ad85e",
+        "bytes": 470633801
+      },
+      {
+        "file": "test-00000-of-00039.parquet",
+        "url": "https://huggingface.co/datasets/enyoukai/AudioSet-Strong/resolve/e73e1318430f2ce3fce12cfd26229b0be203642e/data/test-00000-of-00039.parquet",
+        "sha256": "c0a43dd982f790ff54e29e5a7ed27c9a979ce9c433afe6732798041e68da880b",
+        "bytes": 491219132
+      },
+      {
+        "file": "audioset_train_strong.tsv",
+        "url": "https://storage.googleapis.com/us_audioset/youtube_corpus/strong/audioset_train_strong.tsv",
+        "sha256": "29e4646c847c0285cde744cf884843de1fbb647fc24762eb2b244628d276c92b",
+        "bytes": 37712757
+      },
+      {
+        "file": "audioset_eval_strong.tsv",
+        "url": "https://storage.googleapis.com/us_audioset/youtube_corpus/strong/audioset_eval_strong.tsv",
+        "sha256": "ffda064647a3e7c7eb473d5fcde944f4800c5ce3a7c1f3dfcf131b95dcd30f60",
+        "bytes": 5618305
+      },
+      {
+        "file": "ontology.json",
+        "url": "https://raw.githubusercontent.com/audioset/ontology/master/ontology.json",
+        "sha256": "9c685f4403eecc3ca9be37fd7285cf212feaaea6ff7229d3e7ca89e0d1f2d15d",
+        "bytes": 342780
+      }
+    ]
+  },
+  "selected_shards": {
+    "validation": "train-00000-of-00216.parquet",
+    "test": "test-00000-of-00039.parquet"
+  },
+  "sampling": "All usable rows in shard 00000 for each original split, fixed before predictions; not the full AudioSet benchmark.",
+  "capture_rate": 48000,
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "target": "Any positive-duration intersection between actual source window and an original temporal event; ancestor propagation.",
+  "partial_tail": "Excluded: live calibration uses complete windows only.",
+  "classes": [
+    {
+      "mid": "/g/122z_qxw",
+      "name": "Firecracker"
+    },
+    {
+      "mid": "/m/01280g",
+      "name": "Wild animals"
+    },
+    {
+      "mid": "/m/012f08",
+      "name": "Motor vehicle (road)"
+    },
+    {
+      "mid": "/m/012n7d",
+      "name": "Ambulance (siren)"
+    },
+    {
+      "mid": "/m/012ndj",
+      "name": "Fire engine, fire truck (siren)"
+    },
+    {
+      "mid": "/m/012xff",
+      "name": "Toothbrush"
+    },
+    {
+      "mid": "/m/0130jx",
+      "name": "Sink (filling or washing)"
+    },
+    {
+      "mid": "/m/014yck",
+      "name": "Aircraft engine"
+    },
+    {
+      "mid": "/m/014zdl",
+      "name": "Explosion"
+    },
+    {
+      "mid": "/m/015jpf",
+      "name": "Dial tone"
+    },
+    {
+      "mid": "/m/015lz1",
+      "name": "Singing"
+    },
+    {
+      "mid": "/m/015p6",
+      "name": "Bird"
+    },
+    {
+      "mid": "/m/018w8",
+      "name": "Basketball bounce"
+    },
+    {
+      "mid": "/m/0195fx",
+      "name": "Subway, metro, underground"
+    },
+    {
+      "mid": "/m/0199g",
+      "name": "Bicycle"
+    },
+    {
+      "mid": "/m/019jd",
+      "name": "Boat, Water vehicle"
+    },
+    {
+      "mid": "/m/01b82r",
+      "name": "Sawing"
+    },
+    {
+      "mid": "/m/01b9nn",
+      "name": "Reverberation"
+    },
+    {
+      "mid": "/m/01b_21",
+      "name": "Cough"
+    },
+    {
+      "mid": "/m/01bjv",
+      "name": "Bus"
+    },
+    {
+      "mid": "/m/01d380",
+      "name": "Drill"
+    },
+    {
+      "mid": "/m/01d3sd",
+      "name": "Snoring"
+    },
+    {
+      "mid": "/m/01g50p",
+      "name": "Railroad car, train wagon"
+    },
+    {
+      "mid": "/m/01g90h",
+      "name": "Stomach rumble"
+    },
+    {
+      "mid": "/m/01h3n",
+      "name": "Bee, wasp, etc."
+    },
+    {
+      "mid": "/m/01h82_",
+      "name": "Engine knocking"
+    },
+    {
+      "mid": "/m/01h8n0",
+      "name": "Conversation"
+    },
+    {
+      "mid": "/m/01hnzm",
+      "name": "Ringtone"
+    },
+    {
+      "mid": "/m/01hsr_",
+      "name": "Sneeze"
+    },
+    {
+      "mid": "/m/01j3sz",
+      "name": "Laughter"
+    },
+    {
+      "mid": "/m/01j4z9",
+      "name": "Chainsaw"
+    },
+    {
+      "mid": "/m/01jg02",
+      "name": "Heart sounds, heartbeat"
+    },
+    {
+      "mid": "/m/01jnbd",
+      "name": "Echo"
+    },
+    {
+      "mid": "/m/01jt3m",
+      "name": "Toilet flush"
+    },
+    {
+      "mid": "/m/01lsmm",
+      "name": "Scissors"
+    },
+    {
+      "mid": "/m/01m2v",
+      "name": "Computer keyboard"
+    },
+    {
+      "mid": "/m/01m4t",
+      "name": "Printer"
+    },
+    {
+      "mid": "/m/01rd7k",
+      "name": "Turkey"
+    },
+    {
+      "mid": "/m/01s0vc",
+      "name": "Zipper (clothing)"
+    },
+    {
+      "mid": "/m/01swy6",
+      "name": "Yodeling"
+    },
+    {
+      "mid": "/m/01v_m0",
+      "name": "Sine wave"
+    },
+    {
+      "mid": "/m/01w250",
+      "name": "Whistling"
+    },
+    {
+      "mid": "/m/01x3z",
+      "name": "Clock"
+    },
+    {
+      "mid": "/m/01xq0k1",
+      "name": "Cattle, bovinae"
+    },
+    {
+      "mid": "/m/01y3hg",
+      "name": "Smoke detector, smoke alarm"
+    },
+    {
+      "mid": "/m/01yg9g",
+      "name": "Lawn mower"
+    },
+    {
+      "mid": "/m/01yrx",
+      "name": "Cat"
+    },
+    {
+      "mid": "/m/01z47d",
+      "name": "Busy signal"
+    },
+    {
+      "mid": "/m/01z5f",
+      "name": "Canidae, dogs, wolves"
+    },
+    {
+      "mid": "/m/020bb7",
+      "name": "Bird vocalization, bird call, bird song"
+    },
+    {
+      "mid": "/m/023pjk",
+      "name": "Cutlery, silverware"
+    },
+    {
+      "mid": "/m/023vsd",
+      "name": "Sanding"
+    },
+    {
+      "mid": "/m/0242l",
+      "name": "Coin (dropping)"
+    },
+    {
+      "mid": "/m/024dl",
+      "name": "Cash register"
+    },
+    {
+      "mid": "/m/025_jnm",
+      "name": "Finger snapping"
+    },
+    {
+      "mid": "/m/025rv6n",
+      "name": "Fowl"
+    },
+    {
+      "mid": "/m/025wky1",
+      "name": "Air conditioning"
+    },
+    {
+      "mid": "/m/0261r1",
+      "name": "Babbling"
+    },
+    {
+      "mid": "/m/0284vy3",
+      "name": "Train horn"
+    },
+    {
+      "mid": "/m/028ght",
+      "name": "Applause"
+    },
+    {
+      "mid": "/m/02_41",
+      "name": "Fire"
+    },
+    {
+      "mid": "/m/02_nn",
+      "name": "Fart"
+    },
+    {
+      "mid": "/m/02bm9n",
+      "name": "Ratchet, pawl"
+    },
+    {
+      "mid": "/m/02c8p",
+      "name": "Telephone dialing, DTMF"
+    },
+    {
+      "mid": "/m/02dgv",
+      "name": "Door"
+    },
+    {
+      "mid": "/m/02fs_r",
+      "name": "Beep, bleep"
+    },
+    {
+      "mid": "/m/02fxyj",
+      "name": "Humming"
+    },
+    {
+      "mid": "/m/02g901",
+      "name": "Electric shaver, electric razor"
+    },
+    {
+      "mid": "/m/02jz0l",
+      "name": "Water tap, faucet"
+    },
+    {
+      "mid": "/m/02l6bg",
+      "name": "Propeller, airscrew"
+    },
+    {
+      "mid": "/m/02mfyn",
+      "name": "Car alarm"
+    },
+    {
+      "mid": "/m/02mk9",
+      "name": "Engine"
+    },
+    {
+      "mid": "/m/02p01q",
+      "name": "Filing (rasp)"
+    },
+    {
+      "mid": "/m/02p3nc",
+      "name": "Hiccup"
+    },
+    {
+      "mid": "/m/02pjr4",
+      "name": "Blender"
+    },
+    {
+      "mid": "/m/02qldy",
+      "name": "Narration, monologue"
+    },
+    {
+      "mid": "/m/02rhddq",
+      "name": "Reversing beeps"
+    },
+    {
+      "mid": "/m/02rlv9",
+      "name": "Motorboat, speedboat"
+    },
+    {
+      "mid": "/m/02rr_",
+      "name": "Effects unit"
+    },
+    {
+      "mid": "/m/02rtxlg",
+      "name": "Whispering"
+    },
+    {
+      "mid": "/m/02x984l",
+      "name": "Mechanical fan"
+    },
+    {
+      "mid": "/m/02y_763",
+      "name": "Sliding door"
+    },
+    {
+      "mid": "/m/02yds9",
+      "name": "Purr"
+    },
+    {
+      "mid": "/m/02z32qm",
+      "name": "Fusillade"
+    },
+    {
+      "mid": "/m/030rvx",
+      "name": "Buzzer"
+    },
+    {
+      "mid": "/m/0316dw",
+      "name": "Typing"
+    },
+    {
+      "mid": "/m/032n05",
+      "name": "Whale vocalization"
+    },
+    {
+      "mid": "/m/032s66",
+      "name": "Gunshot, gunfire"
+    },
+    {
+      "mid": "/m/034srq",
+      "name": "Waves, surf"
+    },
+    {
+      "mid": "/m/039jq",
+      "name": "Glass"
+    },
+    {
+      "mid": "/m/03cczk",
+      "name": "Chewing, mastication"
+    },
+    {
+      "mid": "/m/03cl9h",
+      "name": "Ice cream truck, ice cream van"
+    },
+    {
+      "mid": "/m/03dnzn",
+      "name": "Bathtub (filling or washing)"
+    },
+    {
+      "mid": "/m/03fwl",
+      "name": "Goat"
+    },
+    {
+      "mid": "/m/03j1ly",
+      "name": "Emergency vehicle"
+    },
+    {
+      "mid": "/m/03k3r",
+      "name": "Horse"
+    },
+    {
+      "mid": "/m/03kmc9",
+      "name": "Siren"
+    },
+    {
+      "mid": "/m/03l9g",
+      "name": "Hammer"
+    },
+    {
+      "mid": "/m/03m9d0z",
+      "name": "Wind"
+    },
+    {
+      "mid": "/m/03p19w",
+      "name": "Jackhammer"
+    },
+    {
+      "mid": "/m/03q5_w",
+      "name": "Burping, eructation"
+    },
+    {
+      "mid": "/m/03qc9zr",
+      "name": "Screaming"
+    },
+    {
+      "mid": "/m/03qtwd",
+      "name": "Crowd"
+    },
+    {
+      "mid": "/m/03v3yw",
+      "name": "Keys jangling"
+    },
+    {
+      "mid": "/m/03vt0",
+      "name": "Insect"
+    },
+    {
+      "mid": "/m/03wvsk",
+      "name": "Hair dryer"
+    },
+    {
+      "mid": "/m/03wwcy",
+      "name": "Doorbell"
+    },
+    {
+      "mid": "/m/04229",
+      "name": "Jet engine"
+    },
+    {
+      "mid": "/m/0463cq4",
+      "name": "Crying, sobbing"
+    },
+    {
+      "mid": "/m/046dlr",
+      "name": "Alarm clock"
+    },
+    {
+      "mid": "/m/04_sv",
+      "name": "Motorcycle"
+    },
+    {
+      "mid": "/m/04brg2",
+      "name": "Dishes, pots, and pans"
+    },
+    {
+      "mid": "/m/04cvmfc",
+      "name": "Roar"
+    },
+    {
+      "mid": "/m/04fgwm",
+      "name": "Electric toothbrush"
+    },
+    {
+      "mid": "/m/04fq5q",
+      "name": "Foghorn"
+    },
+    {
+      "mid": "/m/04gxbd",
+      "name": "Power windows, electric windows"
+    },
+    {
+      "mid": "/m/04k94",
+      "name": "Liquid"
+    },
+    {
+      "mid": "/m/04qvtq",
+      "name": "Police car (siren)"
+    },
+    {
+      "mid": "/m/04rlf",
+      "name": "Music"
+    },
+    {
+      "mid": "/m/04rmv",
+      "name": "Mouse"
+    },
+    {
+      "mid": "/m/04s8yn",
+      "name": "Crow"
+    },
+    {
+      "mid": "/m/04zjc",
+      "name": "Machine gun"
+    },
+    {
+      "mid": "/m/04zmvq",
+      "name": "Train whistle"
+    },
+    {
+      "mid": "/m/053hz1",
+      "name": "Cheering"
+    },
+    {
+      "mid": "/m/056ks2",
+      "name": "Rowboat, canoe, kayak"
+    },
+    {
+      "mid": "/m/05_wcq",
+      "name": "Bird flight, flapping wings"
+    },
+    {
+      "mid": "/m/05kq4",
+      "name": "Ocean"
+    },
+    {
+      "mid": "/m/05rj2",
+      "name": "Shuffling cards"
+    },
+    {
+      "mid": "/m/05tny_",
+      "name": "Bark"
+    },
+    {
+      "mid": "/m/05x_td",
+      "name": "Air horn, truck horn"
+    },
+    {
+      "mid": "/m/05zc1",
+      "name": "Pulleys"
+    },
+    {
+      "mid": "/m/0642b4",
+      "name": "Cupboard open or close"
+    },
+    {
+      "mid": "/m/068hy",
+      "name": "Domestic animals, pets"
+    },
+    {
+      "mid": "/m/068zj",
+      "name": "Pig"
+    },
+    {
+      "mid": "/m/06_fw",
+      "name": "Skateboard"
+    },
+    {
+      "mid": "/m/06_y0by",
+      "name": "Environmental noise"
+    },
+    {
+      "mid": "/m/06bxc",
+      "name": "Rapping"
+    },
+    {
+      "mid": "/m/06bz3",
+      "name": "Radio"
+    },
+    {
+      "mid": "/m/06d_3",
+      "name": "Rail transport"
+    },
+    {
+      "mid": "/m/06h7j",
+      "name": "Run"
+    },
+    {
+      "mid": "/m/06hck5",
+      "name": "Steam whistle"
+    },
+    {
+      "mid": "/m/06hps",
+      "name": "Rodents, rats, mice"
+    },
+    {
+      "mid": "/m/06mb1",
+      "name": "Rain"
+    },
+    {
+      "mid": "/m/06q74",
+      "name": "Ship"
+    },
+    {
+      "mid": "/m/06wzb",
+      "name": "Steam"
+    },
+    {
+      "mid": "/m/06xkwv",
+      "name": "Mains hum"
+    },
+    {
+      "mid": "/m/073cg4",
+      "name": "Cap gun"
+    },
+    {
+      "mid": "/m/078jl",
+      "name": "Snake"
+    },
+    {
+      "mid": "/m/0790c",
+      "name": "Sonar"
+    },
+    {
+      "mid": "/m/07bgp",
+      "name": "Sheep"
+    },
+    {
+      "mid": "/m/07bjf",
+      "name": "Single-lens reflex camera"
+    },
+    {
+      "mid": "/m/07c52",
+      "name": "Television"
+    },
+    {
+      "mid": "/m/07cx4",
+      "name": "Telephone"
+    },
+    {
+      "mid": "/m/07jdr",
+      "name": "Train"
+    },
+    {
+      "mid": "/m/07k1x",
+      "name": "Tools"
+    },
+    {
+      "mid": "/m/07m2kt",
+      "name": "Chorus effect"
+    },
+    {
+      "mid": "/m/07mzm6",
+      "name": "Wheeze"
+    },
+    {
+      "mid": "/m/07p6fty",
+      "name": "Shout"
+    },
+    {
+      "mid": "/m/07p6mqd",
+      "name": "Slosh"
+    },
+    {
+      "mid": "/m/07p78v5",
+      "name": "Zing"
+    },
+    {
+      "mid": "/m/07p7b8y",
+      "name": "Fill (with liquid)"
+    },
+    {
+      "mid": "/m/07p9k1k",
+      "name": "Sizzle"
+    },
+    {
+      "mid": "/m/07pb8fc",
+      "name": "Idling"
+    },
+    {
+      "mid": "/m/07pbtc8",
+      "name": "Walk, footsteps"
+    },
+    {
+      "mid": "/m/07pc8lb",
+      "name": "Breaking"
+    },
+    {
+      "mid": "/m/07pczhz",
+      "name": "Chop"
+    },
+    {
+      "mid": "/m/07pdhp0",
+      "name": "Biting"
+    },
+    {
+      "mid": "/m/07pdjhy",
+      "name": "Rub"
+    },
+    {
+      "mid": "/m/07pggtn",
+      "name": "Chirp, tweet"
+    },
+    {
+      "mid": "/m/07phhsh",
+      "name": "Rumble"
+    },
+    {
+      "mid": "/m/07phxs1",
+      "name": "Ding"
+    },
+    {
+      "mid": "/m/07pjjrj",
+      "name": "Smash, crash"
+    },
+    {
+      "mid": "/m/07pjwq1",
+      "name": "Buzz"
+    },
+    {
+      "mid": "/m/07pl1bw",
+      "name": "Splinter"
+    },
+    {
+      "mid": "/m/07plct2",
+      "name": "Crushing"
+    },
+    {
+      "mid": "/m/07plz5l",
+      "name": "Sigh"
+    },
+    {
+      "mid": "/m/07pn_8q",
+      "name": "Chopping (food)"
+    },
+    {
+      "mid": "/m/07pp8cl",
+      "name": "Telephone bell ringing"
+    },
+    {
+      "mid": "/m/07pp_mv",
+      "name": "Alarm"
+    },
+    {
+      "mid": "/m/07ppn3j",
+      "name": "Sniff"
+    },
+    {
+      "mid": "/m/07pqc89",
+      "name": "Trickle, dribble"
+    },
+    {
+      "mid": "/m/07pqn27",
+      "name": "Bouncing"
+    },
+    {
+      "mid": "/m/07prgkl",
+      "name": "Pour"
+    },
+    {
+      "mid": "/m/07pt_g0",
+      "name": "Pulse"
+    },
+    {
+      "mid": "/m/07ptfmf",
+      "name": "Stir"
+    },
+    {
+      "mid": "/m/07ptzwd",
+      "name": "Pump (liquid)"
+    },
+    {
+      "mid": "/m/07pws3f",
+      "name": "Bang"
+    },
+    {
+      "mid": "/m/07pxg6y",
+      "name": "Eruption"
+    },
+    {
+      "mid": "/m/07pyf11",
+      "name": "Flap"
+    },
+    {
+      "mid": "/m/07pyy8b",
+      "name": "Pant"
+    },
+    {
+      "mid": "/m/07pzfmf",
+      "name": "Crackle"
+    },
+    {
+      "mid": "/m/07q0h5t",
+      "name": "Bleat"
+    },
+    {
+      "mid": "/m/07q0yl5",
+      "name": "Snort"
+    },
+    {
+      "mid": "/m/07q2z82",
+      "name": "Accelerating, revving, vroom"
+    },
+    {
+      "mid": "/m/07q4ntr",
+      "name": "Bellow"
+    },
+    {
+      "mid": "/m/07q5rw0",
+      "name": "Neigh, whinny"
+    },
+    {
+      "mid": "/m/07q6cd_",
+      "name": "Squeak"
+    },
+    {
+      "mid": "/m/07q7njn",
+      "name": "Chink, clink"
+    },
+    {
+      "mid": "/m/07qb_dv",
+      "name": "Scratch"
+    },
+    {
+      "mid": "/m/07qc9xj",
+      "name": "Clicking"
+    },
+    {
+      "mid": "/m/07qcpgn",
+      "name": "Tap"
+    },
+    {
+      "mid": "/m/07qcx4z",
+      "name": "Tearing"
+    },
+    {
+      "mid": "/m/07qdb04",
+      "name": "Quack"
+    },
+    {
+      "mid": "/m/07qf0zm",
+      "name": "Howl"
+    },
+    {
+      "mid": "/m/07qfgpx",
+      "name": "Jingle, tinkle"
+    },
+    {
+      "mid": "/m/07qfr4h",
+      "name": "Hubbub, speech noise, speech babble"
+    },
+    {
+      "mid": "/m/07qh7jl",
+      "name": "Creak"
+    },
+    {
+      "mid": "/m/07qjznl",
+      "name": "Tick-tock"
+    },
+    {
+      "mid": "/m/07qjznt",
+      "name": "Tick"
+    },
+    {
+      "mid": "/m/07qlf79",
+      "name": "Spray"
+    },
+    {
+      "mid": "/m/07qlwh6",
+      "name": "Squish"
+    },
+    {
+      "mid": "/m/07qmpdm",
+      "name": "Clatter"
+    },
+    {
+      "mid": "/m/07qn4z3",
+      "name": "Rattle"
+    },
+    {
+      "mid": "/m/07qn5dc",
+      "name": "Crowing, cock-a-doodle-doo"
+    },
+    {
+      "mid": "/m/07qnq_y",
+      "name": "Thump, thud"
+    },
+    {
+      "mid": "/m/07qqyl4",
+      "name": "Boom"
+    },
+    {
+      "mid": "/m/07qrkrw",
+      "name": "Meow"
+    },
+    {
+      "mid": "/m/07qs1cx",
+      "name": "Crack"
+    },
+    {
+      "mid": "/m/07qsvvw",
+      "name": "Burst, pop"
+    },
+    {
+      "mid": "/m/07qv4k0",
+      "name": "Scrape"
+    },
+    {
+      "mid": "/m/07qv_x_",
+      "name": "Shuffle"
+    },
+    {
+      "mid": "/m/07qw_06",
+      "name": "Wail, moan"
+    },
+    {
+      "mid": "/m/07qwdck",
+      "name": "Ping"
+    },
+    {
+      "mid": "/m/07qwf61",
+      "name": "Honk"
+    },
+    {
+      "mid": "/m/07qwyj0",
+      "name": "Rustle"
+    },
+    {
+      "mid": "/m/07qyrcz",
+      "name": "Plop"
+    },
+    {
+      "mid": "/m/07qz6j3",
+      "name": "Whimper"
+    },
+    {
+      "mid": "/m/07r04",
+      "name": "Truck"
+    },
+    {
+      "mid": "/m/07r10fb",
+      "name": "Raindrop"
+    },
+    {
+      "mid": "/m/07r4gkf",
+      "name": "Patter"
+    },
+    {
+      "mid": "/m/07r4k75",
+      "name": "Grunt"
+    },
+    {
+      "mid": "/m/07r4wb8",
+      "name": "Knock"
+    },
+    {
+      "mid": "/m/07r5c2p",
+      "name": "Caw"
+    },
+    {
+      "mid": "/m/07r5v4s",
+      "name": "Drip"
+    },
+    {
+      "mid": "/m/07r660_",
+      "name": "Giggle"
+    },
+    {
+      "mid": "/m/07r67yg",
+      "name": "Ding-dong"
+    },
+    {
+      "mid": "/m/07r81j2",
+      "name": "Caterwaul"
+    },
+    {
+      "mid": "/m/07r_25d",
+      "name": "Coo"
+    },
+    {
+      "mid": "/m/07r_80w",
+      "name": "Hoot"
+    },
+    {
+      "mid": "/m/07r_k2n",
+      "name": "Yip"
+    },
+    {
+      "mid": "/m/07rbp7_",
+      "name": "Whip"
+    },
+    {
+      "mid": "/m/07rc7d9",
+      "name": "Bow-wow"
+    },
+    {
+      "mid": "/m/07rcgpl",
+      "name": "Hum"
+    },
+    {
+      "mid": "/m/07rdhzs",
+      "name": "Whack, thwack"
+    },
+    {
+      "mid": "/m/07rgkc5",
+      "name": "Static"
+    },
+    {
+      "mid": "/m/07rgt08",
+      "name": "Chuckle, chortle"
+    },
+    {
+      "mid": "/m/07rjwbb",
+      "name": "Hiss"
+    },
+    {
+      "mid": "/m/07rjzl8",
+      "name": "Slam"
+    },
+    {
+      "mid": "/m/07rn7sz",
+      "name": "Shatter"
+    },
+    {
+      "mid": "/m/07rpkh9",
+      "name": "Moo"
+    },
+    {
+      "mid": "/m/07rqsjt",
+      "name": "Whoosh, swoosh, swish"
+    },
+    {
+      "mid": "/m/07rrh0c",
+      "name": "Thunk"
+    },
+    {
+      "mid": "/m/07rrlb6",
+      "name": "Splash, splatter"
+    },
+    {
+      "mid": "/m/07rv4dm",
+      "name": "Clang"
+    },
+    {
+      "mid": "/m/07rv9rh",
+      "name": "Clip-clop"
+    },
+    {
+      "mid": "/m/07rwj3x",
+      "name": "Whoop"
+    },
+    {
+      "mid": "/m/07rwm0c",
+      "name": "Clickety-clack"
+    },
+    {
+      "mid": "/m/07ryjzk",
+      "name": "Slap, smack"
+    },
+    {
+      "mid": "/m/07s02z0",
+      "name": "Squeal"
+    },
+    {
+      "mid": "/m/07s04w4",
+      "name": "Snicker"
+    },
+    {
+      "mid": "/m/07s0dtb",
+      "name": "Gasp"
+    },
+    {
+      "mid": "/m/07s12q4",
+      "name": "Crunch"
+    },
+    {
+      "mid": "/m/07s2xch",
+      "name": "Groan"
+    },
+    {
+      "mid": "/m/07s34ls",
+      "name": "Whir"
+    },
+    {
+      "mid": "/m/07s8j8t",
+      "name": "Roll"
+    },
+    {
+      "mid": "/m/07sq110",
+      "name": "Belly laugh"
+    },
+    {
+      "mid": "/m/07sr1lc",
+      "name": "Yell"
+    },
+    {
+      "mid": "/m/07st88b",
+      "name": "Croak"
+    },
+    {
+      "mid": "/m/07st89h",
+      "name": "Cluck"
+    },
+    {
+      "mid": "/m/07svc2k",
+      "name": "Gobble"
+    },
+    {
+      "mid": "/m/07swgks",
+      "name": "Gurgling"
+    },
+    {
+      "mid": "/m/07sx8x_",
+      "name": "Squawk"
+    },
+    {
+      "mid": "/m/07szfh9",
+      "name": "Cacophony"
+    },
+    {
+      "mid": "/m/07yv9",
+      "name": "Vehicle"
+    },
+    {
+      "mid": "/m/081rb",
+      "name": "Writing"
+    },
+    {
+      "mid": "/m/0838f",
+      "name": "Water"
+    },
+    {
+      "mid": "/m/083vt",
+      "name": "Wood"
+    },
+    {
+      "mid": "/m/08j51y",
+      "name": "Dental drill, dentist's drill"
+    },
+    {
+      "mid": "/m/0912c9",
+      "name": "Vehicle horn, car horn, honking"
+    },
+    {
+      "mid": "/m/0939n_",
+      "name": "Gargling"
+    },
+    {
+      "mid": "/m/096m7z",
+      "name": "Noise"
+    },
+    {
+      "mid": "/m/09b5t",
+      "name": "Chicken, rooster"
+    },
+    {
+      "mid": "/m/09ct_",
+      "name": "Helicopter"
+    },
+    {
+      "mid": "/m/09d5_",
+      "name": "Owl"
+    },
+    {
+      "mid": "/m/09ddx",
+      "name": "Duck"
+    },
+    {
+      "mid": "/m/09f96",
+      "name": "Mosquito"
+    },
+    {
+      "mid": "/m/09ld4",
+      "name": "Frog"
+    },
+    {
+      "mid": "/m/09x0r",
+      "name": "Speech"
+    },
+    {
+      "mid": "/m/09xqv",
+      "name": "Cricket"
+    },
+    {
+      "mid": "/m/0_1c",
+      "name": "Artillery fire"
+    },
+    {
+      "mid": "/m/0_ksk",
+      "name": "Power tool"
+    },
+    {
+      "mid": "/m/0b_fwt",
+      "name": "Electronic tuner"
+    },
+    {
+      "mid": "/m/0brhx",
+      "name": "Speech synthesizer"
+    },
+    {
+      "mid": "/m/0bt9lr",
+      "name": "Dog"
+    },
+    {
+      "mid": "/m/0btp2",
+      "name": "Traffic noise, roadway noise"
+    },
+    {
+      "mid": "/m/0c1dj",
+      "name": "Sound effect"
+    },
+    {
+      "mid": "/m/0c2wf",
+      "name": "Typewriter"
+    },
+    {
+      "mid": "/m/0c3f7m",
+      "name": "Fire alarm"
+    },
+    {
+      "mid": "/m/0cdnk",
+      "name": "Roaring cats (lions, tigers)"
+    },
+    {
+      "mid": "/m/0ch8v",
+      "name": "Livestock, farm animals, working animals"
+    },
+    {
+      "mid": "/m/0chx_",
+      "name": "White noise"
+    },
+    {
+      "mid": "/m/0cmf2",
+      "name": "Fixed-wing aircraft, airplane"
+    },
+    {
+      "mid": "/m/0d31p",
+      "name": "Vacuum cleaner"
+    },
+    {
+      "mid": "/m/0dbvp",
+      "name": "Goose"
+    },
+    {
+      "mid": "/m/0dgbq",
+      "name": "Civil defense siren"
+    },
+    {
+      "mid": "/m/0dl83",
+      "name": "Arrow"
+    },
+    {
+      "mid": "/m/0dl9sf8",
+      "name": "Throat clearing"
+    },
+    {
+      "mid": "/m/0dv3j",
+      "name": "Boiling"
+    },
+    {
+      "mid": "/m/0dv5r",
+      "name": "Camera"
+    },
+    {
+      "mid": "/m/0dxrf",
+      "name": "Frying (food)"
+    },
+    {
+      "mid": "/m/0fqfqc",
+      "name": "Drawer open or close"
+    },
+    {
+      "mid": "/m/0fx9l",
+      "name": "Microwave oven"
+    },
+    {
+      "mid": "/m/0g12c5",
+      "name": "Distortion"
+    },
+    {
+      "mid": "/m/0g6b5",
+      "name": "Fireworks"
+    },
+    {
+      "mid": "/m/0ghcn6",
+      "name": "Growling"
+    },
+    {
+      "mid": "/m/0gvgw0",
+      "name": "Air brake"
+    },
+    {
+      "mid": "/m/0h0rv",
+      "name": "Pigeon, dove"
+    },
+    {
+      "mid": "/m/0h2mp",
+      "name": "Fly, housefly"
+    },
+    {
+      "mid": "/m/0h9mv",
+      "name": "Tire squeal"
+    },
+    {
+      "mid": "/m/0hdsk",
+      "name": "Chirp tone"
+    },
+    {
+      "mid": "/m/0hsrw",
+      "name": "Sailboat, sailing ship"
+    },
+    {
+      "mid": "/m/0j2kx",
+      "name": "Waterfall"
+    },
+    {
+      "mid": "/m/0j6m2",
+      "name": "Stream"
+    },
+    {
+      "mid": "/m/0jb2l",
+      "name": "Thunderstorm"
+    },
+    {
+      "mid": "/m/0jbk",
+      "name": "Animal"
+    },
+    {
+      "mid": "/m/0k4j",
+      "name": "Car"
+    },
+    {
+      "mid": "/m/0k5j",
+      "name": "Aircraft"
+    },
+    {
+      "mid": "/m/0k65p",
+      "name": "Hands"
+    },
+    {
+      "mid": "/m/0l156k",
+      "name": "Whistle"
+    },
+    {
+      "mid": "/m/0l15bq",
+      "name": "Clapping"
+    },
+    {
+      "mid": "/m/0l7xg",
+      "name": "Gears"
+    },
+    {
+      "mid": "/m/0llzx",
+      "name": "Sewing machine"
+    },
+    {
+      "mid": "/m/0ltv",
+      "name": "Race car, auto racing"
+    },
+    {
+      "mid": "/m/0lyf6",
+      "name": "Breathing"
+    },
+    {
+      "mid": "/m/0ngt1",
+      "name": "Thunder"
+    },
+    {
+      "mid": "/m/0ytgt",
+      "name": "Child speech, kid speaking"
+    },
+    {
+      "mid": "/t/dd00001",
+      "name": "Baby laughter"
+    },
+    {
+      "mid": "/t/dd00002",
+      "name": "Baby cry, infant cry"
+    },
+    {
+      "mid": "/t/dd00005",
+      "name": "Child singing"
+    },
+    {
+      "mid": "/t/dd00006",
+      "name": "Synthetic singing"
+    },
+    {
+      "mid": "/t/dd00013",
+      "name": "Children playing"
+    },
+    {
+      "mid": "/t/dd00018",
+      "name": "Oink"
+    },
+    {
+      "mid": "/t/dd00038",
+      "name": "Rain on surface"
+    },
+    {
+      "mid": "/t/dd00048",
+      "name": "Train wheels squealing"
+    },
+    {
+      "mid": "/t/dd00065",
+      "name": "Light engine (high frequency)"
+    },
+    {
+      "mid": "/t/dd00066",
+      "name": "Medium engine (mid frequency)"
+    },
+    {
+      "mid": "/t/dd00067",
+      "name": "Heavy engine (low frequency)"
+    },
+    {
+      "mid": "/t/dd00077",
+      "name": "Mechanisms"
+    },
+    {
+      "mid": "/t/dd00088",
+      "name": "Gush"
+    },
+    {
+      "mid": "/t/dd00092",
+      "name": "Wind noise (microphone)"
+    },
+    {
+      "mid": "/t/dd00112",
+      "name": "Crumpling, crinkling"
+    },
+    {
+      "mid": "/t/dd00121",
+      "name": "Boing"
+    },
+    {
+      "mid": "/t/dd00125",
+      "name": "Inside, small room"
+    },
+    {
+      "mid": "/t/dd00126",
+      "name": "Inside, large room or hall"
+    },
+    {
+      "mid": "/t/dd00127",
+      "name": "Inside, public space"
+    },
+    {
+      "mid": "/t/dd00128",
+      "name": "Outside, urban or manmade"
+    },
+    {
+      "mid": "/t/dd00130",
+      "name": "Engine starting"
+    },
+    {
+      "mid": "/t/dd00134",
+      "name": "Car passing by"
+    },
+    {
+      "mid": "/t/dd00135",
+      "name": "Children shouting"
+    },
+    {
+      "mid": "/t/dd00136",
+      "name": "Whimper (dog)"
+    }
+  ],
+  "calibrated_indices": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    11,
+    15,
+    18,
+    26,
+    29,
+    41,
+    42,
+    46,
+    48,
+    49,
+    55,
+    58,
+    64,
+    66,
+    71,
+    77,
+    79,
+    87,
+    89,
+    94,
+    95,
+    96,
+    98,
+    102,
+    104,
+    108,
+    109,
+    116,
+    118,
+    125,
+    128,
+    129,
+    132,
+    136,
+    137,
+    138,
+    142,
+    144,
+    147,
+    151,
+    152,
+    153,
+    154,
+    157,
+    162,
+    163,
+    168,
+    178,
+    180,
+    182,
+    193,
+    197,
+    199,
+    200,
+    205,
+    208,
+    214,
+    216,
+    223,
+    227,
+    234,
+    237,
+    246,
+    248,
+    254,
+    258,
+    267,
+    273,
+    275,
+    278,
+    280,
+    281,
+    285,
+    286,
+    287,
+    288,
+    290,
+    293,
+    294,
+    295,
+    298,
+    299,
+    303,
+    305,
+    314,
+    316,
+    324,
+    325,
+    327,
+    329,
+    333,
+    335,
+    337,
+    338,
+    342,
+    345,
+    347,
+    349
+  ],
+  "scope_rule": "At least 3 distinct validation videos and 10 positive validation windows per class.",
+  "search": "One global threshold per model; max micro-F1 on validation calibrated classes; grid 0..1 step .001; highest threshold on ties.",
+  "models": [
+    "YAMNet FP32",
+    "EfficientAT MN04"
+  ],
+  "model_weights_sha256": {
+    "yamnet-reference.h5": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+    "mn04_as_mAP_432.pt": "899a8c6217063f6941793102a2780b3dd788ab11fce468d9cf5f0577c453321c"
+  },
+  "adapter_source_sha256": {
+    "src\\models\\yamnet_fp32.py": "4d9a49574477153f0350c5e5677e3da69037e99dc021aa1f058561a71db3e9b7",
+    "src\\models\\efficientat.py": "eb123f6fc3c72599d86fdd4dacc31b095c3b7f31cbaeb6e98b35f128165b4946",
+    "src\\dsp.py": "ed3746aee764223f677106a28c525341de7bb27cd69aa16563dd9273c10bbd2c",
+    "src\\models\\base.py": "e464ca76fc95991ca3763836c224fd10e1bc453ba07b21a4967f3d31fec45fd1",
+    "vendor\\yamnet\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor\\yamnet\\features.py": "e6cd53f81d072c7c43be4c7fff2b9dd0c5ccc7d64f2fbcfc85b44013d6d2ed5e",
+    "vendor\\yamnet\\params.py": "925bb1e62461016031f98aea09aeac28975dd516f5747513767de5d1b06b6145",
+    "vendor\\yamnet\\yamnet.py": "c8a043b92ded0e1ce5f4ec5c92feb3c503db051024d615b6a305850bae4b7a3e",
+    "vendor\\efficientat\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor\\efficientat\\helpers\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor\\efficientat\\helpers\\utils.py": "40c4f66f2acba404e8ea1a84db2ca0f11267c51fc8aaf89297a758211d7a9cea",
+    "vendor\\efficientat\\inference.py": "7369f13e3c2da0ce99f0c1d8d471dca2faf37f9481635f0346b3c0b6384e5bc5",
+    "vendor\\efficientat\\models\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor\\efficientat\\models\\mn\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor\\efficientat\\models\\mn\\attention_pooling.py": "f7f7d03b1d061cf9568ab67375a92fd0d1152a0c782da5d08376c8f298e72acb",
+    "vendor\\efficientat\\models\\mn\\block_types.py": "ef158df0f6f2da47ca2a00a944a537a6723d13e57989a349813f8add8a13c66a",
+    "vendor\\efficientat\\models\\mn\\model.py": "52a3dcc669719a56b6798abe5330a7e525c450b7ab16e011cac5a727286033fe",
+    "vendor\\efficientat\\models\\mn\\utils.py": "45bdf15573c5b67a20b347cd59a27ad82d6c87415368bdff9dc22fb0422159d4",
+    "vendor\\efficientat\\models\\preprocess.py": "f4d5942eab7b916cb67fdda0f7ddfee152a31fa9a90f0f23ad21019d7a1081cf"
+  },
+  "file_counts": {
+    "validation": 369,
+    "test": 361
+  },
+  "window_counts": {
+    "validation": 6875,
+    "test": 6768
+  },
+  "shared_video_ids": 0,
+  "shared_audio_sha256": 0,
+  "exclusions": [],
+  "script_sha256": "3cf22fa5427ef9d6b679007458170106e7dba70caaa330a8851db6a7df9e36ac"
+}

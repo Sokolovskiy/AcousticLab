@@ -1,0 +1,95 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+# IDE and operating system state
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+# Temporary and generated exports
+/tmp/
+/output/
+*.tmp
+*.temp
+*.log
+# Credentials (templates remain versioned)
+.env
+.env.*
+!.env.example
+!.env.template
+credentials*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+# Model weights, checkpoints, numeric arrays, audio and dataset archives
+*.tflite
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.ckpt*
+*.npy
+*.npz
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.webm
+*.mp4
+*.parquet
+*.zip
+*.z[0-9][0-9]
+*.7z
+*.tar
+*.tar.gz
+# Downloaded Python packages and ESP-IDF generated dependencies/builds
+**/deps/
+**/deps-*/
+**/managed_components/
+**/build/
+*.elf
+*.bin
+*.map
+*.a
+*.o
+*.obj
+*.dll
+*.pyd
+# Retain manifests, licensing and compact metadata of datasets
+/models/validation/**
+!/models/validation/**/
+!/models/validation/**/LICENSE*
+!/models/validation/**/README*
+!/models/validation/**/*manifest*.json
+!/models/validation/**/subset.csv
+!/models/validation/**/source-tree.json
+/research/yamnet_extended/datasets/original/
+/research/yamnet_extended/datasets/processed/
+/research/drone_only_v3/data/**
+!/research/drone_only_v3/data/**/
+!/research/drone_only_v3/data/**/*manifest*.json
+!/research/drone_only_v3/data/**/LICENSE*
+# Generated firmware model payload (the source model is inventoried separately)
+/research/esp32s3_benchmark_20261212/firmware/main/model_data.cc
+# Incomplete configure state and dense per-window score exports
+**/CMakeFiles/
+/research/esp32s3_benchmark_20261212/diagnostics/cmake-incomplete/
+/reports/yamnet-real-audio/full-clip-class-scores.csv
+/reports/original-extended-comparison-20261212/*-scores.csv
+# Local session logs may contain device and user paths
+**/sessions/
+/reports/baseline-recovery-20261212/session-example/*.jsonl

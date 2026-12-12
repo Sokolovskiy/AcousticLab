@@ -1,0 +1,30 @@
+{
+  "protected_unchanged": true,
+  "five_builds_pass": true,
+  "embedded_hashes_pass": true,
+  "source_audit_matches_compiled_component": true,
+  "hardware_results_unmeasured": true,
+  "artifact_hashes": {
+    "REPORT.uk.md": "3fdef07c18595c8daba33c3755fc85590588401a830573645cd291509ae46422",
+    "README.md": "cae8c5ec4341e5f7580c09b4af1c711249bc4c69852cee4ebad49d09f852de84",
+    "results.json": "5a85865a5697710df30598ddd37fde92e1365ed6632ecad4ffcc3271dec8a9a3",
+    "collector-tests.txt": "aaeafceb2fdc5b54cbe8430d6452f4d0b29407763e4ec6f139fa90ac50c6b129",
+    "verification.json": "d32a1ff442cb77c3f08ceb2b548d861ca48215f56261ca6ded0af588b27871e1",
+    "audit.py": "86ea1bbfda232ec3bb816b3054388f5f3387402d031d8e26b9ada940b495f113",
+    "collect.py": "9bb8fd4601bb58bd478ce54ba372b810c20f2bde92a758f0642b02f47d70a8a4",
+    "prepare.py": "768f7e1a40075a200ee51dc88a854663111869af70dc2309a213bd127ff59baa",
+    "test_collect.py": "1283b1dabca872d6ae28a9501d15d99c363d55a4db25b374a52d85cae3fc38f6",
+    "verify.py": "645b3a241762dcf9996fa235f11b03c8e7d3cb4b81e467064859bb32bbe2b1d1",
+    "verify_elf.py": "c56e63571b35ee46d2dcd9ad6944fabac05078208ec8a9237629a6afda93c932",
+    "write_report.py": "e3dcb3618257999600c7f09a93fe6a2026c7beffcb632edae41e4979b02da16c",
+    "build_all.ps1": "922a263ab2d0712374e972077804fbaafc882b8063a10b1900bf44c0e933f1b9",
+    "firmware\\main\\assets.S.in": "da43e4035530200d75723733e0a93ad6b1ea52ba0fd7bac51dbd775a5faf393e",
+    "firmware\\main\\benchmark.cc": "c517d06794f5e90b24236f1dc5f126375c7e4782365e2e92fda2438a713bbdde",
+    "firmware\\main\\CMakeLists.txt": "09902eecd6170df056a912ca38d9fe90ca73be96a9d257f603e56b5816fe3ae7",
+    "firmware\\main\\idf_component.yml": "8fd455966c606c9fe6065354780e38b85e61338127a52199ff74fd8af8eaaf4d",
+    "firmware\\CMakeLists.txt": "f728cc51827a7e8f8810d84c3ad35d52647a398c4dec391fbb8d60382221e8e5",
+    "firmware\\sdkconfig.defaults": "7de492d11a12c658e58d5a82e8a5b86fe73f9f468ae1ceab5e7ba9fd5af5db9b",
+    "firmware\\partitions.csv": "256d4bdb64dfc0aea19156fff3c6794e2c85a5f60390ac05fea2c388d4289feb",
+    "firmware\\dependencies.lock": "94408766888b99a205eef63e9441ce9ab5282d9255c0ceb7364a328261cdde50"
+  }
+}

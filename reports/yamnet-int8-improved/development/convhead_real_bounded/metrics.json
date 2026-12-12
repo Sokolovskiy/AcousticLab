@@ -1,0 +1,14 @@
+{
+  "recipe": "convhead_real_bounded",
+  "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-convhead_real_bounded",
+  "model_sha256": "0c6bfca0fa206220350460d0abc6afdefefe658af4d58a36cf03baedd820d60d",
+  "bytes": 4058784,
+  "threshold": 0.003,
+  "validation_f1": 0.11612671632414968,
+  "validation_precision": 0.15678513731825525,
+  "validation_recall": 0.09221340681267519,
+  "validation_scores_sha256": "2e885ccf8db68755e45ea9ac39bc0a30cc977e7d267dd574bd85f9f553d15bab",
+  "top5_union_mae": 0.13259334862232208,
+  "all_score_mae": 0.0031395077239722013,
+  "top1_agreement": 0.22516363636363637
+}

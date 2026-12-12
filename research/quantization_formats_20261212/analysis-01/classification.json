@@ -1,0 +1,801 @@
+{
+  "mapping": {
+    "dog": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "cat": [
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "brushing_teeth": [
+      369,
+      370
+    ],
+    "toilet_flush": [
+      368
+    ],
+    "vacuum_cleaner": [
+      371
+    ],
+    "pouring_water": [
+      443,
+      444
+    ],
+    "water_drops": [
+      442
+    ],
+    "breathing": [
+      36
+    ],
+    "coughing": [
+      42
+    ],
+    "sneezing": [
+      44
+    ],
+    "laughing": [
+      13
+    ],
+    "crying_baby": [
+      20
+    ],
+    "footsteps": [
+      48
+    ],
+    "door_wood_knock": [
+      353
+    ],
+    "door_wood_creaks": [
+      355
+    ],
+    "keyboard_typing": [
+      378,
+      380
+    ],
+    "clock_alarm": [
+      389
+    ],
+    "clock_tick": [
+      400,
+      401,
+      402
+    ],
+    "glass_breaking": [
+      437
+    ],
+    "clapping": [
+      58
+    ]
+  },
+  "models": {
+    "Original_FP32": {
+      "counts": {
+        "top1": 11,
+        "top5": 29,
+        "threshold": 26
+      },
+      "per_class": {
+        "breathing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "brushing_teeth": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "cat": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clapping": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "clock_alarm": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clock_tick": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "coughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "crying_baby": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "dog": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "door_wood_creaks": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "door_wood_knock": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "footsteps": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 0
+        },
+        "glass_breaking": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "keyboard_typing": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "laughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        },
+        "pouring_water": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "sneezing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "toilet_flush": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "vacuum_cleaner": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "water_drops": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        }
+      },
+      "paired_top1_delta_vs_improved_int8": {
+        "delta": 0.075,
+        "ci95": [
+          -0.05,
+          0.2
+        ],
+        "bootstrap_repeats": 10000,
+        "seed": 20261212,
+        "unit": "Source clip (40 distinct source IDs), all windows remain grouped"
+      }
+    },
+    "Improved_INT8": {
+      "counts": {
+        "top1": 8,
+        "top5": 22,
+        "threshold": 25
+      },
+      "per_class": {
+        "breathing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "brushing_teeth": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "cat": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clapping": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "clock_alarm": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clock_tick": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "coughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "crying_baby": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "dog": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "door_wood_creaks": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "door_wood_knock": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "footsteps": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "glass_breaking": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 1
+        },
+        "keyboard_typing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 1
+        },
+        "laughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        },
+        "pouring_water": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 1
+        },
+        "sneezing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "toilet_flush": {
+          "n": 2,
+          "top1": 1,
+          "top5": 1,
+          "threshold": 2
+        },
+        "vacuum_cleaner": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "water_drops": {
+          "n": 2,
+          "top1": 1,
+          "top5": 1,
+          "threshold": 1
+        }
+      },
+      "paired_top1_delta_vs_improved_int8": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_repeats": 10000,
+        "seed": 20261212,
+        "unit": "Source clip (40 distinct source IDs), all windows remain grouped"
+      }
+    },
+    "FP32_TFLite": {
+      "counts": {
+        "top1": 11,
+        "top5": 29,
+        "threshold": 26
+      },
+      "per_class": {
+        "breathing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "brushing_teeth": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "cat": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clapping": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "clock_alarm": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clock_tick": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "coughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "crying_baby": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "dog": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "door_wood_creaks": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "door_wood_knock": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "footsteps": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 0
+        },
+        "glass_breaking": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "keyboard_typing": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "laughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        },
+        "pouring_water": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "sneezing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "toilet_flush": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "vacuum_cleaner": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "water_drops": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        }
+      },
+      "paired_top1_delta_vs_improved_int8": {
+        "delta": 0.075,
+        "ci95": [
+          -0.05,
+          0.2
+        ],
+        "bootstrap_repeats": 10000,
+        "seed": 20261212,
+        "unit": "Source clip (40 distinct source IDs), all windows remain grouped"
+      }
+    },
+    "FP16": {
+      "counts": {
+        "top1": 12,
+        "top5": 29,
+        "threshold": 26
+      },
+      "per_class": {
+        "breathing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "brushing_teeth": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "cat": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clapping": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "clock_alarm": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clock_tick": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "coughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "crying_baby": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "dog": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "door_wood_creaks": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "door_wood_knock": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "footsteps": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 0
+        },
+        "glass_breaking": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "keyboard_typing": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "laughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        },
+        "pouring_water": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "sneezing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "toilet_flush": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "vacuum_cleaner": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "water_drops": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        }
+      },
+      "paired_top1_delta_vs_improved_int8": {
+        "delta": 0.1,
+        "ci95": [
+          0.0,
+          0.225
+        ],
+        "bootstrap_repeats": 10000,
+        "seed": 20261212,
+        "unit": "Source clip (40 distinct source IDs), all windows remain grouped"
+      }
+    },
+    "INT16x8": {
+      "counts": {
+        "top1": 12,
+        "top5": 29,
+        "threshold": 26
+      },
+      "per_class": {
+        "breathing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "brushing_teeth": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "cat": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clapping": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "clock_alarm": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "clock_tick": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "coughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 2
+        },
+        "crying_baby": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "dog": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "door_wood_creaks": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "door_wood_knock": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "footsteps": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 0
+        },
+        "glass_breaking": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "keyboard_typing": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "laughing": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        },
+        "pouring_water": {
+          "n": 2,
+          "top1": 0,
+          "top5": 0,
+          "threshold": 0
+        },
+        "sneezing": {
+          "n": 2,
+          "top1": 0,
+          "top5": 2,
+          "threshold": 2
+        },
+        "toilet_flush": {
+          "n": 2,
+          "top1": 2,
+          "top5": 2,
+          "threshold": 2
+        },
+        "vacuum_cleaner": {
+          "n": 2,
+          "top1": 0,
+          "top5": 1,
+          "threshold": 1
+        },
+        "water_drops": {
+          "n": 2,
+          "top1": 1,
+          "top5": 2,
+          "threshold": 1
+        }
+      },
+      "paired_top1_delta_vs_improved_int8": {
+        "delta": 0.1,
+        "ci95": [
+          0.0,
+          0.225
+        ],
+        "bootstrap_repeats": 10000,
+        "seed": 20261212,
+        "unit": "Source clip (40 distinct source IDs), all windows remain grouped"
+      }
+    }
+  },
+  "amendment": {
+    "timing": "Written while INT16 conversion is running, before inference outcomes are available",
+    "created_utc": "2026-12-12T13:10:59.3611323Z",
+    "primary_report": "Use these expanded mappings for ground-truth metrics; retain original-run metrics as audit evidence",
+    "reason": "Semantic label review before inference results: include all explicit dog/cat vocalization labels; avoid counting Meow as a categorical error.",
+    "mapping_overrides": {
+      "dog": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "cat": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    }
+  },
+  "note": "Independent metrics from saved scores; weak clip labels, no multilabel false-positive metric"
+}

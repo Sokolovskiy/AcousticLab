@@ -1,0 +1,1164 @@
+{
+  "bytes": 4047872,
+  "sha256": "37dcfd515a9244d57465c11397dcf76ee930dafeb178f0137c19bb611b913c01",
+  "operator_counts": {
+    "RESHAPE": 1,
+    "CONV_2D": 14,
+    "DEPTHWISE_CONV_2D": 13,
+    "MEAN": 1,
+    "FULLY_CONNECTED": 1,
+    "LOGISTIC": 1
+  },
+  "operator_signatures": [
+    {
+      "name": "RESHAPE",
+      "version": 1,
+      "inputs": [
+        "INT8",
+        "INT32"
+      ],
+      "outputs": [
+        "INT8"
+      ]
+    },
+    {
+      "name": "CONV_2D",
+      "version": 3,
+      "inputs": [
+        "INT8",
+        "INT8",
+        "INT32"
+      ],
+      "outputs": [
+        "INT8"
+      ]
+    },
+    {
+      "name": "DEPTHWISE_CONV_2D",
+      "version": 3,
+      "inputs": [
+        "INT8",
+        "INT8",
+        "INT32"
+      ],
+      "outputs": [
+        "INT8"
+      ]
+    },
+    {
+      "name": "MEAN",
+      "version": 2,
+      "inputs": [
+        "INT8",
+        "INT32"
+      ],
+      "outputs": [
+        "INT8"
+      ]
+    },
+    {
+      "name": "FULLY_CONNECTED",
+      "version": 4,
+      "inputs": [
+        "INT8",
+        "INT8",
+        "INT32"
+      ],
+      "outputs": [
+        "INT8"
+      ]
+    },
+    {
+      "name": "LOGISTIC",
+      "version": 2,
+      "inputs": [
+        "INT8"
+      ],
+      "outputs": [
+        "INT8"
+      ]
+    }
+  ],
+  "tensor_type_counts": {
+    "INT8": 60,
+    "INT32": 30
+  },
+  "constant_bytes": 3763900,
+  "largest_nonconstant_tensor_bytes": 98304,
+  "sum_nonconstant_tensor_bytes": 631826,
+  "conv_dense_macs_per_patch": 69165056,
+  "tensors": [
+    {
+      "index": 0,
+      "name": "serving_default_input_2:0",
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "INT8",
+      "bytes": 6144,
+      "constant_bytes": 0
+    },
+    {
+      "index": 1,
+      "name": "model/quant_global_average_pooling2d_1/Mean/reduction_indices",
+      "shape": [
+        2
+      ],
+      "dtype": "INT32",
+      "bytes": 8,
+      "constant_bytes": 8
+    },
+    {
+      "index": 2,
+      "name": "model/quant_reshape_1/Reshape/shape",
+      "shape": [
+        4
+      ],
+      "dtype": "INT32",
+      "bytes": 16,
+      "constant_bytes": 16
+    },
+    {
+      "index": 3,
+      "name": "model/quant_reshape_1/Reshape;model/quantize_layer/AllValuesQuantize/FakeQuantWithMinMaxVars",
+      "shape": [
+        1,
+        96,
+        64,
+        1
+      ],
+      "dtype": "INT8",
+      "bytes": 6144,
+      "constant_bytes": 0
+    },
+    {
+      "index": 4,
+      "name": "model/quant_layer1/conv/Conv2D;model/quant_layer1/conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        32,
+        3,
+        3,
+        1
+      ],
+      "dtype": "INT8",
+      "bytes": 288,
+      "constant_bytes": 288
+    },
+    {
+      "index": 5,
+      "name": "model/quant_layer1/conv/bn/FusedBatchNormV3",
+      "shape": [
+        32
+      ],
+      "dtype": "INT32",
+      "bytes": 128,
+      "constant_bytes": 128
+    },
+    {
+      "index": 6,
+      "name": "model/quant_layer1/relu/Relu;model/quant_layer1/conv/bn/FusedBatchNormV3;model/quant_layer2/depthwise_conv/depthwise;model/quant_layer1/conv/Conv2D",
+      "shape": [
+        1,
+        48,
+        32,
+        32
+      ],
+      "dtype": "INT8",
+      "bytes": 49152,
+      "constant_bytes": 0
+    },
+    {
+      "index": 7,
+      "name": "model/quant_layer2/depthwise_conv/depthwise;model/quant_layer2/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        32
+      ],
+      "dtype": "INT8",
+      "bytes": 288,
+      "constant_bytes": 288
+    },
+    {
+      "index": 8,
+      "name": "model/quant_layer2/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        32
+      ],
+      "dtype": "INT32",
+      "bytes": 128,
+      "constant_bytes": 128
+    },
+    {
+      "index": 9,
+      "name": "model/quant_layer2/depthwise_conv/relu/Relu;model/quant_layer2/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer2/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        48,
+        32,
+        32
+      ],
+      "dtype": "INT8",
+      "bytes": 49152,
+      "constant_bytes": 0
+    },
+    {
+      "index": 10,
+      "name": "model/quant_layer2/pointwise_conv/Conv2D;model/quant_layer2/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        64,
+        1,
+        1,
+        32
+      ],
+      "dtype": "INT8",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 11,
+      "name": "model/quant_layer2/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        64
+      ],
+      "dtype": "INT32",
+      "bytes": 256,
+      "constant_bytes": 256
+    },
+    {
+      "index": 12,
+      "name": "model/quant_layer2/pointwise_conv/relu/Relu;model/quant_layer2/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer3/depthwise_conv/depthwise;model/quant_layer2/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        48,
+        32,
+        64
+      ],
+      "dtype": "INT8",
+      "bytes": 98304,
+      "constant_bytes": 0
+    },
+    {
+      "index": 13,
+      "name": "model/quant_layer3/depthwise_conv/depthwise;model/quant_layer3/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        64
+      ],
+      "dtype": "INT8",
+      "bytes": 576,
+      "constant_bytes": 576
+    },
+    {
+      "index": 14,
+      "name": "model/quant_layer3/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        64
+      ],
+      "dtype": "INT32",
+      "bytes": 256,
+      "constant_bytes": 256
+    },
+    {
+      "index": 15,
+      "name": "model/quant_layer3/depthwise_conv/relu/Relu;model/quant_layer3/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer3/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        24,
+        16,
+        64
+      ],
+      "dtype": "INT8",
+      "bytes": 24576,
+      "constant_bytes": 0
+    },
+    {
+      "index": 16,
+      "name": "model/quant_layer3/pointwise_conv/Conv2D;model/quant_layer3/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        128,
+        1,
+        1,
+        64
+      ],
+      "dtype": "INT8",
+      "bytes": 8192,
+      "constant_bytes": 8192
+    },
+    {
+      "index": 17,
+      "name": "model/quant_layer3/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        128
+      ],
+      "dtype": "INT32",
+      "bytes": 512,
+      "constant_bytes": 512
+    },
+    {
+      "index": 18,
+      "name": "model/quant_layer3/pointwise_conv/relu/Relu;model/quant_layer3/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer3/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        24,
+        16,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 49152,
+      "constant_bytes": 0
+    },
+    {
+      "index": 19,
+      "name": "model/quant_layer4/depthwise_conv/depthwise;model/quant_layer4/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 1152,
+      "constant_bytes": 1152
+    },
+    {
+      "index": 20,
+      "name": "model/quant_layer4/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        128
+      ],
+      "dtype": "INT32",
+      "bytes": 512,
+      "constant_bytes": 512
+    },
+    {
+      "index": 21,
+      "name": "model/quant_layer4/depthwise_conv/relu/Relu;model/quant_layer4/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer4/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        24,
+        16,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 49152,
+      "constant_bytes": 0
+    },
+    {
+      "index": 22,
+      "name": "model/quant_layer4/pointwise_conv/Conv2D;model/quant_layer4/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        128,
+        1,
+        1,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 16384,
+      "constant_bytes": 16384
+    },
+    {
+      "index": 23,
+      "name": "model/quant_layer4/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        128
+      ],
+      "dtype": "INT32",
+      "bytes": 512,
+      "constant_bytes": 512
+    },
+    {
+      "index": 24,
+      "name": "model/quant_layer4/pointwise_conv/relu/Relu;model/quant_layer4/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer4/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        24,
+        16,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 49152,
+      "constant_bytes": 0
+    },
+    {
+      "index": 25,
+      "name": "model/quant_layer5/depthwise_conv/depthwise;model/quant_layer5/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 1152,
+      "constant_bytes": 1152
+    },
+    {
+      "index": 26,
+      "name": "model/quant_layer5/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        128
+      ],
+      "dtype": "INT32",
+      "bytes": 512,
+      "constant_bytes": 512
+    },
+    {
+      "index": 27,
+      "name": "model/quant_layer5/depthwise_conv/relu/Relu;model/quant_layer5/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        12,
+        8,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 28,
+      "name": "model/quant_layer5/pointwise_conv/Conv2D;model/quant_layer5/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        256,
+        1,
+        1,
+        128
+      ],
+      "dtype": "INT8",
+      "bytes": 32768,
+      "constant_bytes": 32768
+    },
+    {
+      "index": 29,
+      "name": "model/quant_layer5/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        256
+      ],
+      "dtype": "INT32",
+      "bytes": 1024,
+      "constant_bytes": 1024
+    },
+    {
+      "index": 30,
+      "name": "model/quant_layer5/pointwise_conv/relu/Relu;model/quant_layer5/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer5/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        12,
+        8,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 24576,
+      "constant_bytes": 0
+    },
+    {
+      "index": 31,
+      "name": "model/quant_layer6/depthwise_conv/depthwise;model/quant_layer6/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 2304,
+      "constant_bytes": 2304
+    },
+    {
+      "index": 32,
+      "name": "model/quant_layer6/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        256
+      ],
+      "dtype": "INT32",
+      "bytes": 1024,
+      "constant_bytes": 1024
+    },
+    {
+      "index": 33,
+      "name": "model/quant_layer6/depthwise_conv/relu/Relu;model/quant_layer6/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer6/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        12,
+        8,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 24576,
+      "constant_bytes": 0
+    },
+    {
+      "index": 34,
+      "name": "model/quant_layer6/pointwise_conv/Conv2D;model/quant_layer6/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        256,
+        1,
+        1,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 65536,
+      "constant_bytes": 65536
+    },
+    {
+      "index": 35,
+      "name": "model/quant_layer6/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        256
+      ],
+      "dtype": "INT32",
+      "bytes": 1024,
+      "constant_bytes": 1024
+    },
+    {
+      "index": 36,
+      "name": "model/quant_layer6/pointwise_conv/relu/Relu;model/quant_layer6/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer6/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        12,
+        8,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 24576,
+      "constant_bytes": 0
+    },
+    {
+      "index": 37,
+      "name": "model/quant_layer7/depthwise_conv/depthwise;model/quant_layer7/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 2304,
+      "constant_bytes": 2304
+    },
+    {
+      "index": 38,
+      "name": "model/quant_layer7/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        256
+      ],
+      "dtype": "INT32",
+      "bytes": 1024,
+      "constant_bytes": 1024
+    },
+    {
+      "index": 39,
+      "name": "model/quant_layer7/depthwise_conv/relu/Relu;model/quant_layer7/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        6,
+        4,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 6144,
+      "constant_bytes": 0
+    },
+    {
+      "index": 40,
+      "name": "model/quant_layer7/pointwise_conv/Conv2D;model/quant_layer7/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        512,
+        1,
+        1,
+        256
+      ],
+      "dtype": "INT8",
+      "bytes": 131072,
+      "constant_bytes": 131072
+    },
+    {
+      "index": 41,
+      "name": "model/quant_layer7/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 42,
+      "name": "model/quant_layer7/pointwise_conv/relu/Relu;model/quant_layer7/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer7/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 43,
+      "name": "model/quant_layer8/depthwise_conv/depthwise;model/quant_layer8/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 4608,
+      "constant_bytes": 4608
+    },
+    {
+      "index": 44,
+      "name": "model/quant_layer8/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 45,
+      "name": "model/quant_layer8/depthwise_conv/relu/Relu;model/quant_layer8/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer8/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 46,
+      "name": "model/quant_layer8/pointwise_conv/Conv2D;model/quant_layer8/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 262144,
+      "constant_bytes": 262144
+    },
+    {
+      "index": 47,
+      "name": "model/quant_layer8/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 48,
+      "name": "model/quant_layer8/pointwise_conv/relu/Relu;model/quant_layer8/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer8/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 49,
+      "name": "model/quant_layer9/depthwise_conv/depthwise;model/quant_layer9/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 4608,
+      "constant_bytes": 4608
+    },
+    {
+      "index": 50,
+      "name": "model/quant_layer9/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 51,
+      "name": "model/quant_layer9/depthwise_conv/relu/Relu;model/quant_layer9/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer9/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 52,
+      "name": "model/quant_layer9/pointwise_conv/Conv2D;model/quant_layer9/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 262144,
+      "constant_bytes": 262144
+    },
+    {
+      "index": 53,
+      "name": "model/quant_layer9/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 54,
+      "name": "model/quant_layer9/pointwise_conv/relu/Relu;model/quant_layer9/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer9/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 55,
+      "name": "model/quant_layer10/depthwise_conv/depthwise;model/quant_layer10/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 4608,
+      "constant_bytes": 4608
+    },
+    {
+      "index": 56,
+      "name": "model/quant_layer10/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 57,
+      "name": "model/quant_layer10/depthwise_conv/relu/Relu;model/quant_layer10/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer10/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 58,
+      "name": "model/quant_layer10/pointwise_conv/Conv2D;model/quant_layer10/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 262144,
+      "constant_bytes": 262144
+    },
+    {
+      "index": 59,
+      "name": "model/quant_layer10/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 60,
+      "name": "model/quant_layer10/pointwise_conv/relu/Relu;model/quant_layer10/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer10/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 61,
+      "name": "model/quant_layer11/depthwise_conv/depthwise;model/quant_layer11/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 4608,
+      "constant_bytes": 4608
+    },
+    {
+      "index": 62,
+      "name": "model/quant_layer11/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 63,
+      "name": "model/quant_layer11/depthwise_conv/relu/Relu;model/quant_layer11/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer11/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 64,
+      "name": "model/quant_layer11/pointwise_conv/Conv2D;model/quant_layer11/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 262144,
+      "constant_bytes": 262144
+    },
+    {
+      "index": 65,
+      "name": "model/quant_layer11/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 66,
+      "name": "model/quant_layer11/pointwise_conv/relu/Relu;model/quant_layer11/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer11/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 67,
+      "name": "model/quant_layer12/depthwise_conv/depthwise;model/quant_layer12/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 4608,
+      "constant_bytes": 4608
+    },
+    {
+      "index": 68,
+      "name": "model/quant_layer12/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 69,
+      "name": "model/quant_layer12/depthwise_conv/relu/Relu;model/quant_layer12/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer12/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 70,
+      "name": "model/quant_layer12/pointwise_conv/Conv2D;model/quant_layer12/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        512,
+        1,
+        1,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 262144,
+      "constant_bytes": 262144
+    },
+    {
+      "index": 71,
+      "name": "model/quant_layer12/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 72,
+      "name": "model/quant_layer12/pointwise_conv/relu/Relu;model/quant_layer12/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer12/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        6,
+        4,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 12288,
+      "constant_bytes": 0
+    },
+    {
+      "index": 73,
+      "name": "model/quant_layer13/depthwise_conv/depthwise;model/quant_layer13/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 4608,
+      "constant_bytes": 4608
+    },
+    {
+      "index": 74,
+      "name": "model/quant_layer13/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        512
+      ],
+      "dtype": "INT32",
+      "bytes": 2048,
+      "constant_bytes": 2048
+    },
+    {
+      "index": 75,
+      "name": "model/quant_layer13/depthwise_conv/relu/Relu;model/quant_layer13/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        3,
+        2,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 3072,
+      "constant_bytes": 0
+    },
+    {
+      "index": 76,
+      "name": "model/quant_layer13/pointwise_conv/Conv2D;model/quant_layer13/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1024,
+        1,
+        1,
+        512
+      ],
+      "dtype": "INT8",
+      "bytes": 524288,
+      "constant_bytes": 524288
+    },
+    {
+      "index": 77,
+      "name": "model/quant_layer13/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        1024
+      ],
+      "dtype": "INT32",
+      "bytes": 4096,
+      "constant_bytes": 4096
+    },
+    {
+      "index": 78,
+      "name": "model/quant_layer13/pointwise_conv/relu/Relu;model/quant_layer13/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer13/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        3,
+        2,
+        1024
+      ],
+      "dtype": "INT8",
+      "bytes": 6144,
+      "constant_bytes": 0
+    },
+    {
+      "index": 79,
+      "name": "model/quant_layer14/depthwise_conv/depthwise;model/quant_layer14/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1,
+        3,
+        3,
+        1024
+      ],
+      "dtype": "INT8",
+      "bytes": 9216,
+      "constant_bytes": 9216
+    },
+    {
+      "index": 80,
+      "name": "model/quant_layer14/depthwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        1024
+      ],
+      "dtype": "INT32",
+      "bytes": 4096,
+      "constant_bytes": 4096
+    },
+    {
+      "index": 81,
+      "name": "model/quant_layer14/depthwise_conv/relu/Relu;model/quant_layer14/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer14/depthwise_conv/depthwise",
+      "shape": [
+        1,
+        3,
+        2,
+        1024
+      ],
+      "dtype": "INT8",
+      "bytes": 6144,
+      "constant_bytes": 0
+    },
+    {
+      "index": 82,
+      "name": "model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer14/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+      "shape": [
+        1024,
+        1,
+        1,
+        1024
+      ],
+      "dtype": "INT8",
+      "bytes": 1048576,
+      "constant_bytes": 1048576
+    },
+    {
+      "index": 83,
+      "name": "model/quant_layer14/pointwise_conv/bn/FusedBatchNormV3",
+      "shape": [
+        1024
+      ],
+      "dtype": "INT32",
+      "bytes": 4096,
+      "constant_bytes": 4096
+    },
+    {
+      "index": 84,
+      "name": "model/quant_layer14/pointwise_conv/relu/Relu;model/quant_layer14/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D",
+      "shape": [
+        1,
+        3,
+        2,
+        1024
+      ],
+      "dtype": "INT8",
+      "bytes": 6144,
+      "constant_bytes": 0
+    },
+    {
+      "index": 85,
+      "name": "model/quant_global_average_pooling2d_1/Mean",
+      "shape": [
+        1,
+        1024
+      ],
+      "dtype": "INT8",
+      "bytes": 1024,
+      "constant_bytes": 0
+    },
+    {
+      "index": 86,
+      "name": "model/quant_dense_1/MatMul;model/quant_dense_1/LastValueQuant/FakeQuantWithMinMaxVars",
+      "shape": [
+        521,
+        1024
+      ],
+      "dtype": "INT8",
+      "bytes": 533504,
+      "constant_bytes": 533504
+    },
+    {
+      "index": 87,
+      "name": "model/quant_dense_1/BiasAdd/ReadVariableOp",
+      "shape": [
+        521
+      ],
+      "dtype": "INT32",
+      "bytes": 2084,
+      "constant_bytes": 2084
+    },
+    {
+      "index": 88,
+      "name": "model/quant_dense_1/MatMul;model/quant_dense_1/BiasAdd",
+      "shape": [
+        1,
+        521
+      ],
+      "dtype": "INT8",
+      "bytes": 521,
+      "constant_bytes": 0
+    },
+    {
+      "index": 89,
+      "name": "StatefulPartitionedCall:0",
+      "shape": [
+        1,
+        521
+      ],
+      "dtype": "INT8",
+      "bytes": 521,
+      "constant_bytes": 0
+    }
+  ],
+  "memory_note": "Static tensor accounting, not measured peak RAM or TFLM arena. Excludes scratch, allocator, frontend and firmware."
+}

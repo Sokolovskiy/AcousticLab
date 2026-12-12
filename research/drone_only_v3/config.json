@@ -1,0 +1,14 @@
+{
+  "seed": 20261211,
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "split_fractions": [0.7, 0.15, 0.15],
+  "regularization_candidates": [0.01, 0.1, 1.0],
+  "thresholds": {"fp32": 0.781, "int8": 0.768},
+  "max_iter": 2000,
+  "tol": 1e-8,
+  "fp32_original_output_tolerance": 1e-5,
+  "required_negative_families": ["speech", "podcast", "diesel", "engine", "helicopter", "vacuum_cleaner", "chainsaw", "whistle", "household"],
+  "baseline_directory": "research/yamnet_extended/models",
+  "automatic_promotion": false
+}

@@ -1,0 +1,719 @@
+{
+  "revision": "dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+  "source_evidence": [
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\conv.cc",
+      "sha256": "3757b6ec2fc54a2b92beee4b2630feb29aac5bb0cd427e5d026473f8d800ed91",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/conv.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\conv_common.cc",
+      "sha256": "aa9e1f19b1bc9e9921d582c67f9c00dc907748978a154fe8e1d3fbb538c85f5b",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/conv_common.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\depthwise_conv.cc",
+      "sha256": "b4d91bd3622a706b4536b84fe65b38fd234dd6add707de0c9633223ec990491b",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/depthwise_conv.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\depthwise_conv_common.cc",
+      "sha256": "5b56521423cfe676349bc3477379e940d5b645ba9191fcbc13c795cc6695e12f",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/depthwise_conv_common.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\fully_connected.cc",
+      "sha256": "8ecb69ec1d1fe6cce4fd917f0d95f61e99c50c2796d4d6d0cabacb28416baae4",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/fully_connected.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\fully_connected_common.cc",
+      "sha256": "a3a611828f46a87da9471c51e7a4388f582a19a3e38b9a4023d8ddd36caa94a8",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/fully_connected_common.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\logistic.cc",
+      "sha256": "4596ae51634fe42696435709f1a80f961671490f1e31ae944f9e9c8ac3ef4b80",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/logistic.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\logistic_common.cc",
+      "sha256": "ffc15b9e9fa4d7f52d037c2209f3b08ea33f1185be66457d2d934edb3a049542",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/logistic_common.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\reduce.cc",
+      "sha256": "0bb85aefdc259cd5fcfc610511da09f7a471f8ea60043d660c4623d50dee3f69",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/reduce.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\reduce_common.cc",
+      "sha256": "ce7469e84d9a508c1aa38964539d43d5fe99375a3f346a2f2d43133b0da9e54c",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/reduce_common.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\reshape.cc",
+      "sha256": "e2f96f3db4f2c3e4e2acf75a86ba6bd4cf83ea8b675aa6b69b2207b18fe50c64",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/reshape.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\dequantize.cc",
+      "sha256": "a854ee07fe978810880bbb41c3324c4f1b26b28c18f8b04a3d0596ed3d87c19d",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/dequantize.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\dequantize_common.cc",
+      "sha256": "c4138ed8ccc6f4e3e12bae62e3c9017b191757b59d9e78769b94d277b1f4f3c2",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/dequantize_common.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\upstream-tflm\\micro_ops.h",
+      "sha256": "f96371f115c2810e0791c0e76022f1d0452d2e92ad86f0f0bdcf4fc74c85bfa1",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/micro_ops.h"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\micro-sources\\shape.cc",
+      "sha256": "b34786ecc353ea10b06a686c9ed6cd51ae09218016b778fdacdd0573115f6006",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/shape.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\micro-sources\\pack.cc",
+      "sha256": "d6af0691b869cea481ce6e465a8c1adcb5f94ff6c83f5718d0d094db162f3ed6",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/pack.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\micro-sources\\strided_slice.cc",
+      "sha256": "06ca32baf0557b45825fdb8fdc9305071914dda67d5a07e2d7271d82d2f1288d",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/strided_slice.cc"
+    },
+    {
+      "path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\micro-sources\\strided_slice_common.cc",
+      "sha256": "f397527ceeb9337ae0eaa8aed07c1d62ad84f8b212e3c605756bf4cbb7fed4f9",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/strided_slice_common.cc"
+    }
+  ],
+  "models": {
+    "Extended_FP32": {
+      "operator_signatures": [
+        {
+          "name": "RESHAPE",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "INT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "CONV_2D",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "FLOAT32",
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "DEPTHWISE_CONV_2D",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "FLOAT32",
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "MEAN",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "INT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "FULLY_CONNECTED",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "FLOAT32",
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "LOGISTIC",
+          "version": 1,
+          "inputs": [
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        }
+      ],
+      "float16_dequantize_blocker": false,
+      "compiled_tflm_test": false,
+      "esp32_test": false,
+      "status": "Reference type branches reviewed; target resolver/version/parameters/allocation unverified"
+    },
+    "Extended_PTQ_INT8": {
+      "operator_signatures": [
+        {
+          "name": "RESHAPE",
+          "version": 1,
+          "inputs": [
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "DEPTHWISE_CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "MEAN",
+          "version": 2,
+          "inputs": [
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "FULLY_CONNECTED",
+          "version": 4,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "LOGISTIC",
+          "version": 2,
+          "inputs": [
+            "INT8"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        }
+      ],
+      "float16_dequantize_blocker": false,
+      "compiled_tflm_test": false,
+      "esp32_test": false,
+      "status": "Reference type branches reviewed; target resolver/version/parameters/allocation unverified"
+    },
+    "Extended_FP16": {
+      "operator_signatures": [
+        {
+          "name": "DEQUANTIZE",
+          "version": 3,
+          "inputs": [
+            "FLOAT16"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "SHAPE",
+          "version": 1,
+          "inputs": [
+            "FLOAT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "STRIDED_SLICE",
+          "version": 1,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "PACK",
+          "version": 1,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "RESHAPE",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "INT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "CONV_2D",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "FLOAT32",
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "DEPTHWISE_CONV_2D",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "FLOAT32",
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "MEAN",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "INT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "FULLY_CONNECTED",
+          "version": 1,
+          "inputs": [
+            "FLOAT32",
+            "FLOAT32",
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        },
+        {
+          "name": "LOGISTIC",
+          "version": 1,
+          "inputs": [
+            "FLOAT32"
+          ],
+          "outputs": [
+            "FLOAT32"
+          ]
+        }
+      ],
+      "float16_dequantize_blocker": true,
+      "compiled_tflm_test": false,
+      "esp32_test": false,
+      "status": "Known reference-kernel FLOAT16 DEQUANTIZE blocker"
+    },
+    "Extended_INT16x8": {
+      "operator_signatures": [
+        {
+          "name": "SHAPE",
+          "version": 1,
+          "inputs": [
+            "INT16"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "STRIDED_SLICE",
+          "version": 2,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "PACK",
+          "version": 2,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "RESHAPE",
+          "version": 1,
+          "inputs": [
+            "INT16",
+            "INT32"
+          ],
+          "outputs": [
+            "INT16"
+          ]
+        },
+        {
+          "name": "CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT16",
+            "INT8",
+            "INT64"
+          ],
+          "outputs": [
+            "INT16"
+          ]
+        },
+        {
+          "name": "DEPTHWISE_CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT16",
+            "INT8",
+            "INT64"
+          ],
+          "outputs": [
+            "INT16"
+          ]
+        },
+        {
+          "name": "MEAN",
+          "version": 2,
+          "inputs": [
+            "INT16",
+            "INT32"
+          ],
+          "outputs": [
+            "INT16"
+          ]
+        },
+        {
+          "name": "FULLY_CONNECTED",
+          "version": 4,
+          "inputs": [
+            "INT16",
+            "INT8",
+            "INT64"
+          ],
+          "outputs": [
+            "INT16"
+          ]
+        },
+        {
+          "name": "LOGISTIC",
+          "version": 2,
+          "inputs": [
+            "INT16"
+          ],
+          "outputs": [
+            "INT16"
+          ]
+        }
+      ],
+      "float16_dequantize_blocker": false,
+      "compiled_tflm_test": false,
+      "esp32_test": false,
+      "status": "Reference type branches reviewed; target resolver/version/parameters/allocation unverified"
+    },
+    "QAT_untrained_control": {
+      "operator_signatures": [
+        {
+          "name": "SHAPE",
+          "version": 1,
+          "inputs": [
+            "INT8"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "STRIDED_SLICE",
+          "version": 1,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "PACK",
+          "version": 1,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "RESHAPE",
+          "version": 1,
+          "inputs": [
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "DEPTHWISE_CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "MEAN",
+          "version": 2,
+          "inputs": [
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "FULLY_CONNECTED",
+          "version": 4,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "LOGISTIC",
+          "version": 2,
+          "inputs": [
+            "INT8"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        }
+      ],
+      "float16_dequantize_blocker": false,
+      "compiled_tflm_test": false,
+      "esp32_test": false,
+      "status": "Reference type branches reviewed; target resolver/version/parameters/allocation unverified"
+    },
+    "Extended_QAT_INT8": {
+      "operator_signatures": [
+        {
+          "name": "SHAPE",
+          "version": 1,
+          "inputs": [
+            "INT8"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "STRIDED_SLICE",
+          "version": 1,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "PACK",
+          "version": 1,
+          "inputs": [
+            "INT32",
+            "INT32",
+            "INT32",
+            "INT32"
+          ],
+          "outputs": [
+            "INT32"
+          ]
+        },
+        {
+          "name": "RESHAPE",
+          "version": 1,
+          "inputs": [
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "DEPTHWISE_CONV_2D",
+          "version": 3,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "MEAN",
+          "version": 2,
+          "inputs": [
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "FULLY_CONNECTED",
+          "version": 4,
+          "inputs": [
+            "INT8",
+            "INT8",
+            "INT32"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        },
+        {
+          "name": "LOGISTIC",
+          "version": 2,
+          "inputs": [
+            "INT8"
+          ],
+          "outputs": [
+            "INT8"
+          ]
+        }
+      ],
+      "float16_dequantize_blocker": false,
+      "compiled_tflm_test": false,
+      "esp32_test": false,
+      "status": "Reference type branches reviewed; target resolver/version/parameters/allocation unverified"
+    }
+  },
+  "shape_ops_review": {
+    "SHAPE": "Reads input dimensions, requires INT32 output",
+    "PACK": "INT32 branch present; shape metadata tensors only in observed graphs",
+    "STRIDED_SLICE": "INT32 branch present; shape metadata tensors only in observed graphs"
+  },
+  "limitations": [
+    "Manual static reference source/type review only; no compiled MicroInterpreter.",
+    "Operator version resolution, quantization parameters, scratch and arena require target testing.",
+    "Source Keras batch is unspecified; host allocation/evaluation uses batch 1. No dynamic resize tested on TFLM.",
+    "No ESP-IDF/esp-tflite-micro/ESP-NN or ESP32-S3 N16R8 hardware validation."
+  ],
+  "script_sha256": "237bb219be62767c944c151c430af4639de348334587fffea45a1a4a7fc27ca0"
+}

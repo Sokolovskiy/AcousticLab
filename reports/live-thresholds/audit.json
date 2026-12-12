@@ -1,0 +1,104 @@
+{
+  "YAMNet FP32": {
+    "threshold": 0.049,
+    "validation_grid_verified": true,
+    "test_counts": {
+      "micro": {
+        "precision": 0.457104471882797,
+        "recall": 0.42494349946473176,
+        "f1": 0.44043766373863463
+      },
+      "macro": {
+        "precision": 0.26316337792912115,
+        "recall": 0.27770365142407943,
+        "f1": 0.23594535229210825
+      },
+      "TP": 7145,
+      "FP": 8486,
+      "FN": 9669
+    },
+    "holdout_improved": true,
+    "all_annotated_classes_policy": {
+      "micro": {
+        "precision": 0.43984220907297833,
+        "recall": 0.3671904403462552,
+        "f1": 0.4002461475346786
+      },
+      "macro": {
+        "precision": 0.2140072619439563,
+        "recall": 0.1626916205657807,
+        "f1": 0.1535266831784164
+      },
+      "TP": 7805,
+      "FP": 9940,
+      "FN": 13451
+    },
+    "all_annotated_classes_baseline": {
+      "micro": {
+        "precision": 0.6287403903015967,
+        "recall": 0.2500940910801656,
+        "f1": 0.357847261956851
+      },
+      "macro": {
+        "precision": 0.24939362865873713,
+        "recall": 0.12553378480514873,
+        "f1": 0.14041499149763884
+      },
+      "TP": 5316,
+      "FP": 3139,
+      "FN": 15940
+    },
+    "application_policy_verified": true
+  },
+  "EfficientAT MN04": {
+    "threshold": 0.062,
+    "validation_grid_verified": true,
+    "test_counts": {
+      "micro": {
+        "precision": 0.4370121760849204,
+        "recall": 0.33299631259664564,
+        "f1": 0.3779788024032944
+      },
+      "macro": {
+        "precision": 0.29643753456741173,
+        "recall": 0.1396888936261831,
+        "f1": 0.14483870859792183
+      },
+      "TP": 5599,
+      "FP": 7213,
+      "FN": 11215
+    },
+    "holdout_improved": true,
+    "all_annotated_classes_policy": {
+      "micro": {
+        "precision": 0.4374143444495203,
+        "recall": 0.27027662777568684,
+        "f1": 0.3341087525443443
+      },
+      "macro": {
+        "precision": 0.16066702929911195,
+        "recall": 0.05890748289796493,
+        "f1": 0.06794148105141934
+      },
+      "TP": 5745,
+      "FP": 7389,
+      "FN": 15511
+    },
+    "all_annotated_classes_baseline": {
+      "micro": {
+        "precision": 0.7749841538136488,
+        "recall": 0.17256304102371095,
+        "f1": 0.28227326946015624
+      },
+      "macro": {
+        "precision": 0.15056759384204388,
+        "recall": 0.03112992602644468,
+        "f1": 0.043507994726483014
+      },
+      "TP": 3668,
+      "FP": 1065,
+      "FN": 17588
+    },
+    "application_policy_verified": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "before": {
+    "models\\yamnet-reference.h5": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+    "models\\yamnet-live-improved-int8\\yamnet-google-verified-int8.tflite": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+    "models\\mn04_as_mAP_432.pt": "899a8c6217063f6941793102a2780b3dd788ab11fce468d9cf5f0577c453321c"
+  },
+  "after": {
+    "models\\yamnet-reference.h5": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+    "models\\yamnet-live-improved-int8\\yamnet-google-verified-int8.tflite": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+    "models\\mn04_as_mAP_432.pt": "899a8c6217063f6941793102a2780b3dd788ab11fce468d9cf5f0577c453321c"
+  },
+  "unchanged": true
+}

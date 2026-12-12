@@ -1,0 +1,151 @@
+{
+  "fp32": {
+    "threshold": 0.781,
+    "validation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "ap": 1.0
+    },
+    "test": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "ap": 0.9444444444444444
+    },
+    "test_files": [
+      "BACKGROUND_005",
+      "BACKGROUND_015",
+      "BACKGROUND_018",
+      "BACKGROUND_023",
+      "BACKGROUND_025",
+      "DRONE_007",
+      "DRONE_008",
+      "DRONE_016",
+      "DRONE_025",
+      "DRONE_026",
+      "DRONE_028",
+      "HELICOPTER_001",
+      "HELICOPTER_010",
+      "HELICOPTER_017",
+      "HELICOPTER_022",
+      "HELICOPTER_023",
+      "HELICOPTER_027"
+    ],
+    "test_scores": [
+      0.31866973638534546,
+      0.39239487051963806,
+      0.4287342429161072,
+      0.4996950030326843,
+      0.29605594277381897,
+      0.32852616906166077,
+      0.6291404366493225,
+      0.7994327545166016,
+      0.6748100519180298,
+      0.639386773109436,
+      0.8979069590568542,
+      0.19282196462154388,
+      0.3139433264732361,
+      0.1864120215177536,
+      0.15809616446495056,
+      0.13061383366584778,
+      0.08584759384393692
+    ],
+    "test_truth": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "int8": {
+    "threshold": 0.768,
+    "validation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "ap": 1.0
+    },
+    "test": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "ap": 0.8958333333333334
+    },
+    "test_files": [
+      "BACKGROUND_005",
+      "BACKGROUND_015",
+      "BACKGROUND_018",
+      "BACKGROUND_023",
+      "BACKGROUND_025",
+      "DRONE_007",
+      "DRONE_008",
+      "DRONE_016",
+      "DRONE_025",
+      "DRONE_026",
+      "DRONE_028",
+      "HELICOPTER_001",
+      "HELICOPTER_010",
+      "HELICOPTER_017",
+      "HELICOPTER_022",
+      "HELICOPTER_023",
+      "HELICOPTER_027"
+    ],
+    "test_scores": [
+      0.4164062440395355,
+      0.4916015565395355,
+      0.48613280057907104,
+      0.50390625,
+      0.45703125,
+      0.31171876192092896,
+      0.624218761920929,
+      0.7865234613418579,
+      0.6685546636581421,
+      0.661914050579071,
+      0.8046875,
+      0.3916015625,
+      0.4398437440395355,
+      0.3570312559604645,
+      0.33984375,
+      0.32343751192092896,
+      0.20781250298023224
+    ],
+    "test_truth": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "keras_original_outputs_max_abs_error": 1.862645149230957e-09,
+  "fp32_int8_all_outputs": {
+    "mae": 0.003259968711063266,
+    "max_abs_error": 0.44256529211997986
+  }
+}

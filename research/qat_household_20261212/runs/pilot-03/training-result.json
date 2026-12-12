@@ -1,0 +1,13 @@
+{
+  "training_performed": true,
+  "optimizer_steps": 180,
+  "selected_epoch": 3,
+  "selected_checkpoint_sha256": "bb736475c40a905963fd9bebb584da7012a9994546639d13becf711683fb33ff",
+  "trainable_tensors_changed": 29,
+  "trainable_tensors": 29,
+  "bn_tensors": 81,
+  "bn_unchanged": true,
+  "train_patches": 540,
+  "validation_patches": 180,
+  "best_validation_objective": 0.27272238917648794
+}

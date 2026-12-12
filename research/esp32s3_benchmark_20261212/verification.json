@@ -1,0 +1,40 @@
+{
+  "protected_unchanged": true,
+  "models": {
+    "Original_FP32": {
+      "model_hash": true,
+      "input_hash": true,
+      "output_hash": true,
+      "input_matches_frontend": true,
+      "desktop_repeat_bit_exact": true
+    },
+    "FP16": {
+      "model_hash": true,
+      "input_hash": true,
+      "output_hash": true,
+      "input_matches_frontend": true,
+      "desktop_repeat_bit_exact": true
+    },
+    "Improved_PTQ_INT8": {
+      "model_hash": true,
+      "input_hash": true,
+      "output_hash": true,
+      "input_matches_frontend": true,
+      "desktop_repeat_bit_exact": true
+    },
+    "INT16x8": {
+      "model_hash": true,
+      "input_hash": true,
+      "output_hash": true,
+      "input_matches_frontend": true,
+      "desktop_repeat_bit_exact": true
+    },
+    "QAT_trained_INT8": {
+      "model_hash": true,
+      "input_hash": true,
+      "output_hash": true,
+      "input_matches_frontend": true,
+      "desktop_repeat_bit_exact": true
+    }
+  }
+}

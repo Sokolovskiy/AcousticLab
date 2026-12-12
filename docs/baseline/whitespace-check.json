@@ -1,0 +1,17 @@
+{
+  "command": "git -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --cached --check",
+  "exit_code": 2,
+  "issues": 2086,
+  "files": {
+    "models/validation/fsd50k/FSD50K.doc/LICENSE-DATASET": 9,
+    "models/validation/fsd50k/FSD50K.doc/README.md": 37,
+    "reports/baseline-recovery-20261212/verification.xml": 1,
+    "reports/render-loopback-fix.txt": 1,
+    "reports/yamnet-real-ptq/experiments/recalibrate_yamnet_legacy_dev.py": 1,
+    "research/drone_only_v3/sources/droneaudioset_README.md": 2031,
+    "research/independent_extended_20261212/README.md": 1,
+    "vendor/efficientat/models/mn/model.py": 4,
+    "vendor/yamnet/yamnet.py": 1
+  },
+  "interpretation": "Existing baseline whitespace preserved. CRLF is treated as a Windows line ending. No checks or hooks bypassed; source and historical evidence are not reformatted."
+}

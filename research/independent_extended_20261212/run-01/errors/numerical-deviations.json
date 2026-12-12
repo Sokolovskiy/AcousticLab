@@ -1,0 +1,1608 @@
+[
+  {
+    "model": "Original_FP32",
+    "source_index": 0,
+    "source_id": "128607",
+    "source_url": "https://freesound.org/s/128607/",
+    "expected": [
+      "Drill",
+      "Power tool",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0000.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 1,
+    "source_id": "22717",
+    "source_url": "https://freesound.org/s/22717/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0001.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 2,
+    "source_id": "323793",
+    "source_url": "https://freesound.org/s/323793/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0002.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 3,
+    "source_id": "376502",
+    "source_url": "https://freesound.org/s/376502/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0003.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 4,
+    "source_id": "345075",
+    "source_url": "https://freesound.org/s/345075/",
+    "expected": [
+      "Drill",
+      "Power tool",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0004.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 5,
+    "source_id": "396464",
+    "source_url": "https://freesound.org/s/396464/",
+    "expected": [
+      "Sawing",
+      "Engine",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0005.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 6,
+    "source_id": "411222",
+    "source_url": "https://freesound.org/s/411222/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0006.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 7,
+    "source_id": "25591",
+    "source_url": "https://freesound.org/s/25591/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0007.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 8,
+    "source_id": "349847",
+    "source_url": "https://freesound.org/s/349847/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0008.npz"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 9,
+    "source_id": "241278",
+    "source_url": "https://freesound.org/s/241278/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0009.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 553,
+    "source_id": "209473",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-209473-A-25.wav",
+    "expected": [
+      "Walk, footsteps"
+    ],
+    "mae": 1.406613864674e-05,
+    "max_abs": 0.013626337051391602,
+    "time": 2.5,
+    "label": "Fireworks",
+    "raw_npz": "windows/0553.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 65,
+    "source_id": "154781",
+    "source_url": "https://freesound.org/s/154781/",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "mae": 1.4451193237619009e-05,
+    "max_abs": 0.01241329312324524,
+    "time": 4.0,
+    "label": "Camera",
+    "raw_npz": "windows/0065.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 87,
+    "source_id": "81210",
+    "source_url": "https://freesound.org/s/81210/",
+    "expected": [
+      "Printer",
+      "Engine",
+      "Mechanisms"
+    ],
+    "mae": 1.6945035895332694e-05,
+    "max_abs": 0.011763185262680054,
+    "time": 12.5,
+    "label": "Mains hum",
+    "raw_npz": "windows/0087.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 384,
+    "source_id": "420560",
+    "source_url": "https://freesound.org/s/420560/",
+    "expected": [
+      "Engine",
+      "Aircraft",
+      "Vehicle"
+    ],
+    "mae": 2.30652676691534e-05,
+    "max_abs": 0.011412769556045532,
+    "time": 17.5,
+    "label": "Timpani",
+    "raw_npz": "windows/0384.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 81,
+    "source_id": "119840",
+    "source_url": "https://freesound.org/s/119840/",
+    "expected": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "mae": 1.7832657249527983e-05,
+    "max_abs": 0.011353641748428345,
+    "time": 14.0,
+    "label": "Sanding",
+    "raw_npz": "windows/0081.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 307,
+    "source_id": "323559",
+    "source_url": "https://freesound.org/s/323559/",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "mae": 2.202936047979165e-05,
+    "max_abs": 0.01106405258178711,
+    "time": 2.0,
+    "label": "Music",
+    "raw_npz": "windows/0307.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 376,
+    "source_id": "405572",
+    "source_url": "https://freesound.org/s/405572/",
+    "expected": [
+      "Bicycle bell",
+      "Bicycle",
+      "Vehicle",
+      "Alarm",
+      "Bell"
+    ],
+    "mae": 1.5801149856997654e-05,
+    "max_abs": 0.010751664638519287,
+    "time": 19.0,
+    "label": "Bicycle bell",
+    "raw_npz": "windows/0376.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 487,
+    "source_id": "232008",
+    "source_url": "https://freesound.org/s/232008/",
+    "expected": [
+      "Glockenspiel",
+      "Mallet percussion",
+      "Percussion",
+      "Musical instrument",
+      "Music"
+    ],
+    "mae": 2.3838218112359755e-05,
+    "max_abs": 0.010648548603057861,
+    "time": 2.0,
+    "label": "Ding",
+    "raw_npz": "windows/0487.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 293,
+    "source_id": "327671",
+    "source_url": "https://freesound.org/s/327671/",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "mae": 2.3009559299680404e-05,
+    "max_abs": 0.01022791862487793,
+    "time": 1.0,
+    "label": "Thunk",
+    "raw_npz": "windows/0293.npz"
+  },
+  {
+    "model": "FP16",
+    "source_index": 167,
+    "source_id": "113173",
+    "source_url": "https://freesound.org/s/113173/",
+    "expected": [
+      "Wind"
+    ],
+    "mae": 2.4451137505820952e-05,
+    "max_abs": 0.010025694966316223,
+    "time": 1.5,
+    "label": "Gong",
+    "raw_npz": "windows/0167.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 220,
+    "source_id": "394056",
+    "source_url": "https://freesound.org/s/394056/",
+    "expected": [
+      "Purr",
+      "Chirp, tweet",
+      "Cat",
+      "Domestic animals, pets",
+      "Animal",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Wild animals"
+    ],
+    "mae": 0.00017046014545485377,
+    "max_abs": 1.0,
+    "time": 9.5,
+    "label": "Silence",
+    "raw_npz": "windows/0220.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 487,
+    "source_id": "232008",
+    "source_url": "https://freesound.org/s/232008/",
+    "expected": [
+      "Glockenspiel",
+      "Mallet percussion",
+      "Percussion",
+      "Musical instrument",
+      "Music"
+    ],
+    "mae": 0.004727001767605543,
+    "max_abs": 1.0,
+    "time": 2.5,
+    "label": "Silence",
+    "raw_npz": "windows/0487.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 63,
+    "source_id": "360666",
+    "source_url": "https://freesound.org/s/360666/",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "mae": 0.005105825141072273,
+    "max_abs": 0.9999659061431885,
+    "time": 0.0,
+    "label": "Silence",
+    "raw_npz": "windows/0063.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 199,
+    "source_id": "175627",
+    "source_url": "https://freesound.org/s/175627/",
+    "expected": [
+      "Fire"
+    ],
+    "mae": 0.003395912004634738,
+    "max_abs": 0.9960934519767761,
+    "time": 4.5,
+    "label": "Silence",
+    "raw_npz": "windows/0199.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 328,
+    "source_id": "347006",
+    "source_url": "https://freesound.org/s/347006/",
+    "expected": [
+      "Fill (with liquid)",
+      "Gurgling",
+      "Liquid",
+      "Water"
+    ],
+    "mae": 0.005083778873085976,
+    "max_abs": 0.9960764646530151,
+    "time": 12.0,
+    "label": "Silence",
+    "raw_npz": "windows/0328.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 352,
+    "source_id": "159492",
+    "source_url": "https://freesound.org/s/159492/",
+    "expected": [
+      "Stream",
+      "Gurgling",
+      "Water"
+    ],
+    "mae": 0.0033800993114709854,
+    "max_abs": 0.9942478537559509,
+    "time": 3.0,
+    "label": "Stream",
+    "raw_npz": "windows/0352.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 338,
+    "source_id": "419999",
+    "source_url": "https://freesound.org/s/419999/",
+    "expected": [
+      "Sink (filling or washing)",
+      "Water tap, faucet"
+    ],
+    "mae": 0.006066093686968088,
+    "max_abs": 0.9921836853027344,
+    "time": 12.5,
+    "label": "Speech",
+    "raw_npz": "windows/0338.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 164,
+    "source_id": "17742",
+    "source_url": "https://freesound.org/s/17742/",
+    "expected": [
+      "Crackle",
+      "Fire"
+    ],
+    "mae": 0.0017574344528838992,
+    "max_abs": 0.9921815395355225,
+    "time": 1.0,
+    "label": "Silence",
+    "raw_npz": "windows/0164.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 508,
+    "source_id": "18654",
+    "source_url": "https://freesound.org/s/18654/",
+    "expected": [
+      "Gong",
+      "Percussion",
+      "Musical instrument",
+      "Music"
+    ],
+    "mae": 0.004982317332178354,
+    "max_abs": 0.9885544180870056,
+    "time": 2.0,
+    "label": "Gong",
+    "raw_npz": "windows/0508.npz"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 174,
+    "source_id": "317335",
+    "source_url": "https://freesound.org/s/317335/",
+    "expected": [
+      "Fire"
+    ],
+    "mae": 0.004047641530632973,
+    "max_abs": 0.988278865814209,
+    "time": 18.0,
+    "label": "Speech",
+    "raw_npz": "windows/0174.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 101,
+    "source_id": "119556",
+    "source_url": "https://freesound.org/s/119556/",
+    "expected": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "mae": 0.0002737875620368868,
+    "max_abs": 0.39884310960769653,
+    "time": 14.0,
+    "label": "Printer",
+    "raw_npz": "windows/0101.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 1,
+    "source_id": "22717",
+    "source_url": "https://freesound.org/s/22717/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0004255330713931471,
+    "max_abs": 0.2834479808807373,
+    "time": 17.5,
+    "label": "Electric shaver, electric razor",
+    "raw_npz": "windows/0001.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 6,
+    "source_id": "411222",
+    "source_url": "https://freesound.org/s/411222/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.00041683908784762025,
+    "max_abs": 0.2250855267047882,
+    "time": 5.0,
+    "label": "Aircraft",
+    "raw_npz": "windows/0006.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 295,
+    "source_id": "52161",
+    "source_url": "https://freesound.org/s/52161/",
+    "expected": [
+      "Squeak",
+      "Keys jangling",
+      "Slam",
+      "Door"
+    ],
+    "mae": 0.00047046635881997645,
+    "max_abs": 0.22252178192138672,
+    "time": 0.5,
+    "label": "Coin (dropping)",
+    "raw_npz": "windows/0295.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 336,
+    "source_id": "389989",
+    "source_url": "https://freesound.org/s/389989/",
+    "expected": [
+      "Bathtub (filling or washing)",
+      "Water tap, faucet"
+    ],
+    "mae": 0.0006771486368961632,
+    "max_abs": 0.2102305293083191,
+    "time": 8.5,
+    "label": "Fill (with liquid)",
+    "raw_npz": "windows/0336.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 370,
+    "source_id": "330956",
+    "source_url": "https://freesound.org/s/330956/",
+    "expected": [
+      "Bicycle bell",
+      "Speech",
+      "Bicycle",
+      "Vehicle",
+      "Alarm",
+      "Bell"
+    ],
+    "mae": 0.000292044976959005,
+    "max_abs": 0.20623338222503662,
+    "time": 3.5,
+    "label": "Bicycle bell",
+    "raw_npz": "windows/0370.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 2,
+    "source_id": "323793",
+    "source_url": "https://freesound.org/s/323793/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.00032235169783234596,
+    "max_abs": 0.20087894797325134,
+    "time": 6.5,
+    "label": "Blender",
+    "raw_npz": "windows/0002.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 315,
+    "source_id": "409230",
+    "source_url": "https://freesound.org/s/409230/",
+    "expected": [
+      "Crowd",
+      "Bus",
+      "Alarm",
+      "Door",
+      "Motor vehicle (road)",
+      "Vehicle"
+    ],
+    "mae": 0.00035515069612301886,
+    "max_abs": 0.19401702284812927,
+    "time": 2.0,
+    "label": "Caw",
+    "raw_npz": "windows/0315.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 133,
+    "source_id": "149258",
+    "source_url": "https://freesound.org/s/149258/",
+    "expected": [
+      "Rattle",
+      "Walk, footsteps",
+      "Sliding door",
+      "Thump, thud",
+      "Frog",
+      "Door",
+      "Wild animals",
+      "Animal"
+    ],
+    "mae": 0.0004638658429030329,
+    "max_abs": 0.19295859336853027,
+    "time": 9.0,
+    "label": "Croak",
+    "raw_npz": "windows/0133.npz"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 107,
+    "source_id": "365060",
+    "source_url": "https://freesound.org/s/365060/",
+    "expected": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "mae": 0.0003676032356452197,
+    "max_abs": 0.192842036485672,
+    "time": 16.5,
+    "label": "Silence",
+    "raw_npz": "windows/0107.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 569,
+    "source_id": "130979",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-130979-A-21.wav",
+    "expected": [
+      "Sneeze"
+    ],
+    "mae": 0.0024382295086979866,
+    "max_abs": 0.9644854068756104,
+    "time": 1.0,
+    "label": "Sneeze",
+    "raw_npz": "windows/0569.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 58,
+    "source_id": "407709",
+    "source_url": "https://freesound.org/s/407709/",
+    "expected": [
+      "Typewriter",
+      "Typing"
+    ],
+    "mae": 0.004892359487712383,
+    "max_abs": 0.9613162279129028,
+    "time": 3.0,
+    "label": "Typewriter",
+    "raw_npz": "windows/0058.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 16,
+    "source_id": "408703",
+    "source_url": "https://freesound.org/s/408703/",
+    "expected": [
+      "Wood",
+      "Drill",
+      "Power tool",
+      "Tools"
+    ],
+    "mae": 0.003256244817748666,
+    "max_abs": 0.9263319373130798,
+    "time": 20.0,
+    "label": "Dental drill, dentist's drill",
+    "raw_npz": "windows/0016.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 523,
+    "source_id": "172500",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-172500-C-27.wav",
+    "expected": [
+      "Toothbrush",
+      "Electric toothbrush"
+    ],
+    "mae": 0.006095778662711382,
+    "max_abs": 0.9236717820167542,
+    "time": 4.0,
+    "label": "Toothbrush",
+    "raw_npz": "windows/0523.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 358,
+    "source_id": "48430",
+    "source_url": "https://freesound.org/s/48430/",
+    "expected": [
+      "Toilet flush",
+      "Gurgling",
+      "Water"
+    ],
+    "mae": 0.0036731893196702003,
+    "max_abs": 0.9192301034927368,
+    "time": 3.5,
+    "label": "Pour",
+    "raw_npz": "windows/0358.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 425,
+    "source_id": "207451",
+    "source_url": "https://freesound.org/s/207451/",
+    "expected": [
+      "Screaming",
+      "Crowd",
+      "Crying, sobbing",
+      "Speech"
+    ],
+    "mae": 0.004946804139763117,
+    "max_abs": 0.9191434979438782,
+    "time": 2.0,
+    "label": "Cat",
+    "raw_npz": "windows/0425.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 212,
+    "source_id": "366318",
+    "source_url": "https://freesound.org/s/366318/",
+    "expected": [
+      "Cricket",
+      "Camera",
+      "Insect",
+      "Wild animals",
+      "Animal",
+      "Mechanisms"
+    ],
+    "mae": 0.00440531549975276,
+    "max_abs": 0.9098467826843262,
+    "time": 1.0,
+    "label": "Single-lens reflex camera",
+    "raw_npz": "windows/0212.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 201,
+    "source_id": "411786",
+    "source_url": "https://freesound.org/s/411786/",
+    "expected": [
+      "Bark",
+      "Cowbell",
+      "Dog",
+      "Domestic animals, pets",
+      "Animal",
+      "Bell"
+    ],
+    "mae": 0.0038984655402600765,
+    "max_abs": 0.9096566438674927,
+    "time": 1.5,
+    "label": "Chink, clink",
+    "raw_npz": "windows/0201.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 253,
+    "source_id": "181134",
+    "source_url": "https://freesound.org/s/181134/",
+    "expected": [
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "mae": 0.006003576330840588,
+    "max_abs": 0.9091448187828064,
+    "time": 4.0,
+    "label": "Owl",
+    "raw_npz": "windows/0253.npz"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 452,
+    "source_id": "434790",
+    "source_url": "https://freesound.org/s/434790/",
+    "expected": [
+      "Chuckle, chortle",
+      "Giggle",
+      "Laughter"
+    ],
+    "mae": 0.0028791215736418962,
+    "max_abs": 0.9064019322395325,
+    "time": 0.0,
+    "label": "Cough",
+    "raw_npz": "windows/0452.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 0,
+    "source_id": "128607",
+    "source_url": "https://freesound.org/s/128607/",
+    "expected": [
+      "Drill",
+      "Power tool",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0000.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 1,
+    "source_id": "22717",
+    "source_url": "https://freesound.org/s/22717/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0001.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 2,
+    "source_id": "323793",
+    "source_url": "https://freesound.org/s/323793/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0002.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 3,
+    "source_id": "376502",
+    "source_url": "https://freesound.org/s/376502/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0003.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 4,
+    "source_id": "345075",
+    "source_url": "https://freesound.org/s/345075/",
+    "expected": [
+      "Drill",
+      "Power tool",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0004.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 5,
+    "source_id": "396464",
+    "source_url": "https://freesound.org/s/396464/",
+    "expected": [
+      "Sawing",
+      "Engine",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0005.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 6,
+    "source_id": "411222",
+    "source_url": "https://freesound.org/s/411222/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0006.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 7,
+    "source_id": "25591",
+    "source_url": "https://freesound.org/s/25591/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0007.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 8,
+    "source_id": "349847",
+    "source_url": "https://freesound.org/s/349847/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0008.npz"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 9,
+    "source_id": "241278",
+    "source_url": "https://freesound.org/s/241278/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0009.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 89,
+    "source_id": "131367",
+    "source_url": "https://freesound.org/s/131367/",
+    "expected": [
+      "Mechanical fan",
+      "Mechanisms"
+    ],
+    "mae": 0.0016646775184199214,
+    "max_abs": 1.0,
+    "time": 4.5,
+    "label": "Silence",
+    "raw_npz": "windows/0089.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 212,
+    "source_id": "366318",
+    "source_url": "https://freesound.org/s/366318/",
+    "expected": [
+      "Cricket",
+      "Camera",
+      "Insect",
+      "Wild animals",
+      "Animal",
+      "Mechanisms"
+    ],
+    "mae": 0.004543565213680267,
+    "max_abs": 0.99609375,
+    "time": 3.0,
+    "label": "Silence",
+    "raw_npz": "windows/0212.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 198,
+    "source_id": "259191",
+    "source_url": "https://freesound.org/s/259191/",
+    "expected": [
+      "Church bell",
+      "Wind",
+      "Bell"
+    ],
+    "mae": 0.0032995278015732765,
+    "max_abs": 0.9954617023468018,
+    "time": 4.5,
+    "label": "Bell",
+    "raw_npz": "windows/0198.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 352,
+    "source_id": "159492",
+    "source_url": "https://freesound.org/s/159492/",
+    "expected": [
+      "Stream",
+      "Gurgling",
+      "Water"
+    ],
+    "mae": 0.0035656618420034647,
+    "max_abs": 0.9942478537559509,
+    "time": 3.0,
+    "label": "Stream",
+    "raw_npz": "windows/0352.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 164,
+    "source_id": "17742",
+    "source_url": "https://freesound.org/s/17742/",
+    "expected": [
+      "Crackle",
+      "Fire"
+    ],
+    "mae": 0.0017052947077900171,
+    "max_abs": 0.9921875,
+    "time": 0.5,
+    "label": "Silence",
+    "raw_npz": "windows/0164.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 220,
+    "source_id": "394056",
+    "source_url": "https://freesound.org/s/394056/",
+    "expected": [
+      "Purr",
+      "Chirp, tweet",
+      "Cat",
+      "Domestic animals, pets",
+      "Animal",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Wild animals"
+    ],
+    "mae": 0.0003606767568271607,
+    "max_abs": 0.9921875,
+    "time": 9.5,
+    "label": "Silence",
+    "raw_npz": "windows/0220.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 199,
+    "source_id": "175627",
+    "source_url": "https://freesound.org/s/175627/",
+    "expected": [
+      "Fire"
+    ],
+    "mae": 0.0042993854731321335,
+    "max_abs": 0.9921872019767761,
+    "time": 4.5,
+    "label": "Silence",
+    "raw_npz": "windows/0199.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 460,
+    "source_id": "407597",
+    "source_url": "https://freesound.org/s/407597/",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "mae": 0.00022877237643115222,
+    "max_abs": 0.9921865463256836,
+    "time": 2.5,
+    "label": "Speech",
+    "raw_npz": "windows/0460.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 168,
+    "source_id": "191579",
+    "source_url": "https://freesound.org/s/191579/",
+    "expected": [
+      "Crackle",
+      "Fire"
+    ],
+    "mae": 0.004200311377644539,
+    "max_abs": 0.9866544604301453,
+    "time": 15.5,
+    "label": "Silence",
+    "raw_npz": "windows/0168.npz"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 58,
+    "source_id": "407709",
+    "source_url": "https://freesound.org/s/407709/",
+    "expected": [
+      "Typewriter",
+      "Typing"
+    ],
+    "mae": 0.00917725544422865,
+    "max_abs": 0.9847537279129028,
+    "time": 3.0,
+    "label": "Typewriter",
+    "raw_npz": "windows/0058.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 553,
+    "source_id": "209473",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-209473-A-25.wav",
+    "expected": [
+      "Walk, footsteps"
+    ],
+    "mae": 1.4068955351831391e-05,
+    "max_abs": 0.013629138469696045,
+    "time": 2.5,
+    "label": "Fireworks",
+    "raw_npz": "windows/0553.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 65,
+    "source_id": "154781",
+    "source_url": "https://freesound.org/s/154781/",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "mae": 1.4450318303715903e-05,
+    "max_abs": 0.012413620948791504,
+    "time": 4.0,
+    "label": "Camera",
+    "raw_npz": "windows/0065.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 87,
+    "source_id": "81210",
+    "source_url": "https://freesound.org/s/81210/",
+    "expected": [
+      "Printer",
+      "Engine",
+      "Mechanisms"
+    ],
+    "mae": 1.6944903109106235e-05,
+    "max_abs": 0.01176103949546814,
+    "time": 12.5,
+    "label": "Mains hum",
+    "raw_npz": "windows/0087.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 384,
+    "source_id": "420560",
+    "source_url": "https://freesound.org/s/420560/",
+    "expected": [
+      "Engine",
+      "Aircraft",
+      "Vehicle"
+    ],
+    "mae": 2.306751957803499e-05,
+    "max_abs": 0.011414647102355957,
+    "time": 17.5,
+    "label": "Timpani",
+    "raw_npz": "windows/0384.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 81,
+    "source_id": "119840",
+    "source_url": "https://freesound.org/s/119840/",
+    "expected": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "mae": 1.7832997400546446e-05,
+    "max_abs": 0.011354118585586548,
+    "time": 14.0,
+    "label": "Sanding",
+    "raw_npz": "windows/0081.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 307,
+    "source_id": "323559",
+    "source_url": "https://freesound.org/s/323559/",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "mae": 2.2029200408724137e-05,
+    "max_abs": 0.011063158512115479,
+    "time": 2.0,
+    "label": "Music",
+    "raw_npz": "windows/0307.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 376,
+    "source_id": "405572",
+    "source_url": "https://freesound.org/s/405572/",
+    "expected": [
+      "Bicycle bell",
+      "Bicycle",
+      "Vehicle",
+      "Alarm",
+      "Bell"
+    ],
+    "mae": 1.5801508197910152e-05,
+    "max_abs": 0.010751545429229736,
+    "time": 19.0,
+    "label": "Bicycle bell",
+    "raw_npz": "windows/0376.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 487,
+    "source_id": "232008",
+    "source_url": "https://freesound.org/s/232008/",
+    "expected": [
+      "Glockenspiel",
+      "Mallet percussion",
+      "Percussion",
+      "Musical instrument",
+      "Music"
+    ],
+    "mae": 2.3841028450988233e-05,
+    "max_abs": 0.010649532079696655,
+    "time": 2.0,
+    "label": "Ding",
+    "raw_npz": "windows/0487.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 293,
+    "source_id": "327671",
+    "source_url": "https://freesound.org/s/327671/",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "mae": 2.300880260008853e-05,
+    "max_abs": 0.010226696729660034,
+    "time": 1.0,
+    "label": "Thunk",
+    "raw_npz": "windows/0293.npz"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 167,
+    "source_id": "113173",
+    "source_url": "https://freesound.org/s/113173/",
+    "expected": [
+      "Wind"
+    ],
+    "mae": 2.44526490860153e-05,
+    "max_abs": 0.010024085640907288,
+    "time": 1.5,
+    "label": "Gong",
+    "raw_npz": "windows/0167.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 101,
+    "source_id": "119556",
+    "source_url": "https://freesound.org/s/119556/",
+    "expected": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "mae": 0.00028007329092361033,
+    "max_abs": 0.42042118310928345,
+    "time": 14.0,
+    "label": "Printer",
+    "raw_npz": "windows/0101.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 1,
+    "source_id": "22717",
+    "source_url": "https://freesound.org/s/22717/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0004226445162203163,
+    "max_abs": 0.267551064491272,
+    "time": 17.5,
+    "label": "Electric shaver, electric razor",
+    "raw_npz": "windows/0001.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 370,
+    "source_id": "330956",
+    "source_url": "https://freesound.org/s/330956/",
+    "expected": [
+      "Bicycle bell",
+      "Speech",
+      "Bicycle",
+      "Vehicle",
+      "Alarm",
+      "Bell"
+    ],
+    "mae": 0.0003150709089823067,
+    "max_abs": 0.23850703239440918,
+    "time": 19.5,
+    "label": "Bicycle bell",
+    "raw_npz": "windows/0370.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 390,
+    "source_id": "120010",
+    "source_url": "https://freesound.org/s/120010/",
+    "expected": [
+      "Bicycle bell",
+      "Bicycle",
+      "Vehicle",
+      "Alarm",
+      "Bell"
+    ],
+    "mae": 0.0005735036684200168,
+    "max_abs": 0.22939327359199524,
+    "time": 2.5,
+    "label": "Bell",
+    "raw_npz": "windows/0390.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 6,
+    "source_id": "411222",
+    "source_url": "https://freesound.org/s/411222/",
+    "expected": [
+      "Sawing",
+      "Tools"
+    ],
+    "mae": 0.0003923499898519367,
+    "max_abs": 0.22038644552230835,
+    "time": 5.0,
+    "label": "Aircraft",
+    "raw_npz": "windows/0006.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 295,
+    "source_id": "52161",
+    "source_url": "https://freesound.org/s/52161/",
+    "expected": [
+      "Squeak",
+      "Keys jangling",
+      "Slam",
+      "Door"
+    ],
+    "mae": 0.00046835350804030895,
+    "max_abs": 0.2175787091255188,
+    "time": 0.5,
+    "label": "Coin (dropping)",
+    "raw_npz": "windows/0295.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 257,
+    "source_id": "366764",
+    "source_url": "https://freesound.org/s/366764/",
+    "expected": [
+      "Wind chime",
+      "Chirp, tweet",
+      "Chime",
+      "Bell",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "mae": 0.00035629866761155427,
+    "max_abs": 0.21375912427902222,
+    "time": 17.5,
+    "label": "Wind chime",
+    "raw_npz": "windows/0257.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 336,
+    "source_id": "389989",
+    "source_url": "https://freesound.org/s/389989/",
+    "expected": [
+      "Bathtub (filling or washing)",
+      "Water tap, faucet"
+    ],
+    "mae": 0.0006731095490977168,
+    "max_abs": 0.21020019054412842,
+    "time": 8.5,
+    "label": "Fill (with liquid)",
+    "raw_npz": "windows/0336.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 315,
+    "source_id": "409230",
+    "source_url": "https://freesound.org/s/409230/",
+    "expected": [
+      "Crowd",
+      "Bus",
+      "Alarm",
+      "Door",
+      "Motor vehicle (road)",
+      "Vehicle"
+    ],
+    "mae": 0.0003579802287276834,
+    "max_abs": 0.20445498824119568,
+    "time": 2.0,
+    "label": "Caw",
+    "raw_npz": "windows/0315.npz"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 133,
+    "source_id": "149258",
+    "source_url": "https://freesound.org/s/149258/",
+    "expected": [
+      "Rattle",
+      "Walk, footsteps",
+      "Sliding door",
+      "Thump, thud",
+      "Frog",
+      "Door",
+      "Wild animals",
+      "Animal"
+    ],
+    "mae": 0.00046423907042481005,
+    "max_abs": 0.19826766848564148,
+    "time": 9.0,
+    "label": "Croak",
+    "raw_npz": "windows/0133.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 352,
+    "source_id": "159492",
+    "source_url": "https://freesound.org/s/159492/",
+    "expected": [
+      "Stream",
+      "Gurgling",
+      "Water"
+    ],
+    "mae": 0.0013042765203863382,
+    "max_abs": 0.9886120557785034,
+    "time": 9.5,
+    "label": "Stream",
+    "raw_npz": "windows/0352.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 452,
+    "source_id": "434790",
+    "source_url": "https://freesound.org/s/434790/",
+    "expected": [
+      "Chuckle, chortle",
+      "Giggle",
+      "Laughter"
+    ],
+    "mae": 0.002758617978543043,
+    "max_abs": 0.9486377835273743,
+    "time": 2.0,
+    "label": "Speech",
+    "raw_npz": "windows/0452.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 210,
+    "source_id": "137894",
+    "source_url": "https://freesound.org/s/137894/",
+    "expected": [
+      "Purr",
+      "Chuckle, chortle",
+      "Cat",
+      "Domestic animals, pets",
+      "Animal",
+      "Laughter"
+    ],
+    "mae": 0.003551959525793791,
+    "max_abs": 0.9439111948013306,
+    "time": 2.0,
+    "label": "Cat",
+    "raw_npz": "windows/0210.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 400,
+    "source_id": "415343",
+    "source_url": "https://freesound.org/s/415343/",
+    "expected": [
+      "Speech"
+    ],
+    "mae": 0.0020105307921767235,
+    "max_abs": 0.9307547807693481,
+    "time": 0.0,
+    "label": "Speech",
+    "raw_npz": "windows/0400.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 151,
+    "source_id": "433725",
+    "source_url": "https://freesound.org/s/433725/",
+    "expected": [
+      "Walk, footsteps",
+      "Run"
+    ],
+    "mae": 0.005532967392355204,
+    "max_abs": 0.9300403594970703,
+    "time": 22.5,
+    "label": "Heart sounds, heartbeat",
+    "raw_npz": "windows/0151.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 440,
+    "source_id": "366229",
+    "source_url": "https://freesound.org/s/366229/",
+    "expected": [
+      "Breathing",
+      "Cough"
+    ],
+    "mae": 0.0021044083405286074,
+    "max_abs": 0.9292105436325073,
+    "time": 9.5,
+    "label": "Cough",
+    "raw_npz": "windows/0440.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 54,
+    "source_id": "170547",
+    "source_url": "https://freesound.org/s/170547/",
+    "expected": [
+      "Typewriter",
+      "Bell",
+      "Typing"
+    ],
+    "mae": 0.005550891160964966,
+    "max_abs": 0.9259604215621948,
+    "time": 2.0,
+    "label": "Single-lens reflex camera",
+    "raw_npz": "windows/0054.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 340,
+    "source_id": "104953",
+    "source_url": "https://freesound.org/s/104953/",
+    "expected": [
+      "Tap",
+      "Drip",
+      "Trickle, dribble",
+      "Toilet flush",
+      "Liquid",
+      "Pour"
+    ],
+    "mae": 0.004506875295192003,
+    "max_abs": 0.9235547780990601,
+    "time": 5.5,
+    "label": "Toilet flush",
+    "raw_npz": "windows/0340.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 68,
+    "source_id": "241209",
+    "source_url": "https://freesound.org/s/241209/",
+    "expected": [
+      "Typewriter",
+      "Bell",
+      "Typing"
+    ],
+    "mae": 0.005557673517614603,
+    "max_abs": 0.9219622611999512,
+    "time": 8.5,
+    "label": "Crack",
+    "raw_npz": "windows/0068.npz"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 524,
+    "source_id": "83536",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-83536-A-27.wav",
+    "expected": [
+      "Toothbrush",
+      "Electric toothbrush"
+    ],
+    "mae": 0.0053235432133078575,
+    "max_abs": 0.9135704040527344,
+    "time": 0.5,
+    "label": "Toothbrush",
+    "raw_npz": "windows/0524.npz"
+  }
+]

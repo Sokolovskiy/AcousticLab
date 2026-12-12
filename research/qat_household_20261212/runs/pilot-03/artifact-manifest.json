@@ -1,0 +1,34 @@
+{
+  "experimental": true,
+  "production_promotion": false,
+  "classes": 521,
+  "model": "QAT-trained-INT8.tflite",
+  "sha256": "0c4c53562bd9fcacba834b409f24ea3ce922cdd9088daa0173e8d6af1b3e6f12",
+  "bytes": 4049496,
+  "input": {
+    "shape": [
+      1,
+      96,
+      64
+    ],
+    "dtype": "int8",
+    "meaning": "Official YAMNet log-mel patch; use FlatBuffer scale/zero point"
+  },
+  "output": {
+    "shape": [
+      1,
+      521
+    ],
+    "dtype": "int8",
+    "meaning": "Original class order; dequantize with FlatBuffer scale/zero point"
+  },
+  "class_map": "C:\\Projects\\AcousticLab\\models\\yamnet_class_map.csv",
+  "class_map_sha256": "cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2",
+  "original_weights_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "selected_epoch": 3,
+  "optimizer_steps": 180,
+  "plan_sha256": "131727bd169bc7760ea7deb49478cd04fa2b9f751d01057de0599105d83b7d03",
+  "no_float_fallback": true,
+  "frontend": "External unchanged floating-point official YAMNet frontend; not included in the integer graph",
+  "status": "Research pilot only; quality and forgetting limitations documented in REPORT.uk.md"
+}

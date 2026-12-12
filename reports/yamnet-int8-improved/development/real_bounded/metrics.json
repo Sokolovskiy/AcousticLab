@@ -1,0 +1,14 @@
+{
+  "recipe": "real_bounded",
+  "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-real_bounded",
+  "model_sha256": "04990c3496bdb2cce4390339293a84bb199f650f233b79b6bc5564cc8d81603c",
+  "bytes": 4045456,
+  "threshold": 0.003,
+  "validation_f1": 0.11291686237670268,
+  "validation_precision": 0.16562557413191256,
+  "validation_recall": 0.08565727588008931,
+  "validation_scores_sha256": "dba2ee433fe94dc1d6b49ff9f39b7554d2abd6af5560e0b9f130811f386d4f0c",
+  "top5_union_mae": 0.13124878704547882,
+  "all_score_mae": 0.0031137485057115555,
+  "top1_agreement": 0.2352
+}

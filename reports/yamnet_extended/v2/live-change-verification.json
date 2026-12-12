@@ -1,0 +1,11 @@
+{
+  "existing_model_files_checked": 64,
+  "existing_model_files_unchanged": true,
+  "files_changed_since_research": [
+    "src\\live_thresholds.py",
+    "src\\models\\catalog.py",
+    "src\\models\\yamnet_extended.py",
+    "tests\\test_yamnet_extended.py"
+  ],
+  "tests": "91 passed"
+}

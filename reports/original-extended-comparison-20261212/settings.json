@@ -1,0 +1,16 @@
+{
+  "sample_rate": 48000,
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "plot_fps": 20,
+  "torch_threads": 2,
+  "tflite_threads": 2,
+  "queue_size": 1,
+  "threshold": 0.3,
+  "live_calibration": true,
+  "yamnet_live_threshold": 0.085,
+  "efficientat_live_threshold": 0.3,
+  "playback": true,
+  "cache_dir": "C:\\Projects\\AcousticLab\\models",
+  "yamnet_variant": "improved"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="7" time="25.722" timestamp="2026-12-12T14:12:38.151073+02:00" hostname="Sokolovskyi"><testcase classname="tests.test_baseline_recovery" name="test_registry_inventory_and_manifest_fingerprints" time="0.408" /><testcase classname="tests.test_baseline_recovery" name="test_rejected_and_unknown_models_fail_before_runtime" time="1.583" /><testcase classname="tests.test_baseline_recovery" name="test_baseline_numeric_outputs_are_frozen[fp32]" time="10.256" /><testcase classname="tests.test_baseline_recovery" name="test_baseline_numeric_outputs_are_frozen[int8]" time="9.446" /><testcase classname="tests.test_baseline_recovery" name="test_frontend_matches_all_public_frozen_windows" time="1.836" /><testcase classname="tests.test_baseline_recovery" name="test_default_gui_identity_and_journal" time="1.185"><failure message="KeyError: 'tensorflow'">app = &lt;PySide6.QtWidgets.QApplication(0x1dd243f81d0) at 0x000001DD25F350C0&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001DD25EAB950&gt;
+tmp_path = WindowsPath('C:/Users/SumFa/AppData/Local/Temp/pytest-of-SumFa/pytest-150/test_default_gui_identity_and_0')
+
+    def test_default_gui_identity_and_journal(app, monkeypatch, tmp_path):
+        from src.ui import main_window
+        from src.session_log import SessionJournal
+        from src.audio import AudioWindow
+        monkeypatch.setattr(main_window, 'SessionJournal', lambda settings: SessionJournal(settings, tmp_path))
+        window = main_window.MainWindow(Settings(), auto_load=False)
+        try:
+            assert window.model_choice.currentData() == MODEL_OPTIONS[0][0] == 'extended_fp32'
+            adapter = load_model(window.model_choice.currentData(), window.settings)
+            window.models_loaded([adapter])
+            panel = window.panels[0]
+            assert 'V1/V2' in panel.meta.text() and 'BASELINE' in panel.meta.text()
+            assert adapter.metadata['sha256'][:12] in panel.meta.text()
+            assert adapter.metadata['sha256'] in panel.meta.toolTip()
+            assert adapter.metadata['sha256'] in window.manager_details.toPlainText()
+            source = dict(mode='Audio File', sample_rate=44100, channels=1, path='fixture.wav')
+            window.journal.configuration(window.settings, [adapter], [panel], source, 'capture-test')
+            panel.show_below.setChecked(True)
+            panel.k.setCurrentIndex(1)
+            rows = [json.loads(line) for line in window.journal.path.read_text(encoding='utf-8').splitlines()]
+            assert len({r['session_id'] for r in rows}) == 1
+&gt;           assert rows[0]['dependencies']['tensorflow'] == '2.15.1'
+E           KeyError: 'tensorflow'
+
+tests\test_baseline_recovery.py:103: KeyError</failure></testcase><testcase classname="tests.test_baseline_recovery" name="test_multilabel_metrics_count_only_known_labels" time="0.008" /></testsuite></testsuites>

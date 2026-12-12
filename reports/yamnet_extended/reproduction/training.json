@@ -1,0 +1,27 @@
+{
+  "selected_C": 0.01,
+  "drone_threshold": 0.781,
+  "validation_candidates": [
+    {
+      "C": 0.01,
+      "f1": 1.0,
+      "threshold": 0.781
+    },
+    {
+      "C": 0.1,
+      "f1": 1.0,
+      "threshold": 0.856
+    },
+    {
+      "C": 1.0,
+      "f1": 1.0,
+      "threshold": 0.862
+    }
+  ],
+  "train_patches": 1080,
+  "seed": 20261211,
+  "trainable_added_parameters": 1025,
+  "original_weights_equal": true,
+  "training": "L2 logistic regression on frozen 1024-D patch embeddings; source clip labels are weak labels",
+  "selection": "Validation clip F1; strongest regularization on ties; highest threshold on ties"
+}

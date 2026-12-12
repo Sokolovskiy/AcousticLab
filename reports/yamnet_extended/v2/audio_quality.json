@@ -1,0 +1,803 @@
+[
+  {
+    "id": "BACKGROUND_001",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.014897140674293041,
+    "peak": 0.39234867691993713,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_002",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.005579482298344374,
+    "peak": 0.10528894513845444,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_003",
+    "split": "validation",
+    "label": "Background",
+    "rms": 0.035574108362197876,
+    "peak": 0.19884444773197174,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_004",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.01925653964281082,
+    "peak": 0.0889083594083786,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_005",
+    "split": "test",
+    "label": "Background",
+    "rms": 0.01076781377196312,
+    "peak": 0.06166181340813637,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_006",
+    "split": "validation",
+    "label": "Background",
+    "rms": 0.014922811649739742,
+    "peak": 0.4703127145767212,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_007",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.007617956027388573,
+    "peak": 0.057630691677331924,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_008",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.004770744126290083,
+    "peak": 0.03096330352127552,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_009",
+    "split": "validation",
+    "label": "Background",
+    "rms": 0.01293763518333435,
+    "peak": 0.2833923101425171,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_010",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.007099376525729895,
+    "peak": 0.07437031716108322,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_011",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.013760995119810104,
+    "peak": 0.130524143576622,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_012",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.0005899608368054032,
+    "peak": 0.01530706137418747,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_013",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.018941465765237808,
+    "peak": 0.11637420952320099,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_014",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.004088872112333775,
+    "peak": 0.025929724797606468,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_015",
+    "split": "test",
+    "label": "Background",
+    "rms": 0.024241484701633453,
+    "peak": 0.3757253885269165,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_016",
+    "split": "validation",
+    "label": "Background",
+    "rms": 0.004777994006872177,
+    "peak": 0.030485082417726517,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_017",
+    "split": "validation",
+    "label": "Background",
+    "rms": 0.046249907463788986,
+    "peak": 0.5477873682975769,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_018",
+    "split": "test",
+    "label": "Background",
+    "rms": 0.0379427932202816,
+    "peak": 0.4468577206134796,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_020",
+    "split": "validation",
+    "label": "Background",
+    "rms": 0.023182528093457222,
+    "peak": 0.18829813599586487,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_021",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.014238798059523106,
+    "peak": 0.12083293497562408,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_022",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.014658581465482712,
+    "peak": 0.5084868669509888,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_023",
+    "split": "test",
+    "label": "Background",
+    "rms": 0.006200887728482485,
+    "peak": 0.0737747773528099,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_024",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.03667907044291496,
+    "peak": 0.6449339389801025,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_025",
+    "split": "test",
+    "label": "Background",
+    "rms": 0.007436305284500122,
+    "peak": 0.05967087298631668,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_026",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.013895178213715553,
+    "peak": 0.5841851234436035,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_027",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.01025776844471693,
+    "peak": 0.05957064405083656,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_028",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.007289357017725706,
+    "peak": 0.06475012749433517,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_029",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.03954851254820824,
+    "peak": 0.19747552275657654,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "BACKGROUND_030",
+    "split": "train",
+    "label": "Background",
+    "rms": 0.08844081312417984,
+    "peak": 0.42471620440483093,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_001",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.06342851370573044,
+    "peak": 0.4306347370147705,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_002",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.0720234364271164,
+    "peak": 0.49857836961746216,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_003",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.05836931988596916,
+    "peak": 0.42483991384506226,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_004",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.003958766348659992,
+    "peak": 0.04723082855343819,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_005",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.05770383030176163,
+    "peak": 0.3557601571083069,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_006",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.004330959636718035,
+    "peak": 0.029972286894917488,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_007",
+    "split": "test",
+    "label": "Drone",
+    "rms": 0.0015960338059812784,
+    "peak": 0.01536762248724699,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_008",
+    "split": "test",
+    "label": "Drone",
+    "rms": 0.0042704688385128975,
+    "peak": 0.0639026015996933,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_009",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.004224499687552452,
+    "peak": 0.04579688981175423,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_010",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.003204975975677371,
+    "peak": 0.05403951555490494,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_011",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.003901060437783599,
+    "peak": 0.04579688981175423,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_012",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.0022903087083250284,
+    "peak": 0.034899450838565826,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_013",
+    "split": "validation",
+    "label": "Drone",
+    "rms": 0.05599683150649071,
+    "peak": 0.7300553321838379,
+    "source_clip_fraction": 2.267563412410828e-06,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_014",
+    "split": "validation",
+    "label": "Drone",
+    "rms": 0.07271955907344818,
+    "peak": 0.5941064357757568,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_015",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.05082256346940994,
+    "peak": 0.4805700182914734,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_016",
+    "split": "test",
+    "label": "Drone",
+    "rms": 0.05469515174627304,
+    "peak": 0.32828545570373535,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_017",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.10601899772882462,
+    "peak": 0.8161020874977112,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_018",
+    "split": "validation",
+    "label": "Drone",
+    "rms": 0.10908890515565872,
+    "peak": 0.6328415274620056,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_019",
+    "split": "validation",
+    "label": "Drone",
+    "rms": 0.07172631472349167,
+    "peak": 0.5992082953453064,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_020",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.008207891136407852,
+    "peak": 0.05963030830025673,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_021",
+    "split": "validation",
+    "label": "Drone",
+    "rms": 0.05109954625368118,
+    "peak": 0.2445773482322693,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_022",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.052636414766311646,
+    "peak": 0.25014129281044006,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_023",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.062384575605392456,
+    "peak": 0.3311540186405182,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_024",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.05711441859602928,
+    "peak": 0.39927875995635986,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_025",
+    "split": "test",
+    "label": "Drone",
+    "rms": 0.03555707633495331,
+    "peak": 0.3378385901451111,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_026",
+    "split": "test",
+    "label": "Drone",
+    "rms": 0.10125481337308884,
+    "peak": 0.5716437101364136,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_027",
+    "split": "validation",
+    "label": "Drone",
+    "rms": 0.07492809742689133,
+    "peak": 0.4523230195045471,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_028",
+    "split": "test",
+    "label": "Drone",
+    "rms": 0.012404619716107845,
+    "peak": 0.15477456152439117,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_029",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.1275191754102707,
+    "peak": 0.744280993938446,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "DRONE_030",
+    "split": "train",
+    "label": "Drone",
+    "rms": 0.029668664559721947,
+    "peak": 0.2795763313770294,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_001",
+    "split": "test",
+    "label": "Helicopter",
+    "rms": 0.06312680244445801,
+    "peak": 0.7409219145774841,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_002",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.09290043264627457,
+    "peak": 0.493534117937088,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_003",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.05981043726205826,
+    "peak": 0.5156604051589966,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_004",
+    "split": "validation",
+    "label": "Helicopter",
+    "rms": 0.10140974074602127,
+    "peak": 0.7642847895622253,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_005",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.08595592528581619,
+    "peak": 0.7953743934631348,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_006",
+    "split": "validation",
+    "label": "Helicopter",
+    "rms": 0.01807953603565693,
+    "peak": 0.47437694668769836,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_007",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.023900846019387245,
+    "peak": 0.24777913093566895,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_008",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.11094637960195541,
+    "peak": 0.659111499786377,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_009",
+    "split": "validation",
+    "label": "Helicopter",
+    "rms": 0.06311479955911636,
+    "peak": 0.5161217451095581,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_010",
+    "split": "test",
+    "label": "Helicopter",
+    "rms": 0.0655713602900505,
+    "peak": 0.6339027881622314,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_011",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.07042208313941956,
+    "peak": 0.44982168078422546,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_012",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.09477127343416214,
+    "peak": 0.7841709852218628,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_013",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.18447616696357727,
+    "peak": 0.9280512928962708,
+    "source_clip_fraction": 6.8026902372324844e-06,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_014",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.18495310842990875,
+    "peak": 0.7977543473243713,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_015",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.16466334462165833,
+    "peak": 0.8940050005912781,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_016",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.19618111848831177,
+    "peak": 0.9828998446464539,
+    "source_clip_fraction": 9.070253649643311e-06,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_017",
+    "split": "test",
+    "label": "Helicopter",
+    "rms": 0.19470946490764618,
+    "peak": 0.9968153834342957,
+    "source_clip_fraction": 2.040807071169745e-05,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_018",
+    "split": "validation",
+    "label": "Helicopter",
+    "rms": 0.1698540449142456,
+    "peak": 0.6447386741638184,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_019",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.1466960459947586,
+    "peak": 0.6377941370010376,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_020",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.15537510812282562,
+    "peak": 0.6356503367424011,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_021",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.06926386058330536,
+    "peak": 0.4176214933395386,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_022",
+    "split": "test",
+    "label": "Helicopter",
+    "rms": 0.08490052819252014,
+    "peak": 0.8479141592979431,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_023",
+    "split": "test",
+    "label": "Helicopter",
+    "rms": 0.10562373697757721,
+    "peak": 0.6270055174827576,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_024",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.1403535008430481,
+    "peak": 0.635113000869751,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_025",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.12888164818286896,
+    "peak": 0.6378493309020996,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_026",
+    "split": "validation",
+    "label": "Helicopter",
+    "rms": 0.06864803284406662,
+    "peak": 0.5196994543075562,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_027",
+    "split": "test",
+    "label": "Helicopter",
+    "rms": 0.09190072119235992,
+    "peak": 0.8602368235588074,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_028",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.12614120543003082,
+    "peak": 0.8804996609687805,
+    "source_clip_fraction": 2.267563412410828e-06,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_029",
+    "split": "validation",
+    "label": "Helicopter",
+    "rms": 0.08811549842357635,
+    "peak": 0.8967170715332031,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  },
+  {
+    "id": "HELICOPTER_030",
+    "split": "train",
+    "label": "Helicopter",
+    "rms": 0.0939856544137001,
+    "peak": 0.8476720452308655,
+    "source_clip_fraction": 0.0,
+    "patches": 20
+  }
+]

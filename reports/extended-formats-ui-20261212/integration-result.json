@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "tests": 20,
+  "settings_unchanged": true,
+  "research_evidence_unchanged": true,
+  "default_model_id": "extended_fp32",
+  "catalog": [
+    {
+      "model_id": "extended_fp32",
+      "title": "YAMNet Extended V1/V2 FP32 [BASELINE]"
+    },
+    {
+      "model_id": "extended_int8",
+      "title": "YAMNet Extended V1/V2 INT8 [BASELINE]"
+    },
+    {
+      "model_id": "extended_fp16",
+      "title": "YAMNet Extended FP16 [EXPERIMENTAL]"
+    },
+    {
+      "model_id": "extended_int16x8",
+      "title": "YAMNet Extended INT16×8 [EXPERIMENTAL]"
+    },
+    {
+      "model_id": "extended_qat_int8",
+      "title": "YAMNet Extended QAT-trained INT8 [EXPERIMENTAL]"
+    },
+    {
+      "model_id": "improved",
+      "title": "YAMNet INT8 Improved"
+    },
+    {
+      "model_id": "fp32",
+      "title": "YAMNet FP32 Original"
+    },
+    {
+      "model_id": "efficientat",
+      "title": "EfficientAT MN04 FP32"
+    }
+  ],
+  "source_sha256": {
+    "src/models/catalog.py": "d6666b7a7d8eeac428a35bb09c7a8efb3581571b5a1f544d5769c62d18af9d56",
+    "src/models/registry.py": "3813d871739e8c0501fbdadabda2740a813616433dcc529fd40f2352b20561e3",
+    "src/models/yamnet_extended.py": "107458e82188730ac32a77342b81b46a183b8ef467d3fb1f09ac631e62c111f1",
+    "src/ui/main_window.py": "bd3744a766800b80c499db8e8bdcd55e81532ae45d1300f751a929fa82c6f4c7",
+    "models/registry.json": "5fdc6b406215e800c88aa2b2813cb1438df172dedda22e4f1c23fc9035ce3da4"
+  },
+  "native_app_restarted": true,
+  "native_manager_navigation": "failed to activate captured window",
+  "report": "docs/extended-formats-desktop.md"
+}

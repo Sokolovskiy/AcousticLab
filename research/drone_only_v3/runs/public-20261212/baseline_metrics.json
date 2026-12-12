@@ -1,0 +1,134 @@
+{
+  "metrics": {
+    "fp32": {
+      "train": {
+        "windows": 2001,
+        "positives": 261,
+        "negatives": 1740,
+        "tp": 6,
+        "fp": 30,
+        "fn": 255,
+        "tn": 1710,
+        "threshold": 0.781,
+        "recall": 0.022988505747126436,
+        "negative_rate": 0.017241379310344827,
+        "negative_rate_ge_05": 0.31896551724137934,
+        "ap": 0.09217965231960162
+      },
+      "validation": {
+        "windows": 222,
+        "positives": 45,
+        "negatives": 177,
+        "tp": 0,
+        "fp": 4,
+        "fn": 45,
+        "tn": 173,
+        "threshold": 0.781,
+        "recall": 0.0,
+        "negative_rate": 0.022598870056497175,
+        "negative_rate_ge_05": 0.519774011299435,
+        "ap": 0.1204878338671086
+      }
+    },
+    "int8": {
+      "train": {
+        "windows": 2001,
+        "positives": 261,
+        "negatives": 1740,
+        "tp": 5,
+        "fp": 49,
+        "fn": 256,
+        "tn": 1691,
+        "threshold": 0.768,
+        "recall": 0.019157088122605363,
+        "negative_rate": 0.028160919540229885,
+        "negative_rate_ge_05": 0.44482758620689655,
+        "ap": 0.09207529801549846
+      },
+      "validation": {
+        "windows": 222,
+        "positives": 45,
+        "negatives": 177,
+        "tp": 0,
+        "fp": 4,
+        "fn": 45,
+        "tn": 173,
+        "threshold": 0.768,
+        "recall": 0.0,
+        "negative_rate": 0.022598870056497175,
+        "negative_rate_ge_05": 0.5480225988700564,
+        "ap": 0.13180645730299262
+      }
+    }
+  },
+  "families": {
+    "fp32": {
+      "train": {
+        "unresolved_non_drone": {
+          "windows": 1740,
+          "positives": 0,
+          "negatives": 1740,
+          "tp": 0,
+          "fp": 30,
+          "fn": 0,
+          "tn": 1710,
+          "threshold": 0.781,
+          "recall": null,
+          "negative_rate": 0.017241379310344827,
+          "negative_rate_ge_05": 0.31896551724137934,
+          "ap": null
+        }
+      },
+      "validation": {
+        "speech_and_ambient": {
+          "windows": 177,
+          "positives": 0,
+          "negatives": 177,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 173,
+          "threshold": 0.781,
+          "recall": null,
+          "negative_rate": 0.022598870056497175,
+          "negative_rate_ge_05": 0.519774011299435,
+          "ap": null
+        }
+      }
+    },
+    "int8": {
+      "train": {
+        "unresolved_non_drone": {
+          "windows": 1740,
+          "positives": 0,
+          "negatives": 1740,
+          "tp": 0,
+          "fp": 49,
+          "fn": 0,
+          "tn": 1691,
+          "threshold": 0.768,
+          "recall": null,
+          "negative_rate": 0.028160919540229885,
+          "negative_rate_ge_05": 0.44482758620689655,
+          "ap": null
+        }
+      },
+      "validation": {
+        "speech_and_ambient": {
+          "windows": 177,
+          "positives": 0,
+          "negatives": 177,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 173,
+          "threshold": 0.768,
+          "recall": null,
+          "negative_rate": 0.022598870056497175,
+          "negative_rate_ge_05": 0.5480225988700564,
+          "ap": null
+        }
+      }
+    }
+  }
+}

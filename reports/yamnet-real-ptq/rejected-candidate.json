@@ -1,0 +1,23 @@
+{
+  "source_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "parameters": 3751369,
+  "calibration": "500 Google Mel patches from 100 ESC-50 fold-2 recordings",
+  "calibration_manifest": "C:\\Projects\\AcousticLab\\reports\\yamnet-real-ptq\\plan.json",
+  "license": "Apache-2.0 weights",
+  "weight_transfer": "Exact array equality before PTQ; no training",
+  "tensorflow": "2.15.1",
+  "name": "Google YAMNet Mel INT8 \u00b7 real-audio PTQ v3",
+  "conversion_version": 3,
+  "sha256": "37895fab0e7350d5ecb3d350939568694cb6ea05d5fa9b10a3e6b410a42edbee",
+  "bytes": 4045456,
+  "logit_quantization": {
+    "scale": 0.0625,
+    "zero_point": 0,
+    "range": [
+      -8,
+      7.9375
+    ]
+  },
+  "head_note": "Final FC output is requantized to bounded logits before INT8 sigmoid; constant weights unchanged.",
+  "runtime": "TFLite builtin integer kernels; XNNPACK disabled after backend parity failure"
+}

@@ -1,0 +1,14 @@
+{
+  "src/audio.py": true,
+  "src/dsp.py": true,
+  "src/models/yamnet.py": true,
+  "src/models/yamnet_extended.py": true,
+  "src/live_thresholds.py": true,
+  "models/registry.json": true,
+  "profiles/live-thresholds.json": true,
+  "research/yamnet_extended/models/model_metadata.json": true,
+  "research/yamnet_extended/models/yamnet_extended_class_map.csv": true,
+  "research/yamnet_extended/models/yamnet_extended_fp32.tflite": true,
+  "research/yamnet_extended/models/yamnet_extended_int8.tflite": true,
+  "C:\\Users\\SumFa\\AppData\\Local\\AcousticModelLab\\settings.json": true
+}

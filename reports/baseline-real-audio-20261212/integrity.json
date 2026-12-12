@@ -1,0 +1,31 @@
+{
+  "before": {
+    "src/audio.py": "9fbddf9bf1db2689d659552626e03eae1575e7028c252e2660bec97ec7e0caf9",
+    "src/dsp.py": "ed3746aee764223f677106a28c525341de7bb27cd69aa16563dd9273c10bbd2c",
+    "src/models/yamnet.py": "1e14d6fd2b69d9b6fc20a28083ecf95c44a60154ed4b91f1dacd520793ca6341",
+    "src/models/yamnet_extended.py": "7cab47f6135ffca2da97f2f7ddc07558c47237a00c63970813aa0df90376d057",
+    "src/live_thresholds.py": "042e6ed4e775f588e83c5fbdcfedc48f55b0e3f8264928c533cf50c167febee8",
+    "models/registry.json": "51423d92c4002b183907c856df3525a0245495e1740cb689cfa70795335fbac3",
+    "profiles/live-thresholds.json": "6638b93a7e798153b92c0355f2e03c10cdcff4fc7b22386b93b138a1862947bc",
+    "research/yamnet_extended/models/model_metadata.json": "76ca2543159900e4c4b363b49c9d89984c201f976e509f3c07af671656cf4f21",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "research/yamnet_extended/models/yamnet_extended_fp32.tflite": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "research/yamnet_extended/models/yamnet_extended_int8.tflite": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+    "C:\\Users\\SumFa\\AppData\\Local\\AcousticModelLab\\settings.json": "31a2ebbf4c14fac8acfa1266928b9e560c16438d935e93649981b242daa0a9a7"
+  },
+  "after": {
+    "src/audio.py": "9fbddf9bf1db2689d659552626e03eae1575e7028c252e2660bec97ec7e0caf9",
+    "src/dsp.py": "ed3746aee764223f677106a28c525341de7bb27cd69aa16563dd9273c10bbd2c",
+    "src/models/yamnet.py": "1e14d6fd2b69d9b6fc20a28083ecf95c44a60154ed4b91f1dacd520793ca6341",
+    "src/models/yamnet_extended.py": "7cab47f6135ffca2da97f2f7ddc07558c47237a00c63970813aa0df90376d057",
+    "src/live_thresholds.py": "042e6ed4e775f588e83c5fbdcfedc48f55b0e3f8264928c533cf50c167febee8",
+    "models/registry.json": "51423d92c4002b183907c856df3525a0245495e1740cb689cfa70795335fbac3",
+    "profiles/live-thresholds.json": "6638b93a7e798153b92c0355f2e03c10cdcff4fc7b22386b93b138a1862947bc",
+    "research/yamnet_extended/models/model_metadata.json": "76ca2543159900e4c4b363b49c9d89984c201f976e509f3c07af671656cf4f21",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "research/yamnet_extended/models/yamnet_extended_fp32.tflite": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "research/yamnet_extended/models/yamnet_extended_int8.tflite": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+    "C:\\Users\\SumFa\\AppData\\Local\\AcousticModelLab\\settings.json": "31a2ebbf4c14fac8acfa1266928b9e560c16438d935e93649981b242daa0a9a7"
+  },
+  "unchanged": true
+}

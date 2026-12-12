@@ -1,0 +1,11 @@
+{
+  "reason": "Parallel independent model invocations for CPU throughput; same inputs, models, thresholds and preprocessing",
+  "workers": 5,
+  "threads_per_interpreter": 2,
+  "serial_parallel_bitwise_identical_sources": [
+    0,
+    1
+  ],
+  "script_sha256": "5e522e48fa5115f566fc2d10ef91aac6c7d9d60fab4415d9e64558c1d2415601",
+  "plan_sha256": "8c1af785381edf18b4491b1b1f0e0b662bb758eac2d87fc018293a7c4609c677"
+}

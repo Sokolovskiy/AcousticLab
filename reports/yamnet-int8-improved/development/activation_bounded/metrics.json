@@ -1,0 +1,14 @@
+{
+  "recipe": "activation_bounded",
+  "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-activation_bounded",
+  "model_sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+  "bytes": 4044176,
+  "threshold": 0.085,
+  "validation_f1": 0.3910623669995089,
+  "validation_precision": 0.4592758731175905,
+  "validation_recall": 0.3404912347379923,
+  "validation_scores_sha256": "ac61c22cf33b8a2dafa5461da3983baf3a1f6e1a301ea3f501d301ebb11a4951",
+  "top5_union_mae": 0.0916006863117218,
+  "all_score_mae": 0.0025345329195261,
+  "top1_agreement": 0.7275636363636364
+}

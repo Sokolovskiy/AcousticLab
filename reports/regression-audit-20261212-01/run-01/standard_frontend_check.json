@@ -1,0 +1,60 @@
+[
+  {
+    "path": "C:\\Projects\\AcousticLab\\models\\speech_whistling2.wav",
+    "rate": 16000,
+    "source_samples": 15600,
+    "patches": 1,
+    "padding_seconds": 0.0,
+    "official_patches": 1,
+    "official_padding_seconds": 0.0,
+    "max_abs_mel_error": 9.441375732421875e-05
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\DRONE_007.wav",
+    "rate": 44100,
+    "source_samples": 42998,
+    "patches": 2,
+    "padding_seconds": 0.4799375,
+    "official_patches": 2,
+    "official_padding_seconds": 0.4799375,
+    "max_abs_mel_error": 1.4543533325195312e-05
+  },
+  {
+    "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\processed\\DRONE_007.wav",
+    "rate": 16000,
+    "source_samples": 15600,
+    "patches": 1,
+    "padding_seconds": 0.0,
+    "official_patches": 1,
+    "official_padding_seconds": 0.0,
+    "max_abs_mel_error": 1.4543533325195312e-05
+  },
+  {
+    "synthetic": true,
+    "rate": 16000,
+    "source_samples": 15600,
+    "patches": 1,
+    "padding_seconds": 0.0
+  },
+  {
+    "synthetic": true,
+    "rate": 44100,
+    "source_samples": 42998,
+    "patches": 2,
+    "padding_seconds": 0.4799375
+  },
+  {
+    "synthetic": true,
+    "rate": 48000,
+    "source_samples": 46800,
+    "patches": 1,
+    "padding_seconds": 0.0
+  },
+  {
+    "synthetic": true,
+    "rate": 96000,
+    "source_samples": 93600,
+    "patches": 1,
+    "padding_seconds": 0.0
+  }
+]

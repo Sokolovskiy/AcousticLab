@@ -1,0 +1,8 @@
+...                                                                      [100%]
+============================== warnings summary ===============================
+tests/test_fp32_adapter.py::test_fp32_adapter_reproduces_original_waveform_model
+  C:\Projects\AcousticLab\.venv\Lib\site-packages\torchvision\ops\misc.py:120: UserWarning: Don't use ConvNormActivation directly, please use Conv2dNormActivation and Conv3dNormActivation instead.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3 passed, 1 warning in 13.50s

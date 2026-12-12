@@ -1,0 +1,154 @@
+{
+  "records": [
+    {
+      "dataset": "Extended-original-test",
+      "category": "Background",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\BACKGROUND_005.wav",
+      "sha256": "1e86479957e5ef21e5ab4c4b25d3df1f09647a34957e621790f199cac8dfac28",
+      "src_file": "BACKGROUND_005",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Background",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\BACKGROUND_015.wav",
+      "sha256": "37c9ca48639871650a6610f43a08f78574c2cabb02ff69d84fcd4e6b9863c01c",
+      "src_file": "BACKGROUND_015",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Background",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\BACKGROUND_018.wav",
+      "sha256": "0d618c8b488c2463de551890ed92499e56a2e203306e7d92ffef7ce20a409d69",
+      "src_file": "BACKGROUND_018",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Background",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\BACKGROUND_023.wav",
+      "sha256": "2fce1d9350ab2b453676e156000ff292a520ba710bbc571e69e7b19aa51ebe4f",
+      "src_file": "BACKGROUND_023",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Background",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\BACKGROUND_025.wav",
+      "sha256": "c441558280f77504792a2a0c6a8829422a7763b366a45aab18ac381c7c43f066",
+      "src_file": "BACKGROUND_025",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Drone",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\DRONE_007.wav",
+      "sha256": "46bb93a90bec955129f6e2b2043d8d406fe93dedcd50a2a1519f82db1c59e420",
+      "src_file": "DRONE_007",
+      "expected": [
+        521
+      ]
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Drone",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\DRONE_008.wav",
+      "sha256": "3001968764aafe76b604c455a7464f19dde8bd5b91fc24f1f486be6df5daa749",
+      "src_file": "DRONE_008",
+      "expected": [
+        521
+      ]
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Drone",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\DRONE_016.wav",
+      "sha256": "c46e30be454f61aa0dad797daa4dddd4e747e893150eb0b99fc27ede5ee090da",
+      "src_file": "DRONE_016",
+      "expected": [
+        521
+      ]
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Drone",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\DRONE_025.wav",
+      "sha256": "4450b89707d09138e4aaf49b84df9d3188b3f7c778ba9af1fb149dec7534900a",
+      "src_file": "DRONE_025",
+      "expected": [
+        521
+      ]
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Drone",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\DRONE_026.wav",
+      "sha256": "a3fca5caa403979b87122f425db4c04fabd13c7d5505d2112c77d680870905a3",
+      "src_file": "DRONE_026",
+      "expected": [
+        521
+      ]
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Drone",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\DRONE_028.wav",
+      "sha256": "cf401858d8fc05a969a2ad3389cfeffb9b824b96da344cc9216e37bce597f3bb",
+      "src_file": "DRONE_028",
+      "expected": [
+        521
+      ]
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Helicopter",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\HELICOPTER_001.wav",
+      "sha256": "ff04901b686c1b5aee3db7a7fcef94df677fd2e8cd49e6a840dc09e025260e90",
+      "src_file": "HELICOPTER_001",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Helicopter",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\HELICOPTER_010.wav",
+      "sha256": "a65b32fa367acfa63ce071b7e0b34b14e9aa82e571c2a5f96ae3b0067f8caa12",
+      "src_file": "HELICOPTER_010",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Helicopter",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\HELICOPTER_017.wav",
+      "sha256": "7a8dcbbece59a44d276dc6b967ddf5b27a87a596d783eab3481f79510829f882",
+      "src_file": "HELICOPTER_017",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Helicopter",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\HELICOPTER_022.wav",
+      "sha256": "ff1f8395286e5cac5a24115a3b804480e1e0ebbc2fb903bae8c377ca0bd90fe5",
+      "src_file": "HELICOPTER_022",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Helicopter",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\HELICOPTER_023.wav",
+      "sha256": "811f1e939c894a6f406d724f51bd6b06ba9dd271f03df3306ac456fc46af13a0",
+      "src_file": "HELICOPTER_023",
+      "expected": []
+    },
+    {
+      "dataset": "Extended-original-test",
+      "category": "Helicopter",
+      "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\datasets\\original\\HELICOPTER_027.wav",
+      "sha256": "a9555b719d5401d39c6713fe6dbb121298c1fab2015b29258a0143c9779a6fc0",
+      "src_file": "HELICOPTER_027",
+      "expected": []
+    }
+  ],
+  "manifest_sha256": "e41aeb2c7071ff5ee3c807447dcf217e0562760e6e3cde9f542bceeaa9c2fe6f",
+  "purpose": "Post-selection preservation diagnostic; not independent Drone evaluation"
+}

@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-10",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "models": {
+    "YAMNet Mel INT8": {
+      "checkpoint": "Google YAMNet Mel INT8 · verified local PTQ v2",
+      "precision": "INT8",
+      "bytes": 4049368,
+      "input": "[1, 96, 64] int8",
+      "output": "[1, 521] int8",
+      "input_quantization": [
+        0.045869722962379456,
+        23
+      ],
+      "output_quantization": [
+        0.00390625,
+        -128
+      ],
+      "parameters": 3751369,
+      "sample_rate": 16000,
+      "variant": "verified",
+      "provenance_verified": true,
+      "backend": "TFLite builtin integer kernels (XNNPACK disabled)",
+      "conversion_version": 2,
+      "int8_constant_elements": 3718016
+    },
+    "EfficientAT MN04": {
+      "checkpoint": "mn04_as / mn04_as_mAP_432.pt (release v0.0.1)",
+      "precision": "FP32 CPU",
+      "bytes": 4066513,
+      "parameters": 983599,
+      "input": "[1, 1, 128, T] float32",
+      "output": "[1, 527] logits → sigmoid",
+      "sample_rate": 32000
+    }
+  },
+  "inputs": {
+    "silence": {
+      "source_rate": 16000,
+      "source_seconds": 1.0,
+      "yamnet_mel_max_abs_error": 0.0,
+      "verified_int8_mean_abs_error": 2.249263707199134e-05,
+      "verified_int8_max_abs_error": 0.007812413852661848,
+      "published_int8_mean_abs_error": 0.5062679648399353,
+      "published_int8_max_abs_error": 0.75,
+      "efficientat_max_abs_error": 0.0,
+      "google_top1": "Silence",
+      "verified_int8_top1": "Silence",
+      "published_int8_top1": "Tubular bells",
+      "efficientat_top1": "Sound effect"
+    },
+    "seeded_noise": {
+      "source_rate": 16000,
+      "source_seconds": 1.0,
+      "yamnet_mel_max_abs_error": 1.7404556274414062e-05,
+      "verified_int8_mean_abs_error": 0.004917459096759558,
+      "verified_int8_max_abs_error": 0.5235304832458496,
+      "published_int8_mean_abs_error": 0.49271702766418457,
+      "published_int8_max_abs_error": 0.685546875,
+      "efficientat_max_abs_error": 0.0,
+      "google_top1": "White noise",
+      "verified_int8_top1": "Noise",
+      "published_int8_top1": "Steel guitar, slide guitar",
+      "efficientat_top1": "Static"
+    },
+    "metro_station-paris.wav": {
+      "source_rate": 44100,
+      "source_seconds": 10.0,
+      "yamnet_mel_max_abs_error": 2.4318695068359375e-05,
+      "verified_int8_mean_abs_error": 0.003975679166615009,
+      "verified_int8_max_abs_error": 0.3817480206489563,
+      "published_int8_mean_abs_error": 0.49431073665618896,
+      "published_int8_max_abs_error": 0.6716562509536743,
+      "efficientat_max_abs_error": 0.0,
+      "google_top1": "Vehicle",
+      "verified_int8_top1": "Vehicle",
+      "published_int8_top1": "Cello",
+      "efficientat_top1": "Train"
+    },
+    "speech_whistling2.wav": {
+      "source_rate": 16000,
+      "source_seconds": 4.92,
+      "yamnet_mel_max_abs_error": 0.00015306472778320312,
+      "verified_int8_mean_abs_error": 0.002201075665652752,
+      "verified_int8_max_abs_error": 0.3040596544742584,
+      "published_int8_mean_abs_error": 0.49885648488998413,
+      "published_int8_max_abs_error": 0.703906238079071,
+      "efficientat_max_abs_error": 0.0,
+      "google_top1": "Whistle",
+      "verified_int8_top1": "Whistle",
+      "published_int8_top1": "Tubular bells",
+      "efficientat_top1": "Whistling"
+    }
+  },
+  "benchmarks": {
+    "yamnet_only": {
+      "mode": [
+        "YAMNet Mel INT8"
+      ],
+      "warmup": 3,
+      "repeats": 10,
+      "input_seconds": 4.92,
+      "wall_seconds": 0.938087100017583,
+      "process_cpu_percent_one_core_100": 218.19668983419925,
+      "process_peak_sampled_rss_bytes": 708034560,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "YAMNet Mel INT8": {
+          "checkpoint": "Google YAMNet Mel INT8 · verified local PTQ v2",
+          "precision": "INT8",
+          "bytes": 4049368,
+          "input": "[1, 96, 64] int8",
+          "output": "[1, 521] int8",
+          "input_quantization": [
+            0.045869722962379456,
+            23
+          ],
+          "output_quantization": [
+            0.00390625,
+            -128
+          ],
+          "parameters": 3751369,
+          "sample_rate": 16000,
+          "variant": "verified",
+          "provenance_verified": true,
+          "backend": "TFLite builtin integer kernels (XNNPACK disabled)",
+          "conversion_version": 2,
+          "int8_constant_elements": 3718016,
+          "mean_ms": 93.52536000078544,
+          "min_ms": 83.74599998933263,
+          "max_ms": 123.4761000087019,
+          "p50_ms": 86.88534999964759,
+          "p95_ms": 116.33689501177285,
+          "p99_ms": 122.0482590093161,
+          "preprocessing": {
+            "mean_ms": 3.6901799991028383,
+            "min_ms": 3.4002999891526997,
+            "max_ms": 5.12489999528043,
+            "p50_ms": 3.5433000011835247,
+            "p95_ms": 4.491210002743172,
+            "p99_ms": 4.9981619967729785
+          },
+          "inference": {
+            "mean_ms": 89.8351800016826,
+            "min_ms": 80.34570000017993,
+            "max_ms": 119.7593999968376,
+            "p50_ms": 83.34200001263525,
+            "p95_ms": 112.66047000535762,
+            "p99_ms": 118.33961399854161
+          },
+          "rtf": 0.019009219512354764
+        }
+      },
+      "input": "speech_whistling2.wav"
+    },
+    "efficientat_only": {
+      "mode": [
+        "EfficientAT MN04"
+      ],
+      "warmup": 3,
+      "repeats": 10,
+      "input_seconds": 4.92,
+      "wall_seconds": 0.2616192999994382,
+      "process_cpu_percent_one_core_100": 955.5869922461256,
+      "process_peak_sampled_rss_bytes": 711667712,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "EfficientAT MN04": {
+          "checkpoint": "mn04_as / mn04_as_mAP_432.pt (release v0.0.1)",
+          "precision": "FP32 CPU",
+          "bytes": 4066513,
+          "parameters": 983599,
+          "input": "[1, 1, 128, T] float32",
+          "output": "[1, 527] logits → sigmoid",
+          "sample_rate": 32000,
+          "mean_ms": 25.797770003555343,
+          "min_ms": 18.18400001502596,
+          "max_ms": 31.854800006840378,
+          "p50_ms": 28.065650010830723,
+          "p95_ms": 30.663695000112053,
+          "p99_ms": 31.616579005494714,
+          "preprocessing": {
+            "mean_ms": 12.368510002852418,
+            "min_ms": 8.713699993677437,
+            "max_ms": 15.226999996230006,
+            "p50_ms": 13.330499990843236,
+            "p95_ms": 14.776774999336338,
+            "p99_ms": 15.136954996851273
+          },
+          "inference": {
+            "mean_ms": 13.429260000702925,
+            "min_ms": 9.396899986313656,
+            "max_ms": 16.627800010610372,
+            "p50_ms": 14.602499999455176,
+            "p95_ms": 16.324770008213818,
+            "p99_ms": 16.56719401013106
+          },
+          "rtf": 0.0052434491877145
+        }
+      },
+      "input": "speech_whistling2.wav"
+    },
+    "both": {
+      "mode": [
+        "YAMNet Mel INT8",
+        "EfficientAT MN04"
+      ],
+      "warmup": 3,
+      "repeats": 10,
+      "input_seconds": 4.92,
+      "wall_seconds": 1.0342250000103377,
+      "process_cpu_percent_one_core_100": 640.5762769159302,
+      "process_peak_sampled_rss_bytes": 728387584,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "YAMNet Mel INT8": {
+          "checkpoint": "Google YAMNet Mel INT8 · verified local PTQ v2",
+          "precision": "INT8",
+          "bytes": 4049368,
+          "input": "[1, 96, 64] int8",
+          "output": "[1, 521] int8",
+          "input_quantization": [
+            0.045869722962379456,
+            23
+          ],
+          "output_quantization": [
+            0.00390625,
+            -128
+          ],
+          "parameters": 3751369,
+          "sample_rate": 16000,
+          "variant": "verified",
+          "provenance_verified": true,
+          "backend": "TFLite builtin integer kernels (XNNPACK disabled)",
+          "conversion_version": 2,
+          "int8_constant_elements": 3718016,
+          "mean_ms": 103.10842999897432,
+          "min_ms": 87.41699997335672,
+          "max_ms": 124.36580000212416,
+          "p50_ms": 104.6098500082735,
+          "p95_ms": 121.84593500132905,
+          "p99_ms": 123.86182700196514,
+          "preprocessing": {
+            "mean_ms": 4.197309995652176,
+            "min_ms": 3.702799993334338,
+            "max_ms": 5.401200003689155,
+            "p50_ms": 3.9086499891709536,
+            "p95_ms": 5.397285000071861,
+            "p99_ms": 5.400417002965696
+          },
+          "inference": {
+            "mean_ms": 98.91112000332214,
+            "min_ms": 83.58320000115782,
+            "max_ms": 118.964599998435,
+            "p50_ms": 100.59665000881068,
+            "p95_ms": 116.44865000125719,
+            "p99_ms": 118.46140999899944
+          },
+          "rtf": 0.020956997967271202
+        },
+        "EfficientAT MN04": {
+          "checkpoint": "mn04_as / mn04_as_mAP_432.pt (release v0.0.1)",
+          "precision": "FP32 CPU",
+          "bytes": 4066513,
+          "parameters": 983599,
+          "input": "[1, 1, 128, T] float32",
+          "output": "[1, 527] logits → sigmoid",
+          "sample_rate": 32000,
+          "mean_ms": 24.522050001542084,
+          "min_ms": 19.795300002442673,
+          "max_ms": 35.15369998058304,
+          "p50_ms": 21.50575000268873,
+          "p95_ms": 34.69672498467844,
+          "p99_ms": 35.06230498140212,
+          "preprocessing": {
+            "mean_ms": 11.536739999428391,
+            "min_ms": 9.514499979559332,
+            "max_ms": 16.499499994097278,
+            "p50_ms": 10.172599999350496,
+            "p95_ms": 16.258839995134622,
+            "p99_ms": 16.451367994304746
+          },
+          "inference": {
+            "mean_ms": 12.985310002113692,
+            "min_ms": 9.79340000776574,
+            "max_ms": 18.654199986485764,
+            "p50_ms": 11.237050013733096,
+            "p95_ms": 18.437884989543818,
+            "p99_ms": 18.610936987097375
+          },
+          "rtf": 0.004984156504378472
+        }
+      },
+      "input": "speech_whistling2.wav"
+    }
+  },
+  "published_classifier_correlation_with_google": 0.00019380666092226213,
+  "devices": {
+    "microphone": {
+      "enumerated": 13,
+      "capture_tested": false
+    },
+    "wasapi_loopback": {
+      "enumerated": 1,
+      "capture_tested": false
+    }
+  },
+  "caveat": "Reference checks are numerical smoke tests, not an accuracy evaluation on a labeled dataset."
+}

@@ -1,0 +1,767 @@
+[
+  {
+    "path": "models/validation/esc50/1-100032-A-0.wav",
+    "sha256": "f40a849a2375c8c63312a73dd2dd6c74007301fcc21b4be2ece29a642831e3d8",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-100038-A-14.wav",
+    "sha256": "2faa39d8e59e8f292dfbdbe72bd8a00294f9535714b3c19b39904c2c17e14675",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-100210-A-36.wav",
+    "sha256": "f97e97b0fe0afce323d858503b6fa3ffd6c8cb1162c43cf3b24461300fb9abf6",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-101296-A-19.wav",
+    "sha256": "b0323e17979ff3d840ce3f9b7f13bf800a69a48f62632162b964efc9bfe4ef10",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-101336-A-30.wav",
+    "sha256": "e738266e395e378102f74e0920b05ff5937543788420d5b2a6b8d3df8bdb3910",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-101404-A-34.wav",
+    "sha256": "a5e9ca3a735d31404f93194af687d2eca85e4a940ccda0675755b410342e8474",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-103298-A-9.wav",
+    "sha256": "e75bd5e27e7d68b15bf17bc348d8cf4ab338e9089dc1a1564f2c434ce22db27c",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-104089-A-22.wav",
+    "sha256": "2b6ec14aafc6ed98c833c5c7e56780d283f3ceaea0d4c3c142b2f49fcc2fd215",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-115545-A-48.wav",
+    "sha256": "3ac50abf1e7c9b3086585d7d786c2f6b7b4b884108ceb4c4f643f8e3fa4caaab",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-116765-A-41.wav",
+    "sha256": "1199ff6d4f5040bf20f06a441276bcd6448b1e1de4f098ce3e47d856ee97ce33",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-11687-A-47.wav",
+    "sha256": "e622a52d904f2ec8f39c78e6f2487b84a14a927d1f9852e67a4c3c8e5dcf9419",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-118206-A-31.wav",
+    "sha256": "4461fa26f119749f99a4762be421d0d64e774960be7eef9780812d48580e48fb",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-118559-A-17.wav",
+    "sha256": "556d465ef6d44075c1c6f881202f001e088c20415e600be9a83714aa5d86ea07",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-119125-A-45.wav",
+    "sha256": "d78fe04767546d49b741d9d7df6173152e06dcb4224d70f350c3cb73768f265d",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-121951-A-8.wav",
+    "sha256": "03ed7b103e873f07713de2d9a17fd298eb19c204eaf54a9bfa955423c95a1a14",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-12653-A-15.wav",
+    "sha256": "9e8ec2f92df6dc2f9673f4c701ac327dc5455e6cfa8e108e0f5443aeaa535a65",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-13571-A-46.wav",
+    "sha256": "92baf64d0e246d513e7a94e3778459558dcc222ec7cd30b12c58092a3d903142",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-13613-A-37.wav",
+    "sha256": "2e28b25e14611723cdcc0becfa36468a8d0329a0c141e4f1d894bd6bb5773f34",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-137-A-32.wav",
+    "sha256": "d68e4716f74f073be8f78f5fe8e45daf7c09b0ec0575b21f57989d803536abb3",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-137296-A-16.wav",
+    "sha256": "73e2dd5e66dda29f76a54b53c3c8e33441d105fc35c1d231bfbd8f7a18442969",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-155858-A-25.wav",
+    "sha256": "cb90f52c7fe7d0d994941b2e6de555cb36e898fb49b52cc31f08401ac464e7c6",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-15689-A-4.wav",
+    "sha256": "bdb124b7004b02ab8299f7d7389d15b5eb53e12002cff379d49dcdec4d8b1372",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-16568-A-3.wav",
+    "sha256": "5fe40ae706ec97d016fd1d74407cde66bbfa033ffa4ebc26546c0dac341ffc8f",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-17092-A-27.wav",
+    "sha256": "e33131d7061ffa8e8fa234083dfd5c95b7da7d233f4d5ffaf2c34758f936964e",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-17124-A-43.wav",
+    "sha256": "9d5e01e07a386ee36c2e73f40817d132a54d91c936eccc01414280abca5a4209",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-17150-A-12.wav",
+    "sha256": "3d278bc2034dfb83881491a8eec97de6f1239f0a5b8a7c02be46b5aab0a51609",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-172649-A-40.wav",
+    "sha256": "23ad50d792907e1caa894e6e31bb623938ae0417606b830b433da11ca2ecb2f4",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-17295-A-29.wav",
+    "sha256": "e601deb1b2033c14d36562eb79bb2dbda60fd8f337d8c5d0d810ea65f2ef7c2f",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-17367-A-10.wav",
+    "sha256": "d732acd2e0c7c40405968010f49f250740c86998fc416eff2ed5330fc8c89dea",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-17585-A-7.wav",
+    "sha256": "beb564e150ce6aab27740bb44445cc710695979362b43edea09c90552723b9ce",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-1791-A-26.wav",
+    "sha256": "dc6cd665f3d20eed6089d9593a2b776104d8671c57ce6c48e6be030c75a53643",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-18074-A-6.wav",
+    "sha256": "26c99da1d62a3e93371e13ff1b5e29003e40e2bfdc9334f46672c1de232be243",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-18527-A-44.wav",
+    "sha256": "83eb3e6065246fd87d1acbbe414aa5bfb7c2081a57c188713cdc017819ffc38f",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-18631-A-23.wav",
+    "sha256": "cdbd39617f2955d86ec18a4032ecd9090369c23f3d8c6d650f62e9e1ee19ea6a",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-187207-A-20.wav",
+    "sha256": "ddf5bf45f73bc73d1838bf0cb6af530584f324aef513112ee15c210e83ecbd6b",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-18810-A-49.wav",
+    "sha256": "f3597d925f71cc6a85f03cd08edeed6657b5433d70c229484d8f6cc0236e9df8",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-19111-A-24.wav",
+    "sha256": "ab2afe6d0ee0de5edc1f0107448077919c6ac94dcf59243497e6fcb333685438",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-20133-A-39.wav",
+    "sha256": "db6946133c37fbd4513fe932dbb71e0b077bf7d240beaed339eb6c88e48c903b",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-20545-A-28.wav",
+    "sha256": "417d56b2057b5e2b4e73eeffbef13a333e788fce95e9622ddad47e1867886c27",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-20736-A-18.wav",
+    "sha256": "1c32cacfad33e87fdfc37b9ddbc047161827b86a72d6d0e9fcbef61bff804572",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-208757-A-2.wav",
+    "sha256": "866245ac085d99d72406fb80dd09535b7b62c7cafc26972a73dd4bdb8db79ebc",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-21896-A-35.wav",
+    "sha256": "1b4210c50a01cabab07065a112463fad4f82de60385ef9aaf6316afe7d4b976c",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-21934-A-38.wav",
+    "sha256": "8d26e40e0e382b0d2d7f6dafcb132cfe703ee3f7f32780e878fdb5a1aaffcc28",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-26143-A-21.wav",
+    "sha256": "8e32762c8c48e5414dbecc2979833748cb838ba476bac75d2a512262ef842eb0",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-26806-A-1.wav",
+    "sha256": "9021db2a8218814e1f90957a179589c7f3167fd1f235f58019890064e23ee5be",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-28135-A-11.wav",
+    "sha256": "4d04b84d490c4d9ab28a52c4c96d1b14c2f8b132fc4be38166197ae814920742",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-31482-A-42.wav",
+    "sha256": "e4c640a001c2abe808389c90b90ba7084fb1922d58235e3ec95c18c4afb4ef5c",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-34094-A-5.wav",
+    "sha256": "ceddf296bcdda3996d35d3f4c292c338050bcb4c5a05a96ca22a69d33e33e4de",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-51805-A-33.wav",
+    "sha256": "4cb5f7267a35b54ee111306445dd3cb1ee73dc4993c3d31ddb81ca9728fdc873",
+    "patches": 10
+  },
+  {
+    "path": "models/validation/esc50/1-57316-A-13.wav",
+    "sha256": "2df85254c1ba9c2bcb8517c8d2b36caeaf60ab6197e2e3b7285680720ecd638c",
+    "patches": 10
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_001.wav",
+    "sha256": "914a4d7baed0c9a94b1b0a9a7908d10336a25e6528ed1595ef139e54445b2e70",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_002.wav",
+    "sha256": "21071fa5fd05c5dcb5cb31eebebc66c474c4fa9faa90760529d30f757b73b189",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_003.wav",
+    "sha256": "9187a9d72655e851859e42a9ddf70c537a95bb33b195b5eb5d7f1145913c697c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_004.wav",
+    "sha256": "01758b190c0030c6a23d79c3e6231b77c3254c3acbcb7f088c10b99aaae5590c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_005.wav",
+    "sha256": "71fa97ee842ebf62b4491ae701ccf29e390321a9ed39a1909c61a7fa98e7665c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_006.wav",
+    "sha256": "1529298d4ac5993ed28cfa9b675dcd386b4a5d865a9aa6dd65fe2acab5ee42ef",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_007.wav",
+    "sha256": "cec898b83bef195375fa87a7b8dd535d6fec8361aefd6d9b7ef3c350ba940159",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_008.wav",
+    "sha256": "387ad903802a944685029d8c968263e975f9eae4ff8d2f64d621fc93d9447752",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_009.wav",
+    "sha256": "9fab047f1949ec0abcc7c620a38ff4fd88dd9c963462605b8deaa337d5a8a537",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_010.wav",
+    "sha256": "a698b5dae07b80b7b9494e7fed8a057ab441859452c385879621d57da5e4cb6b",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_011.wav",
+    "sha256": "045bb33ce8421ec1523d5a01634e4dbf95ddea3aaa0f3ac6df4249c8a94ce8d6",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_012.wav",
+    "sha256": "83f8b59e2eb3f7250f33bbffb5dbbc60c40a9b540d91392ceb1e91755ef27487",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_013.wav",
+    "sha256": "621b732bb3d347f1553f0c4b934dd6b39790718daea9e50a398902e608c37f82",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_014.wav",
+    "sha256": "fc9c6a7d225031869b86ca69018fde9be955c6fdafec30aae1d1c6268c3506fc",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_015.wav",
+    "sha256": "3267fc9ebac0f91143a412af8db37b75a5343f2acf322f60702438b4f760dbd4",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_016.wav",
+    "sha256": "2b0974282267b84e096827e1415129ae3febf57d27d3be429e7c2b9a32daa7f7",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_017.wav",
+    "sha256": "2906892b754ea26c0058f637b2352e326fbcbd3eae4c75824686a2c1c96b3137",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_018.wav",
+    "sha256": "96a5c832e340ba0be14f7d9aa946fbff4f361b2ffea9c3134b207994e0bb935e",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_019.wav",
+    "sha256": "a698b5dae07b80b7b9494e7fed8a057ab441859452c385879621d57da5e4cb6b",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_020.wav",
+    "sha256": "6fd6257cef1713d2df58f9e5989debbd31ce183149d4b1ce3eedfc8267ecedd4",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_021.wav",
+    "sha256": "88e87c317bdb8898c943e5e752434364b5d37bd46c1a42efb25166e294754049",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_022.wav",
+    "sha256": "2d6684d58ef0084cdab580c750c407e855a411a46d8a15ffd24155e9905107cc",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_023.wav",
+    "sha256": "12802ad4e66f310691b69b4897de5992dd03d7350da0f118bbd5d0a9388ade26",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_024.wav",
+    "sha256": "3dc907e6a0efabc6ea02e82613a0dff6bb1bdc37c18caadaf2443efdc7d1129a",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_025.wav",
+    "sha256": "d0f0c1380dd1daa3e4c93e62060a881a77526a035c5f97c524f1710734a49a2a",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_026.wav",
+    "sha256": "967cded9a514d0a5c37e5175d23a372a23b0451130010290ecb8f5fe89399ffd",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_027.wav",
+    "sha256": "35f13896ee3f6709ca38248e55ead6596bda24ec717c69bcb2864c075d9de419",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_028.wav",
+    "sha256": "f4f799e994606e57646fea6003aaeb8f9f39145dad76f0ce0dc23fc6a8c1e0fd",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_029.wav",
+    "sha256": "9861b9edd777862519f86f9e62687ec55ead2a46d53b55b442c958500ee1b342",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_030.wav",
+    "sha256": "c9c39490d86263cf4fc6a24b9e5bc32aac683fc078ba70808f43495da5ca405f",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_001.wav",
+    "sha256": "bcb89799898e0b7222b6d7d74c767f7e576e175bf00517fcf951aebc7c3a4f03",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_002.wav",
+    "sha256": "90e981741b95f66e86151c02ace152bd9c1af61f26db4cfe0df7da69da16d017",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_003.wav",
+    "sha256": "35d3215c138d8757c1aa5a956d102ec42d2afba715460565e5149fd27bff2871",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_004.wav",
+    "sha256": "7654de9c5a33cf169e8bf4470bc5fb8a17958f267699e1fb194ec9b426470ab7",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_005.wav",
+    "sha256": "d4d0144c7391d2b2edaa4613879a5f3b5a9caabdd6f4f588d2f6681b2b26a016",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_006.wav",
+    "sha256": "5a2234059bf7ffb952ef78518727f60860d6ba4bb57e2506f38fe2b1c6e9e00f",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_007.wav",
+    "sha256": "18703b89567557b301ea6a4b04647b9a179a3d43e33e3428964d2a217225d199",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_008.wav",
+    "sha256": "64bbbae8b32d62d73f9ed780caafde878fad48792a0952a88aef191cb357d46c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_009.wav",
+    "sha256": "b7ca6479e1e2becd5a0efb74f5ba12af7f465b06eeb6ce149550974c5af43489",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_010.wav",
+    "sha256": "5ceb8a763044763ffe130cd2d0d98572dcc4e3d0add5e453463ff7b850dbb571",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_011.wav",
+    "sha256": "a88dd52eb0b086f46fe541b74ac29b46a9915c330a1996eb9eb64990934fc9b0",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_012.wav",
+    "sha256": "55cb6d8b0d5e2b6ab23fb27d2312ff6793b064bc86f9e1bf96746bf6c2230f93",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_013.wav",
+    "sha256": "22ec71c33a335b2893201ede32d953335b7b92fac9c53cac059fc7475b0c8d06",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_014.wav",
+    "sha256": "6026c8615af583a54b25c2d7deb997c94dff89169f02e3e8b5de3260560901fc",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_015.wav",
+    "sha256": "68f31d0a6f4c40bf85d5db7247c7250ca3f147309b085dd7c68278f5bfae2b40",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_016.wav",
+    "sha256": "473caf671493cb4af0ee52c25fa8f029332740747d0d93668ecfadd316c49901",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_017.wav",
+    "sha256": "18613b49b91dd15b101f7ed3147e2a20698dc373bef360ce1993e52843ea27e2",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_018.wav",
+    "sha256": "9c1d1e8432b0c4a6f3096b2487eba263cb8380c6ed5b216a48211065ed1e16e4",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_019.wav",
+    "sha256": "223898097a12be4400c317976f31b523946131a8f6016c36166c0690c36e884f",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_020.wav",
+    "sha256": "7f26d19d81fd04d6e77d5e7fbda511bb46323d9d6d30ee1501b9bf2a309c3aa2",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_021.wav",
+    "sha256": "353cb55a45056aabacd53f0f130f5b9c11a4a98c5fc17a79281e5a34ca7a671f",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_022.wav",
+    "sha256": "a1d3d0ad23b2a28201539ad42b5f69a6af8b237286ff2e3cbde2685d119de64c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_023.wav",
+    "sha256": "d043e87913c215776148d03148aeab85e8a93154941b85e4faf1b5e9f015e8ea",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_024.wav",
+    "sha256": "a2a3eeeeac4ccc325adad1f142f83712b34891a2b4817d726cccd9a9551b1ef4",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_025.wav",
+    "sha256": "94378af13bc9b3c49b56ab59e812e18fe545dab38ec6db3c3cfbd616a3d1f210",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_026.wav",
+    "sha256": "d6540af23dcf6079adbea37382b796869fa5d1ef0b0d080a3c566d80dd06d789",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_027.wav",
+    "sha256": "110f9e84121c186cf62771fde1e4b320c5206fc8d69ec4639d2a4d4210355479",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_028.wav",
+    "sha256": "6d658e44539bdd1763aad4acee9b84d9530755acb13d0ae218f1a509433a67a4",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_029.wav",
+    "sha256": "10a7cbd950c7c16059bbf21ba1c6adef6fa04507fe08d399fedf3eabb3f2a958",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/DRONE_030.wav",
+    "sha256": "64938ec64921e09c1ac314e69c1567e313c837f45a7e352f7b6d24c875dce058",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_001.wav",
+    "sha256": "c5262377a364796bb67d829f712d5cedef31e242b5613f3789386ea03789e947",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_002.wav",
+    "sha256": "e7396bf725beebe385b51ff653dc306d6c3793b983a8a95c006c9a5fa6464c0e",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_003.wav",
+    "sha256": "33a6fe5285f799d25a3222b7e7e155271dde39b433d220e2e8201942e7f3eb4f",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_004.wav",
+    "sha256": "5f22610d2f48b5f68bf9ed7afba18051318390ed6bbef2ac4af662959e8a2c8c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_005.wav",
+    "sha256": "56487371e5ce70e3549129c7189976c51797bbd42aabfdbd95d44756b40716b0",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_006.wav",
+    "sha256": "0dd4b01da3e7f35703967e9813342c721d569f0116a23b787f08b9ece12b9f07",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_007.wav",
+    "sha256": "7b85c765f6efe9d625f3925a05f6e145edab4bd8f4d8b1724ac8a080207c14ce",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_008.wav",
+    "sha256": "473f5c48d9d4a4de1065cf8dfa96060be1b7e0d7100f1584aca1ca6e6d2f3da1",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_009.wav",
+    "sha256": "dd7470ac5a6d391410ff4510867578103b8cc8707455245ad8b8358a7c0eb9ed",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_010.wav",
+    "sha256": "ca0717b4bb84c7ea9a808417572db460d9b9747f273ba41e4807d4f8ecfc6b38",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_011.wav",
+    "sha256": "3e285ec6b926ef2ffa3bf87896bf32d56df616530740e8448164a608ee9baabf",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_012.wav",
+    "sha256": "1ac8813c4daa4b962818209675b6724973fa2792e0b3b3e4047302c6d36d282c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_013.wav",
+    "sha256": "1ed2a6765885c28bfc4a567f20ed54df264f503f4a239b00974ce9c0cfd690b8",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_014.wav",
+    "sha256": "4abaa63859a0bc4a29f44b852b95292425e801e7ec9c381936c64dd2629e524c",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_015.wav",
+    "sha256": "db08458f5ed91f6155987c517377090a244304878fbe63d1cb8fa9354da4d7e5",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_016.wav",
+    "sha256": "9d9c16a0423a3b346981990f9201e855525dec74a3e3b72292b9c1a05a4778e1",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_017.wav",
+    "sha256": "cc5f134a2391fa907005019616d75110841526ce0821ba4bedd304302bc9c6e0",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_018.wav",
+    "sha256": "56af79dd442fed6fd3bd7cdbb767ff6e1d96d2ce83ec2e482b1f7514e7ccee10",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_019.wav",
+    "sha256": "0b42ae491f15bd0be3886a150b2bda0b840c31bcdd068f4af0773f329fcf4ffc",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_020.wav",
+    "sha256": "a0bf387d394bd28e258ed26e11b7766b3ff639ec428d898acccc0f619236136b",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_021.wav",
+    "sha256": "4ea29618e7b94cebc18c18c14a388199472b0882f1f2190788f8a2a3deccc8a0",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_022.wav",
+    "sha256": "bca1716c61193e651950b647875457f0240b0714bbcd6521d7788f3385c69cfe",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_023.wav",
+    "sha256": "4b2691099833b53b2308b544414faa0e95b602760ee19557dac7e75fa7421a8d",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_024.wav",
+    "sha256": "342af5d2d2cd8732fd55c60a5e36132d53e5ba626f5b8eecd98f3a67f568ac46",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_025.wav",
+    "sha256": "1adac9aef9ee92f995a84466543befdeb5b29708a22291be345d0a63451eaa14",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_026.wav",
+    "sha256": "319c52f5e1af422b433e765fbe8812661722d3b3f98119aa2aec144ce82106b4",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_027.wav",
+    "sha256": "269ed64302dae0fa51988ec29370705df8869fbf1d7e75b075e8939d22a09978",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_028.wav",
+    "sha256": "319221c1c34c1746b76c21384367b223b99d5618a55c219f1657e810e37b9fb1",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_029.wav",
+    "sha256": "fb410c6aeb31134c104f45d8ae2ccce4ce96557bf18a98a75c764b4efa9de572",
+    "patches": 20
+  },
+  {
+    "path": "research/yamnet_extended/datasets/processed/HELICOPTER_030.wav",
+    "sha256": "379f06f1d41b7a60b88a4231f18d84ec4168823e7766a4c1c5ff9eed76148713",
+    "patches": 20
+  },
+  {
+    "path": "models/metro_station-paris.wav",
+    "sha256": "75d28a33f45fd6eebd862bb25a3738dd83b7aa92ad64c26d5b1879ff2a715b3f",
+    "patches": 20
+  },
+  {
+    "path": "models/speech_whistling2.wav",
+    "sha256": "1f9db96a719cbe6dd32073d05173d06e25e71050539552f2ea4a0a26e2197e33",
+    "patches": 10
+  },
+  {
+    "path": "reports/yamnet_extended/offline_comparison/-1LQP2wemiQ.wav",
+    "sha256": "65b5e6645ad009da17ccb44b22d7d02e223eb32ec4cbb717f1426d6f09af31ba",
+    "patches": 1
+  },
+  {
+    "path": "reports/yamnet_extended/offline_comparison/-1nilez17Dg.wav",
+    "sha256": "feb869af664223689c3105430e07d053ba92fb285ae71967af31ed370ea74037",
+    "patches": 1
+  },
+  {
+    "path": "reports/yamnet_extended/offline_comparison/-1OlgJWehn8.wav",
+    "sha256": "414aa95964c9d842454cd1b947fb937eafe186c20c107a96ad40427969fab17e",
+    "patches": 1
+  },
+  {
+    "path": "reports/yamnet_extended/offline_comparison/-1PZQg5Gi8A.wav",
+    "sha256": "bcbea5e52c2afc93af87ad6165ef6d0731c416e02c97088f5b6baac4c10e998f",
+    "patches": 1
+  },
+  {
+    "path": "models/validation/audioset-strong-live/test/GD8XWhkFC50.flac",
+    "sha256": "62e4eacf8b1dc90817198cd8d209fb278045975f29c83bfa69de005d18761f18",
+    "patches": 20
+  },
+  {
+    "path": "models/validation/audioset-strong-live/test/6uxFXWS8xvw.flac",
+    "sha256": "f6ce39238e8c76b1721bac05658616a4fea5f6a540a4d75ea62ff4b5c7a988e4",
+    "patches": 20
+  },
+  {
+    "path": "models/validation/audioset-strong-live/test/70CjsIbLwU0.flac",
+    "sha256": "4d85e7f76d132c67bb7eb28ae3e0ae82d526258a3f458f5494f0c5b1aa67c74c",
+    "patches": 20
+  },
+  {
+    "path": "models/validation/audioset-strong-live/test/G2jq2X-00n4.flac",
+    "sha256": "e9ac8933a229bbfba3d4e21889204d08b8c935629c5f30b6d180d0e955582d1d",
+    "patches": 20
+  },
+  {
+    "path": "models/validation/audioset-strong-live/test/G3fkTXAoeJs.flac",
+    "sha256": "501587b7479652caceecd56b01908de2dfe633fb17ca97f7836189335267c699",
+    "patches": 19
+  },
+  {
+    "path": "models/validation/audioset-strong-live/test/G8F5LQn-4jQ.flac",
+    "sha256": "8df75f9c641f164b65241a38792b25fc6ccc06af3e66b0f32ffd5cf7fce28c33",
+    "patches": 20
+  },
+  {
+    "path": "models/validation/audioset-strong-live/test/GEqd1WLy6Nk.flac",
+    "sha256": "63ec10fbcaa00ce6c41cd0fbda5911ffb40ca70eb082e38723b126de1e6957ff",
+    "patches": 20
+  }
+]

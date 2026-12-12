@@ -1,0 +1,14 @@
+{
+  "recipe": "cle_bounded",
+  "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-cle_bounded",
+  "model_sha256": "5fc33dadd44390d6188a37eaca80d1361b70203c5c42575f54a3bf409bd378a5",
+  "bytes": 4044176,
+  "threshold": 0.0,
+  "validation_f1": 0.05773381936273098,
+  "validation_precision": 0.02972497793468667,
+  "validation_recall": 1.0,
+  "validation_scores_sha256": "7320ac667d3b707ec33589495cd132a16946e6dc850ed94d4cd83b83927f093e",
+  "top5_union_mae": 0.133815199136734,
+  "all_score_mae": 0.003214607248082757,
+  "top1_agreement": 0.07723636363636363
+}

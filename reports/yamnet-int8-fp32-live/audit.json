@@ -1,0 +1,10 @@
+{
+  "INT8": {
+    "validation_grid_optimum_verified": true,
+    "threshold": 0.035
+  },
+  "FP32": {
+    "validation_grid_optimum_verified": true,
+    "threshold": 0.049
+  }
+}

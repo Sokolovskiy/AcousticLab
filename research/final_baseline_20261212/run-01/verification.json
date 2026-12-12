@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "models": [
+    "Original_FP32",
+    "FP16",
+    "Improved_PTQ_INT8",
+    "INT16x8",
+    "QAT_trained_INT8"
+  ],
+  "source_means_recomputed": true,
+  "topk_and_confusion_counts_recomputed": true,
+  "protected_files_unchanged": true,
+  "window_numerical_mae_and_max_recomputed": true,
+  "initial_primary_metrics_unchanged": true,
+  "category_counts_match_dataset_totals": true,
+  "class_map_matches_asset_lock": true,
+  "qat_existing_training_provenance_checked": true,
+  "sources": 500,
+  "script_sha256": "e9f844577b7bcd519a036d2096d2920918c99764ea3a3a60bdfc327901ea3be9"
+}

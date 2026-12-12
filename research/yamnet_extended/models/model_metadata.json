@@ -1,0 +1,97 @@
+{
+  "parameters": 3752394,
+  "original_weights_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+  "config_sha256": "809417b84c36b3396b5c98aa36a0acc3fcd1c2c265abdb5ee14a426bb8468da0",
+  "manifest_sha256": "e41aeb2c7071ff5ee3c807447dcf217e0562760e6e3cde9f542bceeaa9c2fe6f",
+  "frontend": "src.models.yamnet.patches: mono16k magnitude log-mel, 96x64, patch hop48",
+  "architecture": "One MobileNetV1 backbone, 1024-D embedding, Dense(522), independent sigmoid",
+  "original_classes": 521,
+  "drone_index": 521,
+  "drone_id": "custom:drone",
+  "python": "3.11.9",
+  "tensorflow": "2.15.1",
+  "exports": {
+    "fp32": {
+      "filename": "yamnet_extended_fp32.tflite",
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "bytes": 14938916,
+      "drone_threshold": 0.781,
+      "calibration_patches": 0,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.float32'>",
+      "output_dtype": "<class 'numpy.float32'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.0,
+        0
+      ],
+      "output_quantization": [
+        0.0,
+        0
+      ],
+      "float_tensors": 103,
+      "pc_patch_inference_ms": {
+        "mean": 8.95114000037817,
+        "p95": 23.852290000650097
+      }
+    },
+    "int8": {
+      "filename": "yamnet_extended_int8.tflite",
+      "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+      "bytes": 4045200,
+      "drone_threshold": 0.768,
+      "calibration_patches": 1080,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.int8'>",
+      "output_dtype": "<class 'numpy.int8'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.04186844080686569,
+        37
+      ],
+      "output_quantization": [
+        0.00390625,
+        -128
+      ],
+      "float_tensors": 0,
+      "pc_patch_inference_ms": {
+        "mean": 10.57441333347621,
+        "p95": 15.800039996975073
+      }
+    }
+  },
+  "hardware_validated": false,
+  "status": "Experimental offline pilot; no certified parent-session-independent Drone evaluation",
+  "equalization_max_abs_error": 1.4603137969970703e-06
+}

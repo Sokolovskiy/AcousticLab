@@ -1,0 +1,7844 @@
+{
+  "QAT_untrained_control": {
+    "bytes": 4049496,
+    "sha256": "5c0cb191d55013550c53debe91ed8b89808c6cda4eb6ab02a6234452bc4b91e1",
+    "operator_counts": {
+      "SHAPE": 1,
+      "STRIDED_SLICE": 1,
+      "PACK": 1,
+      "RESHAPE": 1,
+      "CONV_2D": 14,
+      "DEPTHWISE_CONV_2D": 13,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 1,
+      "LOGISTIC": 1
+    },
+    "operator_signatures": [
+      {
+        "name": "SHAPE",
+        "version": 1,
+        "inputs": [
+          "INT8"
+        ],
+        "outputs": [
+          "INT32"
+        ]
+      },
+      {
+        "name": "STRIDED_SLICE",
+        "version": 1,
+        "inputs": [
+          "INT32",
+          "INT32",
+          "INT32",
+          "INT32"
+        ],
+        "outputs": [
+          "INT32"
+        ]
+      },
+      {
+        "name": "PACK",
+        "version": 1,
+        "inputs": [
+          "INT32",
+          "INT32",
+          "INT32",
+          "INT32"
+        ],
+        "outputs": [
+          "INT32"
+        ]
+      },
+      {
+        "name": "RESHAPE",
+        "version": 1,
+        "inputs": [
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "DEPTHWISE_CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "MEAN",
+        "version": 2,
+        "inputs": [
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "FULLY_CONNECTED",
+        "version": 4,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "LOGISTIC",
+        "version": 2,
+        "inputs": [
+          "INT8"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      }
+    ],
+    "tensor_type_counts": {
+      "INT8": 60,
+      "INT32": 37
+    },
+    "constant_bytes": 3763904,
+    "largest_nonconstant_tensor_bytes": 98304,
+    "sum_nonconstant_tensor_bytes": 631858,
+    "conv_dense_macs_per_patch": 69165056,
+    "tensors": [
+      {
+        "index": 0,
+        "name": "serving_default_input_2:0",
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 1,
+        "name": "model/quant_global_average_pooling2d_1/Mean/reduction_indices",
+        "shape": [
+          2
+        ],
+        "dtype": "INT32",
+        "bytes": 8,
+        "constant_bytes": 8
+      },
+      {
+        "index": 2,
+        "name": "model/quant_reshape_1/Reshape/shape/3",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 3,
+        "name": "model/quant_reshape_1/Reshape/shape/2",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 4,
+        "name": "model/quant_reshape_1/Reshape/shape/1",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 5,
+        "name": "model/quant_reshape_1/strided_slice/stack_1",
+        "shape": [
+          1
+        ],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 6,
+        "name": "model/quant_reshape_1/strided_slice/stack",
+        "shape": [
+          1
+        ],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 7,
+        "name": "model/quant_reshape_1/Shape",
+        "shape": [
+          3
+        ],
+        "dtype": "INT32",
+        "bytes": 12,
+        "constant_bytes": 0
+      },
+      {
+        "index": 8,
+        "name": "model/quant_reshape_1/strided_slice",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 0
+      },
+      {
+        "index": 9,
+        "name": "model/quant_reshape_1/Reshape/shape",
+        "shape": [
+          4
+        ],
+        "dtype": "INT32",
+        "bytes": 16,
+        "constant_bytes": 0
+      },
+      {
+        "index": 10,
+        "name": "model/quant_reshape_1/Reshape",
+        "shape": [
+          1,
+          96,
+          64,
+          1
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 11,
+        "name": "model/quant_layer1/conv/Conv2D;model/quant_layer1/conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          32,
+          3,
+          3,
+          1
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 12,
+        "name": "model/quant_layer1/conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "INT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 13,
+        "name": "model/quant_layer1/relu/Relu;model/quant_layer1/conv/bn/FusedBatchNormV3;model/quant_layer2/depthwise_conv/depthwise;model/quant_layer1/conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 14,
+        "name": "model/quant_layer2/depthwise_conv/depthwise;model/quant_layer2/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 15,
+        "name": "model/quant_layer2/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "INT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 16,
+        "name": "model/quant_layer2/depthwise_conv/relu/Relu;model/quant_layer2/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 17,
+        "name": "model/quant_layer2/pointwise_conv/Conv2D;model/quant_layer2/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          64,
+          1,
+          1,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 18,
+        "name": "model/quant_layer2/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "INT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 19,
+        "name": "model/quant_layer2/pointwise_conv/relu/Relu;model/quant_layer2/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer3/depthwise_conv/depthwise;model/quant_layer2/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 20,
+        "name": "model/quant_layer3/depthwise_conv/depthwise;model/quant_layer3/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 576,
+        "constant_bytes": 576
+      },
+      {
+        "index": 21,
+        "name": "model/quant_layer3/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "INT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 22,
+        "name": "model/quant_layer3/depthwise_conv/relu/Relu;model/quant_layer3/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 23,
+        "name": "model/quant_layer3/pointwise_conv/Conv2D;model/quant_layer3/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          128,
+          1,
+          1,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 24,
+        "name": "model/quant_layer3/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 25,
+        "name": "model/quant_layer3/pointwise_conv/relu/Relu;model/quant_layer3/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer3/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 26,
+        "name": "model/quant_layer4/depthwise_conv/depthwise;model/quant_layer4/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 27,
+        "name": "model/quant_layer4/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 28,
+        "name": "model/quant_layer4/depthwise_conv/relu/Relu;model/quant_layer4/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer4/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 29,
+        "name": "model/quant_layer4/pointwise_conv/Conv2D;model/quant_layer4/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          128,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 16384,
+        "constant_bytes": 16384
+      },
+      {
+        "index": 30,
+        "name": "model/quant_layer4/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 31,
+        "name": "model/quant_layer4/pointwise_conv/relu/Relu;model/quant_layer4/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer4/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 32,
+        "name": "model/quant_layer5/depthwise_conv/depthwise;model/quant_layer5/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 33,
+        "name": "model/quant_layer5/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 34,
+        "name": "model/quant_layer5/depthwise_conv/relu/Relu;model/quant_layer5/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 35,
+        "name": "model/quant_layer5/pointwise_conv/Conv2D;model/quant_layer5/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          256,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 32768,
+        "constant_bytes": 32768
+      },
+      {
+        "index": 36,
+        "name": "model/quant_layer5/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 37,
+        "name": "model/quant_layer5/pointwise_conv/relu/Relu;model/quant_layer5/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer5/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 38,
+        "name": "model/quant_layer6/depthwise_conv/depthwise;model/quant_layer6/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 39,
+        "name": "model/quant_layer6/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 40,
+        "name": "model/quant_layer6/depthwise_conv/relu/Relu;model/quant_layer6/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer6/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 41,
+        "name": "model/quant_layer6/pointwise_conv/Conv2D;model/quant_layer6/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          256,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 65536,
+        "constant_bytes": 65536
+      },
+      {
+        "index": 42,
+        "name": "model/quant_layer6/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 43,
+        "name": "model/quant_layer6/pointwise_conv/relu/Relu;model/quant_layer6/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer6/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 44,
+        "name": "model/quant_layer7/depthwise_conv/depthwise;model/quant_layer7/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 45,
+        "name": "model/quant_layer7/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 46,
+        "name": "model/quant_layer7/depthwise_conv/relu/Relu;model/quant_layer7/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 47,
+        "name": "model/quant_layer7/pointwise_conv/Conv2D;model/quant_layer7/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 131072,
+        "constant_bytes": 131072
+      },
+      {
+        "index": 48,
+        "name": "model/quant_layer7/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 49,
+        "name": "model/quant_layer7/pointwise_conv/relu/Relu;model/quant_layer7/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer7/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 50,
+        "name": "model/quant_layer8/depthwise_conv/depthwise;model/quant_layer8/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 51,
+        "name": "model/quant_layer8/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 52,
+        "name": "model/quant_layer8/depthwise_conv/relu/Relu;model/quant_layer8/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer8/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 53,
+        "name": "model/quant_layer8/pointwise_conv/Conv2D;model/quant_layer8/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 54,
+        "name": "model/quant_layer8/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 55,
+        "name": "model/quant_layer8/pointwise_conv/relu/Relu;model/quant_layer8/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer8/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 56,
+        "name": "model/quant_layer9/depthwise_conv/depthwise;model/quant_layer9/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 57,
+        "name": "model/quant_layer9/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 58,
+        "name": "model/quant_layer9/depthwise_conv/relu/Relu;model/quant_layer9/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer9/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 59,
+        "name": "model/quant_layer9/pointwise_conv/Conv2D;model/quant_layer9/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 60,
+        "name": "model/quant_layer9/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 61,
+        "name": "model/quant_layer9/pointwise_conv/relu/Relu;model/quant_layer9/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer9/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 62,
+        "name": "model/quant_layer10/depthwise_conv/depthwise;model/quant_layer10/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 63,
+        "name": "model/quant_layer10/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 64,
+        "name": "model/quant_layer10/depthwise_conv/relu/Relu;model/quant_layer10/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer10/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 65,
+        "name": "model/quant_layer10/pointwise_conv/Conv2D;model/quant_layer10/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 66,
+        "name": "model/quant_layer10/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 67,
+        "name": "model/quant_layer10/pointwise_conv/relu/Relu;model/quant_layer10/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer10/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 68,
+        "name": "model/quant_layer11/depthwise_conv/depthwise;model/quant_layer11/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 69,
+        "name": "model/quant_layer11/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 70,
+        "name": "model/quant_layer11/depthwise_conv/relu/Relu;model/quant_layer11/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer11/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 71,
+        "name": "model/quant_layer11/pointwise_conv/Conv2D;model/quant_layer11/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 72,
+        "name": "model/quant_layer11/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 73,
+        "name": "model/quant_layer11/pointwise_conv/relu/Relu;model/quant_layer11/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer11/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 74,
+        "name": "model/quant_layer12/depthwise_conv/depthwise;model/quant_layer12/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 75,
+        "name": "model/quant_layer12/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 76,
+        "name": "model/quant_layer12/depthwise_conv/relu/Relu;model/quant_layer12/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer12/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 77,
+        "name": "model/quant_layer12/pointwise_conv/Conv2D;model/quant_layer12/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 78,
+        "name": "model/quant_layer12/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 79,
+        "name": "model/quant_layer12/pointwise_conv/relu/Relu;model/quant_layer12/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer12/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 80,
+        "name": "model/quant_layer13/depthwise_conv/depthwise;model/quant_layer13/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 81,
+        "name": "model/quant_layer13/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 82,
+        "name": "model/quant_layer13/depthwise_conv/relu/Relu;model/quant_layer13/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 3072,
+        "constant_bytes": 0
+      },
+      {
+        "index": 83,
+        "name": "model/quant_layer13/pointwise_conv/Conv2D;model/quant_layer13/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1024,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 84,
+        "name": "model/quant_layer13/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 85,
+        "name": "model/quant_layer13/pointwise_conv/relu/Relu;model/quant_layer13/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 86,
+        "name": "model/quant_layer14/depthwise_conv/depthwise;model/quant_layer14/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 87,
+        "name": "model/quant_layer14/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 88,
+        "name": "model/quant_layer14/depthwise_conv/relu/Relu;model/quant_layer14/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer14/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 89,
+        "name": "model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer14/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1024,
+          1,
+          1,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 90,
+        "name": "model/quant_layer14/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 91,
+        "name": "model/quant_layer14/pointwise_conv/relu/Relu;model/quant_layer14/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 92,
+        "name": "model/quant_global_average_pooling2d_1/Mean",
+        "shape": [
+          1,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 1024,
+        "constant_bytes": 0
+      },
+      {
+        "index": 93,
+        "name": "model/quant_dense_1/MatMul;model/quant_dense_1/LastValueQuant/FakeQuantWithMinMaxVars",
+        "shape": [
+          521,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 533504,
+        "constant_bytes": 533504
+      },
+      {
+        "index": 94,
+        "name": "model/quant_dense_1/BiasAdd/ReadVariableOp",
+        "shape": [
+          521
+        ],
+        "dtype": "INT32",
+        "bytes": 2084,
+        "constant_bytes": 2084
+      },
+      {
+        "index": 95,
+        "name": "model/quant_dense_1/MatMul;model/quant_dense_1/BiasAdd",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT8",
+        "bytes": 521,
+        "constant_bytes": 0
+      },
+      {
+        "index": 96,
+        "name": "StatefulPartitionedCall:0",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT8",
+        "bytes": 521,
+        "constant_bytes": 0
+      }
+    ],
+    "memory_note": "Static tensor accounting, not measured peak RAM or TFLM arena. Excludes scratch, allocator, frontend and firmware."
+  },
+  "QAT_INT8": {
+    "bytes": 4049496,
+    "sha256": "0c4c53562bd9fcacba834b409f24ea3ce922cdd9088daa0173e8d6af1b3e6f12",
+    "operator_counts": {
+      "SHAPE": 1,
+      "STRIDED_SLICE": 1,
+      "PACK": 1,
+      "RESHAPE": 1,
+      "CONV_2D": 14,
+      "DEPTHWISE_CONV_2D": 13,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 1,
+      "LOGISTIC": 1
+    },
+    "operator_signatures": [
+      {
+        "name": "SHAPE",
+        "version": 1,
+        "inputs": [
+          "INT8"
+        ],
+        "outputs": [
+          "INT32"
+        ]
+      },
+      {
+        "name": "STRIDED_SLICE",
+        "version": 1,
+        "inputs": [
+          "INT32",
+          "INT32",
+          "INT32",
+          "INT32"
+        ],
+        "outputs": [
+          "INT32"
+        ]
+      },
+      {
+        "name": "PACK",
+        "version": 1,
+        "inputs": [
+          "INT32",
+          "INT32",
+          "INT32",
+          "INT32"
+        ],
+        "outputs": [
+          "INT32"
+        ]
+      },
+      {
+        "name": "RESHAPE",
+        "version": 1,
+        "inputs": [
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "DEPTHWISE_CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "MEAN",
+        "version": 2,
+        "inputs": [
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "FULLY_CONNECTED",
+        "version": 4,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "LOGISTIC",
+        "version": 2,
+        "inputs": [
+          "INT8"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      }
+    ],
+    "tensor_type_counts": {
+      "INT8": 60,
+      "INT32": 37
+    },
+    "constant_bytes": 3763904,
+    "largest_nonconstant_tensor_bytes": 98304,
+    "sum_nonconstant_tensor_bytes": 631858,
+    "conv_dense_macs_per_patch": 69165056,
+    "tensors": [
+      {
+        "index": 0,
+        "name": "serving_default_input_2:0",
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 1,
+        "name": "model/quant_global_average_pooling2d_1/Mean/reduction_indices",
+        "shape": [
+          2
+        ],
+        "dtype": "INT32",
+        "bytes": 8,
+        "constant_bytes": 8
+      },
+      {
+        "index": 2,
+        "name": "model/quant_reshape_1/Reshape/shape/3",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 3,
+        "name": "model/quant_reshape_1/Reshape/shape/2",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 4,
+        "name": "model/quant_reshape_1/Reshape/shape/1",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 5,
+        "name": "model/quant_reshape_1/strided_slice/stack_1",
+        "shape": [
+          1
+        ],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 6,
+        "name": "model/quant_reshape_1/strided_slice/stack",
+        "shape": [
+          1
+        ],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 4
+      },
+      {
+        "index": 7,
+        "name": "model/quant_reshape_1/Shape",
+        "shape": [
+          3
+        ],
+        "dtype": "INT32",
+        "bytes": 12,
+        "constant_bytes": 0
+      },
+      {
+        "index": 8,
+        "name": "model/quant_reshape_1/strided_slice",
+        "shape": [],
+        "dtype": "INT32",
+        "bytes": 4,
+        "constant_bytes": 0
+      },
+      {
+        "index": 9,
+        "name": "model/quant_reshape_1/Reshape/shape",
+        "shape": [
+          4
+        ],
+        "dtype": "INT32",
+        "bytes": 16,
+        "constant_bytes": 0
+      },
+      {
+        "index": 10,
+        "name": "model/quant_reshape_1/Reshape",
+        "shape": [
+          1,
+          96,
+          64,
+          1
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 11,
+        "name": "model/quant_layer1/conv/Conv2D;model/quant_layer1/conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          32,
+          3,
+          3,
+          1
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 12,
+        "name": "model/quant_layer1/conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "INT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 13,
+        "name": "model/quant_layer1/relu/Relu;model/quant_layer1/conv/bn/FusedBatchNormV3;model/quant_layer2/depthwise_conv/depthwise;model/quant_layer1/conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 14,
+        "name": "model/quant_layer2/depthwise_conv/depthwise;model/quant_layer2/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 15,
+        "name": "model/quant_layer2/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "INT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 16,
+        "name": "model/quant_layer2/depthwise_conv/relu/Relu;model/quant_layer2/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 17,
+        "name": "model/quant_layer2/pointwise_conv/Conv2D;model/quant_layer2/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          64,
+          1,
+          1,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 18,
+        "name": "model/quant_layer2/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "INT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 19,
+        "name": "model/quant_layer2/pointwise_conv/relu/Relu;model/quant_layer2/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer3/depthwise_conv/depthwise;model/quant_layer2/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 20,
+        "name": "model/quant_layer3/depthwise_conv/depthwise;model/quant_layer3/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 576,
+        "constant_bytes": 576
+      },
+      {
+        "index": 21,
+        "name": "model/quant_layer3/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "INT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 22,
+        "name": "model/quant_layer3/depthwise_conv/relu/Relu;model/quant_layer3/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 23,
+        "name": "model/quant_layer3/pointwise_conv/Conv2D;model/quant_layer3/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          128,
+          1,
+          1,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 24,
+        "name": "model/quant_layer3/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 25,
+        "name": "model/quant_layer3/pointwise_conv/relu/Relu;model/quant_layer3/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer3/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 26,
+        "name": "model/quant_layer4/depthwise_conv/depthwise;model/quant_layer4/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 27,
+        "name": "model/quant_layer4/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 28,
+        "name": "model/quant_layer4/depthwise_conv/relu/Relu;model/quant_layer4/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer4/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 29,
+        "name": "model/quant_layer4/pointwise_conv/Conv2D;model/quant_layer4/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          128,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 16384,
+        "constant_bytes": 16384
+      },
+      {
+        "index": 30,
+        "name": "model/quant_layer4/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 31,
+        "name": "model/quant_layer4/pointwise_conv/relu/Relu;model/quant_layer4/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise;model/quant_layer4/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 32,
+        "name": "model/quant_layer5/depthwise_conv/depthwise;model/quant_layer5/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 33,
+        "name": "model/quant_layer5/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 34,
+        "name": "model/quant_layer5/depthwise_conv/relu/Relu;model/quant_layer5/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 35,
+        "name": "model/quant_layer5/pointwise_conv/Conv2D;model/quant_layer5/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          256,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 32768,
+        "constant_bytes": 32768
+      },
+      {
+        "index": 36,
+        "name": "model/quant_layer5/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 37,
+        "name": "model/quant_layer5/pointwise_conv/relu/Relu;model/quant_layer5/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer5/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 38,
+        "name": "model/quant_layer6/depthwise_conv/depthwise;model/quant_layer6/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 39,
+        "name": "model/quant_layer6/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 40,
+        "name": "model/quant_layer6/depthwise_conv/relu/Relu;model/quant_layer6/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer6/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 41,
+        "name": "model/quant_layer6/pointwise_conv/Conv2D;model/quant_layer6/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          256,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 65536,
+        "constant_bytes": 65536
+      },
+      {
+        "index": 42,
+        "name": "model/quant_layer6/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 43,
+        "name": "model/quant_layer6/pointwise_conv/relu/Relu;model/quant_layer6/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise;model/quant_layer6/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 44,
+        "name": "model/quant_layer7/depthwise_conv/depthwise;model/quant_layer7/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 45,
+        "name": "model/quant_layer7/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 46,
+        "name": "model/quant_layer7/depthwise_conv/relu/Relu;model/quant_layer7/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 47,
+        "name": "model/quant_layer7/pointwise_conv/Conv2D;model/quant_layer7/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 131072,
+        "constant_bytes": 131072
+      },
+      {
+        "index": 48,
+        "name": "model/quant_layer7/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 49,
+        "name": "model/quant_layer7/pointwise_conv/relu/Relu;model/quant_layer7/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer7/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 50,
+        "name": "model/quant_layer8/depthwise_conv/depthwise;model/quant_layer8/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 51,
+        "name": "model/quant_layer8/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 52,
+        "name": "model/quant_layer8/depthwise_conv/relu/Relu;model/quant_layer8/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer8/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 53,
+        "name": "model/quant_layer8/pointwise_conv/Conv2D;model/quant_layer8/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 54,
+        "name": "model/quant_layer8/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 55,
+        "name": "model/quant_layer8/pointwise_conv/relu/Relu;model/quant_layer8/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer8/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 56,
+        "name": "model/quant_layer9/depthwise_conv/depthwise;model/quant_layer9/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 57,
+        "name": "model/quant_layer9/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 58,
+        "name": "model/quant_layer9/depthwise_conv/relu/Relu;model/quant_layer9/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer9/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 59,
+        "name": "model/quant_layer9/pointwise_conv/Conv2D;model/quant_layer9/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 60,
+        "name": "model/quant_layer9/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 61,
+        "name": "model/quant_layer9/pointwise_conv/relu/Relu;model/quant_layer9/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer9/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 62,
+        "name": "model/quant_layer10/depthwise_conv/depthwise;model/quant_layer10/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 63,
+        "name": "model/quant_layer10/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 64,
+        "name": "model/quant_layer10/depthwise_conv/relu/Relu;model/quant_layer10/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer10/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 65,
+        "name": "model/quant_layer10/pointwise_conv/Conv2D;model/quant_layer10/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 66,
+        "name": "model/quant_layer10/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 67,
+        "name": "model/quant_layer10/pointwise_conv/relu/Relu;model/quant_layer10/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer10/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 68,
+        "name": "model/quant_layer11/depthwise_conv/depthwise;model/quant_layer11/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 69,
+        "name": "model/quant_layer11/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 70,
+        "name": "model/quant_layer11/depthwise_conv/relu/Relu;model/quant_layer11/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer11/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 71,
+        "name": "model/quant_layer11/pointwise_conv/Conv2D;model/quant_layer11/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 72,
+        "name": "model/quant_layer11/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 73,
+        "name": "model/quant_layer11/pointwise_conv/relu/Relu;model/quant_layer11/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer11/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 74,
+        "name": "model/quant_layer12/depthwise_conv/depthwise;model/quant_layer12/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 75,
+        "name": "model/quant_layer12/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 76,
+        "name": "model/quant_layer12/depthwise_conv/relu/Relu;model/quant_layer12/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer12/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 77,
+        "name": "model/quant_layer12/pointwise_conv/Conv2D;model/quant_layer12/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 78,
+        "name": "model/quant_layer12/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 79,
+        "name": "model/quant_layer12/pointwise_conv/relu/Relu;model/quant_layer12/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise;model/quant_layer12/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 80,
+        "name": "model/quant_layer13/depthwise_conv/depthwise;model/quant_layer13/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 81,
+        "name": "model/quant_layer13/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 82,
+        "name": "model/quant_layer13/depthwise_conv/relu/Relu;model/quant_layer13/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 3072,
+        "constant_bytes": 0
+      },
+      {
+        "index": 83,
+        "name": "model/quant_layer13/pointwise_conv/Conv2D;model/quant_layer13/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1024,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 84,
+        "name": "model/quant_layer13/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 85,
+        "name": "model/quant_layer13/pointwise_conv/relu/Relu;model/quant_layer13/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 86,
+        "name": "model/quant_layer14/depthwise_conv/depthwise;model/quant_layer14/depthwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1,
+          3,
+          3,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 87,
+        "name": "model/quant_layer14/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 88,
+        "name": "model/quant_layer14/depthwise_conv/relu/Relu;model/quant_layer14/depthwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer14/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 89,
+        "name": "model/quant_layer14/pointwise_conv/Conv2D;model/quant_layer14/pointwise_conv/LastValueQuant/FakeQuantWithMinMaxVarsPerChannel",
+        "shape": [
+          1024,
+          1,
+          1,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 90,
+        "name": "model/quant_layer14/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 91,
+        "name": "model/quant_layer14/pointwise_conv/relu/Relu;model/quant_layer14/pointwise_conv/bn/FusedBatchNormV3;model/quant_layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 92,
+        "name": "model/quant_global_average_pooling2d_1/Mean",
+        "shape": [
+          1,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 1024,
+        "constant_bytes": 0
+      },
+      {
+        "index": 93,
+        "name": "model/quant_dense_1/MatMul;model/quant_dense_1/LastValueQuant/FakeQuantWithMinMaxVars",
+        "shape": [
+          521,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 533504,
+        "constant_bytes": 533504
+      },
+      {
+        "index": 94,
+        "name": "model/quant_dense_1/BiasAdd/ReadVariableOp",
+        "shape": [
+          521
+        ],
+        "dtype": "INT32",
+        "bytes": 2084,
+        "constant_bytes": 2084
+      },
+      {
+        "index": 95,
+        "name": "model/quant_dense_1/MatMul;model/quant_dense_1/BiasAdd",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT8",
+        "bytes": 521,
+        "constant_bytes": 0
+      },
+      {
+        "index": 96,
+        "name": "StatefulPartitionedCall:0",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT8",
+        "bytes": 521,
+        "constant_bytes": 0
+      }
+    ],
+    "memory_note": "Static tensor accounting, not measured peak RAM or TFLM arena. Excludes scratch, allocator, frontend and firmware."
+  },
+  "Improved_INT8": {
+    "bytes": 4044176,
+    "sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+    "operator_counts": {
+      "RESHAPE": 1,
+      "CONV_2D": 14,
+      "DEPTHWISE_CONV_2D": 13,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 1,
+      "LOGISTIC": 1
+    },
+    "operator_signatures": [
+      {
+        "name": "RESHAPE",
+        "version": 1,
+        "inputs": [
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "DEPTHWISE_CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "MEAN",
+        "version": 2,
+        "inputs": [
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "FULLY_CONNECTED",
+        "version": 4,
+        "inputs": [
+          "INT8",
+          "INT8",
+          "INT32"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      },
+      {
+        "name": "LOGISTIC",
+        "version": 2,
+        "inputs": [
+          "INT8"
+        ],
+        "outputs": [
+          "INT8"
+        ]
+      }
+    ],
+    "tensor_type_counts": {
+      "INT8": 60,
+      "INT32": 30
+    },
+    "constant_bytes": 3763900,
+    "largest_nonconstant_tensor_bytes": 98304,
+    "sum_nonconstant_tensor_bytes": 631826,
+    "conv_dense_macs_per_patch": 69165056,
+    "tensors": [
+      {
+        "index": 0,
+        "name": "serving_default_input_3:0",
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 1,
+        "name": "model_3/reshape_3/Reshape/shape",
+        "shape": [
+          4
+        ],
+        "dtype": "INT32",
+        "bytes": 16,
+        "constant_bytes": 16
+      },
+      {
+        "index": 2,
+        "name": "model_3/global_average_pooling2d_3/Mean/reduction_indices",
+        "shape": [
+          2
+        ],
+        "dtype": "INT32",
+        "bytes": 8,
+        "constant_bytes": 8
+      },
+      {
+        "index": 3,
+        "name": "model_3/dense_3/BiasAdd/ReadVariableOp",
+        "shape": [
+          521
+        ],
+        "dtype": "INT32",
+        "bytes": 2084,
+        "constant_bytes": 2084
+      },
+      {
+        "index": 4,
+        "name": "model_3/dense_3/MatMul",
+        "shape": [
+          521,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 533504,
+        "constant_bytes": 533504
+      },
+      {
+        "index": 5,
+        "name": "model_3/equalized_26/BiasAdd/ReadVariableOp",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 6,
+        "name": "model_3/equalized_26/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 7,
+        "name": "model_3/equalized_25/BiasAdd/ReadVariableOp",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 8,
+        "name": "model_3/equalized_25/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 9,
+        "name": "model_3/equalized_24/BiasAdd/ReadVariableOp",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 10,
+        "name": "model_3/equalized_24/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 11,
+        "name": "model_3/equalized_23/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 12,
+        "name": "model_3/equalized_23/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 13,
+        "name": "model_3/equalized_22/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 14,
+        "name": "model_3/equalized_22/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 15,
+        "name": "model_3/equalized_21/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 16,
+        "name": "model_3/equalized_21/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 17,
+        "name": "model_3/equalized_20/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 18,
+        "name": "model_3/equalized_20/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 19,
+        "name": "model_3/equalized_19/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 20,
+        "name": "model_3/equalized_19/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 21,
+        "name": "model_3/equalized_18/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 22,
+        "name": "model_3/equalized_18/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 23,
+        "name": "model_3/equalized_17/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 24,
+        "name": "model_3/equalized_17/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 25,
+        "name": "model_3/equalized_16/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 26,
+        "name": "model_3/equalized_16/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 27,
+        "name": "model_3/equalized_15/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 28,
+        "name": "model_3/equalized_15/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 29,
+        "name": "model_3/equalized_14/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 30,
+        "name": "model_3/equalized_14/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 31,
+        "name": "model_3/equalized_13/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 32,
+        "name": "model_3/equalized_13/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 33,
+        "name": "model_3/equalized_12/BiasAdd/ReadVariableOp",
+        "shape": [
+          512
+        ],
+        "dtype": "INT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 34,
+        "name": "model_3/equalized_12/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 131072,
+        "constant_bytes": 131072
+      },
+      {
+        "index": 35,
+        "name": "model_3/equalized_11/BiasAdd/ReadVariableOp",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 36,
+        "name": "model_3/equalized_11/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 37,
+        "name": "model_3/equalized_10/BiasAdd/ReadVariableOp",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 38,
+        "name": "model_3/equalized_10/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 65536,
+        "constant_bytes": 65536
+      },
+      {
+        "index": 39,
+        "name": "model_3/equalized_9/BiasAdd/ReadVariableOp",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 40,
+        "name": "model_3/equalized_9/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 41,
+        "name": "model_3/equalized_8/BiasAdd/ReadVariableOp",
+        "shape": [
+          256
+        ],
+        "dtype": "INT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 42,
+        "name": "model_3/equalized_8/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 32768,
+        "constant_bytes": 32768
+      },
+      {
+        "index": 43,
+        "name": "model_3/equalized_7/BiasAdd/ReadVariableOp",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 44,
+        "name": "model_3/equalized_7/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 45,
+        "name": "model_3/equalized_6/BiasAdd/ReadVariableOp",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 46,
+        "name": "model_3/equalized_6/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 16384,
+        "constant_bytes": 16384
+      },
+      {
+        "index": 47,
+        "name": "model_3/equalized_5/BiasAdd/ReadVariableOp",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 48,
+        "name": "model_3/equalized_5/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 49,
+        "name": "model_3/equalized_4/BiasAdd/ReadVariableOp",
+        "shape": [
+          128
+        ],
+        "dtype": "INT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 50,
+        "name": "model_3/equalized_4/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 51,
+        "name": "model_3/equalized_3/BiasAdd/ReadVariableOp",
+        "shape": [
+          64
+        ],
+        "dtype": "INT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 52,
+        "name": "model_3/equalized_3/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 576,
+        "constant_bytes": 576
+      },
+      {
+        "index": 53,
+        "name": "model_3/equalized_2/BiasAdd/ReadVariableOp",
+        "shape": [
+          64
+        ],
+        "dtype": "INT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 54,
+        "name": "model_3/equalized_2/Conv2D",
+        "shape": [
+          64,
+          1,
+          1,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 55,
+        "name": "model_3/equalized_1/BiasAdd/ReadVariableOp",
+        "shape": [
+          32
+        ],
+        "dtype": "INT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 56,
+        "name": "model_3/equalized_1/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 57,
+        "name": "model_3/equalized_0/BiasAdd/ReadVariableOp",
+        "shape": [
+          32
+        ],
+        "dtype": "INT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 58,
+        "name": "model_3/equalized_0/Conv2D",
+        "shape": [
+          32,
+          3,
+          3,
+          1
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 59,
+        "name": "model_3/reshape_3/Reshape",
+        "shape": [
+          1,
+          96,
+          64,
+          1
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 60,
+        "name": "model_3/equalized_0/Relu;model_3/equalized_0/BiasAdd;model_3/equalized_1/depthwise;model_3/equalized_0/Conv2D;model_3/equalized_0/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 61,
+        "name": "model_3/equalized_1/Relu;model_3/equalized_1/BiasAdd;model_3/equalized_1/depthwise;model_3/equalized_1/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 62,
+        "name": "model_3/equalized_2/Relu;model_3/equalized_2/BiasAdd;model_3/equalized_3/depthwise;model_3/equalized_2/Conv2D;model_3/equalized_2/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          48,
+          32,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 63,
+        "name": "model_3/equalized_3/Relu;model_3/equalized_3/BiasAdd;model_3/equalized_3/depthwise;model_3/equalized_3/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          24,
+          16,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 64,
+        "name": "model_3/equalized_4/Relu;model_3/equalized_4/BiasAdd;model_3/equalized_7/depthwise;model_3/equalized_4/Conv2D;model_3/equalized_4/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 65,
+        "name": "model_3/equalized_5/Relu;model_3/equalized_5/BiasAdd;model_3/equalized_7/depthwise;model_3/equalized_5/depthwise;model_3/equalized_5/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 66,
+        "name": "model_3/equalized_6/Relu;model_3/equalized_6/BiasAdd;model_3/equalized_7/depthwise;model_3/equalized_6/Conv2D;model_3/equalized_6/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 67,
+        "name": "model_3/equalized_7/Relu;model_3/equalized_7/BiasAdd;model_3/equalized_7/depthwise;model_3/equalized_7/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          12,
+          8,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 68,
+        "name": "model_3/equalized_8/Relu;model_3/equalized_8/BiasAdd;model_3/equalized_11/depthwise;model_3/equalized_8/Conv2D;model_3/equalized_8/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 69,
+        "name": "model_3/equalized_9/Relu;model_3/equalized_9/BiasAdd;model_3/equalized_11/depthwise;model_3/equalized_9/depthwise;model_3/equalized_9/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 70,
+        "name": "model_3/equalized_10/Relu;model_3/equalized_10/BiasAdd;model_3/equalized_11/depthwise;model_3/equalized_10/Conv2D;model_3/equalized_10/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 71,
+        "name": "model_3/equalized_11/Relu;model_3/equalized_11/BiasAdd;model_3/equalized_11/depthwise;model_3/equalized_11/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 72,
+        "name": "model_3/equalized_12/Relu;model_3/equalized_12/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_12/Conv2D;model_3/equalized_12/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 73,
+        "name": "model_3/equalized_13/Relu;model_3/equalized_13/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_13/depthwise;model_3/equalized_13/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 74,
+        "name": "model_3/equalized_14/Relu;model_3/equalized_14/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_14/Conv2D;model_3/equalized_14/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 75,
+        "name": "model_3/equalized_15/Relu;model_3/equalized_15/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_15/depthwise;model_3/equalized_15/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 76,
+        "name": "model_3/equalized_16/Relu;model_3/equalized_16/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_16/Conv2D;model_3/equalized_16/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 77,
+        "name": "model_3/equalized_17/Relu;model_3/equalized_17/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_17/depthwise;model_3/equalized_17/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 78,
+        "name": "model_3/equalized_18/Relu;model_3/equalized_18/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_18/Conv2D;model_3/equalized_18/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 79,
+        "name": "model_3/equalized_19/Relu;model_3/equalized_19/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_19/depthwise;model_3/equalized_19/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 80,
+        "name": "model_3/equalized_20/Relu;model_3/equalized_20/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_20/Conv2D;model_3/equalized_20/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 81,
+        "name": "model_3/equalized_21/Relu;model_3/equalized_21/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_21/depthwise;model_3/equalized_21/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 82,
+        "name": "model_3/equalized_22/Relu;model_3/equalized_22/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_22/Conv2D;model_3/equalized_22/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 83,
+        "name": "model_3/equalized_23/Relu;model_3/equalized_23/BiasAdd;model_3/equalized_23/depthwise;model_3/equalized_23/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          3,
+          2,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 3072,
+        "constant_bytes": 0
+      },
+      {
+        "index": 84,
+        "name": "model_3/equalized_24/Relu;model_3/equalized_24/BiasAdd;model_3/equalized_26/Conv2D;model_3/equalized_24/Conv2D;model_3/equalized_24/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 85,
+        "name": "model_3/equalized_25/Relu;model_3/equalized_25/BiasAdd;model_3/equalized_26/Conv2D;model_3/equalized_25/depthwise;model_3/equalized_25/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 86,
+        "name": "model_3/equalized_26/Relu;model_3/equalized_26/BiasAdd;model_3/equalized_26/Conv2D;model_3/equalized_26/BiasAdd/ReadVariableOp",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 87,
+        "name": "model_3/global_average_pooling2d_3/Mean",
+        "shape": [
+          1,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 1024,
+        "constant_bytes": 0
+      },
+      {
+        "index": 88,
+        "name": "model_3/dense_3/MatMul;model_3/dense_3/BiasAdd",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT8",
+        "bytes": 521,
+        "constant_bytes": 0
+      },
+      {
+        "index": 89,
+        "name": "StatefulPartitionedCall:0",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT8",
+        "bytes": 521,
+        "constant_bytes": 0
+      }
+    ],
+    "memory_note": "Static tensor accounting, not measured peak RAM or TFLM arena. Excludes scratch, allocator, frontend and firmware."
+  },
+  "FP32_TFLite": {
+    "bytes": 14934340,
+    "sha256": "338d24f2ba9f8f19425bdb764ee5c8c8cd7702335c152aa8465b5d076fb4908f",
+    "operator_counts": {
+      "RESHAPE": 1,
+      "CONV_2D": 14,
+      "DEPTHWISE_CONV_2D": 13,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 1,
+      "LOGISTIC": 1
+    },
+    "operator_signatures": [
+      {
+        "name": "RESHAPE",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "INT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "CONV_2D",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "FLOAT32",
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "DEPTHWISE_CONV_2D",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "FLOAT32",
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "MEAN",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "INT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "FULLY_CONNECTED",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "FLOAT32",
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "LOGISTIC",
+        "version": 1,
+        "inputs": [
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      }
+    ],
+    "tensor_type_counts": {
+      "FLOAT32": 88,
+      "INT32": 2
+    },
+    "constant_bytes": 14917948,
+    "largest_nonconstant_tensor_bytes": 393216,
+    "sum_nonconstant_tensor_bytes": 2527304,
+    "conv_dense_macs_per_patch": 69165056,
+    "tensors": [
+      {
+        "index": 0,
+        "name": "serving_default_input_2:0",
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 1,
+        "name": "model/layer1/conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 2,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 3,
+        "name": "model/layer2/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 4,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 5,
+        "name": "model/layer3/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 6,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 7,
+        "name": "model/layer4/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 8,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 9,
+        "name": "model/layer5/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 10,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 11,
+        "name": "model/layer6/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 12,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 13,
+        "name": "model/layer7/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 14,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 15,
+        "name": "model/layer8/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 16,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 17,
+        "name": "model/layer9/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 18,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 19,
+        "name": "model/layer10/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 20,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 21,
+        "name": "model/layer11/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 22,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 23,
+        "name": "model/layer12/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 24,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 25,
+        "name": "model/layer13/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 26,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 27,
+        "name": "model/layer14/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 28,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 29,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 30,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV3;model/layer4/depthwise_conv/depthwise;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 31,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 32,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV3;model/layer6/depthwise_conv/depthwise;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 33,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 34,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV3;model/layer8/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 18432
+      },
+      {
+        "index": 35,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV3;model/layer9/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 18432
+      },
+      {
+        "index": 36,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV3;model/layer10/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 18432
+      },
+      {
+        "index": 37,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV3;model/layer11/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 18432
+      },
+      {
+        "index": 38,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV3;model/layer12/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 18432
+      },
+      {
+        "index": 39,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 18432
+      },
+      {
+        "index": 40,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV3;model/layer14/depthwise_conv/depthwise;model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          3,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 36864,
+        "constant_bytes": 36864
+      },
+      {
+        "index": 41,
+        "name": "model/layer1/conv/Conv2D",
+        "shape": [
+          32,
+          3,
+          3,
+          1
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 42,
+        "name": "model/layer2/pointwise_conv/Conv2D",
+        "shape": [
+          64,
+          1,
+          1,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 43,
+        "name": "model/layer3/pointwise_conv/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 32768,
+        "constant_bytes": 32768
+      },
+      {
+        "index": 44,
+        "name": "model/layer4/pointwise_conv/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 65536,
+        "constant_bytes": 65536
+      },
+      {
+        "index": 45,
+        "name": "model/layer5/pointwise_conv/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 131072,
+        "constant_bytes": 131072
+      },
+      {
+        "index": 46,
+        "name": "model/layer6/pointwise_conv/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 47,
+        "name": "model/layer7/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 48,
+        "name": "model/layer8/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 49,
+        "name": "model/layer9/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 50,
+        "name": "model/layer10/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 51,
+        "name": "model/layer11/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 52,
+        "name": "model/layer12/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 53,
+        "name": "model/layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2097152,
+        "constant_bytes": 2097152
+      },
+      {
+        "index": 54,
+        "name": "model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4194304,
+        "constant_bytes": 4194304
+      },
+      {
+        "index": 55,
+        "name": "model/dense_1/BiasAdd/ReadVariableOp",
+        "shape": [
+          521
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2084,
+        "constant_bytes": 2084
+      },
+      {
+        "index": 56,
+        "name": "model/reshape_1/Reshape/shape",
+        "shape": [
+          4
+        ],
+        "dtype": "INT32",
+        "bytes": 16,
+        "constant_bytes": 16
+      },
+      {
+        "index": 57,
+        "name": "model/global_average_pooling2d_1/Mean/reduction_indices",
+        "shape": [
+          2
+        ],
+        "dtype": "INT32",
+        "bytes": 8,
+        "constant_bytes": 8
+      },
+      {
+        "index": 58,
+        "name": "model/dense_1/MatMul",
+        "shape": [
+          521,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2134016,
+        "constant_bytes": 2134016
+      },
+      {
+        "index": 59,
+        "name": "model/reshape_1/Reshape",
+        "shape": [
+          1,
+          96,
+          64,
+          1
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 60,
+        "name": "model/layer1/relu/Relu;model/layer1/conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise;model/layer1/conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 61,
+        "name": "model/layer2/depthwise_conv/relu/Relu;model/layer2/depthwise_conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 62,
+        "name": "model/layer2/pointwise_conv/relu/Relu;model/layer2/pointwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise;model/layer2/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 393216,
+        "constant_bytes": 0
+      },
+      {
+        "index": 63,
+        "name": "model/layer3/depthwise_conv/relu/Relu;model/layer3/depthwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 64,
+        "name": "model/layer3/pointwise_conv/relu/Relu;model/layer3/pointwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer3/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 65,
+        "name": "model/layer4/depthwise_conv/relu/Relu;model/layer4/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer4/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 66,
+        "name": "model/layer4/pointwise_conv/relu/Relu;model/layer4/pointwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer4/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 67,
+        "name": "model/layer5/depthwise_conv/relu/Relu;model/layer5/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 68,
+        "name": "model/layer5/pointwise_conv/relu/Relu;model/layer5/pointwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer5/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 69,
+        "name": "model/layer6/depthwise_conv/relu/Relu;model/layer6/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer6/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 70,
+        "name": "model/layer6/pointwise_conv/relu/Relu;model/layer6/pointwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer6/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 71,
+        "name": "model/layer7/depthwise_conv/relu/Relu;model/layer7/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 72,
+        "name": "model/layer7/pointwise_conv/relu/Relu;model/layer7/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer7/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 73,
+        "name": "model/layer8/depthwise_conv/relu/Relu;model/layer8/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer8/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 74,
+        "name": "model/layer8/pointwise_conv/relu/Relu;model/layer8/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer8/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 75,
+        "name": "model/layer9/depthwise_conv/relu/Relu;model/layer9/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer9/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 76,
+        "name": "model/layer9/pointwise_conv/relu/Relu;model/layer9/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer9/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 77,
+        "name": "model/layer10/depthwise_conv/relu/Relu;model/layer10/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer10/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 78,
+        "name": "model/layer10/pointwise_conv/relu/Relu;model/layer10/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer10/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 79,
+        "name": "model/layer11/depthwise_conv/relu/Relu;model/layer11/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer11/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 80,
+        "name": "model/layer11/pointwise_conv/relu/Relu;model/layer11/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer11/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 81,
+        "name": "model/layer12/depthwise_conv/relu/Relu;model/layer12/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer12/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 82,
+        "name": "model/layer12/pointwise_conv/relu/Relu;model/layer12/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer12/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 83,
+        "name": "model/layer13/depthwise_conv/relu/Relu;model/layer13/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 84,
+        "name": "model/layer13/pointwise_conv/relu/Relu;model/layer13/pointwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D;model/layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 85,
+        "name": "model/layer14/depthwise_conv/relu/Relu;model/layer14/depthwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D;model/layer14/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 86,
+        "name": "model/layer14/pointwise_conv/relu/Relu;model/layer14/pointwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 87,
+        "name": "model/global_average_pooling2d_1/Mean",
+        "shape": [
+          1,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 0
+      },
+      {
+        "index": 88,
+        "name": "model/dense_1/MatMul;model/dense_1/BiasAdd",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2084,
+        "constant_bytes": 0
+      },
+      {
+        "index": 89,
+        "name": "StatefulPartitionedCall:0",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2084,
+        "constant_bytes": 0
+      }
+    ],
+    "memory_note": "Static tensor accounting, not measured peak RAM or TFLM arena. Excludes scratch, allocator, frontend and firmware."
+  },
+  "FP16": {
+    "bytes": 7484192,
+    "sha256": "1c617cc5d0a94e6b376297cb7d9bfc4a8575c3f4a9becb30decdc516fc46d6d7",
+    "operator_counts": {
+      "DEQUANTIZE": 56,
+      "RESHAPE": 1,
+      "CONV_2D": 14,
+      "DEPTHWISE_CONV_2D": 13,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 1,
+      "LOGISTIC": 1
+    },
+    "operator_signatures": [
+      {
+        "name": "DEQUANTIZE",
+        "version": 3,
+        "inputs": [
+          "FLOAT16"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "RESHAPE",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "INT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "CONV_2D",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "FLOAT32",
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "DEPTHWISE_CONV_2D",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "FLOAT32",
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "MEAN",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "INT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "FULLY_CONNECTED",
+        "version": 1,
+        "inputs": [
+          "FLOAT32",
+          "FLOAT32",
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      },
+      {
+        "name": "LOGISTIC",
+        "version": 1,
+        "inputs": [
+          "FLOAT32"
+        ],
+        "outputs": [
+          "FLOAT32"
+        ]
+      }
+    ],
+    "tensor_type_counts": {
+      "FLOAT32": 88,
+      "INT32": 2,
+      "FLOAT16": 56
+    },
+    "constant_bytes": 7458986,
+    "largest_nonconstant_tensor_bytes": 4194304,
+    "sum_nonconstant_tensor_bytes": 17445228,
+    "conv_dense_macs_per_patch": 69165056,
+    "tensors": [
+      {
+        "index": 0,
+        "name": "serving_default_input_2:0",
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 1,
+        "name": "model/global_average_pooling2d_1/Mean/reduction_indices",
+        "shape": [
+          2
+        ],
+        "dtype": "INT32",
+        "bytes": 8,
+        "constant_bytes": 8
+      },
+      {
+        "index": 2,
+        "name": "model/reshape_1/Reshape/shape",
+        "shape": [
+          4
+        ],
+        "dtype": "INT32",
+        "bytes": 16,
+        "constant_bytes": 16
+      },
+      {
+        "index": 3,
+        "name": "model/layer1/conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 64,
+        "constant_bytes": 64
+      },
+      {
+        "index": 4,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 64,
+        "constant_bytes": 64
+      },
+      {
+        "index": 5,
+        "name": "model/layer2/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 6,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 128,
+        "constant_bytes": 128
+      },
+      {
+        "index": 7,
+        "name": "model/layer3/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 8,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 9,
+        "name": "model/layer4/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 10,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 11,
+        "name": "model/layer5/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 12,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 13,
+        "name": "model/layer6/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 14,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 15,
+        "name": "model/layer7/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 16,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 17,
+        "name": "model/layer8/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 18,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 19,
+        "name": "model/layer9/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 20,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 21,
+        "name": "model/layer10/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 22,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 23,
+        "name": "model/layer11/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 24,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 25,
+        "name": "model/layer12/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 26,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 27,
+        "name": "model/layer13/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 28,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 29,
+        "name": "model/layer14/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 30,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          32
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 576,
+        "constant_bytes": 576
+      },
+      {
+        "index": 31,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          64
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 32,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV3;model/layer4/depthwise_conv/depthwise;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 33,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 34,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV3;model/layer6/depthwise_conv/depthwise;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 35,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 36,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV3;model/layer8/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 37,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV3;model/layer9/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 38,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV3;model/layer10/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 39,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV3;model/layer11/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 40,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV3;model/layer12/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 41,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 42,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV3;model/layer14/depthwise_conv/depthwise;model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          3,
+          1024
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 18432,
+        "constant_bytes": 18432
+      },
+      {
+        "index": 43,
+        "name": "model/layer1/conv/Conv2D",
+        "shape": [
+          32,
+          3,
+          3,
+          1
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 576,
+        "constant_bytes": 576
+      },
+      {
+        "index": 44,
+        "name": "model/layer2/pointwise_conv/Conv2D",
+        "shape": [
+          64,
+          1,
+          1,
+          32
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 45,
+        "name": "model/layer3/pointwise_conv/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          64
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 16384,
+        "constant_bytes": 16384
+      },
+      {
+        "index": 46,
+        "name": "model/layer4/pointwise_conv/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 32768,
+        "constant_bytes": 32768
+      },
+      {
+        "index": 47,
+        "name": "model/layer5/pointwise_conv/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          128
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 65536,
+        "constant_bytes": 65536
+      },
+      {
+        "index": 48,
+        "name": "model/layer6/pointwise_conv/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 131072,
+        "constant_bytes": 131072
+      },
+      {
+        "index": 49,
+        "name": "model/layer7/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          256
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 50,
+        "name": "model/layer8/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 51,
+        "name": "model/layer9/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 52,
+        "name": "model/layer10/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 53,
+        "name": "model/layer11/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 54,
+        "name": "model/layer12/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 55,
+        "name": "model/layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 56,
+        "name": "model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          1024
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 2097152,
+        "constant_bytes": 2097152
+      },
+      {
+        "index": 57,
+        "name": "model/dense_1/BiasAdd/ReadVariableOp",
+        "shape": [
+          521
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1042,
+        "constant_bytes": 1042
+      },
+      {
+        "index": 58,
+        "name": "model/dense_1/MatMul",
+        "shape": [
+          521,
+          1024
+        ],
+        "dtype": "FLOAT16",
+        "bytes": 1067008,
+        "constant_bytes": 1067008
+      },
+      {
+        "index": 59,
+        "name": "model/layer1/conv/bn/FusedBatchNormV31",
+        "shape": [
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 128,
+        "constant_bytes": 0
+      },
+      {
+        "index": 60,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 128,
+        "constant_bytes": 0
+      },
+      {
+        "index": 61,
+        "name": "model/layer2/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 256,
+        "constant_bytes": 0
+      },
+      {
+        "index": 62,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 256,
+        "constant_bytes": 0
+      },
+      {
+        "index": 63,
+        "name": "model/layer3/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 0
+      },
+      {
+        "index": 64,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 0
+      },
+      {
+        "index": 65,
+        "name": "model/layer4/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 0
+      },
+      {
+        "index": 66,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 512,
+        "constant_bytes": 0
+      },
+      {
+        "index": 67,
+        "name": "model/layer5/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 0
+      },
+      {
+        "index": 68,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 0
+      },
+      {
+        "index": 69,
+        "name": "model/layer6/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 0
+      },
+      {
+        "index": 70,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1024,
+        "constant_bytes": 0
+      },
+      {
+        "index": 71,
+        "name": "model/layer7/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 72,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 73,
+        "name": "model/layer8/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 74,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 75,
+        "name": "model/layer9/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 76,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 77,
+        "name": "model/layer10/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 78,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 79,
+        "name": "model/layer11/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 80,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 81,
+        "name": "model/layer12/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 82,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 83,
+        "name": "model/layer13/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 0
+      },
+      {
+        "index": 84,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 0
+      },
+      {
+        "index": 85,
+        "name": "model/layer14/pointwise_conv/bn/FusedBatchNormV31",
+        "shape": [
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 0
+      },
+      {
+        "index": 86,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 87,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 88,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV3;model/layer4/depthwise_conv/depthwise;model/layer5/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 89,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 90,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV3;model/layer6/depthwise_conv/depthwise;model/layer7/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 9216,
+        "constant_bytes": 0
+      },
+      {
+        "index": 91,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 9216,
+        "constant_bytes": 0
+      },
+      {
+        "index": 92,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV3;model/layer8/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 0
+      },
+      {
+        "index": 93,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV3;model/layer9/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 0
+      },
+      {
+        "index": 94,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV3;model/layer10/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 0
+      },
+      {
+        "index": 95,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV3;model/layer11/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 0
+      },
+      {
+        "index": 96,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV3;model/layer12/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 0
+      },
+      {
+        "index": 97,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise1",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 18432,
+        "constant_bytes": 0
+      },
+      {
+        "index": 98,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV3;model/layer14/depthwise_conv/depthwise;model/layer14/pointwise_conv/Conv2D1",
+        "shape": [
+          1,
+          3,
+          3,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 36864,
+        "constant_bytes": 0
+      },
+      {
+        "index": 99,
+        "name": "model/layer1/conv/Conv2D1",
+        "shape": [
+          32,
+          3,
+          3,
+          1
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 100,
+        "name": "model/layer2/pointwise_conv/Conv2D1",
+        "shape": [
+          64,
+          1,
+          1,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 8192,
+        "constant_bytes": 0
+      },
+      {
+        "index": 101,
+        "name": "model/layer3/pointwise_conv/Conv2D1",
+        "shape": [
+          128,
+          1,
+          1,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 32768,
+        "constant_bytes": 0
+      },
+      {
+        "index": 102,
+        "name": "model/layer4/pointwise_conv/Conv2D1",
+        "shape": [
+          128,
+          1,
+          1,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 65536,
+        "constant_bytes": 0
+      },
+      {
+        "index": 103,
+        "name": "model/layer5/pointwise_conv/Conv2D1",
+        "shape": [
+          256,
+          1,
+          1,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 131072,
+        "constant_bytes": 0
+      },
+      {
+        "index": 104,
+        "name": "model/layer6/pointwise_conv/Conv2D1",
+        "shape": [
+          256,
+          1,
+          1,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 262144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 105,
+        "name": "model/layer7/pointwise_conv/Conv2D1",
+        "shape": [
+          512,
+          1,
+          1,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 524288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 106,
+        "name": "model/layer8/pointwise_conv/Conv2D1",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 107,
+        "name": "model/layer9/pointwise_conv/Conv2D1",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 108,
+        "name": "model/layer10/pointwise_conv/Conv2D1",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 109,
+        "name": "model/layer11/pointwise_conv/Conv2D1",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 110,
+        "name": "model/layer12/pointwise_conv/Conv2D1",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 1048576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 111,
+        "name": "model/layer13/pointwise_conv/Conv2D1",
+        "shape": [
+          1024,
+          1,
+          1,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2097152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 112,
+        "name": "model/layer14/pointwise_conv/Conv2D1",
+        "shape": [
+          1024,
+          1,
+          1,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4194304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 113,
+        "name": "model/dense_1/BiasAdd/ReadVariableOp1",
+        "shape": [
+          521
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2084,
+        "constant_bytes": 0
+      },
+      {
+        "index": 114,
+        "name": "model/dense_1/MatMul1",
+        "shape": [
+          521,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2134016,
+        "constant_bytes": 0
+      },
+      {
+        "index": 115,
+        "name": "model/reshape_1/Reshape",
+        "shape": [
+          1,
+          96,
+          64,
+          1
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 116,
+        "name": "model/layer1/relu/Relu;model/layer1/conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise;model/layer1/conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 117,
+        "name": "model/layer2/depthwise_conv/relu/Relu;model/layer2/depthwise_conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 118,
+        "name": "model/layer2/pointwise_conv/relu/Relu;model/layer2/pointwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise;model/layer2/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 393216,
+        "constant_bytes": 0
+      },
+      {
+        "index": 119,
+        "name": "model/layer3/depthwise_conv/relu/Relu;model/layer3/depthwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          64
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 120,
+        "name": "model/layer3/pointwise_conv/relu/Relu;model/layer3/pointwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer3/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 121,
+        "name": "model/layer4/depthwise_conv/relu/Relu;model/layer4/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer4/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 122,
+        "name": "model/layer4/pointwise_conv/relu/Relu;model/layer4/pointwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer4/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 123,
+        "name": "model/layer5/depthwise_conv/relu/Relu;model/layer5/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          128
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 124,
+        "name": "model/layer5/pointwise_conv/relu/Relu;model/layer5/pointwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer5/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 125,
+        "name": "model/layer6/depthwise_conv/relu/Relu;model/layer6/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer6/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 126,
+        "name": "model/layer6/pointwise_conv/relu/Relu;model/layer6/pointwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer6/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 127,
+        "name": "model/layer7/depthwise_conv/relu/Relu;model/layer7/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          256
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 128,
+        "name": "model/layer7/pointwise_conv/relu/Relu;model/layer7/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer7/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 129,
+        "name": "model/layer8/depthwise_conv/relu/Relu;model/layer8/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer8/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 130,
+        "name": "model/layer8/pointwise_conv/relu/Relu;model/layer8/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer8/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 131,
+        "name": "model/layer9/depthwise_conv/relu/Relu;model/layer9/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer9/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 132,
+        "name": "model/layer9/pointwise_conv/relu/Relu;model/layer9/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer9/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 133,
+        "name": "model/layer10/depthwise_conv/relu/Relu;model/layer10/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer10/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 134,
+        "name": "model/layer10/pointwise_conv/relu/Relu;model/layer10/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer10/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 135,
+        "name": "model/layer11/depthwise_conv/relu/Relu;model/layer11/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer11/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 136,
+        "name": "model/layer11/pointwise_conv/relu/Relu;model/layer11/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer11/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 137,
+        "name": "model/layer12/depthwise_conv/relu/Relu;model/layer12/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer12/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 138,
+        "name": "model/layer12/pointwise_conv/relu/Relu;model/layer12/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer12/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 139,
+        "name": "model/layer13/depthwise_conv/relu/Relu;model/layer13/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          512
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 140,
+        "name": "model/layer13/pointwise_conv/relu/Relu;model/layer13/pointwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D;model/layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 141,
+        "name": "model/layer14/depthwise_conv/relu/Relu;model/layer14/depthwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D;model/layer14/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 142,
+        "name": "model/layer14/pointwise_conv/relu/Relu;model/layer14/pointwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 143,
+        "name": "model/global_average_pooling2d_1/Mean",
+        "shape": [
+          1,
+          1024
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 4096,
+        "constant_bytes": 0
+      },
+      {
+        "index": 144,
+        "name": "model/dense_1/MatMul;model/dense_1/BiasAdd",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2084,
+        "constant_bytes": 0
+      },
+      {
+        "index": 145,
+        "name": "StatefulPartitionedCall:0",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "FLOAT32",
+        "bytes": 2084,
+        "constant_bytes": 0
+      }
+    ],
+    "memory_note": "Static tensor accounting, not measured peak RAM or TFLM arena. Excludes scratch, allocator, frontend and firmware."
+  },
+  "INT16x8": {
+    "bytes": 4180096,
+    "sha256": "ab75ae25a642e0e658f5582b617841d750de9f7eb1d967384261125c8a0d7a72",
+    "operator_counts": {
+      "RESHAPE": 1,
+      "CONV_2D": 14,
+      "DEPTHWISE_CONV_2D": 13,
+      "MEAN": 1,
+      "FULLY_CONNECTED": 1,
+      "LOGISTIC": 1
+    },
+    "operator_signatures": [
+      {
+        "name": "RESHAPE",
+        "version": 1,
+        "inputs": [
+          "INT16",
+          "INT32"
+        ],
+        "outputs": [
+          "INT16"
+        ]
+      },
+      {
+        "name": "CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT16",
+          "INT8",
+          "INT64"
+        ],
+        "outputs": [
+          "INT16"
+        ]
+      },
+      {
+        "name": "DEPTHWISE_CONV_2D",
+        "version": 3,
+        "inputs": [
+          "INT16",
+          "INT8",
+          "INT64"
+        ],
+        "outputs": [
+          "INT16"
+        ]
+      },
+      {
+        "name": "MEAN",
+        "version": 2,
+        "inputs": [
+          "INT16",
+          "INT32"
+        ],
+        "outputs": [
+          "INT16"
+        ]
+      },
+      {
+        "name": "FULLY_CONNECTED",
+        "version": 4,
+        "inputs": [
+          "INT16",
+          "INT8",
+          "INT64"
+        ],
+        "outputs": [
+          "INT16"
+        ]
+      },
+      {
+        "name": "LOGISTIC",
+        "version": 2,
+        "inputs": [
+          "INT16"
+        ],
+        "outputs": [
+          "INT16"
+        ]
+      }
+    ],
+    "tensor_type_counts": {
+      "INT16": 32,
+      "INT64": 28,
+      "INT8": 28,
+      "INT32": 2
+    },
+    "constant_bytes": 3809760,
+    "largest_nonconstant_tensor_bytes": 196608,
+    "sum_nonconstant_tensor_bytes": 1263652,
+    "conv_dense_macs_per_patch": 69165056,
+    "tensors": [
+      {
+        "index": 0,
+        "name": "serving_default_input_2:0",
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "INT16",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 1,
+        "name": "model/layer1/conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "INT64",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 2,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          32
+        ],
+        "dtype": "INT64",
+        "bytes": 256,
+        "constant_bytes": 256
+      },
+      {
+        "index": 3,
+        "name": "model/layer2/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "INT64",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 4,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          64
+        ],
+        "dtype": "INT64",
+        "bytes": 512,
+        "constant_bytes": 512
+      },
+      {
+        "index": 5,
+        "name": "model/layer3/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT64",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 6,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT64",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 7,
+        "name": "model/layer4/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT64",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 8,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          128
+        ],
+        "dtype": "INT64",
+        "bytes": 1024,
+        "constant_bytes": 1024
+      },
+      {
+        "index": 9,
+        "name": "model/layer5/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT64",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 10,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT64",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 11,
+        "name": "model/layer6/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT64",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 12,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          256
+        ],
+        "dtype": "INT64",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 13,
+        "name": "model/layer7/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 14,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 15,
+        "name": "model/layer8/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 16,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 17,
+        "name": "model/layer9/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 18,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 19,
+        "name": "model/layer10/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 20,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 21,
+        "name": "model/layer11/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 22,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 23,
+        "name": "model/layer12/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 24,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          512
+        ],
+        "dtype": "INT64",
+        "bytes": 4096,
+        "constant_bytes": 4096
+      },
+      {
+        "index": 25,
+        "name": "model/layer13/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT64",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 26,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT64",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 27,
+        "name": "model/layer14/pointwise_conv/bn/FusedBatchNormV3",
+        "shape": [
+          1024
+        ],
+        "dtype": "INT64",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 28,
+        "name": "model/layer2/depthwise_conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 29,
+        "name": "model/layer3/depthwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 576,
+        "constant_bytes": 576
+      },
+      {
+        "index": 30,
+        "name": "model/layer4/depthwise_conv/bn/FusedBatchNormV3;model/layer4/depthwise_conv/depthwise;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 31,
+        "name": "model/layer5/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 1152,
+        "constant_bytes": 1152
+      },
+      {
+        "index": 32,
+        "name": "model/layer6/depthwise_conv/bn/FusedBatchNormV3;model/layer6/depthwise_conv/depthwise;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 33,
+        "name": "model/layer7/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 2304,
+        "constant_bytes": 2304
+      },
+      {
+        "index": 34,
+        "name": "model/layer8/depthwise_conv/bn/FusedBatchNormV3;model/layer8/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 35,
+        "name": "model/layer9/depthwise_conv/bn/FusedBatchNormV3;model/layer9/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 36,
+        "name": "model/layer10/depthwise_conv/bn/FusedBatchNormV3;model/layer10/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 37,
+        "name": "model/layer11/depthwise_conv/bn/FusedBatchNormV3;model/layer11/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 38,
+        "name": "model/layer12/depthwise_conv/bn/FusedBatchNormV3;model/layer12/depthwise_conv/depthwise;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 39,
+        "name": "model/layer13/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          3,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 4608,
+        "constant_bytes": 4608
+      },
+      {
+        "index": 40,
+        "name": "model/layer14/depthwise_conv/bn/FusedBatchNormV3;model/layer14/depthwise_conv/depthwise;model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          3,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 9216,
+        "constant_bytes": 9216
+      },
+      {
+        "index": 41,
+        "name": "model/layer1/conv/Conv2D",
+        "shape": [
+          32,
+          3,
+          3,
+          1
+        ],
+        "dtype": "INT8",
+        "bytes": 288,
+        "constant_bytes": 288
+      },
+      {
+        "index": 42,
+        "name": "model/layer2/pointwise_conv/Conv2D",
+        "shape": [
+          64,
+          1,
+          1,
+          32
+        ],
+        "dtype": "INT8",
+        "bytes": 2048,
+        "constant_bytes": 2048
+      },
+      {
+        "index": 43,
+        "name": "model/layer3/pointwise_conv/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          64
+        ],
+        "dtype": "INT8",
+        "bytes": 8192,
+        "constant_bytes": 8192
+      },
+      {
+        "index": 44,
+        "name": "model/layer4/pointwise_conv/Conv2D",
+        "shape": [
+          128,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 16384,
+        "constant_bytes": 16384
+      },
+      {
+        "index": 45,
+        "name": "model/layer5/pointwise_conv/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          128
+        ],
+        "dtype": "INT8",
+        "bytes": 32768,
+        "constant_bytes": 32768
+      },
+      {
+        "index": 46,
+        "name": "model/layer6/pointwise_conv/Conv2D",
+        "shape": [
+          256,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 65536,
+        "constant_bytes": 65536
+      },
+      {
+        "index": 47,
+        "name": "model/layer7/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          256
+        ],
+        "dtype": "INT8",
+        "bytes": 131072,
+        "constant_bytes": 131072
+      },
+      {
+        "index": 48,
+        "name": "model/layer8/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 49,
+        "name": "model/layer9/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 50,
+        "name": "model/layer10/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 51,
+        "name": "model/layer11/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 52,
+        "name": "model/layer12/pointwise_conv/Conv2D",
+        "shape": [
+          512,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 262144,
+        "constant_bytes": 262144
+      },
+      {
+        "index": 53,
+        "name": "model/layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          512
+        ],
+        "dtype": "INT8",
+        "bytes": 524288,
+        "constant_bytes": 524288
+      },
+      {
+        "index": 54,
+        "name": "model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1024,
+          1,
+          1,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 1048576,
+        "constant_bytes": 1048576
+      },
+      {
+        "index": 55,
+        "name": "model/dense_1/BiasAdd/ReadVariableOp",
+        "shape": [
+          521
+        ],
+        "dtype": "INT64",
+        "bytes": 4168,
+        "constant_bytes": 4168
+      },
+      {
+        "index": 56,
+        "name": "model/reshape_1/Reshape/shape",
+        "shape": [
+          4
+        ],
+        "dtype": "INT32",
+        "bytes": 16,
+        "constant_bytes": 16
+      },
+      {
+        "index": 57,
+        "name": "model/global_average_pooling2d_1/Mean/reduction_indices",
+        "shape": [
+          2
+        ],
+        "dtype": "INT32",
+        "bytes": 8,
+        "constant_bytes": 8
+      },
+      {
+        "index": 58,
+        "name": "model/dense_1/MatMul",
+        "shape": [
+          521,
+          1024
+        ],
+        "dtype": "INT8",
+        "bytes": 533504,
+        "constant_bytes": 533504
+      },
+      {
+        "index": 59,
+        "name": "model/reshape_1/Reshape",
+        "shape": [
+          1,
+          96,
+          64,
+          1
+        ],
+        "dtype": "INT16",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 60,
+        "name": "model/layer1/relu/Relu;model/layer1/conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise;model/layer1/conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT16",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 61,
+        "name": "model/layer2/depthwise_conv/relu/Relu;model/layer2/depthwise_conv/bn/FusedBatchNormV3;model/layer2/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          48,
+          32,
+          32
+        ],
+        "dtype": "INT16",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 62,
+        "name": "model/layer2/pointwise_conv/relu/Relu;model/layer2/pointwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise;model/layer2/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          48,
+          32,
+          64
+        ],
+        "dtype": "INT16",
+        "bytes": 196608,
+        "constant_bytes": 0
+      },
+      {
+        "index": 63,
+        "name": "model/layer3/depthwise_conv/relu/Relu;model/layer3/depthwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          64
+        ],
+        "dtype": "INT16",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 64,
+        "name": "model/layer3/pointwise_conv/relu/Relu;model/layer3/pointwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer3/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT16",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 65,
+        "name": "model/layer4/depthwise_conv/relu/Relu;model/layer4/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer4/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT16",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 66,
+        "name": "model/layer4/pointwise_conv/relu/Relu;model/layer4/pointwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise;model/layer4/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          24,
+          16,
+          128
+        ],
+        "dtype": "INT16",
+        "bytes": 98304,
+        "constant_bytes": 0
+      },
+      {
+        "index": 67,
+        "name": "model/layer5/depthwise_conv/relu/Relu;model/layer5/depthwise_conv/bn/FusedBatchNormV3;model/layer5/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          128
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 68,
+        "name": "model/layer5/pointwise_conv/relu/Relu;model/layer5/pointwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer5/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT16",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 69,
+        "name": "model/layer6/depthwise_conv/relu/Relu;model/layer6/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer6/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT16",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 70,
+        "name": "model/layer6/pointwise_conv/relu/Relu;model/layer6/pointwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise;model/layer6/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          12,
+          8,
+          256
+        ],
+        "dtype": "INT16",
+        "bytes": 49152,
+        "constant_bytes": 0
+      },
+      {
+        "index": 71,
+        "name": "model/layer7/depthwise_conv/relu/Relu;model/layer7/depthwise_conv/bn/FusedBatchNormV3;model/layer7/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          256
+        ],
+        "dtype": "INT16",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 72,
+        "name": "model/layer7/pointwise_conv/relu/Relu;model/layer7/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer7/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 73,
+        "name": "model/layer8/depthwise_conv/relu/Relu;model/layer8/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer8/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 74,
+        "name": "model/layer8/pointwise_conv/relu/Relu;model/layer8/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer8/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 75,
+        "name": "model/layer9/depthwise_conv/relu/Relu;model/layer9/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer9/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 76,
+        "name": "model/layer9/pointwise_conv/relu/Relu;model/layer9/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer9/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 77,
+        "name": "model/layer10/depthwise_conv/relu/Relu;model/layer10/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer10/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 78,
+        "name": "model/layer10/pointwise_conv/relu/Relu;model/layer10/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer10/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 79,
+        "name": "model/layer11/depthwise_conv/relu/Relu;model/layer11/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer11/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 80,
+        "name": "model/layer11/pointwise_conv/relu/Relu;model/layer11/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer11/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 81,
+        "name": "model/layer12/depthwise_conv/relu/Relu;model/layer12/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer12/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 82,
+        "name": "model/layer12/pointwise_conv/relu/Relu;model/layer12/pointwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise;model/layer12/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          6,
+          4,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 24576,
+        "constant_bytes": 0
+      },
+      {
+        "index": 83,
+        "name": "model/layer13/depthwise_conv/relu/Relu;model/layer13/depthwise_conv/bn/FusedBatchNormV3;model/layer13/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          512
+        ],
+        "dtype": "INT16",
+        "bytes": 6144,
+        "constant_bytes": 0
+      },
+      {
+        "index": 84,
+        "name": "model/layer13/pointwise_conv/relu/Relu;model/layer13/pointwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D;model/layer13/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT16",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 85,
+        "name": "model/layer14/depthwise_conv/relu/Relu;model/layer14/depthwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D;model/layer14/depthwise_conv/depthwise",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT16",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 86,
+        "name": "model/layer14/pointwise_conv/relu/Relu;model/layer14/pointwise_conv/bn/FusedBatchNormV3;model/layer14/pointwise_conv/Conv2D",
+        "shape": [
+          1,
+          3,
+          2,
+          1024
+        ],
+        "dtype": "INT16",
+        "bytes": 12288,
+        "constant_bytes": 0
+      },
+      {
+        "index": 87,
+        "name": "model/global_average_pooling2d_1/Mean",
+        "shape": [
+          1,
+          1024
+        ],
+        "dtype": "INT16",
+        "bytes": 2048,
+        "constant_bytes": 0
+      },
+      {
+        "index": 88,
+        "name": "model/dense_1/MatMul;model/dense_1/BiasAdd",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT16",
+        "bytes": 1042,
+        "constant_bytes": 0
+      },
+      {
+        "index": 89,
+        "name": "StatefulPartitionedCall:0",
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "INT16",
+        "bytes": 1042,
+        "constant_bytes": 0
+      }
+    ],
+    "memory_note": "Static tensor accounting, not measured peak RAM or TFLM arena. Excludes scratch, allocator, frontend and firmware."
+  }
+}

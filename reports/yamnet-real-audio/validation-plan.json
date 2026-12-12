@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-12-10T17:36:53.806623+00:00",
+  "int8_sha256": "ed80ea32a77ae786345b1d0ba228b18b754e49864633ba9cda0fbcf8810a55cb",
+  "fp32_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "esc50_revision": "33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6",
+  "live_window_seconds": 0.975,
+  "live_hop_seconds": 0.5,
+  "diagnostic_thresholds_declared_before_inference": {
+    "top1_agreement_min": 0.9,
+    "top5_overlap_min": 0.8,
+    "top5_union_mae_max": 0.05,
+    "max_abs_error_max": 0.1
+  },
+  "meaning": "Numerical agreement with FP32, not ground-truth classification accuracy",
+  "model_changes_permitted": false,
+  "calibration_or_training": false
+}

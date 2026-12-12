@@ -1,0 +1,14 @@
+[
+  {
+    "path": "research/yamnet_extended/datasets/processed/BACKGROUND_001.wav",
+    "all_522_max_abs_error": 1.7881393432617188e-07,
+    "drone_expected": 0.19643273949623108,
+    "drone_actual": 0.1964329183101654
+  },
+  {
+    "path": "reports/yamnet_extended/offline_comparison/-1LQP2wemiQ.wav",
+    "all_522_max_abs_error": 6.109476089477539e-07,
+    "drone_expected": 0.1530848741531372,
+    "drone_actual": 0.15308548510074615
+  }
+]

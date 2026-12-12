@@ -1,0 +1,26 @@
+{
+  "deployment.json": {
+    "bytes": 4077,
+    "sha256": "d73928c51ec0ebcdf751c468dc3a711ee66376be3eb7cab85a0382cd54e0b767"
+  },
+  "inference_contract.h": {
+    "bytes": 2670,
+    "sha256": "94323c369c71a5b8d43ca019a0e87eb227edc4061fb4e63f6bbe6b4ff5bf9c94"
+  },
+  "README.md": {
+    "bytes": 1420,
+    "sha256": "db235f7724ef3eb5e090c34eadfd14bacd862de7478eb1f9acecf9b13be984a7"
+  },
+  "yamnet-google-verified-int8.json": {
+    "bytes": 603,
+    "sha256": "1d4dd5416bf3c67d6861afa2b26a7061641aa77f49443595833ba559176ff344"
+  },
+  "yamnet-google-verified-int8.tflite": {
+    "bytes": 4044176,
+    "sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4"
+  },
+  "yamnet_class_map.csv": {
+    "bytes": 14096,
+    "sha256": "cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2"
+  }
+}

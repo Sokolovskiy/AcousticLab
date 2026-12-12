@@ -1,0 +1,32 @@
+{
+  "yamnet-reference.h5": {
+    "url": "https://storage.googleapis.com/audioset/yamnet.h5",
+    "bytes": 15296092,
+    "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744"
+  },
+  "yamnet.tflite": {
+    "url": "https://huggingface.co/chayuto/yamnet-mel-int8-tflm/resolve/43178fa4e1adb03a3a108bf5453061e89f8de89c/yamnet.tflite",
+    "bytes": 4052672,
+    "sha256": "d6f508a6a5cb9926f3e5d6fb20d21e2127c3d9eff42c37cf8e8b4c1f5c2b1948"
+  },
+  "yamnet_class_map.csv": {
+    "url": "https://huggingface.co/chayuto/yamnet-mel-int8-tflm/resolve/43178fa4e1adb03a3a108bf5453061e89f8de89c/yamnet_class_map.csv",
+    "bytes": 14096,
+    "sha256": "cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2"
+  },
+  "mn04_as_mAP_432.pt": {
+    "url": "https://github.com/fschmid56/EfficientAT/releases/download/v0.0.1/mn04_as_mAP_432.pt",
+    "bytes": 4066513,
+    "sha256": "899a8c6217063f6941793102a2780b3dd788ab11fce468d9cf5f0577c453321c"
+  },
+  "metro_station-paris.wav": {
+    "url": "https://raw.githubusercontent.com/fschmid56/EfficientAT/a425fdce92572e602a1d5634799bd9f1f2efa806/resources/metro_station-paris.wav",
+    "bytes": 1323044,
+    "sha256": "75d28a33f45fd6eebd862bb25a3738dd83b7aa92ad64c26d5b1879ff2a715b3f"
+  },
+  "speech_whistling2.wav": {
+    "url": "https://storage.googleapis.com/audioset/speech_whistling2.wav",
+    "bytes": 157484,
+    "sha256": "1f9db96a719cbe6dd32073d05173d06e25e71050539552f2ea4a0a26e2197e33"
+  }
+}

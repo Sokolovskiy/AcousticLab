@@ -1,0 +1,85 @@
+{
+  "recordings": 361,
+  "windows": 6768,
+  "annotated_classes": 103,
+  "source_plan_sha256": "651855e4ab8145844166c912c932aecb9975fa670e8a5f4575b8f5d456834d17",
+  "reference_vs_cached_max_abs_error": 9.524822235107422e-05,
+  "models": {
+    "original_fp32": {
+      "threshold": 0.049,
+      "micro": {
+        "precision": 0.4571337172104926,
+        "recall": 0.42494349946473176,
+        "f1": 0.44045123905806927
+      },
+      "macro": {
+        "precision": 0.26317995771135205,
+        "recall": 0.27770365142407943,
+        "f1": 0.23594634308657964
+      },
+      "TP": 7145,
+      "FP": 8485,
+      "FN": 9669,
+      "original_outputs_mae": 0.0,
+      "original_outputs_max_abs_error": 0.0,
+      "top1_agreement": 1.0
+    },
+    "improved_int8": {
+      "threshold": 0.085,
+      "micro": {
+        "precision": 0.44045407636738904,
+        "recall": 0.38075413346021175,
+        "f1": 0.40843408083192445
+      },
+      "macro": {
+        "precision": 0.2519918720889181,
+        "recall": 0.2329938805161017,
+        "f1": 0.20448689563880668
+      },
+      "TP": 6402,
+      "FP": 8133,
+      "FN": 10412,
+      "original_outputs_mae": 0.0027428483590483665,
+      "original_outputs_max_abs_error": 0.9942181706428528,
+      "top1_agreement": 0.6979905437352246
+    },
+    "fp32": {
+      "threshold": 0.049,
+      "micro": {
+        "precision": 0.4571337172104926,
+        "recall": 0.42494349946473176,
+        "f1": 0.44045123905806927
+      },
+      "macro": {
+        "precision": 0.26317995771135205,
+        "recall": 0.27770365142407943,
+        "f1": 0.23594634308657964
+      },
+      "TP": 7145,
+      "FP": 8485,
+      "FN": 9669,
+      "original_outputs_mae": 3.656789315797937e-09,
+      "original_outputs_max_abs_error": 3.844499588012695e-06,
+      "top1_agreement": 1.0
+    },
+    "int8": {
+      "threshold": 0.085,
+      "micro": {
+        "precision": 0.4143257552164435,
+        "recall": 0.3956226953729035,
+        "f1": 0.40475828288052573
+      },
+      "macro": {
+        "precision": 0.23960993832998742,
+        "recall": 0.23960682118833182,
+        "f1": 0.20176988180151068
+      },
+      "TP": 6652,
+      "FP": 9403,
+      "FN": 10162,
+      "original_outputs_mae": 0.003183458698913455,
+      "original_outputs_max_abs_error": 0.99609375,
+      "top1_agreement": 0.6777482269503546
+    }
+  }
+}

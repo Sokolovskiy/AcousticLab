@@ -1,0 +1,3 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\build.py\", line 321, in main\n    exports['int16x8']=convert(head,out/'yamnet_extended_int16x8.tflite','int16x8',cal)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\build.py\", line 170, in convert\n    audit=graph_stats(path)\n          ^^^^^^^^^^^^^^^^^\n  File \"C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\run_study.py\", line 115, in graph_stats\n    shape = t.ShapeAsNumpy().tolist()\n            ^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'int' object has no attribute 'tolist'\n"
+}

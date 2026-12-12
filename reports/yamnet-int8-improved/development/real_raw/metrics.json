@@ -1,0 +1,14 @@
+{
+  "recipe": "real_raw",
+  "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-real_raw",
+  "model_sha256": "6ee5c3ee24eab75c554eb8859212f743272d522bce6b8a5e6ef931ebce80503a",
+  "bytes": 4045416,
+  "threshold": 0.003,
+  "validation_f1": 0.14970581826105905,
+  "validation_precision": 0.17544531698908256,
+  "validation_recall": 0.13055252030975342,
+  "validation_scores_sha256": "34eddb71e851ad51af6634aaafb7a1e83fd1c355cb9f1827ac515e258d9cec88",
+  "top5_union_mae": 0.13429616391658783,
+  "all_score_mae": 0.00313551165163517,
+  "top1_agreement": 0.23825454545454544
+}

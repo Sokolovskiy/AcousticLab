@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-12T14:18:49.315335+00:00",
+  "analysis_sha256": "fd60a038ba0fa7fb15c9bb2010b0acd59cd971fc1d265cfe3fa0a6153e871283",
+  "evaluation_plan_sha256": "042348afa6597c36ce4fcc7bb71f6fe9691448b4735ef93aa30430e39c4524ce",
+  "classification_results_inspected": false,
+  "additions": [
+    "Paired micro/macro F1 bootstrap differences using the same 2000 source draws",
+    "Wilson hit-rate intervals to avoid degenerate small-category bootstrap intervals",
+    "Source-bootstrap clip MAE interval",
+    "Worst numerical window class/time and scores"
+  ],
+  "selection_or_model_changes": false,
+  "primary_metrics_unchanged": true
+}

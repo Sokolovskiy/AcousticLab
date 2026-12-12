@@ -1,0 +1,20 @@
+{
+  "name": "YAMNet INT8 per-class convolutional head convhead_activation_bounded",
+  "conversion_version": 5,
+  "sha256": "30df9d9f3d7b32369dd43d8d5b3d13d45171afa8d251bb87abf6525bdc1fe63c",
+  "bytes": 4057112,
+  "source_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "parameters": 3729481,
+  "calibration_sha256": "b2675d520ff0d7985babc57fcfb189cbb9e4018fb70690aa1cd60a1ebd5088e9",
+  "calibration_patches": 1846,
+  "recipe": "convhead_activation_bounded",
+  "training": false,
+  "fp32_transform_max_abs_error": 1.8924474716186523e-06,
+  "classifier_spatial_copies": 1,
+  "license": "Apache-2.0 pretrained weights",
+  "classifier_weight_scales": 521,
+  "bounded_logit_tensors": [
+    88,
+    89
+  ]
+}

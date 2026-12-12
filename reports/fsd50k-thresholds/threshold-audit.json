@@ -1,0 +1,20 @@
+{
+  "validation_files": 4170,
+  "classes": 188,
+  "positive_labels": 11738,
+  "positive_classes": 188,
+  "method": "Directly apply all 1001 thresholds to all validation pairs; no sorting/searchsorted.",
+  "frozen_thresholds_sha256": "0b6bac12dfa4413e537826ffa7e9724ee9f287d80cd82c14be5724c53832505e",
+  "models": {
+    "YAMNet FP32": {
+      "threshold": 0.09,
+      "validation_f1": 0.4961453515022711,
+      "full_grid_optimality_verified": true
+    },
+    "EfficientAT MN04": {
+      "threshold": 0.072,
+      "validation_f1": 0.5271466573633945,
+      "full_grid_optimality_verified": true
+    }
+  }
+}

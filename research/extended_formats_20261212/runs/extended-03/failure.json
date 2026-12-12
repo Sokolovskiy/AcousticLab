@@ -1,0 +1,3 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\run_experiment.py\", line 431, in main\n    qat = fit(out, head, groups, xs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\run_experiment.py\", line 285, in fit\n    drone_kernel_max_delta=float(np.max(np.abs(dense.kernel.numpy()[:, 521] - original_dense.kernel.numpy()[:, 521]))),\n                                               ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projects\\AcousticLab\\.venv\\Lib\\site-packages\\tensorflow\\python\\framework\\tensor.py\", line 261, in __getattr__\n    self.__getattribute__(name)\nAttributeError: 'SymbolicTensor' object has no attribute 'numpy'\n"
+}

@@ -1,0 +1,372 @@
+{
+  "benchmarks": {
+    "yamnet": {
+      "mode": [
+        "YAMNet FP32"
+      ],
+      "warmup": 3,
+      "repeats": 20,
+      "input_seconds": 5,
+      "wall_seconds": 0.8898055999961798,
+      "process_cpu_percent_one_core_100": 129.9441136361655,
+      "process_peak_sampled_rss_bytes": 641638400,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "YAMNet FP32": {
+          "checkpoint": "Original Google yamnet.h5",
+          "precision": "FP32 CPU",
+          "bytes": 15296092,
+          "parameters": 3751369,
+          "input": "16 kHz mono \u2192 [N, 96, 64] float32 (official Google)",
+          "output": "[N, 521] independent sigmoid \u2192 mean patches",
+          "sample_rate": 16000,
+          "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+          "backend": "TensorFlow CPU",
+          "quantization": "None",
+          "mean_ms": 43.85893500075326,
+          "min_ms": 42.492299995501526,
+          "max_ms": 47.753800005011726,
+          "p50_ms": 43.423200004326645,
+          "p95_ms": 46.496950001164805,
+          "p99_ms": 47.50243000424234,
+          "preprocessing": {
+            "mean_ms": 25.228014998720028,
+            "min_ms": 24.295299997902475,
+            "max_ms": 27.133299998240545,
+            "p50_ms": 25.02539999477449,
+            "p95_ms": 26.632269998663105,
+            "p99_ms": 27.033093998325057
+          },
+          "inference": {
+            "mean_ms": 18.630920002033236,
+            "min_ms": 17.69120000244584,
+            "max_ms": 23.077500001818407,
+            "p50_ms": 18.33295000324142,
+            "p95_ms": 19.486500002676625,
+            "p99_ms": 22.359300001990047
+          },
+          "rtf": 0.008771787000150652
+        }
+      }
+    },
+    "efficientat": {
+      "mode": [
+        "EfficientAT MN04"
+      ],
+      "warmup": 3,
+      "repeats": 20,
+      "input_seconds": 5,
+      "wall_seconds": 0.49124160000064876,
+      "process_cpu_percent_one_core_100": 591.6131695679197,
+      "process_peak_sampled_rss_bytes": 687202304,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "EfficientAT MN04": {
+          "checkpoint": "mn04_as / mn04_as_mAP_432.pt (release v0.0.1)",
+          "precision": "FP32 CPU",
+          "bytes": 4066513,
+          "parameters": 983599,
+          "input": "[1, 1, 128, T] float32",
+          "output": "[1, 527] logits \u2192 sigmoid",
+          "sample_rate": 32000,
+          "mean_ms": 24.264195000068867,
+          "min_ms": 19.337800003995653,
+          "max_ms": 34.64979999989737,
+          "p50_ms": 20.610750001651468,
+          "p95_ms": 34.10469000336889,
+          "p99_ms": 34.54077800059167,
+          "preprocessing": {
+            "mean_ms": 12.948819999655825,
+            "min_ms": 10.333600002923049,
+            "max_ms": 17.84169999882579,
+            "p50_ms": 10.77649999569985,
+            "p95_ms": 17.706990002989187,
+            "p99_ms": 17.814757999658468
+          },
+          "inference": {
+            "mean_ms": 11.315375000413042,
+            "min_ms": 8.911200005968567,
+            "max_ms": 16.80810000107158,
+            "p50_ms": 9.644850000768201,
+            "p95_ms": 16.429620001508738,
+            "p99_ms": 16.73240400115901
+          },
+          "rtf": 0.004852839000013773
+        }
+      }
+    },
+    "both": {
+      "mode": [
+        "YAMNet FP32",
+        "EfficientAT MN04"
+      ],
+      "warmup": 3,
+      "repeats": 20,
+      "input_seconds": 5,
+      "wall_seconds": 1.0904152000002796,
+      "process_cpu_percent_one_core_100": 581.7738050605286,
+      "process_peak_sampled_rss_bytes": 703926272,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "YAMNet FP32": {
+          "checkpoint": "Original Google yamnet.h5",
+          "precision": "FP32 CPU",
+          "bytes": 15296092,
+          "parameters": 3751369,
+          "input": "16 kHz mono \u2192 [N, 96, 64] float32 (official Google)",
+          "output": "[N, 521] independent sigmoid \u2192 mean patches",
+          "sample_rate": 16000,
+          "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+          "backend": "TensorFlow CPU",
+          "quantization": "None",
+          "mean_ms": 53.89295499880973,
+          "min_ms": 47.67500000161817,
+          "max_ms": 71.51069999963511,
+          "p50_ms": 50.78385000160779,
+          "p95_ms": 70.2050199972291,
+          "p99_ms": 71.2495639991539,
+          "preprocessing": {
+            "mean_ms": 34.316920000492246,
+            "min_ms": 29.898300002969336,
+            "max_ms": 48.538399998506065,
+            "p50_ms": 31.839200004469603,
+            "p95_ms": 46.87827499983541,
+            "p99_ms": 48.206374998771935
+          },
+          "inference": {
+            "mean_ms": 19.576034998317482,
+            "min_ms": 17.53169999574311,
+            "max_ms": 24.720899993553758,
+            "p50_ms": 18.632349998370046,
+            "p95_ms": 23.414174997014925,
+            "p99_ms": 24.45955499424599
+          },
+          "rtf": 0.010778590999761946
+        },
+        "EfficientAT MN04": {
+          "checkpoint": "mn04_as / mn04_as_mAP_432.pt (release v0.0.1)",
+          "precision": "FP32 CPU",
+          "bytes": 4066513,
+          "parameters": 983599,
+          "input": "[1, 1, 128, T] float32",
+          "output": "[1, 527] logits \u2192 sigmoid",
+          "sample_rate": 32000,
+          "mean_ms": 36.153765000926796,
+          "min_ms": 31.58830000029411,
+          "max_ms": 52.516199997626245,
+          "p50_ms": 33.072049998736475,
+          "p95_ms": 49.963834999653045,
+          "p99_ms": 52.005726998031605,
+          "preprocessing": {
+            "mean_ms": 14.73191999939445,
+            "min_ms": 12.77259999915259,
+            "max_ms": 21.793799998704344,
+            "p50_ms": 13.476750002155313,
+            "p95_ms": 21.24270499807608,
+            "p99_ms": 21.68358099857869
+          },
+          "inference": {
+            "mean_ms": 21.421845001532347,
+            "min_ms": 18.225100000563543,
+            "max_ms": 31.302499999583233,
+            "p50_ms": 19.630499999038875,
+            "p95_ms": 28.75374500144972,
+            "p99_ms": 30.792748999956526
+          },
+          "rtf": 0.00723075300018536
+        }
+      }
+    }
+  },
+  "live": {
+    "yamnet": {
+      "mode": [
+        "YAMNet FP32"
+      ],
+      "warmup": 3,
+      "repeats": 20,
+      "input_seconds": 0.975,
+      "wall_seconds": 0.5418180999986362,
+      "process_cpu_percent_one_core_100": 135.53903053475852,
+      "process_peak_sampled_rss_bytes": 703135744,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "YAMNet FP32": {
+          "checkpoint": "Original Google yamnet.h5",
+          "precision": "FP32 CPU",
+          "bytes": 15296092,
+          "parameters": 3751369,
+          "input": "16 kHz mono \u2192 [N, 96, 64] float32 (official Google)",
+          "output": "[N, 521] independent sigmoid \u2192 mean patches",
+          "sample_rate": 16000,
+          "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+          "backend": "TensorFlow CPU",
+          "quantization": "None",
+          "mean_ms": 26.545845001237467,
+          "min_ms": 25.688800000352785,
+          "max_ms": 28.217899998708162,
+          "p50_ms": 26.480400003492832,
+          "p95_ms": 28.009470001416048,
+          "p99_ms": 28.17621399924974,
+          "preprocessing": {
+            "mean_ms": 18.456950000836514,
+            "min_ms": 18.007099999522325,
+            "max_ms": 19.589099996665027,
+            "p50_ms": 18.312200001673773,
+            "p95_ms": 19.563734997063875,
+            "p99_ms": 19.584026996744797
+          },
+          "inference": {
+            "mean_ms": 8.088895000400953,
+            "min_ms": 7.444199996825773,
+            "max_ms": 8.902599998691585,
+            "p50_ms": 8.153449998644646,
+            "p95_ms": 8.66785500147671,
+            "p99_ms": 8.85565099924861
+          },
+          "rtf": 0.02722650769357689
+        }
+      }
+    },
+    "efficientat": {
+      "mode": [
+        "EfficientAT MN04"
+      ],
+      "warmup": 3,
+      "repeats": 20,
+      "input_seconds": 0.975,
+      "wall_seconds": 0.2740625000005821,
+      "process_cpu_percent_one_core_100": 826.6818700096468,
+      "process_peak_sampled_rss_bytes": 705191936,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "EfficientAT MN04": {
+          "checkpoint": "mn04_as / mn04_as_mAP_432.pt (release v0.0.1)",
+          "precision": "FP32 CPU",
+          "bytes": 4066513,
+          "parameters": 983599,
+          "input": "[1, 1, 128, T] float32",
+          "output": "[1, 527] logits \u2192 sigmoid",
+          "sample_rate": 32000,
+          "mean_ms": 13.407034999909229,
+          "min_ms": 9.336099996289704,
+          "max_ms": 17.692999994324055,
+          "p50_ms": 14.20624999809661,
+          "p95_ms": 16.494289997717715,
+          "p99_ms": 17.453257995002787,
+          "preprocessing": {
+            "mean_ms": 3.552769999805605,
+            "min_ms": 2.4589000022388063,
+            "max_ms": 4.2784999968716875,
+            "p50_ms": 3.805249994911719,
+            "p95_ms": 4.160605004653917,
+            "p99_ms": 4.254920998428133
+          },
+          "inference": {
+            "mean_ms": 9.854265000103624,
+            "min_ms": 6.674700001894962,
+            "max_ms": 13.81779999792343,
+            "p50_ms": 10.353100002248539,
+            "p95_ms": 12.235955000869582,
+            "p99_ms": 13.501430998512658
+          },
+          "rtf": 0.01375080512811203
+        }
+      }
+    },
+    "both": {
+      "mode": [
+        "YAMNet FP32",
+        "EfficientAT MN04"
+      ],
+      "warmup": 3,
+      "repeats": 20,
+      "input_seconds": 0.975,
+      "wall_seconds": 0.8433370999991894,
+      "process_cpu_percent_one_core_100": 474.306181953082,
+      "process_peak_sampled_rss_bytes": 707121152,
+      "memory_note": "Process RSS includes Python and both runtimes; execution arena is not measured.",
+      "dropped_audio_frames": 0,
+      "queue_depth": 0,
+      "models": {
+        "YAMNet FP32": {
+          "checkpoint": "Original Google yamnet.h5",
+          "precision": "FP32 CPU",
+          "bytes": 15296092,
+          "parameters": 3751369,
+          "input": "16 kHz mono \u2192 [N, 96, 64] float32 (official Google)",
+          "output": "[N, 521] independent sigmoid \u2192 mean patches",
+          "sample_rate": 16000,
+          "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+          "backend": "TensorFlow CPU",
+          "quantization": "None",
+          "mean_ms": 41.46668999856047,
+          "min_ms": 32.85479999613017,
+          "max_ms": 94.83499999623746,
+          "p50_ms": 35.77874999973574,
+          "p95_ms": 58.829714998137234,
+          "p99_ms": 87.63394299661736,
+          "preprocessing": {
+            "mean_ms": 32.24252999898454,
+            "min_ms": 24.48490000097081,
+            "max_ms": 84.82509999885224,
+            "p50_ms": 26.91959999719984,
+            "p95_ms": 46.762970001873356,
+            "p99_ms": 77.2126739994564
+          },
+          "inference": {
+            "mean_ms": 9.224159999575932,
+            "min_ms": 7.423000002745539,
+            "max_ms": 15.799799999513198,
+            "p50_ms": 8.470550001220545,
+            "p95_ms": 12.35623999637028,
+            "p99_ms": 15.111087998884608
+          },
+          "rtf": 0.04252993846006202
+        },
+        "EfficientAT MN04": {
+          "checkpoint": "mn04_as / mn04_as_mAP_432.pt (release v0.0.1)",
+          "precision": "FP32 CPU",
+          "bytes": 4066513,
+          "parameters": 983599,
+          "input": "[1, 1, 128, T] float32",
+          "output": "[1, 527] logits \u2192 sigmoid",
+          "sample_rate": 32000,
+          "mean_ms": 28.241695001270273,
+          "min_ms": 21.153100002266,
+          "max_ms": 62.21970000478905,
+          "p50_ms": 23.859200002334546,
+          "p95_ms": 45.78099499776728,
+          "p99_ms": 58.93195900338467,
+          "preprocessing": {
+            "mean_ms": 6.977135000488488,
+            "min_ms": 4.769099999975879,
+            "max_ms": 23.434100003214553,
+            "p50_ms": 5.864850001671584,
+            "p95_ms": 9.909139994852023,
+            "p99_ms": 20.729108001542027
+          },
+          "inference": {
+            "mean_ms": 21.264560000781785,
+            "min_ms": 16.14749999862397,
+            "max_ms": 38.785600001574494,
+            "p50_ms": 18.51225000064005,
+            "p95_ms": 35.871855002915254,
+            "p99_ms": 38.20285100184264
+          },
+          "rtf": 0.02896584102694387
+        }
+      }
+    }
+  }
+}

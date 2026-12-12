@@ -1,0 +1,5 @@
+{
+  "completed": false,
+  "reason": "Stopped before QAT after static review found that the inherited numerical summarizer only accepted 521 columns. The new experiment now uses an explicit 521/522-column summarizer. Partial FP16 export is diagnostic only; use the completed extended-02 run.",
+  "production_files_written": false
+}

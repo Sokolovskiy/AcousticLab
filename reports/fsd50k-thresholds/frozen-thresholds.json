@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-12-11T10:09:29.148572+00:00",
+  "objective": {
+    "objective": "micro-F1 across all clip-class pairs",
+    "kind": "one global threshold per model",
+    "grid_start": 0,
+    "grid_end": 1,
+    "grid_step": 0.001,
+    "operator": "score >= threshold",
+    "tie_break": "highest threshold",
+    "baseline": 0.3,
+    "selection_data": "validation only; eval scores never used in selection"
+  },
+  "models": {
+    "YAMNet FP32": {
+      "threshold": 0.09,
+      "validation": {
+        "threshold": 0.09,
+        "precision": 0.48560241455257364,
+        "recall": 0.5071562446754132,
+        "f1": 0.4961453515022711,
+        "TP": 5953,
+        "FP": 6306,
+        "FN": 5785
+      },
+      "baseline_validation": {
+        "threshold": 0.3,
+        "precision": 0.7093188268684958,
+        "recall": 0.2554949735900494,
+        "f1": 0.37567330577477137,
+        "TP": 2999,
+        "FP": 1229,
+        "FN": 8739
+      }
+    },
+    "EfficientAT MN04": {
+      "threshold": 0.072,
+      "validation": {
+        "threshold": 0.072,
+        "precision": 0.5399803448583936,
+        "recall": 0.5149088430737775,
+        "f1": 0.5271466573633945,
+        "TP": 6044,
+        "FP": 5149,
+        "FN": 5694
+      },
+      "baseline_validation": {
+        "threshold": 0.3,
+        "precision": 0.748983522362508,
+        "recall": 0.2981768614755495,
+        "f1": 0.4265431722625069,
+        "TP": 3500,
+        "FP": 1173,
+        "FN": 8238
+      }
+    }
+  },
+  "validation_files": 4170,
+  "shared_classes": 188,
+  "validation_plan_sha256": "7d97b54ffb13fcd034201642fcbe66dfd7192a2ccfd8605aa0ac164818f49b0b",
+  "validation_inference_sha256": "d3c5e780375b29ea8a8c2e828da023141c771071ffbb0fd51ce618194694af9a",
+  "native_labels_sha256": "14ea2d66fb41ee51873d251f22e9fb598bce8583110bf3a4707683bf0ce089fd",
+  "selector_sha256": "be35f97f3be99b62ad3593502ca30a3f54ba2e734aa9aa1cf69418de6bcd6b1b",
+  "note": "Only validation targets and scores used. No eval scores/metrics loaded by this script."
+}

@@ -1,0 +1,640 @@
+{
+  "hardware_measured": false,
+  "models": {
+    "Original_FP32": {
+      "model_bytes": 14934340,
+      "sha256": "338d24f2ba9f8f19425bdb764ee5c8c8cd7702335c152aa8465b5d076fb4908f",
+      "compile_pass": true,
+      "source_compatibility": "No type blocker identified in reviewed kernels; AllocateTensors/Invoke untested on target.",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "hardware": {
+        "AllocateTensors": null,
+        "Invoke": null,
+        "internal_sram_heap_peak_bytes": null,
+        "psram_heap_peak_bytes": null,
+        "arena_used_bytes": null,
+        "minimum_arena_bytes": null,
+        "inference_us": null,
+        "numerical_vs_desktop": null
+      },
+      "configured_arena_capacity_bytes": 6291456,
+      "app_binary_bytes": 15356192,
+      "app_sha256": "f3a5ceb92d3c2f5d113d7e2341fe3cb1f95f30bacd0d681c2b3b48a8da4afb63",
+      "flash_partition_bytes": 16711680,
+      "partition_free_bytes": 1355488,
+      "bootloader_bytes": 21120,
+      "partition_table_bytes": 3072,
+      "static_internal_sram_bytes": 63914,
+      "static_diram_data_bss_bytes": 15339,
+      "static_rtc_bytes": 60,
+      "size_layout": [
+        {
+          "name": "Flash Data",
+          "total": 0,
+          "used": 15103240,
+          "free": 0,
+          "parts": {
+            ".rodata": {
+              "size": 15102968
+            },
+            ".appdesc": {
+              "size": 256
+            },
+            ".tdata": {
+              "size": 16
+            }
+          }
+        },
+        {
+          "name": "Flash Code",
+          "total": 0,
+          "used": 191816,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 191816
+            }
+          }
+        },
+        {
+          "name": "DIRAM",
+          "total": 341760,
+          "used": 47530,
+          "free": 294230,
+          "parts": {
+            ".text": {
+              "size": 32191
+            },
+            ".data": {
+              "size": 12403
+            },
+            ".bss": {
+              "size": 2936
+            }
+          }
+        },
+        {
+          "name": "IRAM",
+          "total": 16384,
+          "used": 16384,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 15356
+            },
+            ".vectors": {
+              "size": 1028
+            }
+          }
+        },
+        {
+          "name": "RTC SLOW",
+          "total": 8192,
+          "used": 36,
+          "free": 8156,
+          "parts": {
+            ".force_slow": {
+              "size": 36
+            }
+          }
+        },
+        {
+          "name": "RTC FAST",
+          "total": 8192,
+          "used": 24,
+          "free": 8168,
+          "parts": {
+            ".rtc_reserved": {
+              "size": 24
+            }
+          }
+        }
+      ],
+      "embedded_integrity": {
+        "model": {
+          "bytes": 14934340,
+          "sha256": "338d24f2ba9f8f19425bdb764ee5c8c8cd7702335c152aa8465b5d076fb4908f",
+          "matches_prepared": true,
+          "address": "0x3c039a30",
+          "aligned16": true
+        },
+        "inputs": {
+          "bytes": 122880,
+          "sha256": "216f96a29bbadb725f97ca1692fffdbae4653abe1e091fe5c500bfe95f41bb83",
+          "matches_prepared": true,
+          "address": "0x3ce77b80",
+          "aligned16": true
+        }
+      }
+    },
+    "FP16": {
+      "model_bytes": 7484192,
+      "sha256": "1c617cc5d0a94e6b376297cb7d9bfc4a8575c3f4a9becb30decdc516fc46d6d7",
+      "compile_pass": true,
+      "source_compatibility": "Unsupported: DEQUANTIZE Prepare rejects FLOAT16; Eval has no FLOAT16 branch.",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "hardware": {
+        "AllocateTensors": null,
+        "Invoke": null,
+        "internal_sram_heap_peak_bytes": null,
+        "psram_heap_peak_bytes": null,
+        "arena_used_bytes": null,
+        "minimum_arena_bytes": null,
+        "inference_us": null,
+        "numerical_vs_desktop": null
+      },
+      "configured_arena_capacity_bytes": 6291456,
+      "app_binary_bytes": 7906016,
+      "app_sha256": "4316eb68cbfd5adcb53424d108a6ab6b3c0da01378a684885e6bd5b63f2f930b",
+      "flash_partition_bytes": 16711680,
+      "partition_free_bytes": 8805664,
+      "bootloader_bytes": 21120,
+      "partition_table_bytes": 3072,
+      "static_internal_sram_bytes": 63914,
+      "static_diram_data_bss_bytes": 15339,
+      "static_rtc_bytes": 60,
+      "size_layout": [
+        {
+          "name": "Flash Data",
+          "total": 0,
+          "used": 7653080,
+          "free": 0,
+          "parts": {
+            ".rodata": {
+              "size": 7652808
+            },
+            ".appdesc": {
+              "size": 256
+            },
+            ".tdata": {
+              "size": 16
+            }
+          }
+        },
+        {
+          "name": "Flash Code",
+          "total": 0,
+          "used": 191812,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 191812
+            }
+          }
+        },
+        {
+          "name": "DIRAM",
+          "total": 341760,
+          "used": 47530,
+          "free": 294230,
+          "parts": {
+            ".text": {
+              "size": 32191
+            },
+            ".data": {
+              "size": 12403
+            },
+            ".bss": {
+              "size": 2936
+            }
+          }
+        },
+        {
+          "name": "IRAM",
+          "total": 16384,
+          "used": 16384,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 15356
+            },
+            ".vectors": {
+              "size": 1028
+            }
+          }
+        },
+        {
+          "name": "RTC SLOW",
+          "total": 8192,
+          "used": 36,
+          "free": 8156,
+          "parts": {
+            ".force_slow": {
+              "size": 36
+            }
+          }
+        },
+        {
+          "name": "RTC FAST",
+          "total": 8192,
+          "used": 24,
+          "free": 8168,
+          "parts": {
+            ".rtc_reserved": {
+              "size": 24
+            }
+          }
+        }
+      ],
+      "embedded_integrity": {
+        "model": {
+          "bytes": 7484192,
+          "sha256": "1c617cc5d0a94e6b376297cb7d9bfc4a8575c3f4a9becb30decdc516fc46d6d7",
+          "matches_prepared": true,
+          "address": "0x3c039a30",
+          "aligned16": true
+        },
+        "inputs": {
+          "bytes": 122880,
+          "sha256": "216f96a29bbadb725f97ca1692fffdbae4653abe1e091fe5c500bfe95f41bb83",
+          "matches_prepared": true,
+          "address": "0x3c75cd50",
+          "aligned16": true
+        }
+      }
+    },
+    "Improved_PTQ_INT8": {
+      "model_bytes": 4044176,
+      "sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+      "compile_pass": true,
+      "source_compatibility": "No type blocker identified in reviewed kernels; AllocateTensors/Invoke untested on target.",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "hardware": {
+        "AllocateTensors": null,
+        "Invoke": null,
+        "internal_sram_heap_peak_bytes": null,
+        "psram_heap_peak_bytes": null,
+        "arena_used_bytes": null,
+        "minimum_arena_bytes": null,
+        "inference_us": null,
+        "numerical_vs_desktop": null
+      },
+      "configured_arena_capacity_bytes": 6291456,
+      "app_binary_bytes": 4373856,
+      "app_sha256": "b974bce2a6afa236a31f7559d6d2bcc8beb67f0346d2128195beb7e0ec08a20a",
+      "flash_partition_bytes": 16711680,
+      "partition_free_bytes": 12337824,
+      "bootloader_bytes": 21120,
+      "partition_table_bytes": 3072,
+      "static_internal_sram_bytes": 63914,
+      "static_diram_data_bss_bytes": 15339,
+      "static_rtc_bytes": 60,
+      "size_layout": [
+        {
+          "name": "Flash Data",
+          "total": 0,
+          "used": 4120920,
+          "free": 0,
+          "parts": {
+            ".rodata": {
+              "size": 4120648
+            },
+            ".appdesc": {
+              "size": 256
+            },
+            ".tdata": {
+              "size": 16
+            }
+          }
+        },
+        {
+          "name": "Flash Code",
+          "total": 0,
+          "used": 191808,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 191808
+            }
+          }
+        },
+        {
+          "name": "DIRAM",
+          "total": 341760,
+          "used": 47530,
+          "free": 294230,
+          "parts": {
+            ".text": {
+              "size": 32191
+            },
+            ".data": {
+              "size": 12403
+            },
+            ".bss": {
+              "size": 2936
+            }
+          }
+        },
+        {
+          "name": "IRAM",
+          "total": 16384,
+          "used": 16384,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 15356
+            },
+            ".vectors": {
+              "size": 1028
+            }
+          }
+        },
+        {
+          "name": "RTC SLOW",
+          "total": 8192,
+          "used": 36,
+          "free": 8156,
+          "parts": {
+            ".force_slow": {
+              "size": 36
+            }
+          }
+        },
+        {
+          "name": "RTC FAST",
+          "total": 8192,
+          "used": 24,
+          "free": 8168,
+          "parts": {
+            ".rtc_reserved": {
+              "size": 24
+            }
+          }
+        }
+      ],
+      "embedded_integrity": {
+        "model": {
+          "bytes": 4044176,
+          "sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+          "matches_prepared": true,
+          "address": "0x3c039a40",
+          "aligned16": true
+        },
+        "inputs": {
+          "bytes": 30720,
+          "sha256": "6849b1c42d5dec6c1a8f552740769fa19f075abe738f986abdb86627ba641036",
+          "matches_prepared": true,
+          "address": "0x3c414fd0",
+          "aligned16": true
+        }
+      }
+    },
+    "INT16x8": {
+      "model_bytes": 4180096,
+      "sha256": "ab75ae25a642e0e658f5582b617841d750de9f7eb1d967384261125c8a0d7a72",
+      "compile_pass": true,
+      "source_compatibility": "INT16 activation/INT8 weight paths exist, including INT64 bias; target execution untested.",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "hardware": {
+        "AllocateTensors": null,
+        "Invoke": null,
+        "internal_sram_heap_peak_bytes": null,
+        "psram_heap_peak_bytes": null,
+        "arena_used_bytes": null,
+        "minimum_arena_bytes": null,
+        "inference_us": null,
+        "numerical_vs_desktop": null
+      },
+      "configured_arena_capacity_bytes": 6291456,
+      "app_binary_bytes": 4540480,
+      "app_sha256": "65c28dee5ac9cc18fa1d8ce3f7d6848c2d75a12574a385e25697d41bd149d5e7",
+      "flash_partition_bytes": 16711680,
+      "partition_free_bytes": 12171200,
+      "bootloader_bytes": 21120,
+      "partition_table_bytes": 3072,
+      "static_internal_sram_bytes": 63914,
+      "static_diram_data_bss_bytes": 15339,
+      "static_rtc_bytes": 60,
+      "size_layout": [
+        {
+          "name": "Flash Data",
+          "total": 0,
+          "used": 4287544,
+          "free": 0,
+          "parts": {
+            ".rodata": {
+              "size": 4287272
+            },
+            ".appdesc": {
+              "size": 256
+            },
+            ".tdata": {
+              "size": 16
+            }
+          }
+        },
+        {
+          "name": "Flash Code",
+          "total": 0,
+          "used": 191812,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 191812
+            }
+          }
+        },
+        {
+          "name": "DIRAM",
+          "total": 341760,
+          "used": 47530,
+          "free": 294230,
+          "parts": {
+            ".text": {
+              "size": 32191
+            },
+            ".data": {
+              "size": 12403
+            },
+            ".bss": {
+              "size": 2936
+            }
+          }
+        },
+        {
+          "name": "IRAM",
+          "total": 16384,
+          "used": 16384,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 15356
+            },
+            ".vectors": {
+              "size": 1028
+            }
+          }
+        },
+        {
+          "name": "RTC SLOW",
+          "total": 8192,
+          "used": 36,
+          "free": 8156,
+          "parts": {
+            ".force_slow": {
+              "size": 36
+            }
+          }
+        },
+        {
+          "name": "RTC FAST",
+          "total": 8192,
+          "used": 24,
+          "free": 8168,
+          "parts": {
+            ".rtc_reserved": {
+              "size": 24
+            }
+          }
+        }
+      ],
+      "embedded_integrity": {
+        "model": {
+          "bytes": 4180096,
+          "sha256": "ab75ae25a642e0e658f5582b617841d750de9f7eb1d967384261125c8a0d7a72",
+          "matches_prepared": true,
+          "address": "0x3c039a30",
+          "aligned16": true
+        },
+        "inputs": {
+          "bytes": 61440,
+          "sha256": "13caf08fa13448d69ef31cbb73f4ff1a9d66af7f7c46a9596f4480d05c3045a3",
+          "matches_prepared": true,
+          "address": "0x3c4362b0",
+          "aligned16": true
+        }
+      }
+    },
+    "QAT_trained_INT8": {
+      "model_bytes": 4049496,
+      "sha256": "0c4c53562bd9fcacba834b409f24ea3ce922cdd9088daa0173e8d6af1b3e6f12",
+      "compile_pass": true,
+      "source_compatibility": "Additional SHAPE/STRIDED_SLICE/PACK are registered; shape/type review only, target execution untested.",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "hardware": {
+        "AllocateTensors": null,
+        "Invoke": null,
+        "internal_sram_heap_peak_bytes": null,
+        "psram_heap_peak_bytes": null,
+        "arena_used_bytes": null,
+        "minimum_arena_bytes": null,
+        "inference_us": null,
+        "numerical_vs_desktop": null
+      },
+      "configured_arena_capacity_bytes": 6291456,
+      "app_binary_bytes": 4379168,
+      "app_sha256": "2d1d8fec1b74374fcbbeeb345597f1adce34f6505ee4f9c7496c86ab925c6e82",
+      "flash_partition_bytes": 16711680,
+      "partition_free_bytes": 12332512,
+      "bootloader_bytes": 21120,
+      "partition_table_bytes": 3072,
+      "static_internal_sram_bytes": 63914,
+      "static_diram_data_bss_bytes": 15339,
+      "static_rtc_bytes": 60,
+      "size_layout": [
+        {
+          "name": "Flash Data",
+          "total": 0,
+          "used": 4126232,
+          "free": 0,
+          "parts": {
+            ".rodata": {
+              "size": 4125960
+            },
+            ".appdesc": {
+              "size": 256
+            },
+            ".tdata": {
+              "size": 16
+            }
+          }
+        },
+        {
+          "name": "Flash Code",
+          "total": 0,
+          "used": 191812,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 191812
+            }
+          }
+        },
+        {
+          "name": "DIRAM",
+          "total": 341760,
+          "used": 47530,
+          "free": 294230,
+          "parts": {
+            ".text": {
+              "size": 32191
+            },
+            ".data": {
+              "size": 12403
+            },
+            ".bss": {
+              "size": 2936
+            }
+          }
+        },
+        {
+          "name": "IRAM",
+          "total": 16384,
+          "used": 16384,
+          "free": 0,
+          "parts": {
+            ".text": {
+              "size": 15356
+            },
+            ".vectors": {
+              "size": 1028
+            }
+          }
+        },
+        {
+          "name": "RTC SLOW",
+          "total": 8192,
+          "used": 36,
+          "free": 8156,
+          "parts": {
+            ".force_slow": {
+              "size": 36
+            }
+          }
+        },
+        {
+          "name": "RTC FAST",
+          "total": 8192,
+          "used": 24,
+          "free": 8168,
+          "parts": {
+            ".rtc_reserved": {
+              "size": 24
+            }
+          }
+        }
+      ],
+      "embedded_integrity": {
+        "model": {
+          "bytes": 4049496,
+          "sha256": "0c4c53562bd9fcacba834b409f24ea3ce922cdd9088daa0173e8d6af1b3e6f12",
+          "matches_prepared": true,
+          "address": "0x3c039a30",
+          "aligned16": true
+        },
+        "inputs": {
+          "bytes": 30720,
+          "sha256": "be751bb1862ab184c5db32318650120bd105dd38e5c5fd70a6771261d66df839",
+          "matches_prepared": true,
+          "address": "0x3c416490",
+          "aligned16": true
+        }
+      }
+    }
+  }
+}

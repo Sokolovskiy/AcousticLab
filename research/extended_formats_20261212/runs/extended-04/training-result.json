@@ -1,0 +1,474 @@
+{
+  "training_performed": true,
+  "total_optimizer_steps": 180,
+  "selected_epoch": 1,
+  "selected_optimizer_steps": 60,
+  "selected_checkpoint_sha256": "7d99621f0f3a6372d6779ca9cfc29286b0d1ebd3c582a2ff8af4e90ff123caeb",
+  "bn_unchanged": true,
+  "bn_tensors": 81,
+  "trainable_tensors": 29,
+  "weight_changes": [
+    {
+      "index": 0,
+      "name": "layer1/conv/kernel:0",
+      "shape": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "before_sha256": "4fc83febd85b2171590c82fb28f0b8accee0521fba28156dd1898ffbe2802f9a",
+      "after_sha256": "98a67f563b65bd2192f234621fc6efad53b5218eebdd54a88cc60f4d5688d809",
+      "changed_elements": 288,
+      "elements": 288,
+      "max_abs_delta": 0.00020344497170299292,
+      "l2_delta": 0.0011097216047346592
+    },
+    {
+      "index": 1,
+      "name": "layer2/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        32,
+        1
+      ],
+      "before_sha256": "2ee0bbf105490150c9e9dd276b8bcda78d7fe36eaddf89bce1d42f009efde04a",
+      "after_sha256": "bb8b2d3e2d6913b929b1694dc9ec1a21a1a01608778813be182d8a9a16814b47",
+      "changed_elements": 288,
+      "elements": 288,
+      "max_abs_delta": 0.00020562857389450073,
+      "l2_delta": 0.0011454836931079626
+    },
+    {
+      "index": 2,
+      "name": "layer2/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        32,
+        64
+      ],
+      "before_sha256": "d5bf873881fff3852f53a7479947f433c738439d86934825a894880490d086e6",
+      "after_sha256": "d8965ac578fec63726a3d27187dbe27f6e610ee4feec721fb045a792f207cb3f",
+      "changed_elements": 2048,
+      "elements": 2048,
+      "max_abs_delta": 0.00022830255329608917,
+      "l2_delta": 0.003187702503055334
+    },
+    {
+      "index": 3,
+      "name": "layer3/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        64,
+        1
+      ],
+      "before_sha256": "03a3c09a655b7d7ee98f1217fe94136c2262f24afd3bc251f1733902024feca6",
+      "after_sha256": "05e7869d7dc407e447cfac3dd04ad443844ec83566110a8a16b3bc0258bfe04a",
+      "changed_elements": 576,
+      "elements": 576,
+      "max_abs_delta": 0.00023457244969904423,
+      "l2_delta": 0.001729830983094871
+    },
+    {
+      "index": 4,
+      "name": "layer3/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        64,
+        128
+      ],
+      "before_sha256": "f25134d152b046eef4c3090a37498a6764ab6572dcf82cc25a415ac5080c1446",
+      "after_sha256": "bd39ef813aab9bfc7d48199c559204e27566218b4978b4d9c6a1a2a0f9772932",
+      "changed_elements": 8192,
+      "elements": 8192,
+      "max_abs_delta": 0.000310773029923439,
+      "l2_delta": 0.006604284513741732
+    },
+    {
+      "index": 5,
+      "name": "layer4/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        128,
+        1
+      ],
+      "before_sha256": "41eb22d3dfd43e56dd93a35abbdde03ca9e1966ca8fdbdc91661dcd8acfa72dc",
+      "after_sha256": "fc40a82ff1a5017f3acfda97a82a2a066bcaa2ab26aaa10872d5163b47459186",
+      "changed_elements": 1152,
+      "elements": 1152,
+      "max_abs_delta": 0.0002155182883143425,
+      "l2_delta": 0.0024477147962898016
+    },
+    {
+      "index": 6,
+      "name": "layer4/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        128,
+        128
+      ],
+      "before_sha256": "5447f1697c93e9eb6845c11d727cfce3ec5d6827a7890ac2f435ae5753751627",
+      "after_sha256": "e9082d71de8083433d3c125e1ffb6a374055f804aa7454892d8dbf2ef5ba4067",
+      "changed_elements": 16382,
+      "elements": 16384,
+      "max_abs_delta": 0.00028556911274790764,
+      "l2_delta": 0.009578797966241837
+    },
+    {
+      "index": 7,
+      "name": "layer5/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        128,
+        1
+      ],
+      "before_sha256": "9c748c476154b167345584059d158684d7356fc2d002b0b59c10b2bab8d30bf5",
+      "after_sha256": "38d7c10f7679ec9894c586b56d3708f797ad4c48c67ef42dd549264e9ff7c8a5",
+      "changed_elements": 1152,
+      "elements": 1152,
+      "max_abs_delta": 0.0002718530595302582,
+      "l2_delta": 0.0026862502563744783
+    },
+    {
+      "index": 8,
+      "name": "layer5/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        128,
+        256
+      ],
+      "before_sha256": "3f076f18d007ca8594d211d294b2f902bf35222d72b352ac4e7ba65e3b082ba4",
+      "after_sha256": "0688d87ff0c459693ca29abaeb0b5d2a924ab8cd5862e2ef598a494d9e4517a5",
+      "changed_elements": 32768,
+      "elements": 32768,
+      "max_abs_delta": 0.0003297654911875725,
+      "l2_delta": 0.014410304836928844
+    },
+    {
+      "index": 9,
+      "name": "layer6/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        256,
+        1
+      ],
+      "before_sha256": "24b89f2044fd8c05ca568aa386f2a78cd916554c93d3bde9ab026d05ed79b7a6",
+      "after_sha256": "ae5a7b9584d1cff5bdcde33db9f0d947fd76eb19b3d60321c406d985a9c0d0af",
+      "changed_elements": 2304,
+      "elements": 2304,
+      "max_abs_delta": 0.0002309642732143402,
+      "l2_delta": 0.0036224019713699818
+    },
+    {
+      "index": 10,
+      "name": "layer6/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "before_sha256": "ea5246e6d3e52c7f5c499cc2a933ce9bb8fc475898dcb37044c725beb6e9d8d2",
+      "after_sha256": "a3c54fb4de809fcc5fd1bdbb3916fd7aeb7b34c04c5a0c5678cb2f69731185aa",
+      "changed_elements": 65536,
+      "elements": 65536,
+      "max_abs_delta": 0.0003286530263721943,
+      "l2_delta": 0.02031925693154335
+    },
+    {
+      "index": 11,
+      "name": "layer7/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        256,
+        1
+      ],
+      "before_sha256": "284971a4d3f83d38bcd9d02328b915df0f34d7917656847593c4b49c8b9fa471",
+      "after_sha256": "1456462553f6342c8ec84621b89e18cdc0792553e93120308879602dfc35f881",
+      "changed_elements": 2304,
+      "elements": 2304,
+      "max_abs_delta": 0.00027613318525254726,
+      "l2_delta": 0.0037786802276968956
+    },
+    {
+      "index": 12,
+      "name": "layer7/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        256,
+        512
+      ],
+      "before_sha256": "f45c37756971d633fb57f68ce0c4acf082d7e85151a7a36d391b195b4964bc6c",
+      "after_sha256": "bb390a34b5240990ebaf4e5d30ab10a509005fce6121c599cba04c156c76dba6",
+      "changed_elements": 131069,
+      "elements": 131072,
+      "max_abs_delta": 0.00036317482590675354,
+      "l2_delta": 0.029362088069319725
+    },
+    {
+      "index": 13,
+      "name": "layer8/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "before_sha256": "cb6d542f91f25f72ffcc63c66e63970284b8fc3bee9e03665e6bf069efe760f5",
+      "after_sha256": "018c6e89858e1732bc2145bd2889580ec03849c71a74d7b3cc339874ba83c8c0",
+      "changed_elements": 4608,
+      "elements": 4608,
+      "max_abs_delta": 0.00026298128068447113,
+      "l2_delta": 0.005495882127434015
+    },
+    {
+      "index": 14,
+      "name": "layer8/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "before_sha256": "7570ef9d667815c840faba03fea319b0768cd0b94cca7bc551531d65795f1c57",
+      "after_sha256": "877cd2b03b0d94856f20525d0524c56fae75c87fac9aac2644617d573936db84",
+      "changed_elements": 262140,
+      "elements": 262144,
+      "max_abs_delta": 0.00033966824412345886,
+      "l2_delta": 0.041168197989463806
+    },
+    {
+      "index": 15,
+      "name": "layer9/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "before_sha256": "bc2646df8c8329b0dd0fbf4bf6868b7df1da33f8eba2f662a236e24f7763d499",
+      "after_sha256": "e0a5cde219f338c0a9b8ab435dee3901d7da66830bba62a712ec317a67b7dd7f",
+      "changed_elements": 4608,
+      "elements": 4608,
+      "max_abs_delta": 0.000290929339826107,
+      "l2_delta": 0.005368396639823914
+    },
+    {
+      "index": 16,
+      "name": "layer9/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "before_sha256": "669121d91482252f9a7afcdb45eba86f298ebde07e15113cab7c8d63e3d84e82",
+      "after_sha256": "1fc4ee8359a4a8ffe79db8fb7bc3befb7949e717d80e7159b59e54863e3cb16d",
+      "changed_elements": 262139,
+      "elements": 262144,
+      "max_abs_delta": 0.00033186376094818115,
+      "l2_delta": 0.04210370406508446
+    },
+    {
+      "index": 17,
+      "name": "layer10/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "before_sha256": "dd119046b87257fe8df90e8647f7e92a45cf67ac01aaa81a417bd384024ca9e5",
+      "after_sha256": "1c483a22e48baa56f42a224fad8650f22794f5ad6c9f43dbfeda9e7e66a038db",
+      "changed_elements": 4608,
+      "elements": 4608,
+      "max_abs_delta": 0.0002859141677618027,
+      "l2_delta": 0.005588692147284746
+    },
+    {
+      "index": 18,
+      "name": "layer10/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "before_sha256": "6f71ef7bc048f4a4e36d0aa94556d66e1ab0b4b7c7c42930481288ce38e3ef2b",
+      "after_sha256": "690535f2878140f5773891bbc41ee81d8e56fc24d8015c620862f2767584c934",
+      "changed_elements": 261631,
+      "elements": 262144,
+      "max_abs_delta": 0.00035125017166137695,
+      "l2_delta": 0.042180001735687256
+    },
+    {
+      "index": 19,
+      "name": "layer11/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "before_sha256": "a1f19b75990e14cbdc13ebecfc3b0d76e64996da7a16589fc2e234a1c3ac150a",
+      "after_sha256": "2c76738a8a99011578bdf8c623feddcb710794c2a1102392856ad12cd48d7d9f",
+      "changed_elements": 4599,
+      "elements": 4608,
+      "max_abs_delta": 0.0002963542938232422,
+      "l2_delta": 0.005607264582067728
+    },
+    {
+      "index": 20,
+      "name": "layer11/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "before_sha256": "93cb88a34cf873c101a18f0984f3bf4118313b702ae6f91985a963bd3d3d0e12",
+      "after_sha256": "94868ecf5e7dcb51bd74930f099958fda89a14ccaeefb63d34b9ca821c5e4c94",
+      "changed_elements": 252825,
+      "elements": 262144,
+      "max_abs_delta": 0.00035685673356056213,
+      "l2_delta": 0.04313241317868233
+    },
+    {
+      "index": 21,
+      "name": "layer12/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "before_sha256": "7638cd0d89fab55bf7e4c43d24834e3cbb31092f407f3f957bd01725de05d51a",
+      "after_sha256": "b29e9e5dc8e46f2e1d8c08e2ebac02b30264637a7882e71b09413d354cf8a0d8",
+      "changed_elements": 4455,
+      "elements": 4608,
+      "max_abs_delta": 0.0002882014960050583,
+      "l2_delta": 0.006033861078321934
+    },
+    {
+      "index": 22,
+      "name": "layer12/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "before_sha256": "bc6f9800cf1438cf9cd0380c2b5962f398a52658991d291127eaa78e5411c9ac",
+      "after_sha256": "af35f5f62c730fd0c29cf76ed47e304b87abd0c7d735edf0f92029cb06f6a0eb",
+      "changed_elements": 217062,
+      "elements": 262144,
+      "max_abs_delta": 0.00032865535467863083,
+      "l2_delta": 0.04273805767297745
+    },
+    {
+      "index": 23,
+      "name": "layer13/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "before_sha256": "4188039d181032f8548802c7e7b741bdd181ed5fd162a887c49929811816f218",
+      "after_sha256": "f32a389a086ff2728baa0cc5d74b1117ca9f7cc7cee8b4deeaf8822613d291a3",
+      "changed_elements": 3726,
+      "elements": 4608,
+      "max_abs_delta": 0.00031952373683452606,
+      "l2_delta": 0.005943613592535257
+    },
+    {
+      "index": 24,
+      "name": "layer13/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        512,
+        1024
+      ],
+      "before_sha256": "27fbc3db223b550279dd8624d4e89ea0507479d71f5fe32c6ccf327e1bcc8e22",
+      "after_sha256": "53c468faa2835cd875d141a1f724542991be12ebfdd25e6e1f504b6dbb8d29e9",
+      "changed_elements": 251140,
+      "elements": 524288,
+      "max_abs_delta": 0.000360243022441864,
+      "l2_delta": 0.04421839490532875
+    },
+    {
+      "index": 25,
+      "name": "layer14/depthwise_conv/depthwise_kernel:0",
+      "shape": [
+        3,
+        3,
+        1024,
+        1
+      ],
+      "before_sha256": "8421543396011cf3687a42c9c895bdc7a49bbe75318ce58817ea7e0089aa258a",
+      "after_sha256": "21045490271c3a5416543a1377d584b2597ee8ca01bd41eb18a1c4470f1a6198",
+      "changed_elements": 5089,
+      "elements": 9216,
+      "max_abs_delta": 0.00030999723821878433,
+      "l2_delta": 0.007314395159482956
+    },
+    {
+      "index": 26,
+      "name": "layer14/pointwise_conv/kernel:0",
+      "shape": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "before_sha256": "0d50ef90b7784a32e7900fae229e8552ab1e9a5e617f7d0defd3817edd64bf54",
+      "after_sha256": "0b54001f3615e9d71198f8ff618e66ddc1a43cc3c137bcb2d04c4898dffc6633",
+      "changed_elements": 476464,
+      "elements": 1048576,
+      "max_abs_delta": 0.0003013298846781254,
+      "l2_delta": 0.046513210982084274
+    },
+    {
+      "index": 27,
+      "name": "extended_classifier/kernel:0",
+      "shape": [
+        1024,
+        522
+      ],
+      "before_sha256": "91d6e82e758948de1b2981f6d5e824df0bdb2ec2303b1dc9947ceb586c478404",
+      "after_sha256": "4a29d293a694017ee1a773c25b090c5eacdf22126b2b0d53a5a509bdaeca02b7",
+      "changed_elements": 295724,
+      "elements": 534528,
+      "max_abs_delta": 0.0003545507788658142,
+      "l2_delta": 0.030057193711400032
+    },
+    {
+      "index": 28,
+      "name": "extended_classifier/bias:0",
+      "shape": [
+        522
+      ],
+      "before_sha256": "9e42cff2892b860ab57a5ebd7c845f929177facb956f6f911eb50fa6c7866b52",
+      "after_sha256": "e7eef9765cd559647e9bd92e5c8ea3546a39037624d71c226c1927c5a1439ba7",
+      "changed_elements": 522,
+      "elements": 522,
+      "max_abs_delta": 0.0003217756748199463,
+      "l2_delta": 0.00320021016523242
+    }
+  ],
+  "drone_kernel_max_delta": 0.00034289807081222534,
+  "drone_bias_delta": 0.00031816959381103516,
+  "note": "Actual optimizer training from source run; metadata repaired from tracked variables. No targeted Drone training."
+}

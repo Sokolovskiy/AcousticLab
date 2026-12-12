@@ -1,0 +1,39 @@
+{
+  "parameters": 3752394,
+  "original_weights_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+  "config_sha256": "c4596411df7b22790920d25af88f6f3fa8b9eb5149e666ce3de5b4719e8b038e",
+  "manifest_sha256": "e41aeb2c7071ff5ee3c807447dcf217e0562760e6e3cde9f542bceeaa9c2fe6f",
+  "frontend": "src.models.yamnet.patches: mono16k magnitude log-mel, 96x64, patch hop48",
+  "architecture": "One MobileNetV1 backbone, 1024-D embedding, Dense(522), independent sigmoid",
+  "original_classes": 521,
+  "drone_index": 521,
+  "drone_id": "custom:drone",
+  "python": "3.11.9",
+  "tensorflow": "2.15.1",
+  "exports": {
+    "fp32": {
+      "filename": "yamnet_extended_fp32.tflite",
+      "sha256": "d2e66e5841a091b1cbd101d4248d813e6654beb0fdebda065118d874bb818d0d",
+      "bytes": 14938916,
+      "drone_threshold": 0.781,
+      "calibration_patches": 0
+    },
+    "int8": {
+      "filename": "yamnet_extended_int8.tflite",
+      "sha256": "ca3d168394353810517cdd6488fc119fb224f544083e7b9366e6cf90cc22147b",
+      "bytes": 4045200,
+      "drone_threshold": 0.768,
+      "calibration_patches": 2001
+    }
+  },
+  "hardware_validated": false,
+  "status": "Unaccepted isolated research candidate",
+  "equalization_max_abs_error": 6.556510925292969e-07,
+  "experiment": "drone_only_v3",
+  "C": 0.01,
+  "automatic_promotion": false,
+  "original_weights_bitwise_equal": true,
+  "annotations_sha256": "af54e03276d468bef189af862ca89e3728ee5041a5d7caf2badaf37a7ba90ef0",
+  "calibration_source": "Verified training windows only"
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "model": "Original_FP32",
+    "build_exit": 0,
+    "build_pass": true,
+    "hardware_measured": false,
+    "arena_capacity": 6291456,
+    "arena_internal": 0,
+    "command": [
+      "python",
+      "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+      "-C",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/firmware",
+      "-B",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/build",
+      "-DIDF_TARGET=esp32s3",
+      "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_benchmark_20261212/prepared-02/Original_FP32",
+      "-DBENCH_ARENA_BYTES=6291456",
+      "-DBENCH_ARENA_INTERNAL=0",
+      "build"
+    ],
+    "app_binary_bytes": 15356192,
+    "app_sha256": "f3a5ceb92d3c2f5d113d7e2341fe3cb1f95f30bacd0d681c2b3b48a8da4afb63"
+  },
+  {
+    "model": "FP16",
+    "build_exit": 0,
+    "build_pass": true,
+    "hardware_measured": false,
+    "arena_capacity": 6291456,
+    "arena_internal": 0,
+    "command": [
+      "python",
+      "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+      "-C",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/firmware",
+      "-B",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/build",
+      "-DIDF_TARGET=esp32s3",
+      "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_benchmark_20261212/prepared-02/FP16",
+      "-DBENCH_ARENA_BYTES=6291456",
+      "-DBENCH_ARENA_INTERNAL=0",
+      "build"
+    ],
+    "app_binary_bytes": 7906016,
+    "app_sha256": "4316eb68cbfd5adcb53424d108a6ab6b3c0da01378a684885e6bd5b63f2f930b"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "build_exit": 0,
+    "build_pass": true,
+    "hardware_measured": false,
+    "arena_capacity": 6291456,
+    "arena_internal": 0,
+    "command": [
+      "python",
+      "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+      "-C",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/firmware",
+      "-B",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/build",
+      "-DIDF_TARGET=esp32s3",
+      "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_benchmark_20261212/prepared-02/Improved_PTQ_INT8",
+      "-DBENCH_ARENA_BYTES=6291456",
+      "-DBENCH_ARENA_INTERNAL=0",
+      "build"
+    ],
+    "app_binary_bytes": 4373856,
+    "app_sha256": "b974bce2a6afa236a31f7559d6d2bcc8beb67f0346d2128195beb7e0ec08a20a"
+  },
+  {
+    "model": "INT16x8",
+    "build_exit": 0,
+    "build_pass": true,
+    "hardware_measured": false,
+    "arena_capacity": 6291456,
+    "arena_internal": 0,
+    "command": [
+      "python",
+      "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+      "-C",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/firmware",
+      "-B",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/build",
+      "-DIDF_TARGET=esp32s3",
+      "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_benchmark_20261212/prepared-02/INT16x8",
+      "-DBENCH_ARENA_BYTES=6291456",
+      "-DBENCH_ARENA_INTERNAL=0",
+      "build"
+    ],
+    "app_binary_bytes": 4540480,
+    "app_sha256": "65c28dee5ac9cc18fa1d8ce3f7d6848c2d75a12574a385e25697d41bd149d5e7"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "build_exit": 0,
+    "build_pass": true,
+    "hardware_measured": false,
+    "arena_capacity": 6291456,
+    "arena_internal": 0,
+    "command": [
+      "python",
+      "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+      "-C",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/firmware",
+      "-B",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_benchmark_20261212/build",
+      "-DIDF_TARGET=esp32s3",
+      "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_benchmark_20261212/prepared-02/QAT_trained_INT8",
+      "-DBENCH_ARENA_BYTES=6291456",
+      "-DBENCH_ARENA_INTERNAL=0",
+      "build"
+    ],
+    "app_binary_bytes": 4379168,
+    "app_sha256": "2d1d8fec1b74374fcbbeeb345597f1adce34f6505ee4f9c7496c86ab925c6e82"
+  }
+]

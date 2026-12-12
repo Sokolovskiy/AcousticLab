@@ -1,0 +1,4124 @@
+[
+  {
+    "model": "Original_FP32",
+    "source_index": 460,
+    "dataset": "FSD50K",
+    "source_id": "407597",
+    "source_url": "https://freesound.org/s/407597/",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Speech",
+        "score": 2.899053470173385e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861052608859609e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962066753801182e-11
+      },
+      {
+        "label": "Inside, small room",
+        "score": 6.651353323368706e-14
+      }
+    ],
+    "best_positive_rank": 407,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0460.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Speech",
+        "score": 2.899053470173385e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861052608859609e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962066753801182e-11
+      },
+      {
+        "label": "Inside, small room",
+        "score": 6.651353323368706e-14
+      }
+    ],
+    "timeline": "figures/Original_FP32-error-1.png"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 547,
+    "dataset": "ESC-50",
+    "source_id": "160036",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-160036-B-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Music",
+        "score": 0.06855842471122742
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484626829624176
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.039167508482933044
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.03196648508310318
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.029679225757718086
+      }
+    ],
+    "best_positive_rank": 400,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0547.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.06855842471122742
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484626829624176
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.039167508482933044
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.03196648508310318
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.029679225757718086
+      }
+    ],
+    "timeline": "figures/Original_FP32-error-2.png"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 549,
+    "dataset": "ESC-50",
+    "source_id": "191497",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-191497-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777996301651
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004800260066986
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541311979293823
+      },
+      {
+        "label": "Fart",
+        "score": 0.08843280375003815
+      }
+    ],
+    "best_positive_rank": 343,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0549.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777996301651
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004800260066986
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541311979293823
+      },
+      {
+        "label": "Fart",
+        "score": 0.08843280375003815
+      }
+    ],
+    "timeline": "figures/Original_FP32-error-3.png"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 548,
+    "dataset": "ESC-50",
+    "source_id": "177779",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-177779-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.12451478093862534
+      },
+      {
+        "label": "Engine",
+        "score": 0.0722159743309021
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06811204552650452
+      },
+      {
+        "label": "Fart",
+        "score": 0.06774216890335083
+      },
+      {
+        "label": "Synthesizer",
+        "score": 0.05208714306354523
+      }
+    ],
+    "best_positive_rank": 211,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0548.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.12451478093862534
+      },
+      {
+        "label": "Engine",
+        "score": 0.0722159743309021
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06811204552650452
+      },
+      {
+        "label": "Fart",
+        "score": 0.06774216890335083
+      },
+      {
+        "label": "Synthesizer",
+        "score": 0.05208714306354523
+      }
+    ],
+    "timeline": "figures/Original_FP32-error-6.png"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 317,
+    "dataset": "FSD50K",
+    "source_id": "352987",
+    "source_url": "https://freesound.org/s/352987/",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "top5": [
+      {
+        "label": "Inside, small room",
+        "score": 0.07510717213153839
+      },
+      {
+        "label": "Music",
+        "score": 0.06074374169111252
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05864753946661949
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05834165960550308
+      },
+      {
+        "label": "Tools",
+        "score": 0.05224529281258583
+      }
+    ],
+    "best_positive_rank": 186,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0317.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Inside, small room",
+        "score": 0.07510717213153839
+      },
+      {
+        "label": "Music",
+        "score": 0.06074374169111252
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05864753946661949
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05834165960550308
+      },
+      {
+        "label": "Tools",
+        "score": 0.05224529281258583
+      }
+    ],
+    "timeline": "figures/Original_FP32-error-9.png"
+  },
+  {
+    "model": "Original_FP32",
+    "source_index": 291,
+    "dataset": "FSD50K",
+    "source_id": "133823",
+    "source_url": "https://freesound.org/s/133823/",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.38442718982696533
+      },
+      {
+        "label": "Door",
+        "score": 0.09371355921030045
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08049990981817245
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07796511054039001
+      },
+      {
+        "label": "Drum",
+        "score": 0.07370756566524506
+      }
+    ],
+    "best_positive_rank": 159,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0291.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.38442718982696533
+      },
+      {
+        "label": "Door",
+        "score": 0.09371355921030045
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08049990981817245
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07796511054039001
+      },
+      {
+        "label": "Drum",
+        "score": 0.07370756566524506
+      }
+    ],
+    "timeline": "figures/Original_FP32-error-10.png"
+  },
+  {
+    "model": "FP16",
+    "source_index": 460,
+    "dataset": "FSD50K",
+    "source_id": "407597",
+    "source_url": "https://freesound.org/s/407597/",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Speech",
+        "score": 2.945879714388866e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.573311222586199e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1489974770240163e-11
+      },
+      {
+        "label": "Inside, small room",
+        "score": 6.250957461069809e-14
+      }
+    ],
+    "best_positive_rank": 408,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0460.npz",
+    "mae_vs_fp32": 9.141420398428579e-10,
+    "max_window_abs_vs_fp32": 1.093914033845067e-05,
+    "worst_time_seconds": 12.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Speech",
+        "score": 2.899053470173385e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861052608859609e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962066753801182e-11
+      },
+      {
+        "label": "Inside, small room",
+        "score": 6.651353323368706e-14
+      }
+    ],
+    "timeline": "figures/FP16-error-1.png"
+  },
+  {
+    "model": "FP16",
+    "source_index": 547,
+    "dataset": "ESC-50",
+    "source_id": "160036",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-160036-B-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Music",
+        "score": 0.06804072856903076
+      },
+      {
+        "label": "Speech",
+        "score": 0.0466085709631443
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.03904333710670471
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.03212519362568855
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.02976718544960022
+      }
+    ],
+    "best_positive_rank": 400,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0547.npz",
+    "mae_vs_fp32": 1.203715419251239e-05,
+    "max_window_abs_vs_fp32": 0.0019644200801849365,
+    "worst_time_seconds": 1.0,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.06855842471122742
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484626829624176
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.039167508482933044
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.03196648508310318
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.029679225757718086
+      }
+    ],
+    "timeline": "figures/FP16-error-2.png"
+  },
+  {
+    "model": "FP16",
+    "source_index": 549,
+    "dataset": "ESC-50",
+    "source_id": "191497",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-191497-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Crying, sobbing",
+        "score": 0.1879705786705017
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15017946064472198
+      },
+      {
+        "label": "Breathing",
+        "score": 0.12607985734939575
+      },
+      {
+        "label": "Snoring",
+        "score": 0.125528484582901
+      },
+      {
+        "label": "Fart",
+        "score": 0.08814609050750732
+      }
+    ],
+    "best_positive_rank": 343,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0549.npz",
+    "mae_vs_fp32": 2.2558549972018227e-05,
+    "max_window_abs_vs_fp32": 0.006296128034591675,
+    "worst_time_seconds": 1.5,
+    "worst_class": "Crow",
+    "fp32_top5": [
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777996301651
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004800260066986
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541311979293823
+      },
+      {
+        "label": "Fart",
+        "score": 0.08843280375003815
+      }
+    ],
+    "timeline": "figures/FP16-error-3.png"
+  },
+  {
+    "model": "FP16",
+    "source_index": 548,
+    "dataset": "ESC-50",
+    "source_id": "177779",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-177779-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.12454148381948471
+      },
+      {
+        "label": "Engine",
+        "score": 0.07207603007555008
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06835170090198517
+      },
+      {
+        "label": "Fart",
+        "score": 0.0679231807589531
+      },
+      {
+        "label": "Synthesizer",
+        "score": 0.05203281715512276
+      }
+    ],
+    "best_positive_rank": 210,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0548.npz",
+    "mae_vs_fp32": 1.005419107968919e-05,
+    "max_window_abs_vs_fp32": 0.001533210277557373,
+    "worst_time_seconds": 1.0,
+    "worst_class": "Fart",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.12451478093862534
+      },
+      {
+        "label": "Engine",
+        "score": 0.0722159743309021
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06811204552650452
+      },
+      {
+        "label": "Fart",
+        "score": 0.06774216890335083
+      },
+      {
+        "label": "Synthesizer",
+        "score": 0.05208714306354523
+      }
+    ],
+    "timeline": "figures/FP16-error-6.png"
+  },
+  {
+    "model": "FP16",
+    "source_index": 317,
+    "dataset": "FSD50K",
+    "source_id": "352987",
+    "source_url": "https://freesound.org/s/352987/",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "top5": [
+      {
+        "label": "Inside, small room",
+        "score": 0.0752810686826706
+      },
+      {
+        "label": "Music",
+        "score": 0.060602348297834396
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05892614647746086
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05857956409454346
+      },
+      {
+        "label": "Tools",
+        "score": 0.05234352499246597
+      }
+    ],
+    "best_positive_rank": 186,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0317.npz",
+    "mae_vs_fp32": 2.2256715965340845e-05,
+    "max_window_abs_vs_fp32": 0.007555782794952393,
+    "worst_time_seconds": 6.0,
+    "worst_class": "Crying, sobbing",
+    "fp32_top5": [
+      {
+        "label": "Inside, small room",
+        "score": 0.07510717213153839
+      },
+      {
+        "label": "Music",
+        "score": 0.06074374169111252
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05864753946661949
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05834165960550308
+      },
+      {
+        "label": "Tools",
+        "score": 0.05224529281258583
+      }
+    ],
+    "timeline": "figures/FP16-error-9.png"
+  },
+  {
+    "model": "FP16",
+    "source_index": 291,
+    "dataset": "FSD50K",
+    "source_id": "133823",
+    "source_url": "https://freesound.org/s/133823/",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.38455021381378174
+      },
+      {
+        "label": "Door",
+        "score": 0.09402406960725784
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08011996746063232
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07844256609678268
+      },
+      {
+        "label": "Drum",
+        "score": 0.07344315201044083
+      }
+    ],
+    "best_positive_rank": 159,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0291.npz",
+    "mae_vs_fp32": 1.1652265129669104e-05,
+    "max_window_abs_vs_fp32": 0.0023591816425323486,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Inside, small room",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.38442718982696533
+      },
+      {
+        "label": "Door",
+        "score": 0.09371355921030045
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08049990981817245
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07796511054039001
+      },
+      {
+        "label": "Drum",
+        "score": 0.07370756566524506
+      }
+    ],
+    "timeline": "figures/FP16-error-10.png"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 49,
+    "dataset": "FSD50K",
+    "source_id": "433598",
+    "source_url": "https://freesound.org/s/433598/",
+    "expected": [
+      "Typewriter",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Power windows, electric windows",
+        "score": 0.421875
+      },
+      {
+        "label": "Door",
+        "score": 0.2109375
+      },
+      {
+        "label": "Microwave oven",
+        "score": 0.1484375
+      },
+      {
+        "label": "Hammer",
+        "score": 0.140625
+      },
+      {
+        "label": "Sliding door",
+        "score": 0.1328125
+      }
+    ],
+    "best_positive_rank": 21,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0049.npz",
+    "mae_vs_fp32": 0.007497154641896486,
+    "max_window_abs_vs_fp32": 0.37271979451179504,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Typewriter",
+    "fp32_top5": [
+      {
+        "label": "Typewriter",
+        "score": 0.38053229451179504
+      },
+      {
+        "label": "Creak",
+        "score": 0.3441929221153259
+      },
+      {
+        "label": "Cash register",
+        "score": 0.2992165982723236
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.2954227030277252
+      },
+      {
+        "label": "Microwave oven",
+        "score": 0.2593157887458801
+      }
+    ],
+    "timeline": "figures/Improved_PTQ_INT8-error-2.png"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 41,
+    "dataset": "FSD50K",
+    "source_id": "424752",
+    "source_url": "https://freesound.org/s/424752/",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Rodents, rats, mice",
+        "score": 0.25312501192092896
+      },
+      {
+        "label": "Patter",
+        "score": 0.2447916716337204
+      },
+      {
+        "label": "Scrape",
+        "score": 0.23932291567325592
+      },
+      {
+        "label": "Scratch",
+        "score": 0.22083333134651184
+      },
+      {
+        "label": "Scissors",
+        "score": 0.20208333432674408
+      }
+    ],
+    "best_positive_rank": 13,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0041.npz",
+    "mae_vs_fp32": 0.008597297593951225,
+    "max_window_abs_vs_fp32": 0.9366863965988159,
+    "worst_time_seconds": 5.5,
+    "worst_class": "Typing",
+    "fp32_top5": [
+      {
+        "label": "Typing",
+        "score": 0.6653361916542053
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.5974851250648499
+      },
+      {
+        "label": "Crumpling, crinkling",
+        "score": 0.14180536568164825
+      },
+      {
+        "label": "Tearing",
+        "score": 0.09739654511213303
+      },
+      {
+        "label": "Scratch",
+        "score": 0.08425566554069519
+      }
+    ],
+    "timeline": "figures/Improved_PTQ_INT8-error-4.png"
+  },
+  {
+    "model": "Improved_PTQ_INT8",
+    "source_index": 57,
+    "dataset": "FSD50K",
+    "source_id": "186147",
+    "source_url": "https://freesound.org/s/186147/",
+    "expected": [
+      "Computer keyboard",
+      "Speech",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Scrape",
+        "score": 0.2013888955116272
+      },
+      {
+        "label": "Camera",
+        "score": 0.1514756977558136
+      },
+      {
+        "label": "Rattle",
+        "score": 0.1232638880610466
+      },
+      {
+        "label": "Crackle",
+        "score": 0.1206597238779068
+      },
+      {
+        "label": "Keys jangling",
+        "score": 0.1197916641831398
+      }
+    ],
+    "best_positive_rank": 11,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0057.npz",
+    "mae_vs_fp32": 0.0072066946886479855,
+    "max_window_abs_vs_fp32": 0.8588624000549316,
+    "worst_time_seconds": 7.5,
+    "worst_class": "Typing",
+    "fp32_top5": [
+      {
+        "label": "Typing",
+        "score": 0.516779899597168
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.4402657747268677
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.09710313379764557
+      },
+      {
+        "label": "Chewing, mastication",
+        "score": 0.053777165710926056
+      },
+      {
+        "label": "Crackle",
+        "score": 0.050613146275281906
+      }
+    ],
+    "timeline": "figures/Improved_PTQ_INT8-error-6.png"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 316,
+    "dataset": "FSD50K",
+    "source_id": "131642",
+    "source_url": "https://freesound.org/s/131642/",
+    "expected": [
+      "Doorbell",
+      "Door",
+      "Alarm"
+    ],
+    "top5": [
+      {
+        "label": "Sine wave",
+        "score": 0.1857147216796875
+      },
+      {
+        "label": "Doorbell",
+        "score": 0.12292785942554474
+      },
+      {
+        "label": "Silence",
+        "score": 0.11106567084789276
+      },
+      {
+        "label": "Ding",
+        "score": 0.08218689262866974
+      },
+      {
+        "label": "Music",
+        "score": 0.08142395317554474
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0316.npz",
+    "mae_vs_fp32": 0.0004091486625839025,
+    "max_window_abs_vs_fp32": 0.1825352907180786,
+    "worst_time_seconds": 4.0,
+    "worst_class": "Sine wave",
+    "fp32_top5": [
+      {
+        "label": "Doorbell",
+        "score": 0.16230419278144836
+      },
+      {
+        "label": "Sine wave",
+        "score": 0.15606330335140228
+      },
+      {
+        "label": "Silence",
+        "score": 0.1039496660232544
+      },
+      {
+        "label": "Ding",
+        "score": 0.09697606414556503
+      },
+      {
+        "label": "Ding-dong",
+        "score": 0.0950481966137886
+      }
+    ],
+    "timeline": "figures/INT16x8-error-2.png"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 281,
+    "dataset": "FSD50K",
+    "source_id": "71212",
+    "source_url": "https://freesound.org/s/71212/",
+    "expected": [
+      "Door"
+    ],
+    "top5": [
+      {
+        "label": "Inside, small room",
+        "score": 0.15313720703125
+      },
+      {
+        "label": "Door",
+        "score": 0.15045166015625
+      },
+      {
+        "label": "Typewriter",
+        "score": 0.097869873046875
+      },
+      {
+        "label": "Typing",
+        "score": 0.0843404158949852
+      },
+      {
+        "label": "Sliding door",
+        "score": 0.05987548828125
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0281.npz",
+    "mae_vs_fp32": 0.0003370554477442056,
+    "max_window_abs_vs_fp32": 0.04589968919754028,
+    "worst_time_seconds": 1.0,
+    "worst_class": "Door",
+    "fp32_top5": [
+      {
+        "label": "Door",
+        "score": 0.170915886759758
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1527249962091446
+      },
+      {
+        "label": "Typewriter",
+        "score": 0.10037306696176529
+      },
+      {
+        "label": "Typing",
+        "score": 0.08418839424848557
+      },
+      {
+        "label": "Sliding door",
+        "score": 0.0773392990231514
+      }
+    ],
+    "timeline": "figures/INT16x8-error-3.png"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 246,
+    "dataset": "FSD50K",
+    "source_id": "154835",
+    "source_url": "https://freesound.org/s/154835/",
+    "expected": [
+      "Chirp, tweet",
+      "Traffic noise, roadway noise",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Wild animals",
+      "Animal",
+      "Motor vehicle (road)",
+      "Vehicle"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.177170529961586
+      },
+      {
+        "label": "Animal",
+        "score": 0.1664988249540329
+      },
+      {
+        "label": "Bird",
+        "score": 0.1309894323348999
+      },
+      {
+        "label": "Environmental noise",
+        "score": 0.1304313987493515
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.1282123327255249
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0246.npz",
+    "mae_vs_fp32": 0.000303960929159075,
+    "max_window_abs_vs_fp32": 0.0780424028635025,
+    "worst_time_seconds": 3.5,
+    "worst_class": "Silence",
+    "fp32_top5": [
+      {
+        "label": "Animal",
+        "score": 0.1696881800889969
+      },
+      {
+        "label": "Silence",
+        "score": 0.16513216495513916
+      },
+      {
+        "label": "Bird",
+        "score": 0.14064161479473114
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.13165365159511566
+      },
+      {
+        "label": "Environmental noise",
+        "score": 0.128712996840477
+      }
+    ],
+    "timeline": "figures/INT16x8-error-4.png"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 547,
+    "dataset": "ESC-50",
+    "source_id": "160036",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-160036-B-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Music",
+        "score": 0.0657891184091568
+      },
+      {
+        "label": "Speech",
+        "score": 0.0519307442009449
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.0384758859872818
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.0339457206428051
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.03044976107776165
+      }
+    ],
+    "best_positive_rank": 451,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0547.npz",
+    "mae_vs_fp32": 0.0002728899708017707,
+    "max_window_abs_vs_fp32": 0.04582966864109039,
+    "worst_time_seconds": 2.5,
+    "worst_class": "Animal",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.06855842471122742
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484626829624176
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.039167508482933044
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.03196648508310318
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.029679225757718086
+      }
+    ],
+    "timeline": "figures/INT16x8-error-5.png"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 298,
+    "dataset": "FSD50K",
+    "source_id": "206143",
+    "source_url": "https://freesound.org/s/206143/",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "top5": [
+      {
+        "label": "Sewing machine",
+        "score": 0.7388916015625
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.4053802490234375
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1525726318359375
+      },
+      {
+        "label": "Printer",
+        "score": 0.0919189453125
+      },
+      {
+        "label": "Tools",
+        "score": 0.0628662109375
+      }
+    ],
+    "best_positive_rank": 411,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0298.npz",
+    "mae_vs_fp32": 0.00022649942548014224,
+    "max_window_abs_vs_fp32": 0.034706056118011475,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Sewing machine",
+    "fp32_top5": [
+      {
+        "label": "Sewing machine",
+        "score": 0.7704914808273315
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.4219449758529663
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.16092389822006226
+      },
+      {
+        "label": "Printer",
+        "score": 0.09197983890771866
+      },
+      {
+        "label": "Tools",
+        "score": 0.06438678503036499
+      }
+    ],
+    "timeline": "figures/INT16x8-error-6.png"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 460,
+    "dataset": "FSD50K",
+    "source_id": "407597",
+    "source_url": "https://freesound.org/s/407597/",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.999969482421875
+      },
+      {
+        "label": "Speech",
+        "score": 6.83593752910383e-05
+      },
+      {
+        "label": "Child speech, kid speaking",
+        "score": 3.0517578125e-05
+      },
+      {
+        "label": "Conversation",
+        "score": 3.0517578125e-05
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 3.0517578125e-05
+      }
+    ],
+    "best_positive_rank": 400,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0460.npz",
+    "mae_vs_fp32": 3.053500404348597e-05,
+    "max_window_abs_vs_fp32": 0.0003049824736081064,
+    "worst_time_seconds": 12.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Speech",
+        "score": 2.899053470173385e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861052608859609e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962066753801182e-11
+      },
+      {
+        "label": "Inside, small room",
+        "score": 6.651353323368706e-14
+      }
+    ],
+    "timeline": "figures/INT16x8-error-7.png"
+  },
+  {
+    "model": "INT16x8",
+    "source_index": 549,
+    "dataset": "ESC-50",
+    "source_id": "191497",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-191497-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Crying, sobbing",
+        "score": 0.1921827495098114
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.1541035920381546
+      },
+      {
+        "label": "Breathing",
+        "score": 0.1201036274433136
+      },
+      {
+        "label": "Snoring",
+        "score": 0.1181776225566864
+      },
+      {
+        "label": "Fart",
+        "score": 0.0858255997300148
+      }
+    ],
+    "best_positive_rank": 346,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0549.npz",
+    "mae_vs_fp32": 0.0003762196865864098,
+    "max_window_abs_vs_fp32": 0.07930406928062439,
+    "worst_time_seconds": 2.5,
+    "worst_class": "Babbling",
+    "fp32_top5": [
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777996301651
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004800260066986
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541311979293823
+      },
+      {
+        "label": "Fart",
+        "score": 0.08843280375003815
+      }
+    ],
+    "timeline": "figures/INT16x8-error-10.png"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 564,
+    "dataset": "ESC-50",
+    "source_id": "132816",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-132816-A-26.wav",
+    "expected": [
+      "Laughter"
+    ],
+    "top5": [
+      {
+        "label": "Crying, sobbing",
+        "score": 0.3259548544883728
+      },
+      {
+        "label": "Whimper",
+        "score": 0.2361111044883728
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.1532118022441864
+      },
+      {
+        "label": "Laughter",
+        "score": 0.1306423544883728
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1215277761220932
+      }
+    ],
+    "best_positive_rank": 4,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0564.npz",
+    "mae_vs_fp32": 0.004039987921714783,
+    "max_window_abs_vs_fp32": 0.632239818572998,
+    "worst_time_seconds": 4.0,
+    "worst_class": "Crying, sobbing",
+    "fp32_top5": [
+      {
+        "label": "Laughter",
+        "score": 0.27127933502197266
+      },
+      {
+        "label": "Giggle",
+        "score": 0.17690923810005188
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1504700481891632
+      },
+      {
+        "label": "Belly laugh",
+        "score": 0.1257297843694687
+      },
+      {
+        "label": "Speech",
+        "score": 0.11472129821777344
+      }
+    ],
+    "timeline": "figures/QAT_trained_INT8-error-3.png"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 486,
+    "dataset": "FSD50K",
+    "source_id": "330035",
+    "source_url": "https://freesound.org/s/330035/",
+    "expected": [
+      "Bass drum",
+      "Keyboard (musical)",
+      "Musical instrument",
+      "Music",
+      "Drum",
+      "Percussion"
+    ],
+    "top5": [
+      {
+        "label": "Pulse",
+        "score": 0.5546875
+      },
+      {
+        "label": "Heart sounds, heartbeat",
+        "score": 0.4453125
+      },
+      {
+        "label": "Heart murmur",
+        "score": 0.28515625
+      },
+      {
+        "label": "Music",
+        "score": 0.28515625
+      },
+      {
+        "label": "Sine wave",
+        "score": 0.2421875
+      }
+    ],
+    "best_positive_rank": 4,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0486.npz",
+    "mae_vs_fp32": 0.008386372588574886,
+    "max_window_abs_vs_fp32": 0.6073469519615173,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.8925032019615173
+      },
+      {
+        "label": "Drum machine",
+        "score": 0.07951156049966812
+      },
+      {
+        "label": "Synthesizer",
+        "score": 0.05661943554878235
+      },
+      {
+        "label": "Electronic music",
+        "score": 0.050314366817474365
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.047759607434272766
+      }
+    ],
+    "timeline": "figures/QAT_trained_INT8-error-4.png"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 316,
+    "dataset": "FSD50K",
+    "source_id": "131642",
+    "source_url": "https://freesound.org/s/131642/",
+    "expected": [
+      "Doorbell",
+      "Door",
+      "Alarm"
+    ],
+    "top5": [
+      {
+        "label": "Tuning fork",
+        "score": 0.32792967557907104
+      },
+      {
+        "label": "Sine wave",
+        "score": 0.294921875
+      },
+      {
+        "label": "Bell",
+        "score": 0.2757812440395355
+      },
+      {
+        "label": "Doorbell",
+        "score": 0.1240234375
+      },
+      {
+        "label": "Silence",
+        "score": 0.12167968600988388
+      }
+    ],
+    "best_positive_rank": 4,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0316.npz",
+    "mae_vs_fp32": 0.002873628167435527,
+    "max_window_abs_vs_fp32": 0.8123136162757874,
+    "worst_time_seconds": 5.0,
+    "worst_class": "Tuning fork",
+    "fp32_top5": [
+      {
+        "label": "Doorbell",
+        "score": 0.16230419278144836
+      },
+      {
+        "label": "Sine wave",
+        "score": 0.15606330335140228
+      },
+      {
+        "label": "Silence",
+        "score": 0.1039496660232544
+      },
+      {
+        "label": "Ding",
+        "score": 0.09697606414556503
+      },
+      {
+        "label": "Ding-dong",
+        "score": 0.0950481966137886
+      }
+    ],
+    "timeline": "figures/QAT_trained_INT8-error-6.png"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 246,
+    "dataset": "FSD50K",
+    "source_id": "154835",
+    "source_url": "https://freesound.org/s/154835/",
+    "expected": [
+      "Chirp, tweet",
+      "Traffic noise, roadway noise",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Wild animals",
+      "Animal",
+      "Motor vehicle (road)",
+      "Vehicle"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.3385416567325592
+      },
+      {
+        "label": "Environmental noise",
+        "score": 0.1125372052192688
+      },
+      {
+        "label": "Outside, rural or natural",
+        "score": 0.1001674085855484
+      },
+      {
+        "label": "Animal",
+        "score": 0.0704985111951828
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.048363097012043
+      }
+    ],
+    "best_positive_rank": 4,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0246.npz",
+    "mae_vs_fp32": 0.002976281102746725,
+    "max_window_abs_vs_fp32": 0.5550942420959473,
+    "worst_time_seconds": 18.5,
+    "worst_class": "Silence",
+    "fp32_top5": [
+      {
+        "label": "Animal",
+        "score": 0.1696881800889969
+      },
+      {
+        "label": "Silence",
+        "score": 0.16513216495513916
+      },
+      {
+        "label": "Bird",
+        "score": 0.14064161479473114
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.13165365159511566
+      },
+      {
+        "label": "Environmental noise",
+        "score": 0.128712996840477
+      }
+    ],
+    "timeline": "figures/QAT_trained_INT8-error-7.png"
+  },
+  {
+    "model": "QAT_trained_INT8",
+    "source_index": 272,
+    "dataset": "FSD50K",
+    "source_id": "56720",
+    "source_url": "https://freesound.org/s/56720/",
+    "expected": [
+      "Skateboard",
+      "Bird vocalization, bird call, bird song",
+      "Vehicle",
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "top5": [
+      {
+        "label": "Chop",
+        "score": 0.3359375
+      },
+      {
+        "label": "Wood",
+        "score": 0.203125
+      },
+      {
+        "label": "Skateboard",
+        "score": 0.0625
+      },
+      {
+        "label": "Outside, rural or natural",
+        "score": 0.0625
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.0390625
+      }
+    ],
+    "best_positive_rank": 3,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0272.npz",
+    "mae_vs_fp32": 0.0017054214840754867,
+    "max_window_abs_vs_fp32": 0.43387287855148315,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Skateboard",
+    "fp32_top5": [
+      {
+        "label": "Skateboard",
+        "score": 0.49637287855148315
+      },
+      {
+        "label": "Chop",
+        "score": 0.21093448996543884
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.12559756636619568
+      },
+      {
+        "label": "Wood",
+        "score": 0.11488622426986694
+      },
+      {
+        "label": "Outside, rural or natural",
+        "score": 0.061671338975429535
+      }
+    ],
+    "timeline": "figures/QAT_trained_INT8-error-10.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 460,
+    "dataset": "FSD50K",
+    "source_id": "407597",
+    "source_url": "https://freesound.org/s/407597/",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Drone",
+        "score": 0.005179142579436302
+      },
+      {
+        "label": "Speech",
+        "score": 2.899079663620796e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861306272616275e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962864726600131e-11
+      }
+    ],
+    "best_positive_rank": 409,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0460.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Drone",
+        "score": 0.005179142579436302
+      },
+      {
+        "label": "Speech",
+        "score": 2.899079663620796e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861306272616275e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962864726600131e-11
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-1.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 547,
+    "dataset": "ESC-50",
+    "source_id": "160036",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-160036-B-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.30076444149017334
+      },
+      {
+        "label": "Music",
+        "score": 0.06855835020542145
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484652906656265
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.03916747123003006
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.031966596841812134
+      }
+    ],
+    "best_positive_rank": 401,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0547.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.30076444149017334
+      },
+      {
+        "label": "Music",
+        "score": 0.06855835020542145
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484652906656265
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.03916747123003006
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.031966596841812134
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-2.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 549,
+    "dataset": "ESC-50",
+    "source_id": "191497",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-191497-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.36175817251205444
+      },
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777990341186523
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004797279834747
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541313469409943
+      }
+    ],
+    "best_positive_rank": 344,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0549.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.36175817251205444
+      },
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777990341186523
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004797279834747
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541313469409943
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-3.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 548,
+    "dataset": "ESC-50",
+    "source_id": "177779",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-177779-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.21964824199676514
+      },
+      {
+        "label": "Silence",
+        "score": 0.12451475113630295
+      },
+      {
+        "label": "Engine",
+        "score": 0.0722159743309021
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06811211258172989
+      },
+      {
+        "label": "Fart",
+        "score": 0.06774205714464188
+      }
+    ],
+    "best_positive_rank": 212,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0548.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.21964824199676514
+      },
+      {
+        "label": "Silence",
+        "score": 0.12451475113630295
+      },
+      {
+        "label": "Engine",
+        "score": 0.0722159743309021
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06811211258172989
+      },
+      {
+        "label": "Fart",
+        "score": 0.06774205714464188
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-6.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 299,
+    "dataset": "FSD50K",
+    "source_id": "426769",
+    "source_url": "https://freesound.org/s/426769/",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3743339776992798
+      },
+      {
+        "label": "Bird",
+        "score": 0.30126217007637024
+      },
+      {
+        "label": "Animal",
+        "score": 0.2833781838417053
+      },
+      {
+        "label": "Pigeon, dove",
+        "score": 0.2818983495235443
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.2758810520172119
+      }
+    ],
+    "best_positive_rank": 208,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0299.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.3743339776992798
+      },
+      {
+        "label": "Bird",
+        "score": 0.30126217007637024
+      },
+      {
+        "label": "Animal",
+        "score": 0.2833781838417053
+      },
+      {
+        "label": "Pigeon, dove",
+        "score": 0.2818983495235443
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.2758810520172119
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-7.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 470,
+    "dataset": "FSD50K",
+    "source_id": "33853",
+    "source_url": "https://freesound.org/s/33853/",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.8225980401039124
+      },
+      {
+        "label": "Music",
+        "score": 0.7913296818733215
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.21632230281829834
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.2100214809179306
+      },
+      {
+        "label": "Guitar",
+        "score": 0.08740103244781494
+      }
+    ],
+    "best_positive_rank": 196,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0470.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.8225980401039124
+      },
+      {
+        "label": "Music",
+        "score": 0.7913296818733215
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.21632230281829834
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.2100214809179306
+      },
+      {
+        "label": "Guitar",
+        "score": 0.08740103244781494
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-8.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 317,
+    "dataset": "FSD50K",
+    "source_id": "352987",
+    "source_url": "https://freesound.org/s/352987/",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.6943759322166443
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.0751071646809578
+      },
+      {
+        "label": "Music",
+        "score": 0.060743652284145355
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05864763632416725
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05834176391363144
+      }
+    ],
+    "best_positive_rank": 187,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0317.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.6943759322166443
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.0751071646809578
+      },
+      {
+        "label": "Music",
+        "score": 0.060743652284145355
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05864763632416725
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05834176391363144
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-9.png"
+  },
+  {
+    "model": "extended_fp32",
+    "source_index": 291,
+    "dataset": "FSD50K",
+    "source_id": "133823",
+    "source_url": "https://freesound.org/s/133823/",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.38442718982696533
+      },
+      {
+        "label": "Drone",
+        "score": 0.2568589150905609
+      },
+      {
+        "label": "Door",
+        "score": 0.09371336549520493
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08049985766410828
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07796522974967957
+      }
+    ],
+    "best_positive_rank": 160,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0291.npz",
+    "mae_vs_fp32": 0.0,
+    "max_window_abs_vs_fp32": 0.0,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.38442718982696533
+      },
+      {
+        "label": "Drone",
+        "score": 0.2568589150905609
+      },
+      {
+        "label": "Door",
+        "score": 0.09371336549520493
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08049985766410828
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07796522974967957
+      }
+    ],
+    "timeline": "figures/extended_fp32-error-10.png"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 57,
+    "dataset": "FSD50K",
+    "source_id": "186147",
+    "source_url": "https://freesound.org/s/186147/",
+    "expected": [
+      "Computer keyboard",
+      "Speech",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3268229067325592
+      },
+      {
+        "label": "Scrape",
+        "score": 0.1712239533662796
+      },
+      {
+        "label": "Crackle",
+        "score": 0.1618923544883728
+      },
+      {
+        "label": "Rattle",
+        "score": 0.1475694477558136
+      },
+      {
+        "label": "Keys jangling",
+        "score": 0.1421440988779068
+      }
+    ],
+    "best_positive_rank": 23,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0057.npz",
+    "mae_vs_fp32": 0.008348382078111172,
+    "max_window_abs_vs_fp32": 0.9205487966537476,
+    "worst_time_seconds": 4.0,
+    "worst_class": "Typing",
+    "fp32_top5": [
+      {
+        "label": "Typing",
+        "score": 0.5167796611785889
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.4402656555175781
+      },
+      {
+        "label": "Drone",
+        "score": 0.13252797722816467
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.09710311889648438
+      },
+      {
+        "label": "Chewing, mastication",
+        "score": 0.05377707630395889
+      }
+    ],
+    "timeline": "figures/extended_int8-error-2.png"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 252,
+    "dataset": "FSD50K",
+    "source_id": "188041",
+    "source_url": "https://freesound.org/s/188041/",
+    "expected": [
+      "Crow",
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.390625
+      },
+      {
+        "label": "Groan",
+        "score": 0.37890625
+      },
+      {
+        "label": "Screaming",
+        "score": 0.34765625
+      },
+      {
+        "label": "Sound effect",
+        "score": 0.24609375
+      },
+      {
+        "label": "Whack, thwack",
+        "score": 0.234375
+      }
+    ],
+    "best_positive_rank": 17,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0252.npz",
+    "mae_vs_fp32": 0.01362514402717352,
+    "max_window_abs_vs_fp32": 0.8587850332260132,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Crow",
+    "fp32_top5": [
+      {
+        "label": "Crow",
+        "score": 0.9212850332260132
+      },
+      {
+        "label": "Caw",
+        "score": 0.7567992806434631
+      },
+      {
+        "label": "Animal",
+        "score": 0.635886013507843
+      },
+      {
+        "label": "Bird",
+        "score": 0.5798669457435608
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.5231437683105469
+      }
+    ],
+    "timeline": "figures/extended_int8-error-3.png"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 58,
+    "dataset": "FSD50K",
+    "source_id": "407709",
+    "source_url": "https://freesound.org/s/407709/",
+    "expected": [
+      "Typewriter",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3947482705116272
+      },
+      {
+        "label": "Coin (dropping)",
+        "score": 0.29412615299224854
+      },
+      {
+        "label": "Camera",
+        "score": 0.28696468472480774
+      },
+      {
+        "label": "Keys jangling",
+        "score": 0.2235243022441864
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.21889467537403107
+      }
+    ],
+    "best_positive_rank": 10,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0058.npz",
+    "mae_vs_fp32": 0.00917725544422865,
+    "max_window_abs_vs_fp32": 0.9847537279129028,
+    "worst_time_seconds": 3.0,
+    "worst_class": "Typewriter",
+    "fp32_top5": [
+      {
+        "label": "Typing",
+        "score": 0.7185301780700684
+      },
+      {
+        "label": "Typewriter",
+        "score": 0.6834200620651245
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.29320216178894043
+      },
+      {
+        "label": "Drone",
+        "score": 0.08989065140485764
+      },
+      {
+        "label": "Camera",
+        "score": 0.07275953143835068
+      }
+    ],
+    "timeline": "figures/extended_int8-error-5.png"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 41,
+    "dataset": "FSD50K",
+    "source_id": "424752",
+    "source_url": "https://freesound.org/s/424752/",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Patter",
+        "score": 0.2841145694255829
+      },
+      {
+        "label": "Rodents, rats, mice",
+        "score": 0.2822916805744171
+      },
+      {
+        "label": "Scrape",
+        "score": 0.25442707538604736
+      },
+      {
+        "label": "Scissors",
+        "score": 0.24062499403953552
+      },
+      {
+        "label": "Scratch",
+        "score": 0.2291666716337204
+      }
+    ],
+    "best_positive_rank": 10,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0041.npz",
+    "mae_vs_fp32": 0.008926481008529663,
+    "max_window_abs_vs_fp32": 0.9405926465988159,
+    "worst_time_seconds": 5.5,
+    "worst_class": "Typing",
+    "fp32_top5": [
+      {
+        "label": "Typing",
+        "score": 0.6653363108634949
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.5974853038787842
+      },
+      {
+        "label": "Crumpling, crinkling",
+        "score": 0.14180544018745422
+      },
+      {
+        "label": "Tearing",
+        "score": 0.09739645570516586
+      },
+      {
+        "label": "Scratch",
+        "score": 0.0842554047703743
+      }
+    ],
+    "timeline": "figures/extended_int8-error-6.png"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 61,
+    "dataset": "FSD50K",
+    "source_id": "99692",
+    "source_url": "https://freesound.org/s/99692/",
+    "expected": [
+      "Typewriter",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3171258270740509
+      },
+      {
+        "label": "Camera",
+        "score": 0.29430508613586426
+      },
+      {
+        "label": "Keys jangling",
+        "score": 0.2922491729259491
+      },
+      {
+        "label": "Coin (dropping)",
+        "score": 0.28207236528396606
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.2568873465061188
+      }
+    ],
+    "best_positive_rank": 7,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0061.npz",
+    "mae_vs_fp32": 0.0076864371076226234,
+    "max_window_abs_vs_fp32": 0.9422512054443359,
+    "worst_time_seconds": 7.0,
+    "worst_class": "Typewriter",
+    "fp32_top5": [
+      {
+        "label": "Typewriter",
+        "score": 0.8528405427932739
+      },
+      {
+        "label": "Typing",
+        "score": 0.8230487704277039
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.23149482905864716
+      },
+      {
+        "label": "Camera",
+        "score": 0.12750351428985596
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.10757236927747726
+      }
+    ],
+    "timeline": "figures/extended_int8-error-8.png"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 43,
+    "dataset": "FSD50K",
+    "source_id": "146771",
+    "source_url": "https://freesound.org/s/146771/",
+    "expected": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3016493022441864
+      },
+      {
+        "label": "Rodents, rats, mice",
+        "score": 0.2237413227558136
+      },
+      {
+        "label": "Rattle",
+        "score": 0.2087673544883728
+      },
+      {
+        "label": "Patter",
+        "score": 0.1946614533662796
+      },
+      {
+        "label": "Coin (dropping)",
+        "score": 0.1786024272441864
+      }
+    ],
+    "best_positive_rank": 7,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0043.npz",
+    "mae_vs_fp32": 0.012766440398991108,
+    "max_window_abs_vs_fp32": 0.9066001772880554,
+    "worst_time_seconds": 4.0,
+    "worst_class": "Typing",
+    "fp32_top5": [
+      {
+        "label": "Typing",
+        "score": 0.7372488379478455
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.6763546466827393
+      },
+      {
+        "label": "Clip-clop",
+        "score": 0.10115574300289154
+      },
+      {
+        "label": "Drone",
+        "score": 0.08816549181938171
+      },
+      {
+        "label": "Horse",
+        "score": 0.07650735974311829
+      }
+    ],
+    "timeline": "figures/extended_int8-error-9.png"
+  },
+  {
+    "model": "extended_int8",
+    "source_index": 72,
+    "dataset": "FSD50K",
+    "source_id": "62458",
+    "source_url": "https://freesound.org/s/62458/",
+    "expected": [
+      "Computer keyboard",
+      "Sigh",
+      "Speech",
+      "Typing"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.2939453125
+      },
+      {
+        "label": "Keys jangling",
+        "score": 0.15869140625
+      },
+      {
+        "label": "Crackle",
+        "score": 0.1484375
+      },
+      {
+        "label": "Fire",
+        "score": 0.13623046875
+      },
+      {
+        "label": "Scrape",
+        "score": 0.1005859375
+      }
+    ],
+    "best_positive_rank": 6,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0072.npz",
+    "mae_vs_fp32": 0.006375329568982124,
+    "max_window_abs_vs_fp32": 0.8791458606719971,
+    "worst_time_seconds": 2.0,
+    "worst_class": "Typing",
+    "fp32_top5": [
+      {
+        "label": "Typing",
+        "score": 0.480756551027298
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.42775750160217285
+      },
+      {
+        "label": "Crumpling, crinkling",
+        "score": 0.0899638682603836
+      },
+      {
+        "label": "Drone",
+        "score": 0.08364344388246536
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07961216568946838
+      }
+    ],
+    "timeline": "figures/extended_int8-error-10.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 460,
+    "dataset": "FSD50K",
+    "source_id": "407597",
+    "source_url": "https://freesound.org/s/407597/",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Drone",
+        "score": 0.005176899489015341
+      },
+      {
+        "label": "Speech",
+        "score": 2.945879714388866e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.573311222586199e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1489974770240163e-11
+      }
+    ],
+    "best_positive_rank": 409,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0460.npz",
+    "mae_vs_fp32": 9.136497669537391e-10,
+    "max_window_abs_vs_fp32": 1.0936346370726824e-05,
+    "worst_time_seconds": 12.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Drone",
+        "score": 0.005179142579436302
+      },
+      {
+        "label": "Speech",
+        "score": 2.899079663620796e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861306272616275e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962864726600131e-11
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-1.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 547,
+    "dataset": "ESC-50",
+    "source_id": "160036",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-160036-B-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3007809817790985
+      },
+      {
+        "label": "Music",
+        "score": 0.06804072856903076
+      },
+      {
+        "label": "Speech",
+        "score": 0.0466085709631443
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.03904333710670471
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.03212519362568855
+      }
+    ],
+    "best_positive_rank": 401,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0547.npz",
+    "mae_vs_fp32": 1.2036603038723115e-05,
+    "max_window_abs_vs_fp32": 0.001964181661605835,
+    "worst_time_seconds": 1.0,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.30076444149017334
+      },
+      {
+        "label": "Music",
+        "score": 0.06855835020542145
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484652906656265
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.03916747123003006
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.031966596841812134
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-2.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 549,
+    "dataset": "ESC-50",
+    "source_id": "191497",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-191497-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3618912696838379
+      },
+      {
+        "label": "Crying, sobbing",
+        "score": 0.1879705786705017
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15017946064472198
+      },
+      {
+        "label": "Breathing",
+        "score": 0.12607985734939575
+      },
+      {
+        "label": "Snoring",
+        "score": 0.125528484582901
+      }
+    ],
+    "best_positive_rank": 344,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0549.npz",
+    "mae_vs_fp32": 2.2555477698915638e-05,
+    "max_window_abs_vs_fp32": 0.00629560649394989,
+    "worst_time_seconds": 1.5,
+    "worst_class": "Crow",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.36175817251205444
+      },
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777990341186523
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004797279834747
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541313469409943
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-3.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 548,
+    "dataset": "ESC-50",
+    "source_id": "177779",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-177779-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.21985408663749695
+      },
+      {
+        "label": "Silence",
+        "score": 0.12454148381948471
+      },
+      {
+        "label": "Engine",
+        "score": 0.07207603007555008
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06835170090198517
+      },
+      {
+        "label": "Fart",
+        "score": 0.0679231807589531
+      }
+    ],
+    "best_positive_rank": 211,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0548.npz",
+    "mae_vs_fp32": 1.0051973731606267e-05,
+    "max_window_abs_vs_fp32": 0.00153428316116333,
+    "worst_time_seconds": 1.0,
+    "worst_class": "Fart",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.21964824199676514
+      },
+      {
+        "label": "Silence",
+        "score": 0.12451475113630295
+      },
+      {
+        "label": "Engine",
+        "score": 0.0722159743309021
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.06811211258172989
+      },
+      {
+        "label": "Fart",
+        "score": 0.06774205714464188
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-6.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 299,
+    "dataset": "FSD50K",
+    "source_id": "426769",
+    "source_url": "https://freesound.org/s/426769/",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3749924600124359
+      },
+      {
+        "label": "Bird",
+        "score": 0.29910531640052795
+      },
+      {
+        "label": "Animal",
+        "score": 0.2818884551525116
+      },
+      {
+        "label": "Pigeon, dove",
+        "score": 0.2798660099506378
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.2741260826587677
+      }
+    ],
+    "best_positive_rank": 207,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0299.npz",
+    "mae_vs_fp32": 2.372992821619846e-05,
+    "max_window_abs_vs_fp32": 0.002156853675842285,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Bird",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.3743339776992798
+      },
+      {
+        "label": "Bird",
+        "score": 0.30126217007637024
+      },
+      {
+        "label": "Animal",
+        "score": 0.2833781838417053
+      },
+      {
+        "label": "Pigeon, dove",
+        "score": 0.2818983495235443
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.2758810520172119
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-7.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 470,
+    "dataset": "FSD50K",
+    "source_id": "33853",
+    "source_url": "https://freesound.org/s/33853/",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.8227917551994324
+      },
+      {
+        "label": "Music",
+        "score": 0.7896242737770081
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.21544180810451508
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.20980288088321686
+      },
+      {
+        "label": "Guitar",
+        "score": 0.08700548857450485
+      }
+    ],
+    "best_positive_rank": 196,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0470.npz",
+    "mae_vs_fp32": 1.1821497537312098e-05,
+    "max_window_abs_vs_fp32": 0.002312183380126953,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.8225980401039124
+      },
+      {
+        "label": "Music",
+        "score": 0.7913296818733215
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.21632230281829834
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.2100214809179306
+      },
+      {
+        "label": "Guitar",
+        "score": 0.08740103244781494
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-8.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 317,
+    "dataset": "FSD50K",
+    "source_id": "352987",
+    "source_url": "https://freesound.org/s/352987/",
+    "expected": [
+      "Squeak",
+      "Door"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.6946573853492737
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.0752810686826706
+      },
+      {
+        "label": "Music",
+        "score": 0.060602348297834396
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05892614647746086
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05857956409454346
+      }
+    ],
+    "best_positive_rank": 187,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0317.npz",
+    "mae_vs_fp32": 2.2259568140725605e-05,
+    "max_window_abs_vs_fp32": 0.007554411888122559,
+    "worst_time_seconds": 6.0,
+    "worst_class": "Crying, sobbing",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.6943759322166443
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.0751071646809578
+      },
+      {
+        "label": "Music",
+        "score": 0.060743652284145355
+      },
+      {
+        "label": "Motorboat, speedboat",
+        "score": 0.05864763632416725
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.05834176391363144
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-9.png"
+  },
+  {
+    "model": "extended_fp16",
+    "source_index": 291,
+    "dataset": "FSD50K",
+    "source_id": "133823",
+    "source_url": "https://freesound.org/s/133823/",
+    "expected": [
+      "Cupboard open or close"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.38455021381378174
+      },
+      {
+        "label": "Drone",
+        "score": 0.25657036900520325
+      },
+      {
+        "label": "Door",
+        "score": 0.09402406960725784
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08011996746063232
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07844256609678268
+      }
+    ],
+    "best_positive_rank": 160,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0291.npz",
+    "mae_vs_fp32": 1.1650905435089953e-05,
+    "max_window_abs_vs_fp32": 0.0023587942123413086,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Inside, small room",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.38442718982696533
+      },
+      {
+        "label": "Drone",
+        "score": 0.2568589150905609
+      },
+      {
+        "label": "Door",
+        "score": 0.09371336549520493
+      },
+      {
+        "label": "Percussion",
+        "score": 0.08049985766410828
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.07796522974967957
+      }
+    ],
+    "timeline": "figures/extended_fp16-error-10.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 533,
+    "dataset": "ESC-50",
+    "source_id": "72195",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-72195-B-37.wav",
+    "expected": [
+      "Alarm clock"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.7150946855545044
+      },
+      {
+        "label": "Alarm clock",
+        "score": 0.6798468828201294
+      },
+      {
+        "label": "Alarm",
+        "score": 0.3875291645526886
+      },
+      {
+        "label": "Ringtone",
+        "score": 0.1490071564912796
+      },
+      {
+        "label": "Beep, bleep",
+        "score": 0.1480000764131546
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0533.npz",
+    "mae_vs_fp32": 0.00033333932515233755,
+    "max_window_abs_vs_fp32": 0.17106157541275024,
+    "worst_time_seconds": 0.5,
+    "worst_class": "Alarm clock",
+    "fp32_top5": [
+      {
+        "label": "Alarm clock",
+        "score": 0.720649003982544
+      },
+      {
+        "label": "Drone",
+        "score": 0.7173737287521362
+      },
+      {
+        "label": "Alarm",
+        "score": 0.40457701683044434
+      },
+      {
+        "label": "Beep, bleep",
+        "score": 0.1751827746629715
+      },
+      {
+        "label": "Telephone",
+        "score": 0.15545780956745148
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-1.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 484,
+    "dataset": "FSD50K",
+    "source_id": "52347",
+    "source_url": "https://freesound.org/s/52347/",
+    "expected": [
+      "Electric guitar",
+      "Strum",
+      "Guitar",
+      "Plucked string instrument",
+      "Musical instrument",
+      "Music"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.5840021967887878
+      },
+      {
+        "label": "Music",
+        "score": 0.5839970707893372
+      },
+      {
+        "label": "Guitar",
+        "score": 0.0761210098862648
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.06764984130859375
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.05685170367360115
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0484.npz",
+    "mae_vs_fp32": 0.000266170158283785,
+    "max_window_abs_vs_fp32": 0.08125251531600952,
+    "worst_time_seconds": 2.0,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.5985252261161804
+      },
+      {
+        "label": "Drone",
+        "score": 0.5619478821754456
+      },
+      {
+        "label": "Guitar",
+        "score": 0.0836738646030426
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.07440520077943802
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.05785149708390236
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-2.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 390,
+    "dataset": "FSD50K",
+    "source_id": "120010",
+    "source_url": "https://freesound.org/s/120010/",
+    "expected": [
+      "Bicycle bell",
+      "Bicycle",
+      "Vehicle",
+      "Alarm",
+      "Bell"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.7817476987838745
+      },
+      {
+        "label": "Bicycle bell",
+        "score": 0.7557701468467712
+      },
+      {
+        "label": "Ding",
+        "score": 0.30511239171028137
+      },
+      {
+        "label": "Telephone",
+        "score": 0.2795011103153229
+      },
+      {
+        "label": "Bell",
+        "score": 0.26486676931381226
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0390.npz",
+    "mae_vs_fp32": 0.0005735036684200168,
+    "max_window_abs_vs_fp32": 0.22939327359199524,
+    "worst_time_seconds": 2.5,
+    "worst_class": "Bell",
+    "fp32_top5": [
+      {
+        "label": "Bicycle bell",
+        "score": 0.7753741145133972
+      },
+      {
+        "label": "Drone",
+        "score": 0.774086594581604
+      },
+      {
+        "label": "Ding",
+        "score": 0.3216387927532196
+      },
+      {
+        "label": "Telephone",
+        "score": 0.30260416865348816
+      },
+      {
+        "label": "Telephone bell ringing",
+        "score": 0.2531672716140747
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-3.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 547,
+    "dataset": "ESC-50",
+    "source_id": "160036",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-160036-B-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3097940981388092
+      },
+      {
+        "label": "Music",
+        "score": 0.0650363489985466
+      },
+      {
+        "label": "Speech",
+        "score": 0.0510898157954216
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.0375874824821949
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.0340643972158432
+      }
+    ],
+    "best_positive_rank": 452,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0547.npz",
+    "mae_vs_fp32": 0.0002676282892934978,
+    "max_window_abs_vs_fp32": 0.03810796141624451,
+    "worst_time_seconds": 2.5,
+    "worst_class": "Animal",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.30076444149017334
+      },
+      {
+        "label": "Music",
+        "score": 0.06855835020542145
+      },
+      {
+        "label": "Speech",
+        "score": 0.046484652906656265
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.03916747123003006
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.031966596841812134
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-4.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 298,
+    "dataset": "FSD50K",
+    "source_id": "206143",
+    "source_url": "https://freesound.org/s/206143/",
+    "expected": [
+      "Drawer open or close"
+    ],
+    "top5": [
+      {
+        "label": "Sewing machine",
+        "score": 0.7451324462890625
+      },
+      {
+        "label": "Drone",
+        "score": 0.6663665771484375
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.41314697265625
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.152557373046875
+      },
+      {
+        "label": "Printer",
+        "score": 0.0940093994140625
+      }
+    ],
+    "best_positive_rank": 411,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0298.npz",
+    "mae_vs_fp32": 0.00019414220878388733,
+    "max_window_abs_vs_fp32": 0.03119570016860962,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Sewing machine",
+    "fp32_top5": [
+      {
+        "label": "Sewing machine",
+        "score": 0.7704907059669495
+      },
+      {
+        "label": "Drone",
+        "score": 0.652239203453064
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.42194387316703796
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.16092368960380554
+      },
+      {
+        "label": "Printer",
+        "score": 0.09197945892810822
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-5.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 460,
+    "dataset": "FSD50K",
+    "source_id": "407597",
+    "source_url": "https://freesound.org/s/407597/",
+    "expected": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.999969482421875
+      },
+      {
+        "label": "Drone",
+        "score": 0.017445068806409836
+      },
+      {
+        "label": "Speech",
+        "score": 7.324219041038305e-05
+      },
+      {
+        "label": "Child speech, kid speaking",
+        "score": 3.0517578125e-05
+      },
+      {
+        "label": "Conversation",
+        "score": 3.0517578125e-05
+      }
+    ],
+    "best_positive_rank": 401,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0460.npz",
+    "mae_vs_fp32": 3.054437547689304e-05,
+    "max_window_abs_vs_fp32": 0.00042704999214038253,
+    "worst_time_seconds": 12.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Silence",
+        "score": 0.9999997019767761
+      },
+      {
+        "label": "Drone",
+        "score": 0.005179142579436302
+      },
+      {
+        "label": "Speech",
+        "score": 2.899079663620796e-05
+      },
+      {
+        "label": "Music",
+        "score": 7.861306272616275e-08
+      },
+      {
+        "label": "Narration, monologue",
+        "score": 1.1962864726600131e-11
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-6.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 470,
+    "dataset": "FSD50K",
+    "source_id": "33853",
+    "source_url": "https://freesound.org/s/33853/",
+    "expected": [
+      "Dishes, pots, and pans"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.8228963017463684
+      },
+      {
+        "label": "Music",
+        "score": 0.7798258662223816
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.20367431640625
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.1965433806180954
+      },
+      {
+        "label": "Zither",
+        "score": 0.08447265625
+      }
+    ],
+    "best_positive_rank": 379,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0470.npz",
+    "mae_vs_fp32": 0.00019973177404608577,
+    "max_window_abs_vs_fp32": 0.02768993377685547,
+    "worst_time_seconds": 0.5,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.8225980401039124
+      },
+      {
+        "label": "Music",
+        "score": 0.7913296818733215
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.21632230281829834
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.2100214809179306
+      },
+      {
+        "label": "Guitar",
+        "score": 0.08740103244781494
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-8.png"
+  },
+  {
+    "model": "extended_int16x8",
+    "source_index": 549,
+    "dataset": "ESC-50",
+    "source_id": "191497",
+    "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-191497-A-33.wav",
+    "expected": [
+      "Squeak"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.367431640625
+      },
+      {
+        "label": "Crying, sobbing",
+        "score": 0.1926710307598114
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.1545071005821228
+      },
+      {
+        "label": "Breathing",
+        "score": 0.1187540665268898
+      },
+      {
+        "label": "Snoring",
+        "score": 0.117767333984375
+      }
+    ],
+    "best_positive_rank": 345,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0549.npz",
+    "mae_vs_fp32": 0.00039738183841109276,
+    "max_window_abs_vs_fp32": 0.08766564726829529,
+    "worst_time_seconds": 2.5,
+    "worst_class": "Babbling",
+    "fp32_top5": [
+      {
+        "label": "Drone",
+        "score": 0.36175817251205444
+      },
+      {
+        "label": "Crying, sobbing",
+        "score": 0.18777990341186523
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.15004797279834747
+      },
+      {
+        "label": "Breathing",
+        "score": 0.125912606716156
+      },
+      {
+        "label": "Snoring",
+        "score": 0.12541313469409943
+      }
+    ],
+    "timeline": "figures/extended_int16x8-error-9.png"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 486,
+    "dataset": "FSD50K",
+    "source_id": "330035",
+    "source_url": "https://freesound.org/s/330035/",
+    "expected": [
+      "Bass drum",
+      "Keyboard (musical)",
+      "Musical instrument",
+      "Music",
+      "Drum",
+      "Percussion"
+    ],
+    "top5": [
+      {
+        "label": "Pulse",
+        "score": 0.5390625
+      },
+      {
+        "label": "Heart sounds, heartbeat",
+        "score": 0.34765625
+      },
+      {
+        "label": "Hum",
+        "score": 0.34765625
+      },
+      {
+        "label": "Drone",
+        "score": 0.28125
+      },
+      {
+        "label": "Music",
+        "score": 0.22265625
+      }
+    ],
+    "best_positive_rank": 5,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0486.npz",
+    "mae_vs_fp32": 0.008737023919820786,
+    "max_window_abs_vs_fp32": 0.6698469519615173,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.8925032019615173
+      },
+      {
+        "label": "Drone",
+        "score": 0.28184759616851807
+      },
+      {
+        "label": "Drum machine",
+        "score": 0.07951203733682632
+      },
+      {
+        "label": "Synthesizer",
+        "score": 0.05661943554878235
+      },
+      {
+        "label": "Electronic music",
+        "score": 0.05031440779566765
+      }
+    ],
+    "timeline": "figures/extended_qat_int8-error-1.png"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 272,
+    "dataset": "FSD50K",
+    "source_id": "56720",
+    "source_url": "https://freesound.org/s/56720/",
+    "expected": [
+      "Skateboard",
+      "Bird vocalization, bird call, bird song",
+      "Vehicle",
+      "Bird",
+      "Wild animals",
+      "Animal"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.3125
+      },
+      {
+        "label": "Chop",
+        "score": 0.25
+      },
+      {
+        "label": "Wood",
+        "score": 0.22265625
+      },
+      {
+        "label": "Outside, rural or natural",
+        "score": 0.1328125
+      },
+      {
+        "label": "Skateboard",
+        "score": 0.1015625
+      }
+    ],
+    "best_positive_rank": 5,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0272.npz",
+    "mae_vs_fp32": 0.0020878424402326345,
+    "max_window_abs_vs_fp32": 0.3948098421096802,
+    "worst_time_seconds": 0.0,
+    "worst_class": "Skateboard",
+    "fp32_top5": [
+      {
+        "label": "Skateboard",
+        "score": 0.4963723421096802
+      },
+      {
+        "label": "Drone",
+        "score": 0.3461730480194092
+      },
+      {
+        "label": "Chop",
+        "score": 0.21093426644802094
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.12559731304645538
+      },
+      {
+        "label": "Wood",
+        "score": 0.11488626897335052
+      }
+    ],
+    "timeline": "figures/extended_qat_int8-error-2.png"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 404,
+    "dataset": "FSD50K",
+    "source_id": "78520",
+    "source_url": "https://freesound.org/s/78520/",
+    "expected": [
+      "Whispering",
+      "Speech"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.2457682341337204
+      },
+      {
+        "label": "Cough",
+        "score": 0.1432291716337204
+      },
+      {
+        "label": "Burping, eructation",
+        "score": 0.140625
+      },
+      {
+        "label": "Speech",
+        "score": 0.1220703125
+      },
+      {
+        "label": "Throat clearing",
+        "score": 0.1051432266831398
+      }
+    ],
+    "best_positive_rank": 4,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0404.npz",
+    "mae_vs_fp32": 0.0047899228520691395,
+    "max_window_abs_vs_fp32": 0.7881816029548645,
+    "worst_time_seconds": 5.0,
+    "worst_class": "Speech",
+    "fp32_top5": [
+      {
+        "label": "Speech",
+        "score": 0.46579065918922424
+      },
+      {
+        "label": "Drone",
+        "score": 0.2536325752735138
+      },
+      {
+        "label": "Burping, eructation",
+        "score": 0.09794977307319641
+      },
+      {
+        "label": "Silence",
+        "score": 0.08368915319442749
+      },
+      {
+        "label": "Cough",
+        "score": 0.04054555669426918
+      }
+    ],
+    "timeline": "figures/extended_qat_int8-error-3.png"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 234,
+    "dataset": "FSD50K",
+    "source_id": "39436",
+    "source_url": "https://freesound.org/s/39436/",
+    "expected": [
+      "Cricket",
+      "Insect",
+      "Wild animals",
+      "Animal"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.7483258843421936
+      },
+      {
+        "label": "Buzz",
+        "score": 0.3761160671710968
+      },
+      {
+        "label": "Insect",
+        "score": 0.3655133843421936
+      },
+      {
+        "label": "Frog",
+        "score": 0.26171875
+      },
+      {
+        "label": "Cricket",
+        "score": 0.2371651828289032
+      }
+    ],
+    "best_positive_rank": 3,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0234.npz",
+    "mae_vs_fp32": 0.014394357800483704,
+    "max_window_abs_vs_fp32": 0.6999735832214355,
+    "worst_time_seconds": 1.5,
+    "worst_class": "Whir",
+    "fp32_top5": [
+      {
+        "label": "Insect",
+        "score": 0.5820202231407166
+      },
+      {
+        "label": "Drone",
+        "score": 0.5583354234695435
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.4364481568336487
+      },
+      {
+        "label": "Frog",
+        "score": 0.419748991727829
+      },
+      {
+        "label": "Cricket",
+        "score": 0.40493249893188477
+      }
+    ],
+    "timeline": "figures/extended_qat_int8-error-7.png"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 516,
+    "dataset": "FSD50K",
+    "source_id": "336398",
+    "source_url": "https://freesound.org/s/336398/",
+    "expected": [
+      "Electric guitar",
+      "Guitar",
+      "Plucked string instrument",
+      "Musical instrument",
+      "Music"
+    ],
+    "top5": [
+      {
+        "label": "Silence",
+        "score": 0.265625
+      },
+      {
+        "label": "Music",
+        "score": 0.2568359375
+      },
+      {
+        "label": "Drone",
+        "score": 0.2275390625
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.142578125
+      },
+      {
+        "label": "Noise",
+        "score": 0.1142578125
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0516.npz",
+    "mae_vs_fp32": 0.0027964573819190264,
+    "max_window_abs_vs_fp32": 0.40051549673080444,
+    "worst_time_seconds": 1.0,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.41629862785339355
+      },
+      {
+        "label": "Silence",
+        "score": 0.25046271085739136
+      },
+      {
+        "label": "Guitar",
+        "score": 0.17170968651771545
+      },
+      {
+        "label": "Plucked string instrument",
+        "score": 0.17058724164962769
+      },
+      {
+        "label": "Drone",
+        "score": 0.14952130615711212
+      }
+    ],
+    "timeline": "figures/extended_qat_int8-error-9.png"
+  },
+  {
+    "model": "extended_qat_int8",
+    "source_index": 507,
+    "dataset": "FSD50K",
+    "source_id": "30862",
+    "source_url": "https://freesound.org/s/30862/",
+    "expected": [
+      "Piano",
+      "Keyboard (musical)",
+      "Musical instrument",
+      "Music"
+    ],
+    "top5": [
+      {
+        "label": "Drone",
+        "score": 0.6011284589767456
+      },
+      {
+        "label": "Music",
+        "score": 0.4900173544883728
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.0763888880610466
+      },
+      {
+        "label": "Silence",
+        "score": 0.0516493059694767
+      },
+      {
+        "label": "Piano",
+        "score": 0.05078125
+      }
+    ],
+    "best_positive_rank": 2,
+    "status": "ambiguous_or_incomplete",
+    "review": "Annotation-based; no independent listening adjudication",
+    "raw_npz": "windows/0507.npz",
+    "mae_vs_fp32": 0.0028813197277486324,
+    "max_window_abs_vs_fp32": 0.609833300113678,
+    "worst_time_seconds": 0.5,
+    "worst_class": "Music",
+    "fp32_top5": [
+      {
+        "label": "Music",
+        "score": 0.7699275016784668
+      },
+      {
+        "label": "Drone",
+        "score": 0.5662458539009094
+      },
+      {
+        "label": "Electric piano",
+        "score": 0.03420403599739075
+      },
+      {
+        "label": "Piano",
+        "score": 0.030026696622371674
+      },
+      {
+        "label": "Musical instrument",
+        "score": 0.029691891744732857
+      }
+    ],
+    "timeline": "figures/extended_qat_int8-error-10.png"
+  }
+]

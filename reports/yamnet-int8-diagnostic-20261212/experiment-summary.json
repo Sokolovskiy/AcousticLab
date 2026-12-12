@@ -1,0 +1,319 @@
+{
+  "int8": {
+    "mae": 0.0038655942771583796,
+    "p95": 0.011029784008860545,
+    "max": 0.8759393692016602,
+    "top5_union_mae": 0.14971575140953064,
+    "top1_agreement": 0.5194805194805194
+  },
+  "official_fp32": {
+    "mae": 3.2968330287985737e-08,
+    "p95": 4.0512531995773315e-08,
+    "max": 7.092952728271484e-05,
+    "top5_union_mae": 1.7541420902489335e-06,
+    "top1_agreement": 1.0
+  },
+  "equalized_fp32": {
+    "mae": 5.018215176733065e-09,
+    "p95": 7.101334631443024e-09,
+    "max": 2.473592758178711e-06,
+    "top5_union_mae": 2.616273491184984e-07,
+    "top1_agreement": 1.0
+  },
+  "weight_bias_shadow": {
+    "mae": 0.0004083160893060267,
+    "p95": 0.0005399157962528938,
+    "max": 0.24882811307907104,
+    "top5_union_mae": 0.022634034976363182,
+    "top1_agreement": 0.9090909090909091
+  },
+  "input_quantization_only": {
+    "mae": 0.000107162821223028,
+    "p95": 0.00013923377264291043,
+    "max": 0.07053747773170471,
+    "top5_union_mae": 0.005711142905056477,
+    "top1_agreement": 0.9545454545454546
+  },
+  "raw_int8": {
+    "mae": 0.004824694711714983,
+    "p95": 0.00996088366955485,
+    "max": 0.9453124403953552,
+    "top5_union_mae": 0.16497159004211426,
+    "top1_agreement": 0.487012987012987
+  },
+  "reference_int8": {
+    "mae": 0.0038636811077594757,
+    "p95": 0.011029784008860545,
+    "max": 0.8759393692016602,
+    "top5_union_mae": 0.14993999898433685,
+    "top1_agreement": 0.5194805194805194
+  },
+  "float_head_on_int8_embedding": {
+    "mae": 0.003901082037323711,
+    "p95": 0.010527395521228923,
+    "max": 0.8729542523251342,
+    "top5_union_mae": 0.15987327500131973,
+    "top1_agreement": 0.5194805194805194
+  },
+  "quantized_float_head_on_int8_embedding": {
+    "mae": 0.0039058117221105588,
+    "p95": 0.010562759250893651,
+    "max": 0.8764375435026327,
+    "top5_union_mae": 0.1597936439868482,
+    "top1_agreement": 0.5194805194805194
+  },
+  "backend_difference": {
+    "mae": 2.1421717519842787e-06,
+    "p95": 0.0,
+    "max": 0.0078125,
+    "top5_union_mae": 2.5299546905444004e-05,
+    "top1_agreement": 1.0
+  },
+  "head_integer_vs_float_same_embedding_and_constants": {
+    "mae": 0.00027464129476057446,
+    "p95": 0.0015448423530850964,
+    "max": 0.007913996163076087,
+    "top5_union_mae": 0.0020796276010174976,
+    "top1_agreement": 0.974025974025974
+  },
+  "raw_vs_bounded": {
+    "mae": 0.002643196377903223,
+    "p95": 0.0078125,
+    "max": 0.30859375,
+    "top5_union_mae": 0.08810078352689743,
+    "top1_agreement": 0.5974025974025974
+  },
+  "frontend_mel_max_abs": 0.0010509490966796875,
+  "input_quantization_mel_max_abs": 0.024233341217041016,
+  "input_outside_range_fraction": 0.0,
+  "input_range": [
+    -6.9306839145720005,
+    5.428227961063385
+  ],
+  "provenance": [
+    {
+      "layer": "equalized_0",
+      "weight_max_error": 0.0025037936866283417,
+      "max_quantization_step": 0.00792206171900034,
+      "bias_max_error": 0.0001260032586287707,
+      "bias_half_step": 0.00019197659275960177
+    },
+    {
+      "layer": "equalized_1",
+      "weight_max_error": 0.00793774425983429,
+      "max_quantization_step": 0.019716907292604446,
+      "bias_max_error": 0.00012801215052604675,
+      "bias_half_step": 0.00019053799042012542
+    },
+    {
+      "layer": "equalized_2",
+      "weight_max_error": 0.006632208824157715,
+      "max_quantization_step": 0.013453951105475426,
+      "bias_max_error": 7.657056266907603e-05,
+      "bias_half_step": 0.00013053395377937704
+    },
+    {
+      "layer": "equalized_3",
+      "weight_max_error": 0.00979236327111721,
+      "max_quantization_step": 0.023968810215592384,
+      "bias_max_error": 0.0001719140273053199,
+      "bias_half_step": 0.00017932023911271244
+    },
+    {
+      "layer": "equalized_4",
+      "weight_max_error": 0.0072312429547309875,
+      "max_quantization_step": 0.01463149394840002,
+      "bias_max_error": 0.00011940189870074391,
+      "bias_half_step": 0.00013160517846699804
+    },
+    {
+      "layer": "equalized_5",
+      "weight_max_error": 0.008653400465846062,
+      "max_quantization_step": 0.018313763663172722,
+      "bias_max_error": 0.0001156774815171957,
+      "bias_half_step": 0.00017256205319426954
+    },
+    {
+      "layer": "equalized_6",
+      "weight_max_error": 0.004994100891053677,
+      "max_quantization_step": 0.010084032081067562,
+      "bias_max_error": 5.628213693853468e-05,
+      "bias_half_step": 7.092635496519506e-05
+    },
+    {
+      "layer": "equalized_7",
+      "weight_max_error": 0.0055790916085243225,
+      "max_quantization_step": 0.012047572992742062,
+      "bias_max_error": 7.16593349352479e-05,
+      "bias_half_step": 8.586162584833801e-05
+    },
+    {
+      "layer": "equalized_8",
+      "weight_max_error": 0.0049109188839793205,
+      "max_quantization_step": 0.009916367009282112,
+      "bias_max_error": 5.659123416990042e-05,
+      "bias_half_step": 7.11733300704509e-05
+    },
+    {
+      "layer": "equalized_9",
+      "weight_max_error": 0.0041597625240683556,
+      "max_quantization_step": 0.01006814930588007,
+      "bias_max_error": 8.768204133957624e-05,
+      "bias_half_step": 9.699026850285009e-05
+    },
+    {
+      "layer": "equalized_10",
+      "weight_max_error": 0.0031750090420246124,
+      "max_quantization_step": 0.0063736578449606895,
+      "bias_max_error": 2.9945746064186096e-05,
+      "bias_half_step": 3.335868677822873e-05
+    },
+    {
+      "layer": "equalized_11",
+      "weight_max_error": 0.00428285077214241,
+      "max_quantization_step": 0.009500902146100998,
+      "bias_max_error": 5.574108217842877e-05,
+      "bias_half_step": 6.928631046321243e-05
+    },
+    {
+      "layer": "equalized_12",
+      "weight_max_error": 0.0038028638809919357,
+      "max_quantization_step": 0.007609451189637184,
+      "bias_max_error": 3.182035288773477e-05,
+      "bias_half_step": 3.8449721614597365e-05
+    },
+    {
+      "layer": "equalized_13",
+      "weight_max_error": 0.003281048499047756,
+      "max_quantization_step": 0.007449866272509098,
+      "bias_max_error": 4.835398431168869e-05,
+      "bias_half_step": 5.366778714233078e-05
+    },
+    {
+      "layer": "equalized_14",
+      "weight_max_error": 0.003113935235887766,
+      "max_quantization_step": 0.0062319389544427395,
+      "bias_max_error": 3.038685827050358e-05,
+      "bias_half_step": 3.2173025829251856e-05
+    },
+    {
+      "layer": "equalized_15",
+      "weight_max_error": 0.003773682750761509,
+      "max_quantization_step": 0.007856183685362339,
+      "bias_max_error": 4.9892289098352194e-05,
+      "bias_half_step": 6.219329225132242e-05
+    },
+    {
+      "layer": "equalized_16",
+      "weight_max_error": 0.013264121487736702,
+      "max_quantization_step": 0.02655073069036007,
+      "bias_max_error": 2.601828600745648e-05,
+      "bias_half_step": 0.00011564950546016917
+    },
+    {
+      "layer": "equalized_17",
+      "weight_max_error": 0.003529635723680258,
+      "max_quantization_step": 0.007316423114389181,
+      "bias_max_error": 8.419624646194279e-05,
+      "bias_half_step": 9.561763727106154e-05
+    },
+    {
+      "layer": "equalized_18",
+      "weight_max_error": 0.004474561661481857,
+      "max_quantization_step": 0.008966917172074318,
+      "bias_max_error": 6.193126318976283e-05,
+      "bias_half_step": 8.310719567816705e-05
+    },
+    {
+      "layer": "equalized_19",
+      "weight_max_error": 0.004999086260795593,
+      "max_quantization_step": 0.014117552898824215,
+      "bias_max_error": 7.088907295837998e-05,
+      "bias_half_step": 0.00017948287131730467
+    },
+    {
+      "layer": "equalized_20",
+      "weight_max_error": 0.0047543589025735855,
+      "max_quantization_step": 0.009528936818242073,
+      "bias_max_error": 6.59347278997302e-05,
+      "bias_half_step": 8.269695536000654e-05
+    },
+    {
+      "layer": "equalized_21",
+      "weight_max_error": 0.14210405945777893,
+      "max_quantization_step": 0.30925583839416504,
+      "bias_max_error": 0.002043571323156357,
+      "bias_half_step": 0.006680632475763559
+    },
+    {
+      "layer": "equalized_22",
+      "weight_max_error": 0.008217189460992813,
+      "max_quantization_step": 0.016547633334994316,
+      "bias_max_error": 0.00014425182598643005,
+      "bias_half_step": 0.00015262434317264706
+    },
+    {
+      "layer": "equalized_23",
+      "weight_max_error": 0.3076791763305664,
+      "max_quantization_step": 0.9710021615028381,
+      "bias_max_error": 0.015197284519672394,
+      "bias_half_step": 0.032571081072092056
+    },
+    {
+      "layer": "equalized_24",
+      "weight_max_error": 0.022670459002256393,
+      "max_quantization_step": 0.04575265571475029,
+      "bias_max_error": 0.0008119288831949234,
+      "bias_half_step": 0.0008616703562438488
+    },
+    {
+      "layer": "equalized_25",
+      "weight_max_error": 0.12783688306808472,
+      "max_quantization_step": 0.2647860646247864,
+      "bias_max_error": 0.001878846436738968,
+      "bias_half_step": 0.003246038220822811
+    },
+    {
+      "layer": "equalized_26",
+      "weight_max_error": 0.10952992737293243,
+      "max_quantization_step": 0.21912647783756256,
+      "bias_max_error": 0.0017057228833436966,
+      "bias_half_step": 0.002265720861032605
+    },
+    {
+      "layer": "dense_2",
+      "weight_max_error": 0.014804359525442123,
+      "max_quantization_step": 0.02960861660540104,
+      "bias_max_error": 0.00029204803286120296,
+      "bias_half_step": 0.00029321646434254944
+    }
+  ],
+  "n_patches": 154,
+  "n_files": 41,
+  "target_classes": {
+    "Speech": {
+      "mae": 0.09985192120075226,
+      "max": 0.8359374403953552
+    },
+    "Music": {
+      "mae": 0.02896753139793873,
+      "max": 0.847560465335846
+    },
+    "Water": {
+      "mae": 0.03639299049973488,
+      "max": 0.7383812069892883
+    },
+    "Bird": {
+      "mae": 0.03446532413363457,
+      "max": 0.7075600624084473
+    },
+    "Bird vocalization, bird call, bird song": {
+      "mae": 0.025143025442957878,
+      "max": 0.8759393692016602
+    },
+    "Environmental noise": {
+      "mae": 0.008502093143761158,
+      "max": 0.4166598320007324
+    }
+  }
+}

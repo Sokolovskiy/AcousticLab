@@ -1,0 +1,17 @@
+{
+  "scope": "All candidate UTF-8 text files; heuristic scan, no guarantee of exhaustive detection",
+  "text_files": 834,
+  "binary_files": 177,
+  "binary_extensions": {
+    ".png": 177
+  },
+  "patterns": [
+    "private_key",
+    "github_token",
+    "aws_access_key",
+    "google_api_key",
+    "credential_assignment"
+  ],
+  "secret_findings": [],
+  "personal_data": "Existing public author/source emails, upstream commit identities and local user paths retained in historical evidence; local sessions excluded. Git author identity uses existing user configuration. No push performed."
+}

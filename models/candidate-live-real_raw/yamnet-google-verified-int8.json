@@ -1,0 +1,14 @@
+{
+  "name": "Google YAMNet live-calibrated INT8 real_raw",
+  "conversion_version": 4,
+  "sha256": "6ee5c3ee24eab75c554eb8859212f743272d522bce6b8a5e6ef931ebce80503a",
+  "bytes": 4045416,
+  "source_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "parameters": 3751369,
+  "calibration_sha256": "b2675d520ff0d7985babc57fcfb189cbb9e4018fb70690aa1cd60a1ebd5088e9",
+  "calibration_patches": 1846,
+  "recipe": "real_raw",
+  "training": false,
+  "fp32_transform_max_abs_error": 0.0,
+  "license": "Apache-2.0 pretrained weights"
+}

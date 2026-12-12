@@ -1,0 +1,1 @@
+{"completed":false,"reason":"Preflight confirmed TF-MOT QuantizeWrapperV2 trainable_weights ignores the wrapper trainable flag for already tracked BN variables. No optimizer steps, no test inference. Fixed by explicit optimizer variable filtering.","optimizer_steps":0,"production_files_unchanged":true}

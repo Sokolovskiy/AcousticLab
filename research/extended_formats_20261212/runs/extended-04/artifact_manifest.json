@@ -1,0 +1,106 @@
+{
+  "status": "EXPERIMENTAL_OFFLINE_ONLY",
+  "automatic_registration": false,
+  "hardware_validated": false,
+  "classes": 522,
+  "drone_index": 521,
+  "class_map": "yamnet_extended_class_map.csv",
+  "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+  "frontend": "src.models.yamnet.patches",
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "thresholds_policy": "No thresholds modified or newly tuned; original .781/.768 Drone diagnostics only",
+  "exports": {
+    "Extended_FP16": {
+      "path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-FP16.tflite",
+      "sha256": "2ec32e4a2c058c6a11a0643bbaf102ea926b0c832d6ce5b44f26acda6e202037",
+      "bytes": 7488500,
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      },
+      "output": {
+        "shape": [
+          1,
+          522
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      },
+      "training_performed": false,
+      "selected_optimizer_steps": 0
+    },
+    "Extended_INT16x8": {
+      "path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-INT16x8.tflite",
+      "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+      "bytes": 4183152,
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "int16",
+        "quantization": [
+          0.00021081439626868814,
+          0
+        ]
+      },
+      "output": {
+        "shape": [
+          1,
+          522
+        ],
+        "dtype": "int16",
+        "quantization": [
+          3.0517578125e-05,
+          0
+        ]
+      },
+      "training_performed": false,
+      "selected_optimizer_steps": 0
+    },
+    "Extended_QAT_INT8": {
+      "path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-QAT-trained-INT8.tflite",
+      "sha256": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871",
+      "bytes": 4050960,
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "int8",
+        "quantization": [
+          0.04731453210115433,
+          18
+        ]
+      },
+      "output": {
+        "shape": [
+          1,
+          522
+        ],
+        "dtype": "int8",
+        "quantization": [
+          0.00390625,
+          -128
+        ]
+      },
+      "training_performed": true,
+      "selected_optimizer_steps": 60
+    }
+  },
+  "untrained_control": "Extended-QAT-untrained-control.tflite; diagnostic only, not a trained candidate"
+}

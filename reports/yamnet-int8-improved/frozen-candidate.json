@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-11T14:35:02.374098+00:00",
+  "selected": {
+    "recipe": "activation_bounded",
+    "model_dir": "C:\\Projects\\AcousticLab\\models\\candidate-live-activation_bounded",
+    "model_sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+    "bytes": 4044176,
+    "threshold": 0.085,
+    "validation_f1": 0.3910623669995089,
+    "validation_precision": 0.4592758731175905,
+    "validation_recall": 0.3404912347379923,
+    "validation_scores_sha256": "ac61c22cf33b8a2dafa5461da3983baf3a1f6e1a301ea3f501d301ebb11a4951",
+    "top5_union_mae": 0.0916006863117218,
+    "all_score_mae": 0.0025345329195261,
+    "top1_agreement": 0.7275636363636364
+  },
+  "source_plan_sha256": "651855e4ab8145844166c912c932aecb9975fa670e8a5f4575b8f5d456834d17",
+  "calibration_sha256": "b2675d520ff0d7985babc57fcfb189cbb9e4018fb70690aa1cd60a1ebd5088e9",
+  "development_sha256": {
+    "ptq-development-results.json": "33c10a52c9846d3c0729ead0ed0bfa8149dd05af2b682a966fa27fa37d0b0424",
+    "convhead-development-results.json": "86d496bd7277e7f32742304e1ce28b29df19cc44537255771a3d73409f647384"
+  },
+  "selection": "Highest validation micro-F1, tie lower Top5-union MAE; no candidate test scores used",
+  "max_model_bytes": 4200000,
+  "script_sha256": "1c4bae07fd596ec9a6082750abe6935889c9976a9ce91a4726df4647f8f8ca9f"
+}

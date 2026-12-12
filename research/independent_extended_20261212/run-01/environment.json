@@ -1,0 +1,16 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "packages": {
+    "numpy": "1.26.4",
+    "tensorflow-intel": "2.15.1",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.6.1",
+    "soundfile": "0.13.1",
+    "pyarrow": "18.1.0"
+  },
+  "plotting": "isolated research deps; plot-requirements.txt",
+  "delegates": "BUILTIN_WITHOUT_DEFAULT_DELEGATES",
+  "threads_per_interpreter": 2
+}

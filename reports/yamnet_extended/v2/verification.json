@@ -1,0 +1,21 @@
+{
+  "fp32": {
+    "all_outputs_max_abs_error": 0.0,
+    "recordings": 89
+  },
+  "int8": {
+    "all_outputs_max_abs_error": 0.0,
+    "recordings": 89
+  },
+  "previous_source_hashes_match": {
+    "research\\yamnet_extended\\scripts\\run_experiment.py": true,
+    "research\\yamnet_extended\\scripts\\verify_reproduction.py": true,
+    "research\\yamnet_extended\\configs\\experiment.json": true,
+    "src\\models\\yamnet_extended.py": true,
+    "src\\research.py": true,
+    "scripts\\yamnet_equalization.py": true,
+    "scripts\\prepare_yamnet.py": true
+  },
+  "protected_files_checked": 384,
+  "protected_files_changed": []
+}

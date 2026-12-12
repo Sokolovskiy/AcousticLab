@@ -1,0 +1,6975 @@
+{
+  "validation": {
+    "models": {
+      "Extended_FP32": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "clips": 20,
+        "top1": 2,
+        "top5": 11,
+        "top1_rate": 0.1,
+        "top5_rate": 0.55,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_PTQ_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0033909648191183805,
+            "all_classes_rmse": 0.015924692153930664,
+            "max_abs_error": 0.5068480968475342,
+            "p95_abs_error": 0.015398015314713055,
+            "top1_agreement": 0.8,
+            "top5_mean_overlap": 0.6700000000000002,
+            "top5_union_mae": 0.07698551532812417
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0032838499173521996,
+            "all_classes_rmse": 0.015534117817878723,
+            "max_abs_error": 0.5068480968475342,
+            "p95_abs_error": 0.014688373636454324,
+            "top1_agreement": 0.55,
+            "top5_mean_overlap": 0.67,
+            "top5_union_mae": 0.07528342655859888
+          },
+          "drone": {
+            "mae": 0.05919794365763664,
+            "max_abs": 0.17398080229759216
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.004134284798055887,
+            "all_classes_rmse": 0.027332711964845657,
+            "max_abs_error": 0.9096269011497498,
+            "p95_abs_error": 0.01416528695262972,
+            "top1_agreement": 0.6277777777777778,
+            "top5_mean_overlap": 0.5922222222222222,
+            "top5_union_mae": 0.13418869379125276
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.003975166939198971,
+            "all_classes_rmse": 0.026719801127910614,
+            "max_abs_error": 0.9096269011497498,
+            "p95_abs_error": 0.013343525724485533,
+            "top1_agreement": 0.5111111111111111,
+            "top5_mean_overlap": 0.5455555555555556,
+            "top5_union_mae": 0.12705648362947006
+          },
+          "drone": {
+            "mae": 0.08703470230102539,
+            "max_abs": 0.6199640035629272
+          }
+        },
+        "clips": 20,
+        "top1": 1,
+        "top5": 8,
+        "top1_rate": 0.05,
+        "top5_rate": 0.4,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": -0.05,
+            "ci95": [
+              -0.15,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": -0.05,
+            "ci95": [
+              -0.15,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_FP16": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 8.250001883425284e-06,
+            "all_classes_rmse": 5.067054371465929e-05,
+            "max_abs_error": 0.001170322299003601,
+            "p95_abs_error": 2.6385294040665025e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0002701641595194815
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 7.981735507200938e-06,
+            "all_classes_rmse": 4.990160232409835e-05,
+            "max_abs_error": 0.001170322299003601,
+            "p95_abs_error": 2.507045865058889e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0002774922799289925
+          },
+          "drone": {
+            "mae": 0.0001480170467402786,
+            "max_abs": 0.0005815848708152771
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 1.1598579476412851e-05,
+            "all_classes_rmse": 0.00011896900832653046,
+            "max_abs_error": 0.007447481155395508,
+            "p95_abs_error": 1.5863613225519707e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 0.9988888888888889,
+            "top5_union_mae": 0.0005890584807839932
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 1.0946485417662188e-05,
+            "all_classes_rmse": 0.00011675161658786237,
+            "max_abs_error": 0.007447481155395508,
+            "p95_abs_error": 1.4863384421914826e-05,
+            "top1_agreement": 0.9944444444444445,
+            "top5_mean_overlap": 0.9966666666666666,
+            "top5_union_mae": 0.0005715293523510036
+          },
+          "drone": {
+            "mae": 0.0003513394622132182,
+            "max_abs": 0.002201378345489502
+          }
+        },
+        "clips": 20,
+        "top1": 2,
+        "top5": 11,
+        "top1_rate": 0.1,
+        "top5_rate": 0.55,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_INT16x8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0002120106219081208,
+            "all_classes_rmse": 0.0011234773555770516,
+            "max_abs_error": 0.023835420608520508,
+            "p95_abs_error": 0.0006384317181073119,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 0.99,
+            "top5_union_mae": 0.00659281849511899
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.00019238128152210265,
+            "all_classes_rmse": 0.0009891892550513148,
+            "max_abs_error": 0.023835420608520508,
+            "p95_abs_error": 0.0006059398350771503,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 0.9800000000000001,
+            "top5_union_mae": 0.00534128908184357
+          },
+          "drone": {
+            "mae": 0.01043890230357647,
+            "max_abs": 0.022089779376983643
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.0002986683393828571,
+            "all_classes_rmse": 0.0025418114382773638,
+            "max_abs_error": 0.1286492645740509,
+            "p95_abs_error": 0.00039040936972014635,
+            "top1_agreement": 0.9666666666666667,
+            "top5_mean_overlap": 0.882222222222222,
+            "top5_union_mae": 0.013536704158953701
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.00027500808937475085,
+            "all_classes_rmse": 0.0024321654345840216,
+            "max_abs_error": 0.1286492645740509,
+            "p95_abs_error": 0.000362953467993068,
+            "top1_agreement": 0.9333333333333333,
+            "top5_mean_overlap": 0.8766666666666664,
+            "top5_union_mae": 0.01256447364342724
+          },
+          "drone": {
+            "mae": 0.01262566540390253,
+            "max_abs": 0.06251770257949829
+          }
+        },
+        "clips": 20,
+        "top1": 2,
+        "top5": 11,
+        "top1_rate": 0.1,
+        "top5_rate": 0.55,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "QAT_untrained_control": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0023998403921723366,
+            "all_classes_rmse": 0.015630943700671196,
+            "max_abs_error": 0.4194711148738861,
+            "p95_abs_error": 0.006494450406171368,
+            "top1_agreement": 0.85,
+            "top5_mean_overlap": 0.6900000000000001,
+            "top5_union_mae": 0.09791820142418146
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.002276624785736203,
+            "all_classes_rmse": 0.015138817019760609,
+            "max_abs_error": 0.4194711148738861,
+            "p95_abs_error": 0.006186171970330136,
+            "top1_agreement": 0.8,
+            "top5_mean_overlap": 0.6599999999999999,
+            "top5_union_mae": 0.09321072939783334
+          },
+          "drone": {
+            "mae": 0.06659527122974396,
+            "max_abs": 0.21714869141578674
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.0025755283422768116,
+            "all_classes_rmse": 0.025324055925011635,
+            "max_abs_error": 0.9503762125968933,
+            "p95_abs_error": 0.0033148079877719284,
+            "top1_agreement": 0.6888888888888889,
+            "top5_mean_overlap": 0.5911111111111111,
+            "top5_union_mae": 0.12293350526532676
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.0024296031333506107,
+            "all_classes_rmse": 0.024848192930221558,
+            "max_abs_error": 0.9503762125968933,
+            "p95_abs_error": 0.0031163918785750877,
+            "top1_agreement": 0.55,
+            "top5_mean_overlap": 0.5388888888888889,
+            "top5_union_mae": 0.11533913168079582
+          },
+          "drone": {
+            "mae": 0.07860232144594193,
+            "max_abs": 0.3117504119873047
+          }
+        },
+        "clips": 20,
+        "top1": 2,
+        "top5": 11,
+        "top1_rate": 0.1,
+        "top5_rate": 0.55,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_QAT_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0029174501542001963,
+            "all_classes_rmse": 0.012943332083523273,
+            "max_abs_error": 0.2940627932548523,
+            "p95_abs_error": 0.014037108095362731,
+            "top1_agreement": 0.85,
+            "top5_mean_overlap": 0.7299999999999999,
+            "top5_union_mae": 0.06290417471900582
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.002841847948729992,
+            "all_classes_rmse": 0.012765176594257355,
+            "max_abs_error": 0.2940627932548523,
+            "p95_abs_error": 0.013452045945450663,
+            "top1_agreement": 0.85,
+            "top5_mean_overlap": 0.74,
+            "top5_union_mae": 0.06217539580538869
+          },
+          "drone": {
+            "mae": 0.04230622202157974,
+            "max_abs": 0.0954635739326477
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.003529252717271447,
+            "all_classes_rmse": 0.024309292435646057,
+            "max_abs_error": 0.8547994494438171,
+            "p95_abs_error": 0.010182292526587849,
+            "top1_agreement": 0.7222222222222222,
+            "top5_mean_overlap": 0.6322222222222222,
+            "top5_union_mae": 0.11384460897534154
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.0034137663897126913,
+            "all_classes_rmse": 0.023987572640180588,
+            "max_abs_error": 0.8547994494438171,
+            "p95_abs_error": 0.009382083592936397,
+            "top1_agreement": 0.6444444444444445,
+            "top5_mean_overlap": 0.6044444444444445,
+            "top5_union_mae": 0.11069384799274203
+          },
+          "drone": {
+            "mae": 0.06369774043560028,
+            "max_abs": 0.33694759011268616
+          }
+        },
+        "clips": 20,
+        "top1": 4,
+        "top5": 14,
+        "top1_rate": 0.2,
+        "top5_rate": 0.7,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.1,
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.15,
+            "ci95": [
+              0.0,
+              0.3
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.1,
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Reconstructed_Keras": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 2.9540569990160748e-09,
+            "all_classes_rmse": 1.7822902265152152e-08,
+            "max_abs_error": 5.364418029785156e-07,
+            "p95_abs_error": 9.313225746154785e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 9.38773154324224e-08
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 2.802599707862896e-09,
+            "all_classes_rmse": 1.7131402074710422e-08,
+            "max_abs_error": 5.364418029785156e-07,
+            "p95_abs_error": 8.39354470372183e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 9.124167261731486e-08
+          },
+          "drone": {
+            "mae": 8.186325572978603e-08,
+            "max_abs": 3.2782554626464844e-07
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 4.866077762955001e-09,
+            "all_classes_rmse": 4.844586953822727e-08,
+            "max_abs_error": 3.4570693969726562e-06,
+            "p95_abs_error": 7.450580596923828e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.3123446826067552e-07
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 4.585895663211659e-09,
+            "all_classes_rmse": 4.7304755668164944e-08,
+            "max_abs_error": 3.4570693969726562e-06,
+            "p95_abs_error": 7.2177499532699585e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.2557280254847745e-07
+          },
+          "drone": {
+            "mae": 1.5084094684425509e-07,
+            "max_abs": 1.3113021850585938e-06
+          }
+        },
+        "clips": 20,
+        "top1": 2,
+        "top5": 11,
+        "top1_rate": 0.1,
+        "top5_rate": 0.55,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "QAT_fake_quant": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.003026635618880391,
+            "all_classes_rmse": 0.012867370620369911,
+            "max_abs_error": 0.2590791583061218,
+            "p95_abs_error": 0.01384860523976385,
+            "top1_agreement": 0.85,
+            "top5_mean_overlap": 0.75,
+            "top5_union_mae": 0.06259658467024565
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0029439558275043964,
+            "all_classes_rmse": 0.012656981125473976,
+            "max_abs_error": 0.2590791583061218,
+            "p95_abs_error": 0.013301048707216939,
+            "top1_agreement": 0.8,
+            "top5_mean_overlap": 0.72,
+            "top5_union_mae": 0.060409189434722066
+          },
+          "drone": {
+            "mae": 0.046102769672870636,
+            "max_abs": 0.1040843278169632
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.003559352131560445,
+            "all_classes_rmse": 0.023446621373295784,
+            "max_abs_error": 0.782817006111145,
+            "p95_abs_error": 0.010661310842260721,
+            "top1_agreement": 0.7277777777777777,
+            "top5_mean_overlap": 0.6722222222222223,
+            "top5_union_mae": 0.10461343712247778
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.0034461203031241894,
+            "all_classes_rmse": 0.023138955235481262,
+            "max_abs_error": 0.782817006111145,
+            "p95_abs_error": 0.010319471359252942,
+            "top1_agreement": 0.6277777777777778,
+            "top5_mean_overlap": 0.6411111111111112,
+            "top5_union_mae": 0.10205545800805946
+          },
+          "drone": {
+            "mae": 0.0625532791018486,
+            "max_abs": 0.28730159997940063
+          }
+        },
+        "clips": 20,
+        "top1": 4,
+        "top5": 12,
+        "top1_rate": 0.2,
+        "top5_rate": 0.6,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.1,
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.15,
+            "ci95": [
+              0.0,
+              0.3
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.1,
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      }
+    },
+    "clips": 20,
+    "windows": 180,
+    "known_label_indices": [
+      13,
+      20,
+      36,
+      42,
+      44,
+      48,
+      58,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      353,
+      355,
+      368,
+      369,
+      370,
+      371,
+      378,
+      380,
+      389,
+      400,
+      401,
+      402,
+      437,
+      442,
+      443,
+      444
+    ]
+  },
+  "test": {
+    "models": {
+      "Extended_FP32": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "clips": 20,
+        "top1": 4,
+        "top5": 12,
+        "top1_rate": 0.2,
+        "top5_rate": 0.6,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_PTQ_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0034240104723721743,
+            "all_classes_rmse": 0.017801158130168915,
+            "max_abs_error": 0.8447686433792114,
+            "p95_abs_error": 0.013883096026256645,
+            "top1_agreement": 0.85,
+            "top5_mean_overlap": 0.7300000000000001,
+            "top5_union_mae": 0.09490698799490929
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.003275649156421423,
+            "all_classes_rmse": 0.01726040430366993,
+            "max_abs_error": 0.8447686433792114,
+            "p95_abs_error": 0.013413473451510062,
+            "top1_agreement": 0.75,
+            "top5_mean_overlap": 0.67,
+            "top5_union_mae": 0.0884539658203721
+          },
+          "drone": {
+            "mae": 0.08072027564048767,
+            "max_abs": 0.22552096843719482
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.004084857180714607,
+            "all_classes_rmse": 0.02860024757683277,
+            "max_abs_error": 0.997937798500061,
+            "p95_abs_error": 0.011718564294278621,
+            "top1_agreement": 0.6111111111111112,
+            "top5_mean_overlap": 0.6022222222222222,
+            "top5_union_mae": 0.14114872616547575
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.003907248843461275,
+            "all_classes_rmse": 0.027969401329755783,
+            "max_abs_error": 0.997937798500061,
+            "p95_abs_error": 0.011695732828229666,
+            "top1_agreement": 0.6,
+            "top5_mean_overlap": 0.5433333333333334,
+            "top5_union_mae": 0.13322058129674083
+          },
+          "drone": {
+            "mae": 0.09661875665187836,
+            "max_abs": 0.5040850639343262
+          }
+        },
+        "clips": 20,
+        "top1": 4,
+        "top5": 11,
+        "top1_rate": 0.2,
+        "top5_rate": 0.55,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_FP16": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 7.377927431662101e-06,
+            "all_classes_rmse": 5.346269972505979e-05,
+            "max_abs_error": 0.0030346810817718506,
+            "p95_abs_error": 2.3166963364928925e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.00025136405311059206
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 7.133500275813276e-06,
+            "all_classes_rmse": 5.278419848764315e-05,
+            "max_abs_error": 0.0030346810817718506,
+            "p95_abs_error": 2.246228978037832e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.00026262035044055665
+          },
+          "drone": {
+            "mae": 0.00013472465798258781,
+            "max_abs": 0.0005606114864349365
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 1.1129615813842975e-05,
+            "all_classes_rmse": 0.0001100191511795856,
+            "max_abs_error": 0.008061826229095459,
+            "p95_abs_error": 1.4377216575667278e-05,
+            "top1_agreement": 0.9944444444444445,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0005597867986550832
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 1.0472024769114796e-05,
+            "all_classes_rmse": 0.00010751788067864254,
+            "max_abs_error": 0.008061826229095459,
+            "p95_abs_error": 1.3363399193622173e-05,
+            "top1_agreement": 0.9944444444444445,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0005388766463096603
+          },
+          "drone": {
+            "mae": 0.000353734620148316,
+            "max_abs": 0.002289116382598877
+          }
+        },
+        "clips": 20,
+        "top1": 4,
+        "top5": 12,
+        "top1_rate": 0.2,
+        "top5_rate": 0.6,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_INT16x8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.00023555297229904681,
+            "all_classes_rmse": 0.0014199725119397044,
+            "max_abs_error": 0.046585798263549805,
+            "p95_abs_error": 0.0006079212296754119,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 0.9700000000000001,
+            "top5_union_mae": 0.007632027554791421
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0002180714946007356,
+            "all_classes_rmse": 0.0013279130216687918,
+            "max_abs_error": 0.046585798263549805,
+            "p95_abs_error": 0.0005571208661422123,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.006971979825175367
+          },
+          "drone": {
+            "mae": 0.009343400597572327,
+            "max_abs": 0.02157449722290039
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.00032814822043292224,
+            "all_classes_rmse": 0.002898134058341384,
+            "max_abs_error": 0.15658017992973328,
+            "p95_abs_error": 0.0003621423617005352,
+            "top1_agreement": 0.9166666666666666,
+            "top5_mean_overlap": 0.8899999999999999,
+            "top5_union_mae": 0.014860234375858757
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.00030302346567623317,
+            "all_classes_rmse": 0.0027838286478072405,
+            "max_abs_error": 0.15658017992973328,
+            "p95_abs_error": 0.0003359937109053135,
+            "top1_agreement": 0.9444444444444444,
+            "top5_mean_overlap": 0.8844444444444444,
+            "top5_union_mae": 0.013936494269607162
+          },
+          "drone": {
+            "mae": 0.013418150134384632,
+            "max_abs": 0.07467997074127197
+          }
+        },
+        "clips": 20,
+        "top1": 4,
+        "top5": 13,
+        "top1_rate": 0.2,
+        "top5_rate": 0.65,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "QAT_untrained_control": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.002182635013014078,
+            "all_classes_rmse": 0.01689559407532215,
+            "max_abs_error": 0.6242415904998779,
+            "p95_abs_error": 0.004739050869829947,
+            "top1_agreement": 0.8,
+            "top5_mean_overlap": 0.6700000000000002,
+            "top5_union_mae": 0.09063206897117197
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0020763310603797436,
+            "all_classes_rmse": 0.016586782410740852,
+            "max_abs_error": 0.6242415904998779,
+            "p95_abs_error": 0.004455545824021094,
+            "top1_agreement": 0.8,
+            "top5_mean_overlap": 0.5900000000000001,
+            "top5_union_mae": 0.08752521260175854
+          },
+          "drone": {
+            "mae": 0.05756700783967972,
+            "max_abs": 0.16786092519760132
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.0024391335900872946,
+            "all_classes_rmse": 0.025186622515320778,
+            "max_abs_error": 0.9253909587860107,
+            "p95_abs_error": 0.002875025325920436,
+            "top1_agreement": 0.6222222222222222,
+            "top5_mean_overlap": 0.6088888888888888,
+            "top5_union_mae": 0.11882918120245449
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.002298056846484542,
+            "all_classes_rmse": 0.024691345170140266,
+            "max_abs_error": 0.9253909587860107,
+            "p95_abs_error": 0.0026663788594305515,
+            "top1_agreement": 0.6166666666666667,
+            "top5_mean_overlap": 0.5477777777777777,
+            "top5_union_mae": 0.11132406304111808
+          },
+          "drone": {
+            "mae": 0.07594025135040283,
+            "max_abs": 0.46880507469177246
+          }
+        },
+        "clips": 20,
+        "top1": 3,
+        "top5": 11,
+        "top1_rate": 0.15,
+        "top5_rate": 0.55,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": -0.05,
+            "ci95": [
+              -0.15,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": -0.05,
+            "ci95": [
+              -0.15,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_QAT_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.002086190739646554,
+            "all_classes_rmse": 0.013277601450681686,
+            "max_abs_error": 0.3818094730377197,
+            "p95_abs_error": 0.0069354977458715205,
+            "top1_agreement": 0.9,
+            "top5_mean_overlap": 0.7700000000000001,
+            "top5_union_mae": 0.07472000517882407
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0019956189207732677,
+            "all_classes_rmse": 0.012860175222158432,
+            "max_abs_error": 0.3818094730377197,
+            "p95_abs_error": 0.006632620887830839,
+            "top1_agreement": 0.9,
+            "top5_mean_overlap": 0.7200000000000002,
+            "top5_union_mae": 0.07091697067953646
+          },
+          "drone": {
+            "mae": 0.04927396774291992,
+            "max_abs": 0.26774513721466064
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.002691471017897129,
+            "all_classes_rmse": 0.022628186270594597,
+            "max_abs_error": 0.8716415762901306,
+            "p95_abs_error": 0.004426934360526502,
+            "top1_agreement": 0.7333333333333333,
+            "top5_mean_overlap": 0.6744444444444444,
+            "top5_union_mae": 0.11369662658253218
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.0025350884534418583,
+            "all_classes_rmse": 0.021971749141812325,
+            "max_abs_error": 0.8716415762901306,
+            "p95_abs_error": 0.004005177970975651,
+            "top1_agreement": 0.7222222222222222,
+            "top5_mean_overlap": 0.6477777777777778,
+            "top5_union_mae": 0.10677705015081705
+          },
+          "drone": {
+            "mae": 0.0841667503118515,
+            "max_abs": 0.4856352210044861
+          }
+        },
+        "clips": 20,
+        "top1": 5,
+        "top5": 14,
+        "top1_rate": 0.25,
+        "top5_rate": 0.7,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.1,
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Reconstructed_Keras": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 2.9201323581418137e-09,
+            "all_classes_rmse": 1.98410088358969e-08,
+            "max_abs_error": 5.364418029785156e-07,
+            "p95_abs_error": 8.3906343206762e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 1.0481802865669465e-07
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 2.7707551808475728e-09,
+            "all_classes_rmse": 1.9011098473242782e-08,
+            "max_abs_error": 5.364418029785156e-07,
+            "p95_abs_error": 7.916241884231567e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 1.0895542725819496e-07
+          },
+          "drone": {
+            "mae": 8.074566437699104e-08,
+            "max_abs": 4.76837158203125e-07
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 5.110977863154176e-09,
+            "all_classes_rmse": 5.238877420765675e-08,
+            "max_abs_error": 3.814697265625e-06,
+            "p95_abs_error": 6.51925802230835e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.6381721420159426e-07
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 4.793617947029816e-09,
+            "all_classes_rmse": 5.119345303228329e-08,
+            "max_abs_error": 3.814697265625e-06,
+            "p95_abs_error": 6.05359673500061e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.5245222293164664e-07
+          },
+          "drone": {
+            "mae": 1.7045530853465607e-07,
+            "max_abs": 9.834766387939453e-07
+          }
+        },
+        "clips": 20,
+        "top1": 4,
+        "top5": 12,
+        "top1_rate": 0.2,
+        "top5_rate": 0.6,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "QAT_fake_quant": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 20,
+            "all_classes_mae": 0.0020853744354099035,
+            "all_classes_rmse": 0.013098044320940971,
+            "max_abs_error": 0.44323790073394775,
+            "p95_abs_error": 0.007040854450315192,
+            "top1_agreement": 0.95,
+            "top5_mean_overlap": 0.78,
+            "top5_union_mae": 0.07166752605699003
+          },
+          "original_521": {
+            "samples": 20,
+            "all_classes_mae": 0.0019937672186642885,
+            "all_classes_rmse": 0.012653560377657413,
+            "max_abs_error": 0.44323790073394775,
+            "p95_abs_error": 0.006552643515169616,
+            "top1_agreement": 0.85,
+            "top5_mean_overlap": 0.7000000000000002,
+            "top5_union_mae": 0.0692182055907324
+          },
+          "drone": {
+            "mae": 0.04981275275349617,
+            "max_abs": 0.2678268551826477
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 180,
+            "all_classes_mae": 0.002685242798179388,
+            "all_classes_rmse": 0.022454971447587013,
+            "max_abs_error": 0.851559579372406,
+            "p95_abs_error": 0.004851931170560426,
+            "top1_agreement": 0.75,
+            "top5_mean_overlap": 0.6966666666666667,
+            "top5_union_mae": 0.11154781555499843
+          },
+          "original_521": {
+            "samples": 180,
+            "all_classes_mae": 0.0025375066325068474,
+            "all_classes_rmse": 0.021852392703294754,
+            "max_abs_error": 0.851559579372406,
+            "p95_abs_error": 0.004454622091725478,
+            "top1_agreement": 0.75,
+            "top5_mean_overlap": 0.6811111111111111,
+            "top5_union_mae": 0.10675978262750302
+          },
+          "drone": {
+            "mae": 0.07965591549873352,
+            "max_abs": 0.4245232045650482
+          }
+        },
+        "clips": 20,
+        "top1": 5,
+        "top5": 14,
+        "top1_rate": 0.25,
+        "top5_rate": 0.7,
+        "per_class": {
+          "breathing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "brushing_teeth": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "cat": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clapping": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "clock_alarm": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "clock_tick": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "coughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "crying_baby": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "dog": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "door_wood_creaks": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "door_wood_knock": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "footsteps": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "glass_breaking": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "keyboard_typing": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "laughing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "pouring_water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "sneezing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "toilet_flush": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "vacuum_cleaner": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "water_drops": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.1,
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      }
+    },
+    "clips": 20,
+    "windows": 180,
+    "known_label_indices": [
+      13,
+      20,
+      36,
+      42,
+      44,
+      48,
+      58,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      353,
+      355,
+      368,
+      369,
+      370,
+      371,
+      378,
+      380,
+      389,
+      400,
+      401,
+      402,
+      437,
+      442,
+      443,
+      444
+    ]
+  },
+  "forgetting_guard": {
+    "models": {
+      "Extended_FP32": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "clips": 60,
+        "top1": 20,
+        "top5": 40,
+        "top1_rate": 0.3333333333333333,
+        "top5_rate": 0.6666666666666666,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.11666666666666667,
+            "ci95": [
+              0.016666666666666666,
+              0.21666666666666667
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.08333333333333333,
+            "ci95": [
+              -0.016666666666666666,
+              0.18374999999999392
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_PTQ_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 0.003780853934586048,
+            "all_classes_rmse": 0.019648965448141098,
+            "max_abs_error": 0.727509617805481,
+            "p95_abs_error": 0.01494803368113935,
+            "top1_agreement": 0.7166666666666667,
+            "top5_mean_overlap": 0.6633333333333332,
+            "top5_union_mae": 0.0983779709165295
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 0.0036305354442447424,
+            "all_classes_rmse": 0.019139407202601433,
+            "max_abs_error": 0.727509617805481,
+            "p95_abs_error": 0.014587335102260108,
+            "top1_agreement": 0.65,
+            "top5_mean_overlap": 0.6166666666666667,
+            "top5_union_mae": 0.09453025755162041
+          },
+          "drone": {
+            "mae": 0.08209677785634995,
+            "max_abs": 0.24198883771896362
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 0.004127071239054203,
+            "all_classes_rmse": 0.026447463780641556,
+            "max_abs_error": 0.99609375,
+            "p95_abs_error": 0.014938582852482795,
+            "top1_agreement": 0.6472222222222223,
+            "top5_mean_overlap": 0.6322222222222222,
+            "top5_union_mae": 0.14035954752681493
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 0.0039278618060052395,
+            "all_classes_rmse": 0.025745119899511337,
+            "max_abs_error": 0.99609375,
+            "p95_abs_error": 0.014311441732570464,
+            "top1_agreement": 0.5805555555555556,
+            "top5_mean_overlap": 0.5811111111111111,
+            "top5_union_mae": 0.13150391078557327
+          },
+          "drone": {
+            "mae": 0.10791527479887009,
+            "max_abs": 0.5061834454536438
+          }
+        },
+        "clips": 60,
+        "top1": 13,
+        "top5": 39,
+        "top1_rate": 0.21666666666666667,
+        "top5_rate": 0.65,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": -0.11666666666666667,
+            "ci95": [
+              -0.21666666666666667,
+              -0.016666666666666666
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": -0.03333333333333333,
+            "ci95": [
+              -0.13333333333333333,
+              0.05
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_FP16": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 1.0968138667521998e-05,
+            "all_classes_rmse": 8.554328087484464e-05,
+            "max_abs_error": 0.0035051703453063965,
+            "p95_abs_error": 2.7008919278159674e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0004520660434839859
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 1.0425561413285322e-05,
+            "all_classes_rmse": 8.387847628910094e-05,
+            "max_abs_error": 0.0035051703453063965,
+            "p95_abs_error": 2.5731883943080883e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.000447978419674655
+          },
+          "drone": {
+            "mae": 0.0002936509845312685,
+            "max_abs": 0.001183539628982544
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 1.2871433682448696e-05,
+            "all_classes_rmse": 0.00012616292224265635,
+            "max_abs_error": 0.00884886085987091,
+            "p95_abs_error": 1.8035509856417698e-05,
+            "top1_agreement": 0.9972222222222222,
+            "top5_mean_overlap": 0.9955555555555555,
+            "top5_union_mae": 0.0006976035892430035
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 1.1989674931101035e-05,
+            "all_classes_rmse": 0.00012285880802664906,
+            "max_abs_error": 0.00884886085987091,
+            "p95_abs_error": 1.6773649258539066e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 0.9983333333333333,
+            "top5_union_mae": 0.0006770732483448752
+          },
+          "drone": {
+            "mae": 0.00047226855531334877,
+            "max_abs": 0.003138422966003418
+          }
+        },
+        "clips": 60,
+        "top1": 20,
+        "top5": 40,
+        "top1_rate": 0.3333333333333333,
+        "top5_rate": 0.6666666666666666,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.11666666666666667,
+            "ci95": [
+              0.016666666666666666,
+              0.21666666666666667
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.08333333333333333,
+            "ci95": [
+              -0.016666666666666666,
+              0.18374999999999392
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_INT16x8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 0.0002701448684092611,
+            "all_classes_rmse": 0.0019611846655607224,
+            "max_abs_error": 0.10786634683609009,
+            "p95_abs_error": 0.0006550546502694487,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 0.9633333333333333,
+            "top5_union_mae": 0.009995699280504292
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 0.0002525904856156558,
+            "all_classes_rmse": 0.0018815681105479598,
+            "max_abs_error": 0.10786634683609009,
+            "p95_abs_error": 0.0006171693094074709,
+            "top1_agreement": 0.9833333333333333,
+            "top5_mean_overlap": 0.9733333333333332,
+            "top5_union_mae": 0.009602920981221057
+          },
+          "drone": {
+            "mae": 0.009415989741683006,
+            "max_abs": 0.04655158519744873
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 0.00030348682776093483,
+            "all_classes_rmse": 0.0026227289345115423,
+            "max_abs_error": 0.12903296947479248,
+            "p95_abs_error": 0.00039852202753536,
+            "top1_agreement": 0.9666666666666667,
+            "top5_mean_overlap": 0.9377777777777778,
+            "top5_union_mae": 0.014786624127737014
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 0.00028083063079975545,
+            "all_classes_rmse": 0.00253334385342896,
+            "max_abs_error": 0.12903296947479248,
+            "p95_abs_error": 0.00037251662288326746,
+            "top1_agreement": 0.9611111111111111,
+            "top5_mean_overlap": 0.9294444444444445,
+            "top5_union_mae": 0.01403643900809786
+          },
+          "drone": {
+            "mae": 0.012107372283935547,
+            "max_abs": 0.06654542684555054
+          }
+        },
+        "clips": 60,
+        "top1": 20,
+        "top5": 40,
+        "top1_rate": 0.3333333333333333,
+        "top5_rate": 0.6666666666666666,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.11666666666666667,
+            "ci95": [
+              0.016666666666666666,
+              0.21666666666666667
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.08333333333333333,
+            "ci95": [
+              -0.016666666666666666,
+              0.18374999999999392
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "QAT_untrained_control": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 0.0026519682724028826,
+            "all_classes_rmse": 0.01947825215756893,
+            "max_abs_error": 0.655559778213501,
+            "p95_abs_error": 0.006122725526802235,
+            "top1_agreement": 0.6666666666666666,
+            "top5_mean_overlap": 0.6333333333333332,
+            "top5_union_mae": 0.11340126571982788
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 0.0024673568550497293,
+            "all_classes_rmse": 0.01877809874713421,
+            "max_abs_error": 0.655559778213501,
+            "p95_abs_error": 0.005669838143512602,
+            "top1_agreement": 0.65,
+            "top5_mean_overlap": 0.5766666666666665,
+            "top5_union_mae": 0.10646669466708165
+          },
+          "drone": {
+            "mae": 0.09883451461791992,
+            "max_abs": 0.28318101167678833
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 0.0027817680966109037,
+            "all_classes_rmse": 0.02738182432949543,
+            "max_abs_error": 0.9842255711555481,
+            "p95_abs_error": 0.0033231029519811255,
+            "top1_agreement": 0.6833333333333333,
+            "top5_mean_overlap": 0.5938888888888889,
+            "top5_union_mae": 0.1426545474154409
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 0.002582452492788434,
+            "all_classes_rmse": 0.026745125651359558,
+            "max_abs_error": 0.9842255711555481,
+            "p95_abs_error": 0.003114692796953019,
+            "top1_agreement": 0.6166666666666667,
+            "top5_mean_overlap": 0.5216666666666667,
+            "top5_union_mae": 0.13143952096999986
+          },
+          "drone": {
+            "mae": 0.10662514716386795,
+            "max_abs": 0.4375000596046448
+          }
+        },
+        "clips": 60,
+        "top1": 15,
+        "top5": 38,
+        "top1_rate": 0.25,
+        "top5_rate": 0.6333333333333333,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": -0.08333333333333333,
+            "ci95": [
+              -0.1837499999999996,
+              0.016666666666666666
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.03333333333333333,
+            "ci95": [
+              -0.05,
+              0.13333333333333333
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Extended_QAT_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 0.003564749611541629,
+            "all_classes_rmse": 0.02125600166618824,
+            "max_abs_error": 0.7237521409988403,
+            "p95_abs_error": 0.014227350428700441,
+            "top1_agreement": 0.7666666666666667,
+            "top5_mean_overlap": 0.7166666666666666,
+            "top5_union_mae": 0.10122254188172519
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 0.003432542784139514,
+            "all_classes_rmse": 0.020691152662038803,
+            "max_abs_error": 0.7237521409988403,
+            "p95_abs_error": 0.013701477274298665,
+            "top1_agreement": 0.7166666666666667,
+            "top5_mean_overlap": 0.6733333333333333,
+            "top5_union_mae": 0.09949225205540037
+          },
+          "drone": {
+            "mae": 0.07244455814361572,
+            "max_abs": 0.4919888377189636
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 0.003370302962139249,
+            "all_classes_rmse": 0.02410736121237278,
+            "max_abs_error": 0.8713716268539429,
+            "p95_abs_error": 0.00927056302316485,
+            "top1_agreement": 0.6972222222222222,
+            "top5_mean_overlap": 0.6744444444444445,
+            "top5_union_mae": 0.12626122205337095
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 0.0032162207644432783,
+            "all_classes_rmse": 0.023565057665109634,
+            "max_abs_error": 0.8713716268539429,
+            "p95_abs_error": 0.008341588871553491,
+            "top1_agreement": 0.6583333333333333,
+            "top5_mean_overlap": 0.6294444444444444,
+            "top5_union_mae": 0.12014863559711052
+          },
+          "drone": {
+            "mae": 0.08364716917276382,
+            "max_abs": 0.4919888377189636
+          }
+        },
+        "clips": 60,
+        "top1": 15,
+        "top5": 39,
+        "top1_rate": 0.25,
+        "top5_rate": 0.65,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": -0.08333333333333333,
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.03333333333333333,
+            "ci95": [
+              -0.05,
+              0.13333333333333333
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              -0.08333333333333333,
+              0.08333333333333333
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "Reconstructed_Keras": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 4.6671009279464215e-09,
+            "all_classes_rmse": 4.727857927377954e-08,
+            "max_abs_error": 3.635883331298828e-06,
+            "p95_abs_error": 1.1175870895385742e-08,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 1.8121015064783325e-07
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 4.437716416560988e-09,
+            "all_classes_rmse": 4.660704178149899e-08,
+            "max_abs_error": 3.635883331298828e-06,
+            "p95_abs_error": 1.0477378964424133e-08,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 1.7798365098779337e-07
+          },
+          "drone": {
+            "mae": 1.2417633854511223e-07,
+            "max_abs": 7.152557373046875e-07
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 5.184549678460826e-09,
+            "all_classes_rmse": 4.9460584961025233e-08,
+            "max_abs_error": 3.635883331298828e-06,
+            "p95_abs_error": 7.450580596923828e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.7124551047879677e-07
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 4.803192954483393e-09,
+            "all_classes_rmse": 4.7971489891551755e-08,
+            "max_abs_error": 3.635883331298828e-06,
+            "p95_abs_error": 6.868503987789154e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.601842387558705e-07
+          },
+          "drone": {
+            "mae": 2.0387184918035928e-07,
+            "max_abs": 1.1324882507324219e-06
+          }
+        },
+        "clips": 60,
+        "top1": 20,
+        "top5": 40,
+        "top1_rate": 0.3333333333333333,
+        "top5_rate": 0.6666666666666666,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.11666666666666667,
+            "ci95": [
+              0.016666666666666666,
+              0.21666666666666667
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.08333333333333333,
+            "ci95": [
+              -0.016666666666666666,
+              0.18374999999999392
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      },
+      "QAT_fake_quant": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 60,
+            "all_classes_mae": 0.0034866477362811565,
+            "all_classes_rmse": 0.02079121582210064,
+            "max_abs_error": 0.7428836822509766,
+            "p95_abs_error": 0.013510866696014995,
+            "top1_agreement": 0.7833333333333333,
+            "top5_mean_overlap": 0.72,
+            "top5_union_mae": 0.09964379664161242
+          },
+          "original_521": {
+            "samples": 60,
+            "all_classes_mae": 0.003355968976393342,
+            "all_classes_rmse": 0.020266445353627205,
+            "max_abs_error": 0.7428836822509766,
+            "p95_abs_error": 0.01298124832101166,
+            "top1_agreement": 0.75,
+            "top5_mean_overlap": 0.6966666666666667,
+            "top5_union_mae": 0.09904592011395531
+          },
+          "drone": {
+            "mae": 0.07157021015882492,
+            "max_abs": 0.4409155249595642
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 360,
+            "all_classes_mae": 0.0034294426441192627,
+            "all_classes_rmse": 0.023912813514471054,
+            "max_abs_error": 0.8408454656600952,
+            "p95_abs_error": 0.009823246160522051,
+            "top1_agreement": 0.7111111111111111,
+            "top5_mean_overlap": 0.6849999999999999,
+            "top5_union_mae": 0.12681184200555434
+          },
+          "original_521": {
+            "samples": 360,
+            "all_classes_mae": 0.003270758083090186,
+            "all_classes_rmse": 0.023370709270238876,
+            "max_abs_error": 0.8408454656600952,
+            "p95_abs_error": 0.009172731917351485,
+            "top1_agreement": 0.6527777777777778,
+            "top5_mean_overlap": 0.6427777777777778,
+            "top5_union_mae": 0.12169785527441693
+          },
+          "drone": {
+            "mae": 0.08610441535711288,
+            "max_abs": 0.4435690641403198
+          }
+        },
+        "clips": 60,
+        "top1": 15,
+        "top5": 38,
+        "top1_rate": 0.25,
+        "top5_rate": 0.6333333333333333,
+        "per_class": {
+          "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Applause,Cheering,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boat_and_Water_vehicle,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Boiling,Liquid": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bowed_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Bus,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Camera,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Chuckle_and_chortle,Laughter,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Clapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Coin_(dropping),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crowd,Human_group_actions": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Crushing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Drum,Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Drum_kit,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Fart": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Finger_snapping,Hands": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Fireworks,Explosion": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Frog,Wild_animals,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Gong,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Harmonica,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Harp,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Hi-hat,Cymbal,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Human_group_actions,Shout,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Keys_jangling,Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Livestock_and_farm_animals_and_working_animals,Animal": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Meow,Cat,Domestic_animals_and_pets,Animal": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Motorcycle,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Organ,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Piano,Keyboard_(musical),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Printer,Mechanisms": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Rattle_(instrument),Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Run": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Scratching_(performance_technique),Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Screaming,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Snare_drum,Drum,Percussion,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Tearing": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Thunder,Rain,Water,Thunderstorm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Train,Rail_transport,Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Truck,Motor_vehicle_(road),Vehicle": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Trumpet,Brass_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Water,Splash_and_splatter,Liquid": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Waves_and_surf,Ocean,Water": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          },
+          "Whispering,Human_voice": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Whoosh_and_swoosh_and_swish": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Wind,Ocean,Water": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_chime,Chime,Bell": {
+            "n": 1,
+            "top1": 1,
+            "top5": 1
+          },
+          "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music": {
+            "n": 1,
+            "top1": 0,
+            "top5": 0
+          },
+          "Zipper_(clothing),Domestic_sounds_and_home_sounds": {
+            "n": 1,
+            "top1": 0,
+            "top5": 1
+          }
+        },
+        "paired_top1_delta": {
+          "Extended_FP32": {
+            "delta": -0.08333333333333333,
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "Extended_PTQ_INT8": {
+            "delta": 0.03333333333333333,
+            "ci95": [
+              -0.05,
+              0.13333333333333333
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          },
+          "QAT_untrained_control": {
+            "delta": 0.0,
+            "ci95": [
+              -0.08333333333333333,
+              0.08333333333333333
+            ],
+            "unit": "source",
+            "repeats": 10000,
+            "seed": 20261212
+          }
+        }
+      }
+    },
+    "clips": 60,
+    "windows": 360,
+    "known_label_indices": [
+      0,
+      5,
+      6,
+      11,
+      12,
+      18,
+      46,
+      55,
+      56,
+      57,
+      61,
+      62,
+      64,
+      67,
+      68,
+      81,
+      93,
+      94,
+      103,
+      106,
+      107,
+      127,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      141,
+      147,
+      148,
+      150,
+      156,
+      157,
+      159,
+      160,
+      166,
+      167,
+      170,
+      172,
+      180,
+      182,
+      184,
+      190,
+      194,
+      195,
+      198,
+      200,
+      201,
+      203,
+      210,
+      277,
+      280,
+      281,
+      282,
+      283,
+      288,
+      289,
+      294,
+      295,
+      300,
+      301,
+      302,
+      310,
+      315,
+      320,
+      322,
+      323,
+      335,
+      337,
+      345,
+      348,
+      349,
+      358,
+      365,
+      372,
+      373,
+      374,
+      382,
+      398,
+      409,
+      410,
+      420,
+      426,
+      435,
+      436,
+      438,
+      439,
+      450,
+      453,
+      454,
+      472,
+      474
+    ]
+  },
+  "drone_diagnostic": {
+    "models": {
+      "Extended_FP32": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 0.0,
+            "all_classes_rmse": 0.0,
+            "max_abs_error": 0.0,
+            "p95_abs_error": 0.0,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.0
+          },
+          "drone": {
+            "mae": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11
+          }
+        }
+      },
+      "Extended_PTQ_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 0.003436849219724536,
+            "all_classes_rmse": 0.013866947963833809,
+            "max_abs_error": 0.3099227547645569,
+            "p95_abs_error": 0.01581647656857969,
+            "top1_agreement": 0.8823529411764706,
+            "top5_mean_overlap": 0.7764705882352941,
+            "top5_union_mae": 0.0747648123651743
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 0.003276294795796275,
+            "all_classes_rmse": 0.013131700456142426,
+            "max_abs_error": 0.3099227547645569,
+            "p95_abs_error": 0.01551931798458095,
+            "top1_agreement": 0.7647058823529411,
+            "top5_mean_overlap": 0.6823529411764707,
+            "top5_union_mae": 0.06352313323055997
+          },
+          "drone": {
+            "mae": 0.08708580583333969,
+            "max_abs": 0.17077761888504028
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 0.004387058317661285,
+            "all_classes_rmse": 0.02483340911567211,
+            "max_abs_error": 0.8713259696960449,
+            "p95_abs_error": 0.01854376681149006,
+            "top1_agreement": 0.6160990712074303,
+            "top5_mean_overlap": 0.6625386996904025,
+            "top5_union_mae": 0.13245673282681056
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 0.004173058085143566,
+            "all_classes_rmse": 0.023973118513822556,
+            "max_abs_error": 0.8713259696960449,
+            "p95_abs_error": 0.017694273591041504,
+            "top1_agreement": 0.4891640866873065,
+            "top5_mean_overlap": 0.6049535603715169,
+            "top5_union_mae": 0.12310422825246427
+          },
+          "drone": {
+            "mae": 0.11588156223297119,
+            "max_abs": 0.47010064125061035
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          }
+        }
+      },
+      "Extended_FP16": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 8.03459533926798e-06,
+            "all_classes_rmse": 4.218542017042637e-05,
+            "max_abs_error": 0.0009274929761886597,
+            "p95_abs_error": 3.2549636671319624e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.00023119616697145188
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 7.71988106862409e-06,
+            "all_classes_rmse": 4.118239667150192e-05,
+            "max_abs_error": 0.0009274929761886597,
+            "p95_abs_error": 3.105245996266587e-05,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 0.00023300743465798032
+          },
+          "drone": {
+            "mae": 0.00017200146976392716,
+            "max_abs": 0.0004871487617492676
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 1.4591281797038391e-05,
+            "all_classes_rmse": 0.00012496428098529577,
+            "max_abs_error": 0.009829074144363403,
+            "p95_abs_error": 3.2705371268093586e-05,
+            "top1_agreement": 0.9969040247678018,
+            "top5_mean_overlap": 0.998142414860681,
+            "top5_union_mae": 0.0006922660362727445
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 1.3672133718500845e-05,
+            "all_classes_rmse": 0.0001210764967254363,
+            "max_abs_error": 0.009829074144363403,
+            "p95_abs_error": 3.064125776290891e-05,
+            "top1_agreement": 0.9969040247678018,
+            "top5_mean_overlap": 0.998142414860681,
+            "top5_union_mae": 0.0006677256276425573
+          },
+          "drone": {
+            "mae": 0.0004934672033414245,
+            "max_abs": 0.0035268813371658325
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11
+          }
+        }
+      },
+      "Extended_INT16x8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 0.00018683243251871318,
+            "all_classes_rmse": 0.000852576456964016,
+            "max_abs_error": 0.016641199588775635,
+            "p95_abs_error": 0.0006947131594642999,
+            "top1_agreement": 0.9411764705882353,
+            "top5_mean_overlap": 0.9647058823529411,
+            "top5_union_mae": 0.005147166940493181
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 0.00017356174066662788,
+            "all_classes_rmse": 0.0007780545856803656,
+            "max_abs_error": 0.013803429901599884,
+            "p95_abs_error": 0.0006585249677300392,
+            "top1_agreement": 0.9411764705882353,
+            "top5_mean_overlap": 0.9882352941176471,
+            "top5_union_mae": 0.004480404354741468
+          },
+          "drone": {
+            "mae": 0.007100861985236406,
+            "max_abs": 0.016641199588775635
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 0.0003131786361336708,
+            "all_classes_rmse": 0.002437373623251915,
+            "max_abs_error": 0.18855226039886475,
+            "p95_abs_error": 0.0006771264597773552,
+            "top1_agreement": 0.9628482972136223,
+            "top5_mean_overlap": 0.9461300309597523,
+            "top5_union_mae": 0.01405713805972437
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 0.0002906006993725896,
+            "all_classes_rmse": 0.0023162653669714928,
+            "max_abs_error": 0.18855226039886475,
+            "p95_abs_error": 0.0006345215253531907,
+            "top1_agreement": 0.9411764705882353,
+            "top5_mean_overlap": 0.9473684210526315,
+            "top5_union_mae": 0.013212956320588347
+          },
+          "drone": {
+            "mae": 0.012076253071427345,
+            "max_abs": 0.08944956958293915
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11
+          }
+        }
+      },
+      "QAT_untrained_control": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 0.0029022868257015944,
+            "all_classes_rmse": 0.01862785778939724,
+            "max_abs_error": 0.42226719856262207,
+            "p95_abs_error": 0.008599136676639328,
+            "top1_agreement": 0.8823529411764706,
+            "top5_mean_overlap": 0.7058823529411766,
+            "top5_union_mae": 0.12033062866505455
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 0.0027450157795101404,
+            "all_classes_rmse": 0.018153440207242966,
+            "max_abs_error": 0.42226719856262207,
+            "p95_abs_error": 0.007920564338564832,
+            "top1_agreement": 0.4117647058823529,
+            "top5_mean_overlap": 0.6470588235294118,
+            "top5_union_mae": 0.11236222910092157
+          },
+          "drone": {
+            "mae": 0.08484052121639252,
+            "max_abs": 0.20217786729335785
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 0.0031528815161436796,
+            "all_classes_rmse": 0.027645021677017212,
+            "max_abs_error": 0.9530593156814575,
+            "p95_abs_error": 0.005891858716495335,
+            "top1_agreement": 0.5820433436532507,
+            "top5_mean_overlap": 0.6012383900928793,
+            "top5_union_mae": 0.15126214354355233
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 0.002940752077847719,
+            "all_classes_rmse": 0.026872267946600914,
+            "max_abs_error": 0.9530593156814575,
+            "p95_abs_error": 0.005439617997035372,
+            "top1_agreement": 0.4674922600619195,
+            "top5_mean_overlap": 0.5089783281733747,
+            "top5_union_mae": 0.13681062932422489
+          },
+          "drone": {
+            "mae": 0.11367212235927582,
+            "max_abs": 0.4593728184700012
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          }
+        }
+      },
+      "Extended_QAT_INT8": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 0.0035699880681931973,
+            "all_classes_rmse": 0.012376667000353336,
+            "max_abs_error": 0.20511168241500854,
+            "p95_abs_error": 0.018619243334978823,
+            "top1_agreement": 0.7647058823529411,
+            "top5_mean_overlap": 0.7647058823529412,
+            "top5_union_mae": 0.06250812310506315
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 0.0034568370319902897,
+            "all_classes_rmse": 0.011957863345742226,
+            "max_abs_error": 0.20511168241500854,
+            "p95_abs_error": 0.017975239828228934,
+            "top1_agreement": 0.7647058823529411,
+            "top5_mean_overlap": 0.6941176470588236,
+            "top5_union_mae": 0.057855111492030764
+          },
+          "drone": {
+            "mae": 0.0625218003988266,
+            "max_abs": 0.14249446988105774
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 0.004374368116259575,
+            "all_classes_rmse": 0.024244016036391258,
+            "max_abs_error": 0.8287686705589294,
+            "p95_abs_error": 0.017609857954084873,
+            "top1_agreement": 0.7089783281733746,
+            "top5_mean_overlap": 0.6780185758513931,
+            "top5_union_mae": 0.12201418073403854
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 0.004187717102468014,
+            "all_classes_rmse": 0.02356049232184887,
+            "max_abs_error": 0.8287686705589294,
+            "p95_abs_error": 0.016290488466620432,
+            "top1_agreement": 0.5356037151702786,
+            "top5_mean_overlap": 0.6185758513931889,
+            "top5_union_mae": 0.11502023524835947
+          },
+          "drone": {
+            "mae": 0.10161913931369781,
+            "max_abs": 0.4710915684700012
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          }
+        }
+      },
+      "Reconstructed_Keras": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 2.3421768968745482e-09,
+            "all_classes_rmse": 1.1294214452561846e-08,
+            "max_abs_error": 2.384185791015625e-07,
+            "p95_abs_error": 9.778887033462524e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 6.544458507144501e-08
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 2.2432038448982894e-09,
+            "all_classes_rmse": 1.0787305271264813e-08,
+            "max_abs_error": 2.384185791015625e-07,
+            "p95_abs_error": 9.313225746154785e-09,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 6.206990978712919e-08
+          },
+          "drone": {
+            "mae": 5.3907143637843546e-08,
+            "max_abs": 1.7881393432617188e-07
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 5.25111865101735e-09,
+            "all_classes_rmse": 4.2126341526227407e-08,
+            "max_abs_error": 2.2649765014648438e-06,
+            "p95_abs_error": 1.210719347000122e-08,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.4510761750771027e-07
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 4.8880535175044315e-09,
+            "all_classes_rmse": 4.046574986205087e-08,
+            "max_abs_error": 2.2649765014648438e-06,
+            "p95_abs_error": 1.1175870895385742e-08,
+            "top1_agreement": 1.0,
+            "top5_mean_overlap": 1.0,
+            "top5_union_mae": 2.3316993490532066e-07
+          },
+          "drone": {
+            "mae": 1.9440764731371019e-07,
+            "max_abs": 1.1920928955078125e-06
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11
+          }
+        }
+      },
+      "QAT_fake_quant": {
+        "numerical_clip": {
+          "all_522": {
+            "samples": 17,
+            "all_classes_mae": 0.0038539560046046972,
+            "all_classes_rmse": 0.012538294307887554,
+            "max_abs_error": 0.18273195624351501,
+            "p95_abs_error": 0.020102625899016877,
+            "top1_agreement": 0.8823529411764706,
+            "top5_mean_overlap": 0.7764705882352941,
+            "top5_union_mae": 0.06061687257469577
+          },
+          "original_521": {
+            "samples": 17,
+            "all_classes_mae": 0.003724063280969858,
+            "all_classes_rmse": 0.011919979006052017,
+            "max_abs_error": 0.18257662653923035,
+            "p95_abs_error": 0.01957874521613115,
+            "top1_agreement": 0.7058823529411765,
+            "top5_mean_overlap": 0.7294117647058824,
+            "top5_union_mae": 0.05326001039322685
+          },
+          "drone": {
+            "mae": 0.07152798771858215,
+            "max_abs": 0.18273195624351501
+          }
+        },
+        "numerical_window": {
+          "all_522": {
+            "samples": 323,
+            "all_classes_mae": 0.004651366267353296,
+            "all_classes_rmse": 0.024556126445531845,
+            "max_abs_error": 0.7759944200515747,
+            "p95_abs_error": 0.019669794477522373,
+            "top1_agreement": 0.6470588235294118,
+            "top5_mean_overlap": 0.6662538699690402,
+            "top5_union_mae": 0.12503759630669403
+          },
+          "original_521": {
+            "samples": 323,
+            "all_classes_mae": 0.004447335377335548,
+            "all_classes_rmse": 0.023736784234642982,
+            "max_abs_error": 0.7759944200515747,
+            "p95_abs_error": 0.018985026888549326,
+            "top1_agreement": 0.5015479876160991,
+            "top5_mean_overlap": 0.6136222910216718,
+            "top5_union_mae": 0.11628440361038248
+          },
+          "drone": {
+            "mae": 0.11095133423805237,
+            "max_abs": 0.5490903854370117
+          }
+        },
+        "drone_fixed_thresholds": {
+          "0.781": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11
+          },
+          "0.768": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11
+          }
+        }
+      }
+    },
+    "clips": 17,
+    "windows": 323,
+    "known_label_indices": [
+      521
+    ]
+  }
+}

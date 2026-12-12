@@ -1,0 +1,230 @@
+{
+  "frontend_effect_int8": {
+    "mae": 0.0003590084961615503,
+    "p95": 0.0,
+    "max": 0.44921875,
+    "top5_union_mae": 0.01455078087747097,
+    "top1_agreement": 0.9415584415584416
+  },
+  "official_identical_mel_fp32_vs_int8": {
+    "mae": 0.0038494006730616093,
+    "p95": 0.011080440366640581,
+    "max": 0.8759394288063049,
+    "top5_union_mae": 0.14923498034477234,
+    "top1_agreement": 0.525974025974026
+  },
+  "groups": {
+    "AudioSet diagnostic worst cases": {
+      "patches": 14,
+      "files": 13,
+      "metrics": {
+        "mae": 0.005724666174501181,
+        "p95": 0.0077849076129496075,
+        "max": 0.847560465335846,
+        "top5_union_mae": 0.3054529130458832,
+        "top1_agreement": 0.42857142857142855
+      }
+    },
+    "ESC-50": {
+      "patches": 140,
+      "files": 28,
+      "metrics": {
+        "mae": 0.003679687390103936,
+        "p95": 0.011312849773094063,
+        "max": 0.8759393692016602,
+        "top5_union_mae": 0.1336050033569336,
+        "top1_agreement": 0.5285714285714286
+      }
+    }
+  },
+  "threshold_metrics": {
+    "0.049": {
+      "FP32": {
+        "tp": 7145,
+        "fp": 8486,
+        "fn": 9669,
+        "precision": 0.457104471882797,
+        "recall": 0.42494349946473176,
+        "f1": 0.44043766373863463
+      },
+      "INT8": {
+        "tp": 7459,
+        "fp": 14494,
+        "fn": 9355,
+        "precision": 0.33977132965881657,
+        "recall": 0.4436184132270727,
+        "f1": 0.3848118244899012
+      }
+    },
+    "0.085": {
+      "FP32": {
+        "tp": 6400,
+        "fp": 5483,
+        "fn": 10414,
+        "precision": 0.5385845325254566,
+        "recall": 0.38063518496491017,
+        "f1": 0.44603965571314075
+      },
+      "INT8": {
+        "tp": 6402,
+        "fp": 8133,
+        "fn": 10412,
+        "precision": 0.44045407636738904,
+        "recall": 0.38075413346021175,
+        "f1": 0.40843408083192445
+      }
+    },
+    "0.3": {
+      "FP32": {
+        "tp": 4656,
+        "fp": 1685,
+        "fn": 12158,
+        "precision": 0.7342690427377385,
+        "recall": 0.2769120970619722,
+        "f1": 0.40215936082919457
+      },
+      "INT8": {
+        "tp": 3842,
+        "fp": 1443,
+        "fn": 12972,
+        "precision": 0.7269631031220435,
+        "recall": 0.22850005947424765,
+        "f1": 0.34770804108783204
+      }
+    }
+  },
+  "policy": {
+    "fp32_vs_int8_own_thresholds": 8796,
+    "fp32_vs_int8_same_0049": 12058,
+    "int8_threshold_only_0049_to_0085": 7418
+  },
+  "cached_replay": [
+    {
+      "test_window": 1061,
+      "fp32_max_abs": 1.6342482922482304e-13,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 1143,
+      "fp32_max_abs": 2.60770320892334e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 1253,
+      "fp32_max_abs": 1.9073486328125e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 1383,
+      "fp32_max_abs": 1.6342482922482304e-13,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 2376,
+      "fp32_max_abs": 1.6342482922482304e-13,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 2521,
+      "fp32_max_abs": 1.7881393432617188e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 2631,
+      "fp32_max_abs": 3.874301910400391e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 2800,
+      "fp32_max_abs": 7.095932960510254e-05,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 2946,
+      "fp32_max_abs": 1.7881393432617188e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 2947,
+      "fp32_max_abs": 3.5762786865234375e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 3159,
+      "fp32_max_abs": 1.1026859283447266e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 4282,
+      "fp32_max_abs": 3.5762786865234375e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 5802,
+      "fp32_max_abs": 1.3113021850585938e-06,
+      "int8_max_abs": 0.0
+    },
+    {
+      "test_window": 6176,
+      "fp32_max_abs": 1.8104910850524902e-06,
+      "int8_max_abs": 0.0
+    }
+  ],
+  "provenance_checks": {
+    "release": {
+      "path": "models/yamnet-live-improved-int8/yamnet-google-verified-int8.tflite",
+      "expected": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+      "actual": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+      "match": true
+    },
+    "source": {
+      "path": "models/yamnet-reference.h5",
+      "expected": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+      "actual": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+      "match": true
+    },
+    "calibration_manifest": {
+      "path": "reports/yamnet-int8-improved/calibration.json",
+      "expected": "b2675d520ff0d7985babc57fcfb189cbb9e4018fb70690aa1cd60a1ebd5088e9",
+      "actual": "b2675d520ff0d7985babc57fcfb189cbb9e4018fb70690aa1cd60a1ebd5088e9",
+      "match": true
+    },
+    "calibration_mel": {
+      "path": "models/validation/yamnet-live-calibration/mel.npy",
+      "expected": "4514ce9f67536ab38f1e42a3de614e85492d93eb6bc42c09fc4daa57553ac295",
+      "actual": "4514ce9f67536ab38f1e42a3de614e85492d93eb6bc42c09fc4daa57553ac295",
+      "match": true
+    },
+    "builder": {
+      "path": "scripts/build_live_ptq_candidates.py",
+      "expected": "201b4f33c3b47bd902358ca064da3410e14ea2be4ec5e0d5d0a64ec8c4cf6c3d",
+      "actual": "201b4f33c3b47bd902358ca064da3410e14ea2be4ec5e0d5d0a64ec8c4cf6c3d",
+      "match": true
+    },
+    "finalizer": {
+      "path": "scripts/finalize_live_int8_candidate.py",
+      "expected": "1c4bae07fd596ec9a6082750abe6935889c9976a9ce91a4726df4647f8f8ca9f",
+      "actual": "1c4bae07fd596ec9a6082750abe6935889c9976a9ce91a4726df4647f8f8ca9f",
+      "match": true
+    },
+    "cached_int8": {
+      "path": "reports/yamnet-int8-improved/final-test/test-int8-scores.npy",
+      "expected": "0d13a6fb1fdf0781661a9919ef7e3700918447017b9c993c0340d55aced43b94",
+      "actual": "0d13a6fb1fdf0781661a9919ef7e3700918447017b9c993c0340d55aced43b94",
+      "match": true
+    },
+    "cached_fp32": {
+      "path": "reports/live-thresholds/test-scores-0.npy",
+      "expected": "7c72ffb61e5d82da3a26617e1cb95849f489e425bdf8db7aa91dd22bf0abc9ce",
+      "actual": "7c72ffb61e5d82da3a26617e1cb95849f489e425bdf8db7aa91dd22bf0abc9ce",
+      "match": true
+    }
+  },
+  "calibration_overlap": {
+    "video_ids": 0,
+    "exact_audio_hashes": 0
+  },
+  "calibration_input_min": -6.907755374908447,
+  "calibration_input_max": 5.451155662536621,
+  "calibration_input_outside_range_fraction": 1.7643405600722675e-07
+}

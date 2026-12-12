@@ -1,0 +1,23 @@
+{
+  "source": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-03",
+  "recovery_script_sha256": "ddaeee6f90de9a93ec955a57ba88949fa51c5aa373bb72d015934f4954b11860",
+  "training_source_sha256": "ce5469835725ffc50e05c3690ba5cb8b9ffa3b5f72e6af550435a09a0599ba3e",
+  "source_plan_sha256": "0c3c241b8c332a6425bce7cc518a70ba6881b4ffe3b28201fc0e92a5e7285c8b",
+  "source_files": {
+    "reconstruction.json": "69d5e35c676b79c0e3888dfacb8c2dc7c7daa66405ed41e2543b3b9c0b3fe1c4",
+    "training-history.json": "c591ba03b2426d86292421ed69d693167a3d74b504745f5a54750643c9ccb37f",
+    "initial-trainable-weights.npz": "1a448736de7ae30313cef18266a91cd6c3ac16a5211fee47f4c01e317f048de1",
+    "selected-trainable-weights.npz": "27eda7d87736f459352c59c724d37e278eb5471ec0895561a754d7b9c4c19bbb",
+    "Extended-FP16.tflite": "2ec32e4a2c058c6a11a0643bbaf102ea926b0c832d6ce5b44f26acda6e202037",
+    "Extended-INT16x8.tflite": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+    "Extended-QAT-untrained-control.tflite": "cdc191494fdb2513b8028cd203aabb19f1b86823d48e88fbfffcf845c426e548",
+    "Extended-QAT-trained-INT8.tflite": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871",
+    "epoch-1.weights.h5": "7d99621f0f3a6372d6779ca9cfc29286b0d1ebd3c582a2ff8af4e90ff123caeb",
+    "epoch-2.weights.h5": "98f9c66d272a337d5fecdb3af1e8f867fedfff28fccba0eeb87bc56c0c75fe9c",
+    "epoch-3.weights.h5": "0bcacccee912fb3ef062002affa4776c3d41d3b1c0f8f77cd2378f3002f358d9"
+  },
+  "reason": "Training and export succeeded; metadata access to wrapped Dense symbolic kernel failed before evaluation.",
+  "optimizer_resumed": false,
+  "evaluation_previously_performed": false,
+  "policy": "Copy verified artifacts into a fresh run; no source file or model overwritten."
+}

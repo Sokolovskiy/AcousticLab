@@ -1,0 +1,8 @@
+{
+  "Extended_FP32": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_fp32.tflite",
+  "Extended_PTQ_INT8": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_int8.tflite",
+  "Extended_FP16": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-FP16.tflite",
+  "Extended_INT16x8": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-INT16x8.tflite",
+  "QAT_untrained_control": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-QAT-untrained-control.tflite",
+  "Extended_QAT_INT8": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-QAT-trained-INT8.tflite"
+}

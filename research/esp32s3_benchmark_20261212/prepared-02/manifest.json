@@ -1,0 +1,745 @@
+{
+  "python": "3.11.9",
+  "tensorflow": "2.15.1",
+  "numpy": "1.26.4",
+  "samples": [
+    {
+      "category": "door_wood_knock",
+      "source": {
+        "filename": "5-218980-A-30.wav",
+        "fold": "5",
+        "target": "30",
+        "category": "door_wood_knock",
+        "esc10": "False",
+        "src_file": "218980",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-218980-A-30.wav",
+        "sha256": "c917686cc7048be91d4dec61539344094a01233e649989264187388c9e95f82f",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-218980-A-30.wav"
+      },
+      "start_seconds": 0,
+      "window_samples_48khz": 46800,
+      "patch_index": 0
+    },
+    {
+      "category": "keyboard_typing",
+      "source": {
+        "filename": "5-205090-A-32.wav",
+        "fold": "5",
+        "target": "32",
+        "category": "keyboard_typing",
+        "esc10": "False",
+        "src_file": "205090",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-205090-A-32.wav",
+        "sha256": "5a8f193f14fa649248b1d645ce6dae97f5c105015b3351ffaf86406e998c36d3",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-205090-A-32.wav"
+      },
+      "start_seconds": 0,
+      "window_samples_48khz": 46800,
+      "patch_index": 0
+    },
+    {
+      "category": "vacuum_cleaner",
+      "source": {
+        "filename": "5-182007-A-36.wav",
+        "fold": "5",
+        "target": "36",
+        "category": "vacuum_cleaner",
+        "esc10": "False",
+        "src_file": "182007",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-182007-A-36.wav",
+        "sha256": "3da75e2e43452c3d1bc595b46a51e7a04bc6be977fc5b11e7adaa5e8e5877b0f",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-182007-A-36.wav"
+      },
+      "start_seconds": 0,
+      "window_samples_48khz": 46800,
+      "patch_index": 0
+    },
+    {
+      "category": "pouring_water",
+      "source": {
+        "filename": "5-205589-A-17.wav",
+        "fold": "5",
+        "target": "17",
+        "category": "pouring_water",
+        "esc10": "False",
+        "src_file": "205589",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-205589-A-17.wav",
+        "sha256": "cdaf920749710c45af9e15dfc9dc87be1b330e4b3299b1cdebb9165b442912a5",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-205589-A-17.wav"
+      },
+      "start_seconds": 0,
+      "window_samples_48khz": 46800,
+      "patch_index": 0
+    },
+    {
+      "category": "coughing",
+      "source": {
+        "filename": "5-178997-A-24.wav",
+        "fold": "5",
+        "target": "24",
+        "category": "coughing",
+        "esc10": "False",
+        "src_file": "178997",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-178997-A-24.wav",
+        "sha256": "c7aba9fe825d201275860a99588bf8ee1cf26c2d6232f9d89eb52e47cab19221",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-178997-A-24.wav"
+      },
+      "start_seconds": 0,
+      "window_samples_48khz": 46800,
+      "patch_index": 0
+    }
+  ],
+  "models": {
+    "Original_FP32": {
+      "source": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\FP32_TFLite.tflite",
+      "sha256": "338d24f2ba9f8f19425bdb764ee5c8c8cd7702335c152aa8465b5d076fb4908f",
+      "model_bytes": 14934340,
+      "graph": {
+        "subgraphs": 1,
+        "counts": {
+          "RESHAPE": 1,
+          "CONV_2D": 14,
+          "DEPTHWISE_CONV_2D": 13,
+          "MEAN": 1,
+          "FULLY_CONNECTED": 1,
+          "LOGISTIC": 1
+        },
+        "signatures": [
+          {
+            "subgraph": 0,
+            "name": "RESHAPE",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "INT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "CONV_2D",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "FLOAT32",
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "DEPTHWISE_CONV_2D",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "FLOAT32",
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "MEAN",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "INT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "FULLY_CONNECTED",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "FLOAT32",
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "LOGISTIC",
+            "version": 1,
+            "inputs": [
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          }
+        ]
+      },
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero": 0
+      },
+      "output": {
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero": 0
+      },
+      "frontend": "official_existing",
+      "inputs_sha256": "216f96a29bbadb725f97ca1692fffdbae4653abe1e091fe5c500bfe95f41bb83",
+      "desktop_outputs_sha256": "687b8da7f5654f23580bd9535e34c5ed449927a07d019d7a8accfea17576b976",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "device_allocate": "not_measured",
+      "device_invoke": "not_measured"
+    },
+    "FP16": {
+      "source": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\FP16.tflite",
+      "sha256": "1c617cc5d0a94e6b376297cb7d9bfc4a8575c3f4a9becb30decdc516fc46d6d7",
+      "model_bytes": 7484192,
+      "graph": {
+        "subgraphs": 1,
+        "counts": {
+          "DEQUANTIZE": 56,
+          "RESHAPE": 1,
+          "CONV_2D": 14,
+          "DEPTHWISE_CONV_2D": 13,
+          "MEAN": 1,
+          "FULLY_CONNECTED": 1,
+          "LOGISTIC": 1
+        },
+        "signatures": [
+          {
+            "subgraph": 0,
+            "name": "DEQUANTIZE",
+            "version": 3,
+            "inputs": [
+              "FLOAT16"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "RESHAPE",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "INT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "CONV_2D",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "FLOAT32",
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "DEPTHWISE_CONV_2D",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "FLOAT32",
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "MEAN",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "INT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "FULLY_CONNECTED",
+            "version": 1,
+            "inputs": [
+              "FLOAT32",
+              "FLOAT32",
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "LOGISTIC",
+            "version": 1,
+            "inputs": [
+              "FLOAT32"
+            ],
+            "outputs": [
+              "FLOAT32"
+            ]
+          }
+        ]
+      },
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero": 0
+      },
+      "output": {
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero": 0
+      },
+      "frontend": "official_existing",
+      "inputs_sha256": "216f96a29bbadb725f97ca1692fffdbae4653abe1e091fe5c500bfe95f41bb83",
+      "desktop_outputs_sha256": "2951ae770a385e8abf3c2ac857ef24c01b1ed2dd9ffdcbd5e9a4113b61af605b",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "device_allocate": "not_measured",
+      "device_invoke": "not_measured"
+    },
+    "Improved_PTQ_INT8": {
+      "source": "models\\yamnet-live-improved-int8\\yamnet-google-verified-int8.tflite",
+      "sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+      "model_bytes": 4044176,
+      "graph": {
+        "subgraphs": 1,
+        "counts": {
+          "RESHAPE": 1,
+          "CONV_2D": 14,
+          "DEPTHWISE_CONV_2D": 13,
+          "MEAN": 1,
+          "FULLY_CONNECTED": 1,
+          "LOGISTIC": 1
+        },
+        "signatures": [
+          {
+            "subgraph": 0,
+            "name": "RESHAPE",
+            "version": 1,
+            "inputs": [
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT8",
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "DEPTHWISE_CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT8",
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "MEAN",
+            "version": 2,
+            "inputs": [
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "FULLY_CONNECTED",
+            "version": 4,
+            "inputs": [
+              "INT8",
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "LOGISTIC",
+            "version": 2,
+            "inputs": [
+              "INT8"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          }
+        ]
+      },
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "int8",
+        "scale": 0.04846632108092308,
+        "zero": 15
+      },
+      "output": {
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "int8",
+        "scale": 0.00390625,
+        "zero": -128
+      },
+      "frontend": "native_existing",
+      "inputs_sha256": "6849b1c42d5dec6c1a8f552740769fa19f075abe738f986abdb86627ba641036",
+      "desktop_outputs_sha256": "337e3c6a191d1fa3bb49c9a68f7efbc1ad3a3f90e5bb770a2b3fe22d50098f8e",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "device_allocate": "not_measured",
+      "device_invoke": "not_measured"
+    },
+    "INT16x8": {
+      "source": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\INT16x8.tflite",
+      "sha256": "ab75ae25a642e0e658f5582b617841d750de9f7eb1d967384261125c8a0d7a72",
+      "model_bytes": 4180096,
+      "graph": {
+        "subgraphs": 1,
+        "counts": {
+          "RESHAPE": 1,
+          "CONV_2D": 14,
+          "DEPTHWISE_CONV_2D": 13,
+          "MEAN": 1,
+          "FULLY_CONNECTED": 1,
+          "LOGISTIC": 1
+        },
+        "signatures": [
+          {
+            "subgraph": 0,
+            "name": "RESHAPE",
+            "version": 1,
+            "inputs": [
+              "INT16",
+              "INT32"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT16",
+              "INT8",
+              "INT64"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "DEPTHWISE_CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT16",
+              "INT8",
+              "INT64"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "MEAN",
+            "version": 2,
+            "inputs": [
+              "INT16",
+              "INT32"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "FULLY_CONNECTED",
+            "version": 4,
+            "inputs": [
+              "INT16",
+              "INT8",
+              "INT64"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "LOGISTIC",
+            "version": 2,
+            "inputs": [
+              "INT16"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          }
+        ]
+      },
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "int16",
+        "scale": 0.00021081439626868814,
+        "zero": 0
+      },
+      "output": {
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "int16",
+        "scale": 3.0517578125e-05,
+        "zero": 0
+      },
+      "frontend": "official_existing",
+      "inputs_sha256": "13caf08fa13448d69ef31cbb73f4ff1a9d66af7f7c46a9596f4480d05c3045a3",
+      "desktop_outputs_sha256": "8f1e0e8c3d6609a061d7db952e749d5036b39a26368a8f265412feb8ec2d44f4",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "device_allocate": "not_measured",
+      "device_invoke": "not_measured"
+    },
+    "QAT_trained_INT8": {
+      "source": "research\\qat_household_20261212\\runs\\pilot-03\\QAT-trained-INT8.tflite",
+      "sha256": "0c4c53562bd9fcacba834b409f24ea3ce922cdd9088daa0173e8d6af1b3e6f12",
+      "model_bytes": 4049496,
+      "graph": {
+        "subgraphs": 1,
+        "counts": {
+          "SHAPE": 1,
+          "STRIDED_SLICE": 1,
+          "PACK": 1,
+          "RESHAPE": 1,
+          "CONV_2D": 14,
+          "DEPTHWISE_CONV_2D": 13,
+          "MEAN": 1,
+          "FULLY_CONNECTED": 1,
+          "LOGISTIC": 1
+        },
+        "signatures": [
+          {
+            "subgraph": 0,
+            "name": "SHAPE",
+            "version": 1,
+            "inputs": [
+              "INT8"
+            ],
+            "outputs": [
+              "INT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "STRIDED_SLICE",
+            "version": 1,
+            "inputs": [
+              "INT32",
+              "INT32",
+              "INT32",
+              "INT32"
+            ],
+            "outputs": [
+              "INT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "PACK",
+            "version": 1,
+            "inputs": [
+              "INT32",
+              "INT32",
+              "INT32",
+              "INT32"
+            ],
+            "outputs": [
+              "INT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "RESHAPE",
+            "version": 1,
+            "inputs": [
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT8",
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "DEPTHWISE_CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT8",
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "MEAN",
+            "version": 2,
+            "inputs": [
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "FULLY_CONNECTED",
+            "version": 4,
+            "inputs": [
+              "INT8",
+              "INT8",
+              "INT32"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "LOGISTIC",
+            "version": 2,
+            "inputs": [
+              "INT8"
+            ],
+            "outputs": [
+              "INT8"
+            ]
+          }
+        ]
+      },
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "int8",
+        "scale": 0.04731453210115433,
+        "zero": 18
+      },
+      "output": {
+        "shape": [
+          1,
+          521
+        ],
+        "dtype": "int8",
+        "scale": 0.00390625,
+        "zero": -128
+      },
+      "frontend": "official_existing",
+      "inputs_sha256": "be751bb1862ab184c5db32318650120bd105dd38e5c5fd70a6771261d66df839",
+      "desktop_outputs_sha256": "ec202dae22635bbe8e36e76648087e5f1f96ee5ea5c75bf1ddcb4a07f2ce3bd3",
+      "desktop_allocate": "pass",
+      "desktop_invoke": "pass",
+      "device_allocate": "not_measured",
+      "device_invoke": "not_measured"
+    }
+  },
+  "hardware_measured": false,
+  "tensor_archive_sha256": "12b3d22a1b9b27a14e02a4f2ec9449be0290fa975d55eb2695d83ac6f20380c3"
+}

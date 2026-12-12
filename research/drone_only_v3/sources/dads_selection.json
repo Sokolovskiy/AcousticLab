@@ -1,0 +1,9 @@
+{
+  "repository": "geronimobasso/drone-audio-detection-samples",
+  "revision": "981b832c35b45a57518c989f0f79101adb4ae91f",
+  "file": "data/train-00000-of-00039.parquet",
+  "row_group": 0,
+  "selection": "All label-0 rows with at least one complete app window; cap each recording at 30 s; no score-based selection",
+  "selected": 98,
+  "original_sources_not_recoverable": true
+}

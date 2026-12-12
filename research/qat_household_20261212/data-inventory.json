@@ -1,0 +1,71 @@
+{
+  "esc50": {
+    "calibration-fold2": {
+      "clips": 100,
+      "sources": 83,
+      "folds": {
+        "2": 100
+      },
+      "categories": 50,
+      "label_kind": "Single positive clip category; other labels unknown"
+    },
+    "development-fold1": {
+      "clips": 50,
+      "sources": 50,
+      "folds": {
+        "1": 50
+      },
+      "categories": 50,
+      "label_kind": "Single positive clip category; other labels unknown"
+    },
+    "esc50": {
+      "clips": 50,
+      "sources": 50,
+      "folds": {
+        "1": 50
+      },
+      "categories": 50,
+      "label_kind": "Single positive clip category; other labels unknown"
+    },
+    "holdout-fold3": {
+      "clips": 50,
+      "sources": 50,
+      "folds": {
+        "3": 50
+      },
+      "categories": 50,
+      "label_kind": "Single positive clip category; other labels unknown"
+    },
+    "holdout-fold4": {
+      "clips": 50,
+      "sources": 50,
+      "folds": {
+        "4": 50
+      },
+      "categories": 50,
+      "label_kind": "Single positive clip category; other labels unknown"
+    }
+  },
+  "fsd50k": {
+    "local_wav": 4170,
+    "annotated_local": 4170,
+    "official_splits": {
+      "val": 4170
+    },
+    "mids": 200,
+    "label_kind": "AudioSet MID clip positives; official val annotations may be incomplete",
+    "suitability": "Useful exact ontology mapping and guard coverage; all local decoded dev audio is official validation, not an untouched training set. Full eval audio archives are held-out evaluation, not training."
+  },
+  "audioset_strong": {
+    "local_audio": {
+      "validation": 369,
+      "test": 361
+    },
+    "label_kind": "Temporal AudioSet annotations keyed by YouTube source",
+    "suitability": "Original YAMNet AudioSet pretraining overlap cannot be ruled out. Existing evaluation/calibration subsets are not silently repurposed for this pilot."
+  },
+  "extended_drone": {
+    "suitability": "Drone/background labels do not provide trustworthy supervision for general 521-category household classification; excluded."
+  },
+  "decision": "Small ESC-50 pilot is feasible, but existing evidence cannot establish general improvement or absence of forgetting across all 521 categories."
+}

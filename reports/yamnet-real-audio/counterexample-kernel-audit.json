@@ -1,0 +1,46 @@
+[
+  {
+    "file": "1-34094-A-5.wav",
+    "start": 3.0,
+    "fp32_top1": "Cat",
+    "fp32_max": 0.9972154498100281,
+    "int8_score_for_fp32_top1": 0.0,
+    "int8_reference_kernel_max_diff": 0.0,
+    "int8_using_google_mel_max_diff": 0.0,
+    "repeat_max_diff": 0.0,
+    "int8_ref_score_for_fp32_top1": 0.0
+  },
+  {
+    "file": "1-26806-A-1.wav",
+    "start": 2.5,
+    "fp32_top1": "Silence",
+    "fp32_max": 1.0,
+    "int8_score_for_fp32_top1": 0.0,
+    "int8_reference_kernel_max_diff": 0.0,
+    "int8_using_google_mel_max_diff": 0.0,
+    "repeat_max_diff": 0.0,
+    "int8_ref_score_for_fp32_top1": 0.0
+  },
+  {
+    "file": "1-137-A-32.wav",
+    "start": 1.0,
+    "fp32_top1": "Typing",
+    "fp32_max": 0.9572362899780273,
+    "int8_score_for_fp32_top1": 0.0,
+    "int8_reference_kernel_max_diff": 0.0,
+    "int8_using_google_mel_max_diff": 0.0,
+    "repeat_max_diff": 0.0,
+    "int8_ref_score_for_fp32_top1": 0.0
+  },
+  {
+    "file": "1-18527-A-44.wav",
+    "start": 1.0,
+    "fp32_top1": "Vehicle",
+    "fp32_max": 0.685527503490448,
+    "int8_score_for_fp32_top1": 0.453125,
+    "int8_reference_kernel_max_diff": 0.0,
+    "int8_using_google_mel_max_diff": 0.0,
+    "repeat_max_diff": 0.0,
+    "int8_ref_score_for_fp32_top1": 0.453125
+  }
+]

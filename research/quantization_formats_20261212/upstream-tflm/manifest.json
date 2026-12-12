@@ -1,0 +1,90 @@
+{
+  "revision": "dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+  "files": [
+    {
+      "file": "conv.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/conv.cc",
+      "sha256": "3757b6ec2fc54a2b92beee4b2630feb29aac5bb0cd427e5d026473f8d800ed91",
+      "bytes": 6692
+    },
+    {
+      "file": "conv_common.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/conv_common.cc",
+      "sha256": "aa9e1f19b1bc9e9921d582c67f9c00dc907748978a154fe8e1d3fbb538c85f5b",
+      "bytes": 9360
+    },
+    {
+      "file": "depthwise_conv.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/depthwise_conv.cc",
+      "sha256": "b4d91bd3622a706b4536b84fe65b38fd234dd6add707de0c9633223ec990491b",
+      "bytes": 6425
+    },
+    {
+      "file": "depthwise_conv_common.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/depthwise_conv_common.cc",
+      "sha256": "5b56521423cfe676349bc3477379e940d5b645ba9191fcbc13c795cc6695e12f",
+      "bytes": 9702
+    },
+    {
+      "file": "fully_connected.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/fully_connected.cc",
+      "sha256": "8ecb69ec1d1fe6cce4fd917f0d95f61e99c50c2796d4d6d0cabacb28416baae4",
+      "bytes": 12137
+    },
+    {
+      "file": "fully_connected_common.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/fully_connected_common.cc",
+      "sha256": "a3a611828f46a87da9471c51e7a4388f582a19a3e38b9a4023d8ddd36caa94a8",
+      "bytes": 6978
+    },
+    {
+      "file": "logistic.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/logistic.cc",
+      "sha256": "4596ae51634fe42696435709f1a80f961671490f1e31ae944f9e9c8ac3ef4b80",
+      "bytes": 2340
+    },
+    {
+      "file": "logistic_common.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/logistic_common.cc",
+      "sha256": "ffc15b9e9fa4d7f52d037c2209f3b08ea33f1185be66457d2d934edb3a049542",
+      "bytes": 7386
+    },
+    {
+      "file": "reduce.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/reduce.cc",
+      "sha256": "0bb85aefdc259cd5fcfc610511da09f7a471f8ea60043d660c4623d50dee3f69",
+      "bytes": 3651
+    },
+    {
+      "file": "reduce_common.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/reduce_common.cc",
+      "sha256": "ce7469e84d9a508c1aa38964539d43d5fe99375a3f346a2f2d43133b0da9e54c",
+      "bytes": 20335
+    },
+    {
+      "file": "reshape.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/reshape.cc",
+      "sha256": "e2f96f3db4f2c3e4e2acf75a86ba6bd4cf83ea8b675aa6b69b2207b18fe50c64",
+      "bytes": 2157
+    },
+    {
+      "file": "dequantize.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/dequantize.cc",
+      "sha256": "a854ee07fe978810880bbb41c3324c4f1b26b28c18f8b04a3d0596ed3d87c19d",
+      "bytes": 3606
+    },
+    {
+      "file": "dequantize_common.cc",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/dequantize_common.cc",
+      "sha256": "c4138ed8ccc6f4e3e12bae62e3c9017b191757b59d9e78769b94d277b1f4f3c2",
+      "bytes": 2489
+    },
+    {
+      "file": "micro_ops.h",
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow/lite/micro/kernels/micro_ops.h",
+      "sha256": "f96371f115c2810e0791c0e76022f1d0452d2e92ad86f0f0bdcf4fc74c85bfa1",
+      "bytes": 11005
+    }
+  ],
+  "scope": "Static upstream reference kernel review only; no compiled TFLM or ESP32 validation"
+}

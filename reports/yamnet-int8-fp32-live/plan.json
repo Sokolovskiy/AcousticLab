@@ -1,0 +1,498 @@
+{
+  "protocol": {
+    "capture_rate": 48000,
+    "window_seconds": 0.975,
+    "hop_seconds": 0.5
+  },
+  "classes": [
+    {
+      "mid": "/m/01280g",
+      "name": "Wild animals"
+    },
+    {
+      "mid": "/m/012f08",
+      "name": "Motor vehicle (road)"
+    },
+    {
+      "mid": "/m/012ndj",
+      "name": "Fire engine, fire truck (siren)"
+    },
+    {
+      "mid": "/m/014zdl",
+      "name": "Explosion"
+    },
+    {
+      "mid": "/m/015lz1",
+      "name": "Singing"
+    },
+    {
+      "mid": "/m/015p6",
+      "name": "Bird"
+    },
+    {
+      "mid": "/m/019jd",
+      "name": "Boat, Water vehicle"
+    },
+    {
+      "mid": "/m/01b_21",
+      "name": "Cough"
+    },
+    {
+      "mid": "/m/01h8n0",
+      "name": "Conversation"
+    },
+    {
+      "mid": "/m/01j3sz",
+      "name": "Laughter"
+    },
+    {
+      "mid": "/m/01w250",
+      "name": "Whistling"
+    },
+    {
+      "mid": "/m/01x3z",
+      "name": "Clock"
+    },
+    {
+      "mid": "/m/01yrx",
+      "name": "Cat"
+    },
+    {
+      "mid": "/m/01z5f",
+      "name": "Canidae, dogs, wolves"
+    },
+    {
+      "mid": "/m/020bb7",
+      "name": "Bird vocalization, bird call, bird song"
+    },
+    {
+      "mid": "/m/025rv6n",
+      "name": "Fowl"
+    },
+    {
+      "mid": "/m/0284vy3",
+      "name": "Train horn"
+    },
+    {
+      "mid": "/m/02dgv",
+      "name": "Door"
+    },
+    {
+      "mid": "/m/02fxyj",
+      "name": "Humming"
+    },
+    {
+      "mid": "/m/02mk9",
+      "name": "Engine"
+    },
+    {
+      "mid": "/m/02rlv9",
+      "name": "Motorboat, speedboat"
+    },
+    {
+      "mid": "/m/02rtxlg",
+      "name": "Whispering"
+    },
+    {
+      "mid": "/m/032s66",
+      "name": "Gunshot, gunfire"
+    },
+    {
+      "mid": "/m/039jq",
+      "name": "Glass"
+    },
+    {
+      "mid": "/m/03j1ly",
+      "name": "Emergency vehicle"
+    },
+    {
+      "mid": "/m/03k3r",
+      "name": "Horse"
+    },
+    {
+      "mid": "/m/03kmc9",
+      "name": "Siren"
+    },
+    {
+      "mid": "/m/03m9d0z",
+      "name": "Wind"
+    },
+    {
+      "mid": "/m/03qtwd",
+      "name": "Crowd"
+    },
+    {
+      "mid": "/m/03vt0",
+      "name": "Insect"
+    },
+    {
+      "mid": "/m/0463cq4",
+      "name": "Crying, sobbing"
+    },
+    {
+      "mid": "/m/046dlr",
+      "name": "Alarm clock"
+    },
+    {
+      "mid": "/m/04k94",
+      "name": "Liquid"
+    },
+    {
+      "mid": "/m/04rlf",
+      "name": "Music"
+    },
+    {
+      "mid": "/m/05_wcq",
+      "name": "Bird flight, flapping wings"
+    },
+    {
+      "mid": "/m/05tny_",
+      "name": "Bark"
+    },
+    {
+      "mid": "/m/05x_td",
+      "name": "Air horn, truck horn"
+    },
+    {
+      "mid": "/m/068hy",
+      "name": "Domestic animals, pets"
+    },
+    {
+      "mid": "/m/06bxc",
+      "name": "Rapping"
+    },
+    {
+      "mid": "/m/06bz3",
+      "name": "Radio"
+    },
+    {
+      "mid": "/m/06d_3",
+      "name": "Rail transport"
+    },
+    {
+      "mid": "/m/06mb1",
+      "name": "Rain"
+    },
+    {
+      "mid": "/m/06wzb",
+      "name": "Steam"
+    },
+    {
+      "mid": "/m/078jl",
+      "name": "Snake"
+    },
+    {
+      "mid": "/m/07c52",
+      "name": "Television"
+    },
+    {
+      "mid": "/m/07cx4",
+      "name": "Telephone"
+    },
+    {
+      "mid": "/m/07jdr",
+      "name": "Train"
+    },
+    {
+      "mid": "/m/07k1x",
+      "name": "Tools"
+    },
+    {
+      "mid": "/m/07p6fty",
+      "name": "Shout"
+    },
+    {
+      "mid": "/m/07pb8fc",
+      "name": "Idling"
+    },
+    {
+      "mid": "/m/07pbtc8",
+      "name": "Walk, footsteps"
+    },
+    {
+      "mid": "/m/07pggtn",
+      "name": "Chirp, tweet"
+    },
+    {
+      "mid": "/m/07pp_mv",
+      "name": "Alarm"
+    },
+    {
+      "mid": "/m/07pqc89",
+      "name": "Trickle, dribble"
+    },
+    {
+      "mid": "/m/07prgkl",
+      "name": "Pour"
+    },
+    {
+      "mid": "/m/07q2z82",
+      "name": "Accelerating, revving, vroom"
+    },
+    {
+      "mid": "/m/07q7njn",
+      "name": "Chink, clink"
+    },
+    {
+      "mid": "/m/07qc9xj",
+      "name": "Clicking"
+    },
+    {
+      "mid": "/m/07qcpgn",
+      "name": "Tap"
+    },
+    {
+      "mid": "/m/07qfr4h",
+      "name": "Hubbub, speech noise, speech babble"
+    },
+    {
+      "mid": "/m/07qjznt",
+      "name": "Tick"
+    },
+    {
+      "mid": "/m/07qnq_y",
+      "name": "Thump, thud"
+    },
+    {
+      "mid": "/m/07qrkrw",
+      "name": "Meow"
+    },
+    {
+      "mid": "/m/07qwf61",
+      "name": "Honk"
+    },
+    {
+      "mid": "/m/07r04",
+      "name": "Truck"
+    },
+    {
+      "mid": "/m/07r660_",
+      "name": "Giggle"
+    },
+    {
+      "mid": "/m/07r_25d",
+      "name": "Coo"
+    },
+    {
+      "mid": "/m/07rjwbb",
+      "name": "Hiss"
+    },
+    {
+      "mid": "/m/07rn7sz",
+      "name": "Shatter"
+    },
+    {
+      "mid": "/m/07rv9rh",
+      "name": "Clip-clop"
+    },
+    {
+      "mid": "/m/07s02z0",
+      "name": "Squeal"
+    },
+    {
+      "mid": "/m/07st88b",
+      "name": "Croak"
+    },
+    {
+      "mid": "/m/07yv9",
+      "name": "Vehicle"
+    },
+    {
+      "mid": "/m/0838f",
+      "name": "Water"
+    },
+    {
+      "mid": "/m/0912c9",
+      "name": "Vehicle horn, car horn, honking"
+    },
+    {
+      "mid": "/m/096m7z",
+      "name": "Noise"
+    },
+    {
+      "mid": "/m/09b5t",
+      "name": "Chicken, rooster"
+    },
+    {
+      "mid": "/m/09f96",
+      "name": "Mosquito"
+    },
+    {
+      "mid": "/m/09ld4",
+      "name": "Frog"
+    },
+    {
+      "mid": "/m/09x0r",
+      "name": "Speech"
+    },
+    {
+      "mid": "/m/09xqv",
+      "name": "Cricket"
+    },
+    {
+      "mid": "/m/0_ksk",
+      "name": "Power tool"
+    },
+    {
+      "mid": "/m/0bt9lr",
+      "name": "Dog"
+    },
+    {
+      "mid": "/m/0btp2",
+      "name": "Traffic noise, roadway noise"
+    },
+    {
+      "mid": "/m/0c1dj",
+      "name": "Sound effect"
+    },
+    {
+      "mid": "/m/0cdnk",
+      "name": "Roaring cats (lions, tigers)"
+    },
+    {
+      "mid": "/m/0ch8v",
+      "name": "Livestock, farm animals, working animals"
+    },
+    {
+      "mid": "/m/0dbvp",
+      "name": "Goose"
+    },
+    {
+      "mid": "/m/0dl83",
+      "name": "Arrow"
+    },
+    {
+      "mid": "/m/0ghcn6",
+      "name": "Growling"
+    },
+    {
+      "mid": "/m/0h0rv",
+      "name": "Pigeon, dove"
+    },
+    {
+      "mid": "/m/0jbk",
+      "name": "Animal"
+    },
+    {
+      "mid": "/m/0k4j",
+      "name": "Car"
+    },
+    {
+      "mid": "/m/0k65p",
+      "name": "Hands"
+    },
+    {
+      "mid": "/m/0l15bq",
+      "name": "Clapping"
+    },
+    {
+      "mid": "/m/0lyf6",
+      "name": "Breathing"
+    },
+    {
+      "mid": "/m/0ytgt",
+      "name": "Child speech, kid speaking"
+    },
+    {
+      "mid": "/t/dd00002",
+      "name": "Baby cry, infant cry"
+    },
+    {
+      "mid": "/t/dd00005",
+      "name": "Child singing"
+    },
+    {
+      "mid": "/t/dd00038",
+      "name": "Rain on surface"
+    },
+    {
+      "mid": "/t/dd00066",
+      "name": "Medium engine (mid frequency)"
+    },
+    {
+      "mid": "/t/dd00077",
+      "name": "Mechanisms"
+    },
+    {
+      "mid": "/t/dd00092",
+      "name": "Wind noise (microphone)"
+    }
+  ],
+  "scope": "Unchanged 103-class scope from the prior validation-only eligibility rule.",
+  "validation_files": 369,
+  "test_files": 361,
+  "window_counts": {
+    "validation": 6875,
+    "test": 6768
+  },
+  "source_plan_sha256": "651855e4ab8145844166c912c932aecb9975fa670e8a5f4575b8f5d456834d17",
+  "source_dataset_sha256": "e54bd18ff54bb3671f44df4d9f84c4665069d3d06502da387b3971bd42f92478",
+  "source_truth_sha256": {
+    "validation": "4be7b32791d029ed15ccec7290c76b54a7ac721739412305959b37b4ebe13b90",
+    "test": "b44186454161e3140921c32b869294bf9a4e7cb609e5a3a006c2dffc859caf69"
+  },
+  "fp32_scores_sha256": {
+    "validation": "63b4583531105db60e5b4d4bae77313a969b51cb5a497807e5fe53268dd6935c",
+    "test": "7c72ffb61e5d82da3a26617e1cb95849f489e425bdf8db7aa91dd22bf0abc9ce"
+  },
+  "int8_weights_sha256": "ed80ea32a77ae786345b1d0ba228b18b754e49864633ba9cda0fbcf8810a55cb",
+  "fp32_weights_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "int8_manifest": {
+    "name": "Google YAMNet Mel INT8 · verified local PTQ v2",
+    "sha256": "ed80ea32a77ae786345b1d0ba228b18b754e49864633ba9cda0fbcf8810a55cb",
+    "bytes": 4049368,
+    "source": "https://storage.googleapis.com/audioset/yamnet.h5",
+    "source_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+    "parameters": 3751369,
+    "calibration": "161 deterministic synthetic PCM patches (seed 20261210), Google magnitude front end",
+    "weight_transfer": "Exact array equality before conversion; topology-based load into official frames model",
+    "tensorflow": "2.15.1",
+    "license": "Apache-2.0",
+    "limitations": "Synthetic PTQ calibration is not a quality evaluation. Assess on labeled real recordings.",
+    "conversion_version": 2,
+    "logit_quantization": {
+      "scale": 0.0625,
+      "zero_point": 0,
+      "range": [
+        -8,
+        7.9375
+      ]
+    },
+    "head_note": "Final FC output is requantized to bounded logits before INT8 sigmoid; constant weights unchanged.",
+    "runtime": "TFLite builtin integer kernels; XNNPACK disabled after backend parity failure"
+  },
+  "int8_metadata": {
+    "checkpoint": "Google YAMNet Mel INT8 · verified local PTQ v2",
+    "precision": "INT8",
+    "bytes": 4049368,
+    "input": "[1, 96, 64] int8",
+    "output": "[1, 521] int8",
+    "input_quantization": [
+      0.045869722962379456,
+      23
+    ],
+    "output_quantization": [
+      0.00390625,
+      -128
+    ],
+    "parameters": 3751369,
+    "sample_rate": 16000,
+    "variant": "verified",
+    "provenance_verified": true,
+    "backend": "TFLite builtin integer kernels (XNNPACK disabled)",
+    "conversion_version": 2,
+    "int8_constant_elements": 3718016
+  },
+  "model_bytes": {
+    "INT8": 4049368,
+    "FP32_HDF5": 15296092
+  },
+  "threshold_search": "Same for both: max validation micro-F1, grid 0..1 step .001, highest threshold on ties.",
+  "bootstrap": {
+    "unit": "video",
+    "repetitions": 2000,
+    "seed": 20261211
+  },
+  "target_board": "ESP32-S3 N16R8: 16 MB Flash / 8 MB PSRAM",
+  "script_sha256": "0af36c9d7f32f438218e4b0fb52451f3bc4e4a9925a3dc22472d295009d8a196"
+}

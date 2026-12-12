@@ -1,0 +1,33 @@
+{
+  "tool": "Video Understanding",
+  "audio_track_present_all_four": true,
+  "audio_perception_supported": false,
+  "independent_listening_performed": false,
+  "frames_reviewed_local_seconds": {
+    "speech": [
+      0,
+      10.01,
+      20.02
+    ],
+    "diesel": [
+      0,
+      10.01,
+      20.02
+    ],
+    "drone": [
+      0,
+      5.005,
+      10.01,
+      15.015,
+      20.02,
+      25.025
+    ],
+    "nature": [
+      0,
+      10,
+      20
+    ]
+  },
+  "ground_truth_status": "user labels and source metadata only; images do not establish acoustic truth",
+  "verified_new_acoustic_ground_truth_recordings": 0
+}

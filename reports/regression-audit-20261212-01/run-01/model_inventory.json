@@ -1,0 +1,290 @@
+[
+  {
+    "version": "baseline",
+    "precision": "fp32",
+    "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_fp32.tflite",
+    "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "manifest_sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "sha256_matches": true,
+    "bytes": 14938916,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.float32'>",
+    "output_dtype": "<class 'numpy.float32'>",
+    "input_quantization": [
+      0.0,
+      0
+    ],
+    "output_quantization": [
+      0.0,
+      0
+    ],
+    "threshold": 0.781,
+    "policy_drone_threshold": 0.781000018119812,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.781 · clip validation; short-window/live quality unvalidated"
+  },
+  {
+    "version": "baseline",
+    "precision": "int8",
+    "path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_int8.tflite",
+    "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+    "manifest_sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+    "sha256_matches": true,
+    "bytes": 4045200,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.int8'>",
+    "output_dtype": "<class 'numpy.int8'>",
+    "input_quantization": [
+      0.04186844080686569,
+      37
+    ],
+    "output_quantization": [
+      0.00390625,
+      -128
+    ],
+    "threshold": 0.768,
+    "policy_drone_threshold": 0.7680000066757202,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.768 · clip validation; short-window/live quality unvalidated"
+  },
+  {
+    "version": "C-0.01",
+    "precision": "fp32",
+    "path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.01\\yamnet_extended_fp32.tflite",
+    "sha256": "d2e66e5841a091b1cbd101d4248d813e6654beb0fdebda065118d874bb818d0d",
+    "manifest_sha256": "d2e66e5841a091b1cbd101d4248d813e6654beb0fdebda065118d874bb818d0d",
+    "sha256_matches": true,
+    "bytes": 14938916,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.01\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.float32'>",
+    "output_dtype": "<class 'numpy.float32'>",
+    "input_quantization": [
+      0.0,
+      0
+    ],
+    "output_quantization": [
+      0.0,
+      0
+    ],
+    "threshold": 0.781,
+    "policy_drone_threshold": 0.781000018119812,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.781 · clip validation; short-window/live quality unvalidated"
+  },
+  {
+    "version": "C-0.01",
+    "precision": "int8",
+    "path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.01\\yamnet_extended_int8.tflite",
+    "sha256": "ca3d168394353810517cdd6488fc119fb224f544083e7b9366e6cf90cc22147b",
+    "manifest_sha256": "ca3d168394353810517cdd6488fc119fb224f544083e7b9366e6cf90cc22147b",
+    "sha256_matches": true,
+    "bytes": 4045200,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.01\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.int8'>",
+    "output_dtype": "<class 'numpy.int8'>",
+    "input_quantization": [
+      0.04018789902329445,
+      43
+    ],
+    "output_quantization": [
+      0.00390625,
+      -128
+    ],
+    "threshold": 0.768,
+    "policy_drone_threshold": 0.7680000066757202,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.768 · clip validation; short-window/live quality unvalidated"
+  },
+  {
+    "version": "C-0.1",
+    "precision": "fp32",
+    "path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.1\\yamnet_extended_fp32.tflite",
+    "sha256": "c07e144362e641fd01940364fd0393da4c6d8a504beef2fd0e52756aa5574ed6",
+    "manifest_sha256": "c07e144362e641fd01940364fd0393da4c6d8a504beef2fd0e52756aa5574ed6",
+    "sha256_matches": true,
+    "bytes": 14938916,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.1\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.float32'>",
+    "output_dtype": "<class 'numpy.float32'>",
+    "input_quantization": [
+      0.0,
+      0
+    ],
+    "output_quantization": [
+      0.0,
+      0
+    ],
+    "threshold": 0.781,
+    "policy_drone_threshold": 0.781000018119812,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.781 · clip validation; short-window/live quality unvalidated"
+  },
+  {
+    "version": "C-0.1",
+    "precision": "int8",
+    "path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.1\\yamnet_extended_int8.tflite",
+    "sha256": "4fd5e4c2da670de9c18fd83f77d8e0faac4b90865cd503144c8e4913525eb196",
+    "manifest_sha256": "4fd5e4c2da670de9c18fd83f77d8e0faac4b90865cd503144c8e4913525eb196",
+    "sha256_matches": true,
+    "bytes": 4045200,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.1\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.int8'>",
+    "output_dtype": "<class 'numpy.int8'>",
+    "input_quantization": [
+      0.04018789902329445,
+      43
+    ],
+    "output_quantization": [
+      0.00390625,
+      -128
+    ],
+    "threshold": 0.768,
+    "policy_drone_threshold": 0.7680000066757202,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.768 · clip validation; short-window/live quality unvalidated"
+  },
+  {
+    "version": "C-1",
+    "precision": "fp32",
+    "path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-1\\yamnet_extended_fp32.tflite",
+    "sha256": "dc00966968222afe54f4a91a29fe615f4e844e888e9b0bffc584bf0d4f0fd8d4",
+    "manifest_sha256": "dc00966968222afe54f4a91a29fe615f4e844e888e9b0bffc584bf0d4f0fd8d4",
+    "sha256_matches": true,
+    "bytes": 14938916,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-1\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.float32'>",
+    "output_dtype": "<class 'numpy.float32'>",
+    "input_quantization": [
+      0.0,
+      0
+    ],
+    "output_quantization": [
+      0.0,
+      0
+    ],
+    "threshold": 0.781,
+    "policy_drone_threshold": 0.781000018119812,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.781 · clip validation; short-window/live quality unvalidated"
+  },
+  {
+    "version": "C-1",
+    "precision": "int8",
+    "path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-1\\yamnet_extended_int8.tflite",
+    "sha256": "c646f1bca345b4469575b5a67bc66d15a933b709c47f6ba1e7bf05885b872714",
+    "manifest_sha256": "c646f1bca345b4469575b5a67bc66d15a933b709c47f6ba1e7bf05885b872714",
+    "sha256_matches": true,
+    "bytes": 4045392,
+    "manifest_path": "C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-1\\model_metadata.json",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "input_shape": [
+      1,
+      96,
+      64
+    ],
+    "output_shape": [
+      1,
+      522
+    ],
+    "input_dtype": "<class 'numpy.int8'>",
+    "output_dtype": "<class 'numpy.int8'>",
+    "input_quantization": [
+      0.04018789902329445,
+      43
+    ],
+    "output_quantization": [
+      0.00390625,
+      -128
+    ],
+    "threshold": 0.768,
+    "policy_drone_threshold": 0.7680000066757202,
+    "policy_old_thresholds": [
+      0.30000001192092896
+    ],
+    "policy_note": "Experimental Drone threshold 0.768 · clip validation; short-window/live quality unvalidated"
+  }
+]

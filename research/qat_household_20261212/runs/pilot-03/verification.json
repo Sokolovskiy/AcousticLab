@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "graphs": {
+    "QAT-trained-INT8.tflite": {
+      "subgraphs": 1,
+      "tensor_types": [
+        "INT32",
+        "INT8"
+      ],
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "PACK",
+        "RESHAPE",
+        "SHAPE",
+        "STRIDED_SLICE"
+      ],
+      "sha256": "0c4c53562bd9fcacba834b409f24ea3ce922cdd9088daa0173e8d6af1b3e6f12",
+      "no_float_fallback": true
+    },
+    "QAT-untrained-control.tflite": {
+      "subgraphs": 1,
+      "tensor_types": [
+        "INT32",
+        "INT8"
+      ],
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "PACK",
+        "RESHAPE",
+        "SHAPE",
+        "STRIDED_SLICE"
+      ],
+      "sha256": "5c0cb191d55013550c53debe91ed8b89808c6cda4eb6ab02a6234452bc4b91e1",
+      "no_float_fallback": true
+    }
+  },
+  "classification_and_mae_recounted": true,
+  "fsd_guard_original_zip_crc_and_size_verified": true,
+  "validation_only_checkpoint_selection": true,
+  "optimizer_steps": 180,
+  "protected_files": 6670,
+  "protected_files_unchanged": true
+}

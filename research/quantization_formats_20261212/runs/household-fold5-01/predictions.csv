@@ -1,0 +1,201 @@
+﻿filename,category,model,top1,top5,expected_score
+5-213293-A-23.wav,breathing,Original_FP32,Gasp,Gasp | Breathing | Snort | Wheeze | Sneeze,0.5361075401306152
+5-213293-A-23.wav,breathing,Improved_INT8,Gasp,"Gasp | Snort | Breathing | Wail, moan | Sigh",0.4084201455116272
+5-213293-A-23.wav,breathing,FP32_TFLite,Gasp,Gasp | Breathing | Snort | Wheeze | Sneeze,0.5361073017120361
+5-213293-A-23.wav,breathing,FP16,Gasp,Gasp | Breathing | Snort | Wheeze | Sneeze,0.5355421304702759
+5-213293-A-23.wav,breathing,INT16x8,Gasp,Gasp | Breathing | Snort | Wheeze | Sneeze,0.5231526494026184
+5-232816-A-23.wav,breathing,Original_FP32,Vehicle,Vehicle | Motor vehicle (road) | Breathing | Car | Snoring,0.11523192375898361
+5-232816-A-23.wav,breathing,Improved_INT8,Vehicle,Vehicle | Motor vehicle (road) | Car | Air brake | Truck,0.01519097201526165
+5-232816-A-23.wav,breathing,FP32_TFLite,Vehicle,Vehicle | Motor vehicle (road) | Breathing | Car | Snoring,0.1152314618229866
+5-232816-A-23.wav,breathing,FP16,Vehicle,Vehicle | Motor vehicle (road) | Breathing | Car | Snoring,0.11628290265798569
+5-232816-A-23.wav,breathing,INT16x8,Vehicle,Vehicle | Motor vehicle (road) | Car | Breathing | Bus,0.1095784530043602
+5-147297-A-27.wav,brushing_teeth,Original_FP32,Writing,Writing | Toothbrush | Scratch | Breathing | Pant,0.41341206431388855
+5-147297-A-27.wav,brushing_teeth,Improved_INT8,Toothbrush,Toothbrush | Writing | Rub | Scratch | Filing (rasp),0.49609375
+5-147297-A-27.wav,brushing_teeth,FP32_TFLite,Writing,Writing | Toothbrush | Scratch | Breathing | Pant,0.4134121835231781
+5-147297-A-27.wav,brushing_teeth,FP16,Writing,Writing | Toothbrush | Scratch | Breathing | Pant,0.4128568172454834
+5-147297-A-27.wav,brushing_teeth,INT16x8,Writing,Writing | Toothbrush | Scratch | Breathing | Pant,0.4483778178691864
+5-180229-A-27.wav,brushing_teeth,Original_FP32,Toothbrush,"Toothbrush | Inside, small room | Electric toothbrush | Cough | Filing (rasp)",0.4382578134536743
+5-180229-A-27.wav,brushing_teeth,Improved_INT8,Toothbrush,"Toothbrush | Electric toothbrush | Inside, small room | Plop | Cough",0.3741319477558136
+5-180229-A-27.wav,brushing_teeth,FP32_TFLite,Toothbrush,"Toothbrush | Inside, small room | Electric toothbrush | Cough | Filing (rasp)",0.43825849890708923
+5-180229-A-27.wav,brushing_teeth,FP16,Toothbrush,"Toothbrush | Inside, small room | Electric toothbrush | Cough | Filing (rasp)",0.43776682019233704
+5-180229-A-27.wav,brushing_teeth,INT16x8,Toothbrush,"Toothbrush | Inside, small room | Electric toothbrush | Cough | Filing (rasp)",0.426422119140625
+5-169983-A-5.wav,cat,Original_FP32,Animal,"Animal | Domestic animals, pets | Cat | Dog | Wild animals",0.26572519540786743
+5-169983-A-5.wav,cat,Improved_INT8,Animal,"Animal | Domestic animals, pets | Dog | Cat | Wild animals",0.1744791716337204
+5-169983-A-5.wav,cat,FP32_TFLite,Animal,"Animal | Domestic animals, pets | Cat | Dog | Wild animals",0.2657252848148346
+5-169983-A-5.wav,cat,FP16,Animal,"Animal | Domestic animals, pets | Cat | Dog | Wild animals",0.26517871022224426
+5-169983-A-5.wav,cat,INT16x8,Animal,"Animal | Domestic animals, pets | Cat | Dog | Meow",0.26409912109375
+5-172299-A-5.wav,cat,Original_FP32,Animal,"Animal | Domestic animals, pets | Cat | Meow | Dog",0.23246026039123535
+5-172299-A-5.wav,cat,Improved_INT8,Animal,"Animal | Domestic animals, pets | Cat | Meow | Telephone",0.2265625
+5-172299-A-5.wav,cat,FP32_TFLite,Animal,"Animal | Domestic animals, pets | Cat | Meow | Dog",0.23246029019355774
+5-172299-A-5.wav,cat,FP16,Animal,"Animal | Domestic animals, pets | Cat | Meow | Dog",0.23248283565044403
+5-172299-A-5.wav,cat,INT16x8,"Domestic animals, pets","Domestic animals, pets | Animal | Cat | Meow | Dog",0.2280036062002182
+5-209989-A-22.wav,clapping,Original_FP32,Crunch,"Crunch | Inside, small room | Crumpling, crinkling | Tearing | Crack",0.0046173869632184505
+5-209989-A-22.wav,clapping,Improved_INT8,Crunch,"Crunch | Scrape | Tearing | Scratch | Inside, small room",0.006076388992369175
+5-209989-A-22.wav,clapping,FP32_TFLite,Crunch,"Crunch | Inside, small room | Crumpling, crinkling | Tearing | Crack",0.0046173883602023125
+5-209989-A-22.wav,clapping,FP16,Crunch,"Crunch | Inside, small room | Crumpling, crinkling | Tearing | Crack",0.004609436262398958
+5-209989-A-22.wav,clapping,INT16x8,Crunch,"Crunch | Inside, small room | Crumpling, crinkling | Tearing | Scratch",0.0038892957381904125
+5-218494-A-22.wav,clapping,Original_FP32,Silence,Silence | Applause | Sliding door | Mechanisms | Door,0.0003604154335334897
+5-218494-A-22.wav,clapping,Improved_INT8,Silence,Silence | Speech | Applause | Sliding door | Music,0.002170138992369175
+5-218494-A-22.wav,clapping,FP32_TFLite,Silence,Silence | Applause | Sliding door | Mechanisms | Door,0.00036041581188328564
+5-218494-A-22.wav,clapping,FP16,Silence,Silence | Applause | Sliding door | Mechanisms | Door,0.0003588830877561122
+5-218494-A-22.wav,clapping,INT16x8,Silence,"Silence | Applause | Sliding door | Mechanisms | Inside, large room or hall",0.0005086262826807797
+5-210612-A-37.wav,clock_alarm,Original_FP32,Alarm clock,"Alarm clock | Beep, bleep | Fire alarm | Buzzer | Smoke detector, smoke alarm",0.7879448533058167
+5-210612-A-37.wav,clock_alarm,Improved_INT8,Fire alarm,"Fire alarm | Cash register | Beep, bleep | Buzzer | Alarm clock",0.2248263955116272
+5-210612-A-37.wav,clock_alarm,FP32_TFLite,Alarm clock,"Alarm clock | Beep, bleep | Fire alarm | Buzzer | Smoke detector, smoke alarm",0.7879444360733032
+5-210612-A-37.wav,clock_alarm,FP16,Alarm clock,"Alarm clock | Beep, bleep | Fire alarm | Buzzer | Smoke detector, smoke alarm",0.7887407541275024
+5-210612-A-37.wav,clock_alarm,INT16x8,Alarm clock,"Alarm clock | Beep, bleep | Smoke detector, smoke alarm | Fire alarm | Alarm",0.7743801474571228
+5-211408-A-37.wav,clock_alarm,Original_FP32,Tools,"Tools | Alarm clock | Alarm | Mechanisms | Inside, small room",0.27271926403045654
+5-211408-A-37.wav,clock_alarm,Improved_INT8,Alarm clock,"Alarm clock | Tools | Alarm | Mechanisms | Inside, small room",0.2508680522441864
+5-211408-A-37.wav,clock_alarm,FP32_TFLite,Tools,"Tools | Alarm clock | Alarm | Mechanisms | Inside, small room",0.27271950244903564
+5-211408-A-37.wav,clock_alarm,FP16,Alarm clock,"Alarm clock | Tools | Alarm | Mechanisms | Inside, small room",0.27488887310028076
+5-211408-A-37.wav,clock_alarm,INT16x8,Alarm clock,"Alarm clock | Tools | Alarm | Mechanisms | Inside, small room",0.3150227963924408
+5-201194-A-38.wav,clock_tick,Original_FP32,Clock,"Clock | Mechanisms | Tick-tock | Tick | Inside, small room",0.6167556047439575
+5-201194-A-38.wav,clock_tick,Improved_INT8,Mechanisms,Mechanisms | Tick | Clock | Tick-tock | Tools,0.2174479216337204
+5-201194-A-38.wav,clock_tick,FP32_TFLite,Clock,"Clock | Mechanisms | Tick-tock | Tick | Inside, small room",0.6167559623718262
+5-201194-A-38.wav,clock_tick,FP16,Clock,"Clock | Mechanisms | Tick-tock | Tick | Inside, small room",0.6157459020614624
+5-201194-A-38.wav,clock_tick,INT16x8,Clock,"Clock | Mechanisms | Tick-tock | Tick | Inside, small room",0.6556227207183838
+5-208624-A-38.wav,clock_tick,Original_FP32,Clock,Clock | Animal | Tick-tock | Frog | Mechanisms,0.23265303671360016
+5-208624-A-38.wav,clock_tick,Improved_INT8,Clock,Clock | Tick-tock | Mechanisms | Frog | Animal,0.12109375
+5-208624-A-38.wav,clock_tick,FP32_TFLite,Clock,Clock | Animal | Tick-tock | Frog | Mechanisms,0.23265308141708374
+5-208624-A-38.wav,clock_tick,FP16,Clock,Clock | Animal | Tick-tock | Frog | Mechanisms,0.2326764017343521
+5-208624-A-38.wav,clock_tick,INT16x8,Clock,Clock | Animal | Tick-tock | Frog | Mechanisms,0.2474806010723114
+5-178997-A-24.wav,coughing,Original_FP32,Speech,Speech | Cough | Animal | Throat clearing | Sigh,0.20090851187705994
+5-178997-A-24.wav,coughing,Improved_INT8,Speech,"Speech | Cough | Throat clearing | Groan | Wail, moan",0.15625
+5-178997-A-24.wav,coughing,FP32_TFLite,Speech,Speech | Cough | Animal | Throat clearing | Sigh,0.20090828835964203
+5-178997-A-24.wav,coughing,FP16,Speech,Speech | Cough | Animal | Throat clearing | Sigh,0.20060312747955322
+5-178997-A-24.wav,coughing,INT16x8,Speech,Speech | Cough | Animal | Sigh | Throat clearing,0.1947835236787796
+5-184871-A-24.wav,coughing,Original_FP32,Cough,Cough | Throat clearing | Silence | Sigh | Groan,0.6387717723846436
+5-184871-A-24.wav,coughing,Improved_INT8,Cough,"Cough | Throat clearing | Gasp | Wail, moan | Sigh",0.4748263955116272
+5-184871-A-24.wav,coughing,FP32_TFLite,Cough,Cough | Throat clearing | Silence | Sigh | Groan,0.6387717723846436
+5-184871-A-24.wav,coughing,FP16,Cough,Cough | Throat clearing | Silence | Sigh | Groan,0.6380047798156738
+5-184871-A-24.wav,coughing,INT16x8,Cough,Cough | Throat clearing | Silence | Sigh | Groan,0.6416049599647522
+5-151085-A-20.wav,crying_baby,Original_FP32,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Inside, small room | Laughter",0.9248044490814209
+5-151085-A-20.wav,crying_baby,Improved_INT8,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Wail, moan | Cough",0.7052951455116272
+5-151085-A-20.wav,crying_baby,FP32_TFLite,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Inside, small room | Laughter",0.9248044490814209
+5-151085-A-20.wav,crying_baby,FP16,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Inside, small room | Laughter",0.9248195290565491
+5-151085-A-20.wav,crying_baby,INT16x8,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Inside, small room | Laughter",0.9098680019378662
+5-198411-A-20.wav,crying_baby,Original_FP32,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Laughter | Baby laughter",0.47712570428848267
+5-198411-A-20.wav,crying_baby,Improved_INT8,"Crying, sobbing","Crying, sobbing | Whimper | Baby cry, infant cry | Wail, moan | Screaming",0.2426215261220932
+5-198411-A-20.wav,crying_baby,FP32_TFLite,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Laughter | Baby laughter",0.4771259129047394
+5-198411-A-20.wav,crying_baby,FP16,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Laughter | Baby laughter",0.47684627771377563
+5-198411-A-20.wav,crying_baby,INT16x8,"Crying, sobbing","Crying, sobbing | Baby cry, infant cry | Whimper | Laughter | Baby laughter",0.4583672285079956
+5-203128-A-0.wav,dog,Original_FP32,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.9492757320404053
+5-203128-A-0.wav,dog,Improved_INT8,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.8736979365348816
+5-203128-A-0.wav,dog,FP32_TFLite,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.9492757320404053
+5-203128-A-0.wav,dog,FP16,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.9493165612220764
+5-203128-A-0.wav,dog,INT16x8,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.949005126953125
+5-208030-A-0.wav,dog,Original_FP32,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.9807108640670776
+5-208030-A-0.wav,dog,Improved_INT8,Animal,"Animal | Domestic animals, pets | Dog | Bark | Canidae, dogs, wolves",0.9301215410232544
+5-208030-A-0.wav,dog,FP32_TFLite,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.9807109832763672
+5-208030-A-0.wav,dog,FP16,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.9806917905807495
+5-208030-A-0.wav,dog,INT16x8,Animal,"Animal | Domestic animals, pets | Dog | Bark | Bow-wow",0.9834865927696228
+5-161270-A-33.wav,door_wood_creaks,Original_FP32,Noise,Noise | Mains hum | Hum | Typing | Computer keyboard,3.59959012712352e-05
+5-161270-A-33.wav,door_wood_creaks,Improved_INT8,Cacophony,Cacophony | Noise | Mains hum | Radio | Hum,0.0026041667442768812
+5-161270-A-33.wav,door_wood_creaks,FP32_TFLite,Noise,Noise | Mains hum | Hum | Typing | Computer keyboard,3.5995981306768954e-05
+5-161270-A-33.wav,door_wood_creaks,FP16,Noise,Noise | Mains hum | Hum | Typing | Computer keyboard,3.612808359321207e-05
+5-161270-A-33.wav,door_wood_creaks,INT16x8,Noise,Noise | Mains hum | Typing | Hum | Computer keyboard,6.103515625e-05
+5-173568-A-33.wav,door_wood_creaks,Original_FP32,Silence,"Silence | Domestic animals, pets | Animal | Dog | Inside, small room",0.01016906090080738
+5-173568-A-33.wav,door_wood_creaks,Improved_INT8,Silence,"Silence | Speech | Domestic animals, pets | Animal | Cat",0.01822916604578495
+5-173568-A-33.wav,door_wood_creaks,FP32_TFLite,Silence,"Silence | Domestic animals, pets | Animal | Dog | Inside, small room",0.010169168002903461
+5-173568-A-33.wav,door_wood_creaks,FP16,Silence,"Silence | Domestic animals, pets | Animal | Dog | Inside, small room",0.010240087285637856
+5-173568-A-33.wav,door_wood_creaks,INT16x8,Silence,"Silence | Domestic animals, pets | Animal | Dog | Inside, small room",0.0122816301882267
+5-218980-A-30.wav,door_wood_knock,Original_FP32,Silence,Silence | Percussion | Music | Wood block | Musical instrument,1.4781659047002904e-05
+5-218980-A-30.wav,door_wood_knock,Improved_INT8,Silence,Silence | Speech | Percussion | Music | Wood block,0.0
+5-218980-A-30.wav,door_wood_knock,FP32_TFLite,Silence,Silence | Percussion | Music | Wood block | Musical instrument,1.4781912796024699e-05
+5-218980-A-30.wav,door_wood_knock,FP16,Silence,Silence | Percussion | Music | Wood block | Musical instrument,1.5120570424187463e-05
+5-218980-A-30.wav,door_wood_knock,INT16x8,Silence,Silence | Percussion | Music | Wood block | Musical instrument,3.729926174855791e-05
+5-218981-A-30.wav,door_wood_knock,Original_FP32,Silence,Silence | Drum | Percussion | Music | Musical instrument,1.3197879979998106e-06
+5-218981-A-30.wav,door_wood_knock,Improved_INT8,Silence,Silence | Speech | Drum | Percussion | Music,0.0
+5-218981-A-30.wav,door_wood_knock,FP32_TFLite,Silence,Silence | Drum | Percussion | Music | Musical instrument,1.3197881116866483e-06
+5-218981-A-30.wav,door_wood_knock,FP16,Silence,Silence | Drum | Percussion | Music | Musical instrument,1.3141341241862392e-06
+5-218981-A-30.wav,door_wood_knock,INT16x8,Silence,Silence | Percussion | Drum | Music | Musical instrument,3.0517578125e-05
+5-234263-A-25.wav,footsteps,Original_FP32,Silence,"Silence | Knock | Door | Thump, thud | Thunk",0.002834439044818282
+5-234263-A-25.wav,footsteps,Improved_INT8,Silence,"Silence | Speech | Knock | Whack, thwack | Door",0.0047743055038154125
+5-234263-A-25.wav,footsteps,FP32_TFLite,Silence,"Silence | Knock | Door | Thump, thud | Thunk",0.0028344530146569014
+5-234263-A-25.wav,footsteps,FP16,Silence,"Silence | Knock | Door | Thump, thud | Thunk",0.0028438600711524487
+5-234263-A-25.wav,footsteps,INT16x8,Silence,"Silence | Knock | Door | Thump, thud | Thunk",0.0028449164237827063
+5-234855-A-25.wav,footsteps,Original_FP32,Silence,"Silence | Inside, small room | Walk, footsteps | Arrow | Door",0.08450496196746826
+5-234855-A-25.wav,footsteps,Improved_INT8,Door,"Door | Silence | Inside, small room | Arrow | Wood",0.0234375
+5-234855-A-25.wav,footsteps,FP32_TFLite,Silence,"Silence | Inside, small room | Walk, footsteps | Arrow | Door",0.08450519293546677
+5-234855-A-25.wav,footsteps,FP16,Silence,"Silence | Inside, small room | Walk, footsteps | Arrow | Door",0.08497870713472366
+5-234855-A-25.wav,footsteps,INT16x8,Silence,"Silence | Inside, small room | Walk, footsteps | Arrow | Door",0.0791897252202034
+5-221528-A-39.wav,glass_breaking,Original_FP32,Silence,"Silence | Glass | Chink, clink | Breaking | Shatter",0.0949181467294693
+5-221528-A-39.wav,glass_breaking,Improved_INT8,Silence,"Silence | Speech | Glass | Chink, clink | Breaking",0.1072048619389534
+5-221528-A-39.wav,glass_breaking,FP32_TFLite,Silence,"Silence | Glass | Chink, clink | Breaking | Shatter",0.09491847455501556
+5-221528-A-39.wav,glass_breaking,FP16,Silence,"Silence | Glass | Chink, clink | Breaking | Shatter",0.09515789896249771
+5-221528-A-39.wav,glass_breaking,INT16x8,Silence,"Silence | Glass | Chink, clink | Breaking | Shatter",0.09234619140625
+5-221529-A-39.wav,glass_breaking,Original_FP32,Silence,"Silence | Breaking | Inside, small room | Crack | Coin (dropping)",0.013093322515487671
+5-221529-A-39.wav,glass_breaking,Improved_INT8,Silence,Silence | Speech | Wood | Coin (dropping) | Tools,0.0008680555620230734
+5-221529-A-39.wav,glass_breaking,FP32_TFLite,Silence,"Silence | Breaking | Inside, small room | Crack | Coin (dropping)",0.013093308545649052
+5-221529-A-39.wav,glass_breaking,FP16,Silence,"Silence | Breaking | Inside, small room | Crack | Coin (dropping)",0.013340912759304047
+5-221529-A-39.wav,glass_breaking,INT16x8,Silence,"Silence | Breaking | Inside, small room | Glass | Coin (dropping)",0.008578830398619175
+5-205090-A-32.wav,keyboard_typing,Original_FP32,Typing,"Typing | Computer keyboard | Inside, small room | Keys jangling | Mechanisms",0.3915019929409027
+5-205090-A-32.wav,keyboard_typing,Improved_INT8,Mechanisms,Mechanisms | Tick | Keys jangling | Clock | Tick-tock,0.0546875
+5-205090-A-32.wav,keyboard_typing,FP32_TFLite,Typing,"Typing | Computer keyboard | Inside, small room | Keys jangling | Mechanisms",0.39150264859199524
+5-205090-A-32.wav,keyboard_typing,FP16,Typing,"Typing | Computer keyboard | Inside, small room | Keys jangling | Mechanisms",0.3917865753173828
+5-205090-A-32.wav,keyboard_typing,INT16x8,Typing,"Typing | Computer keyboard | Inside, small room | Keys jangling | Tick",0.3809272050857544
+5-215005-A-32.wav,keyboard_typing,Original_FP32,Typing,"Typing | Computer keyboard | Chewing, mastication | Inside, small room | Patter",0.49818092584609985
+5-215005-A-32.wav,keyboard_typing,Improved_INT8,"Rodents, rats, mice","Rodents, rats, mice | Animal | Patter | Inside, small room | Wild animals",0.0855034738779068
+5-215005-A-32.wav,keyboard_typing,FP32_TFLite,Typing,"Typing | Computer keyboard | Chewing, mastication | Inside, small room | Patter",0.49818113446235657
+5-215005-A-32.wav,keyboard_typing,FP16,Typing,"Typing | Computer keyboard | Chewing, mastication | Inside, small room | Patter",0.4964948892593384
+5-215005-A-32.wav,keyboard_typing,INT16x8,Typing,"Typing | Computer keyboard | Chewing, mastication | Inside, small room | Animal",0.5007290244102478
+5-171118-A-26.wav,laughing,Original_FP32,Speech,"Speech | Silence | Chuckle, chortle | Laughter | Inside, large room or hall",0.059541184455156326
+5-171118-A-26.wav,laughing,Improved_INT8,Speech,"Speech | Silence | Laughter | Chuckle, chortle | Inside, large room or hall",0.0355902761220932
+5-171118-A-26.wav,laughing,FP32_TFLite,Speech,"Speech | Silence | Chuckle, chortle | Laughter | Inside, large room or hall",0.05954119935631752
+5-171118-A-26.wav,laughing,FP16,Speech,"Speech | Silence | Chuckle, chortle | Laughter | Inside, large room or hall",0.059409089386463165
+5-171118-A-26.wav,laughing,INT16x8,Speech,"Speech | Silence | Chuckle, chortle | Laughter | Snicker",0.061126708984375
+5-242932-A-26.wav,laughing,Original_FP32,Laughter,"Laughter | Baby laughter | Belly laugh | Giggle | Chuckle, chortle",0.6047451496124268
+5-242932-A-26.wav,laughing,Improved_INT8,Laughter,Laughter | Giggle | Baby laughter | Belly laugh | Hiccup,0.4457465410232544
+5-242932-A-26.wav,laughing,FP32_TFLite,Laughter,"Laughter | Baby laughter | Belly laugh | Giggle | Chuckle, chortle",0.6047452092170715
+5-242932-A-26.wav,laughing,FP16,Laughter,"Laughter | Baby laughter | Belly laugh | Giggle | Chuckle, chortle",0.6040576100349426
+5-242932-A-26.wav,laughing,INT16x8,Laughter,"Laughter | Baby laughter | Belly laugh | Giggle | Chuckle, chortle",0.6005520224571228
+5-205589-A-17.wav,pouring_water,Original_FP32,Water,"Water | Drip | Liquid | Water tap, faucet | Fill (with liquid)",0.02944415807723999
+5-205589-A-17.wav,pouring_water,Improved_INT8,Drip,"Drip | Liquid | Water | Fill (with liquid) | Water tap, faucet",0.0733506977558136
+5-205589-A-17.wav,pouring_water,FP32_TFLite,Water,"Water | Drip | Liquid | Water tap, faucet | Fill (with liquid)",0.02944411151111126
+5-205589-A-17.wav,pouring_water,FP16,Water,"Water | Drip | Liquid | Water tap, faucet | Fill (with liquid)",0.029421309009194374
+5-205589-A-17.wav,pouring_water,INT16x8,Water,"Water | Drip | Liquid | Water tap, faucet | Fill (with liquid)",0.0274217389523983
+5-207781-A-17.wav,pouring_water,Original_FP32,Silence,"Silence | Drip | Liquid | Water | Water tap, faucet",0.031474966555833817
+5-207781-A-17.wav,pouring_water,Improved_INT8,Silence,Silence | Liquid | Speech | Drip | Fill (with liquid),0.1002604141831398
+5-207781-A-17.wav,pouring_water,FP32_TFLite,Silence,"Silence | Drip | Liquid | Water | Water tap, faucet",0.03147488832473755
+5-207781-A-17.wav,pouring_water,FP16,Silence,"Silence | Drip | Liquid | Water | Water tap, faucet",0.031461358070373535
+5-207781-A-17.wav,pouring_water,INT16x8,Silence,"Silence | Drip | Liquid | Water | Water tap, faucet",0.02966986782848835
+5-187979-A-21.wav,sneezing,Original_FP32,Silence,"Silence | Cough | Sneeze | Speech | Inside, small room",0.10200704634189606
+5-187979-A-21.wav,sneezing,Improved_INT8,Silence,"Silence | Speech | Cough | Sneeze | Inside, small room",0.0911458358168602
+5-187979-A-21.wav,sneezing,FP32_TFLite,Silence,"Silence | Cough | Sneeze | Speech | Inside, small room",0.10200704634189606
+5-187979-A-21.wav,sneezing,FP16,Silence,"Silence | Cough | Sneeze | Speech | Inside, small room",0.10181006789207458
+5-187979-A-21.wav,sneezing,INT16x8,Silence,"Silence | Cough | Sneeze | Speech | Inside, small room",0.0930447056889534
+5-194533-A-21.wav,sneezing,Original_FP32,Silence,Silence | Sneeze | Cough | Speech | Babbling,0.3075484335422516
+5-194533-A-21.wav,sneezing,Improved_INT8,Silence,Silence | Sneeze | Cough | Speech | Gasp,0.2703993022441864
+5-194533-A-21.wav,sneezing,FP32_TFLite,Silence,Silence | Sneeze | Cough | Speech | Babbling,0.3075481653213501
+5-194533-A-21.wav,sneezing,FP16,Silence,Silence | Sneeze | Cough | Speech | Babbling,0.30742958188056946
+5-194533-A-21.wav,sneezing,INT16x8,Silence,"Silence | Sneeze | Cough | Speech | Child speech, kid speaking",0.3159824013710022
+5-156698-A-18.wav,toilet_flush,Original_FP32,Toilet flush,"Toilet flush | Water | Water tap, faucet | Sink (filling or washing) | Gurgling",0.5921964645385742
+5-156698-A-18.wav,toilet_flush,Improved_INT8,Water,"Water | Fill (with liquid) | Liquid | Pump (liquid) | Water tap, faucet",0.1189236119389534
+5-156698-A-18.wav,toilet_flush,FP32_TFLite,Toilet flush,"Toilet flush | Water | Water tap, faucet | Sink (filling or washing) | Gurgling",0.5921962261199951
+5-156698-A-18.wav,toilet_flush,FP16,Toilet flush,"Toilet flush | Water | Water tap, faucet | Sink (filling or washing) | Gurgling",0.5925481915473938
+5-156698-A-18.wav,toilet_flush,INT16x8,Toilet flush,"Toilet flush | Water | Water tap, faucet | Sink (filling or washing) | Gurgling",0.6108059287071228
+5-177034-A-18.wav,toilet_flush,Original_FP32,Toilet flush,"Toilet flush | Water | Inside, small room | Dishes, pots, and pans | Filing (rasp)",0.6007367372512817
+5-177034-A-18.wav,toilet_flush,Improved_INT8,Toilet flush,"Toilet flush | Wood | Inside, small room | Speech | Rub",0.3502604067325592
+5-177034-A-18.wav,toilet_flush,FP32_TFLite,Toilet flush,"Toilet flush | Water | Inside, small room | Dishes, pots, and pans | Filing (rasp)",0.6007367372512817
+5-177034-A-18.wav,toilet_flush,FP16,Toilet flush,"Toilet flush | Water | Inside, small room | Dishes, pots, and pans | Filing (rasp)",0.6011946797370911
+5-177034-A-18.wav,toilet_flush,INT16x8,Toilet flush,"Toilet flush | Water | Inside, small room | Filing (rasp) | Dishes, pots, and pans",0.6052381992340088
+5-182007-A-36.wav,vacuum_cleaner,Original_FP32,Jet engine,Jet engine | Vacuum cleaner | Engine | Aircraft | Heavy engine (low frequency),0.40739360451698303
+5-182007-A-36.wav,vacuum_cleaner,Improved_INT8,Jet engine,"Jet engine | Vacuum cleaner | Aircraft | Fixed-wing aircraft, airplane | Air conditioning",0.2335069477558136
+5-182007-A-36.wav,vacuum_cleaner,FP32_TFLite,Jet engine,Jet engine | Vacuum cleaner | Engine | Aircraft | Heavy engine (low frequency),0.4073941707611084
+5-182007-A-36.wav,vacuum_cleaner,FP16,Jet engine,Jet engine | Vacuum cleaner | Engine | Aircraft | Heavy engine (low frequency),0.40781065821647644
+5-182007-A-36.wav,vacuum_cleaner,INT16x8,Jet engine,Jet engine | Vacuum cleaner | Engine | Aircraft | Heavy engine (low frequency),0.3793775737285614
+5-182010-A-36.wav,vacuum_cleaner,Original_FP32,Jet engine,"Jet engine | Aircraft | Engine | Vehicle | Fixed-wing aircraft, airplane",0.02593694068491459
+5-182010-A-36.wav,vacuum_cleaner,Improved_INT8,Jet engine,"Jet engine | Aircraft | Fixed-wing aircraft, airplane | White noise | Noise",0.013454861007630825
+5-182010-A-36.wav,vacuum_cleaner,FP32_TFLite,Jet engine,"Jet engine | Aircraft | Engine | Vehicle | Fixed-wing aircraft, airplane",0.025936977937817574
+5-182010-A-36.wav,vacuum_cleaner,FP16,Jet engine,"Jet engine | Aircraft | Engine | Vehicle | Fixed-wing aircraft, airplane",0.026245322078466415
+5-182010-A-36.wav,vacuum_cleaner,INT16x8,Jet engine,"Jet engine | Aircraft | Engine | Vehicle | Fixed-wing aircraft, airplane",0.03057861328125
+5-241846-A-15.wav,water_drops,Original_FP32,Drip,"Drip | Water | Liquid | Inside, small room | Water tap, faucet",0.5763549208641052
+5-241846-A-15.wav,water_drops,Improved_INT8,Drip,"Drip | Liquid | Water | Chewing, mastication | Rodents, rats, mice",0.4596354067325592
+5-241846-A-15.wav,water_drops,FP32_TFLite,Drip,"Drip | Water | Liquid | Inside, small room | Water tap, faucet",0.5763548612594604
+5-241846-A-15.wav,water_drops,FP16,Drip,"Drip | Water | Liquid | Inside, small room | Water tap, faucet",0.5765116214752197
+5-241846-A-15.wav,water_drops,INT16x8,Drip,"Drip | Water | Liquid | Inside, small room | Chewing, mastication",0.5601365566253662
+5-254832-A-15.wav,water_drops,Original_FP32,"Inside, small room","Inside, small room | Tick | Clock | Drip | Tick-tock",0.07802852988243103
+5-254832-A-15.wav,water_drops,Improved_INT8,"Inside, small room","Inside, small room | Tick | Clock | Tick-tock | Telephone",0.009114583022892475
+5-254832-A-15.wav,water_drops,FP32_TFLite,"Inside, small room","Inside, small room | Tick | Clock | Drip | Tick-tock",0.0780285894870758
+5-254832-A-15.wav,water_drops,FP16,"Inside, small room","Inside, small room | Tick | Clock | Drip | Tick-tock",0.07814311236143112
+5-254832-A-15.wav,water_drops,INT16x8,"Inside, small room","Inside, small room | Tick | Clock | Drip | Tick-tock",0.0643751323223114

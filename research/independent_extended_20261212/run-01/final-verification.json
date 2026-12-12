@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "original_verification_passed": true,
+  "previous_evidence_ledger_entries_verified": 1814,
+  "raw_sources": 610,
+  "evaluated_sources": 605,
+  "evaluated_windows": 12679,
+  "quarantined_validation_sources": 5,
+  "known_prior_global_test_reuse": {
+    "FSD50K": 520,
+    "AudioSetStrong": 30
+  },
+  "novel_by_known_source_ID_ESC_sources": 55,
+  "fully_novel_500_source_blind_test_achieved": false,
+  "reviewed_report_sha256": "ac60e2d26a3f995cace254dc41e8fac01e771ada397076ebe2033893f4e0d35c",
+  "counterexamples": 150,
+  "counterexample_sources_and_files_verified": true,
+  "all_local_report_links_verified": true,
+  "all_png_files_verified": true
+}

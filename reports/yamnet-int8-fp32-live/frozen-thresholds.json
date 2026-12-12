@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-11T10:51:10.726613+00:00",
+  "models": {
+    "INT8": {
+      "threshold": 0.035,
+      "validation_f1": 0.33945052013870364
+    },
+    "FP32": {
+      "threshold": 0.049,
+      "validation_f1": 0.4314304207119741
+    }
+  },
+  "plan_sha256": "62ca1493180a5f7ef75d5aeb98b754f234a81b1374f0cf11c5cda0cbc5a4fe9b",
+  "validation_int8_scores_sha256": "e85f0a6e08df2ef59c6a3043a1e389963c38a7bfe10fff63414fc3745a25ca81"
+}

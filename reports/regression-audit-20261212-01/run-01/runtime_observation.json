@@ -1,0 +1,29 @@
+{
+  "date_user_timezone": "2026-12-12 Europe/Kiev",
+  "evidence_type": "Tool observations during this diagnosis; not application telemetry",
+  "initial_process_observation": [
+    {
+      "pid": 11028,
+      "name": "pythonw.exe",
+      "command_line": "\"C:\\Projects\\AcousticLab\\.venv\\Scripts\\pythonw.exe\" -B C:\\Projects\\AcousticLab\\research\\drone_only_v3\\launch_candidate.py"
+    },
+    {
+      "pid": 21508,
+      "name": "pythonw.exe",
+      "command_line": "\"C:\\Users\\SumFa\\AppData\\Local\\Programs\\Python\\Python311\\pythonw.exe\" -B C:\\Projects\\AcousticLab\\research\\drone_only_v3\\launch_candidate.py"
+    }
+  ],
+  "initial_process_limit": "Parent IDs were not captured in the initial observation; two process entries do not establish two independent GUI sessions.",
+  "log_path": "research/drone_only_v3/manual-launch.log",
+  "log_line": "READY: YAMNet Drone V3 FP32 C=0.01 [UNACCEPTED]; classes=522; bundle=C:\\Projects\\AcousticLab\\research\\drone_only_v3\\runs\\public-20261212\\candidates\\C-0.01",
+  "previous_launcher_log_path": "reports/yamnet_extended/v2/live-app.log",
+  "previous_launcher_log_line": "READY: YAMNet Extended FP32; classes=522; Start enabled=True; source=Windows Loopback",
+  "ui_observation": "sky.list_windows returned four windows and none belonged to AcousticLab. No UI input was performed.",
+  "later_process_observation": "run-01/processes.json contains only the audit Python process pair; the candidate launcher was no longer listed.",
+  "not_proven": [
+    "Current application in-memory model SHA256",
+    "Current in-memory GUI settings and most recent prediction",
+    "INT8 loaded in the user's GUI session",
+    "The audio PCM and precise source interval of the reported regression"
+  ]
+}

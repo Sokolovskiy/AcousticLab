@@ -1,0 +1,19 @@
+{
+  "split": {
+    "groups": 4,
+    "recording_counts": {
+      "validation": 8,
+      "train": 127
+    },
+    "window_counts": {
+      "validation": 222,
+      "train": 2001
+    }
+  },
+  "independent_holdout": false,
+  "notes": [
+    "DDL recordings grouped by acquisition day to avoid overlapping-flight leakage.",
+    "All source-only captures from one unknown session remain in one group.",
+    "No session-independent negative validation/test is asserted for this bounded subset."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "sha": "dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+  "node_id": "C_kwDOFTj38NoAKGRmYTJmZTU3YzNjYjZiYjM0NjBkYWM1ZTNkMDAxMTc2MzQ5YWU4ZjE",
+  "commit": {
+    "author": {
+      "name": "Ryan Kuester",
+      "email": "kuester@bdti.com",
+      "date": "2026-12-10T21:49:02Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-12-10T21:49:02Z"
+    },
+    "message": "refactor(compression): drop the C++ repacking of output (#4059)\n\nReturn the model editor's output from the compression tool unchanged.\nThe editor now aligns buffer data and leaves out empty vectors, the\ntwo things the repacking did.",
+    "tree": {
+      "sha": "e5172999db914d0989a594a2d3cd50922e32bf63",
+      "url": "https://api.github.com/repos/tensorflow/tflite-micro/git/trees/e5172999db914d0989a594a2d3cd50922e32bf63"
+    },
+    "url": "https://api.github.com/repos/tensorflow/tflite-micro/git/commits/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrGx5fCRC1aQ7uu5UhlAAA8AkQAJVw5tc2apWrVlrHUG2DT6Wr\nwNI8tieaVq2paKq9ratt4icIUMd7tT1Fw1WqcPc6yMZv8MgIf57JRu1aoqeJu6A7\n5HrkAxY3xaeceBdEIJC+HZFfmQr2LxZQBw/+U4J53u6Otvg0YlB7dWSCog1LTqhH\n8dfelfUmxXpU3FxQY2e1tAEzSuCIiFXOJfMbruUP0PeQ9h8jYClgsQkQAUgKQ1o0\nrmVV/XK7/y1gY+BxvE09A3lcBuMg16KAvq1Nqv56gqolXJXcetrUo+DJ7W5n+G1Z\noBhtZNChbShTphes2TB0ZPbRl1W9o/KpaMtvsshtGT9vXs6gXaNuPxApR+3LujLI\nKbjFqr2xBSBZKjoDwGDytLcufh3LfGkC+Wz9lcwFBtopZzFEd7GMQoa+jy8rMFZ7\nmyUwqUXy5W5GWTcMX2gdG/oe92jxSMNIpmwIogWk8gyhzGA2t7yyfNY2Pb/ERVSY\nVYhsMOgKOc2F3ULc5vhD8CdF+1bolwuHttBJlNRvUNs+pQrPDjZcqxDcePN0eGNC\nJKV0cZO2hgzw7ikbCy3LWDbWf0FYMe/46emmX5ZOYjgi/RJxlkTHPqXwNXQDkpko\nKrkvH0FxYWF/gKLTunKvMw3HfCzdbkLD1MAQZmampNEUZGbzwG4gAFxxaWeXDaF4\n6zm+XSoLMxGqYIjKzs9L\n=2Vqv\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree e5172999db914d0989a594a2d3cd50922e32bf63\nparent 1885d6239edb8058deec799b1bca698967ff5f02\nauthor Ryan Kuester <kuester@bdti.com> 1796939342 +0000\ncommitter GitHub <noreply@github.com> 1796939342 +0000\n\nrefactor(compression): drop the C++ repacking of output (#4059)\n\nReturn the model editor's output from the compression tool unchanged.\nThe editor now aligns buffer data and leaves out empty vectors, the\ntwo things the repacking did.",
+      "verified_at": "2026-12-10T21:49:19Z"
+    }
+  },
+  "url": "https://api.github.com/repos/tensorflow/tflite-micro/commits/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+  "html_url": "https://github.com/tensorflow/tflite-micro/commit/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+  "comments_url": "https://api.github.com/repos/tensorflow/tflite-micro/commits/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/comments",
+  "author": {
+    "login": "rkuester",
+    "id": 536695,
+    "node_id": "MDQ6VXNlcjUzNjY5NQ==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/536695?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/rkuester",
+    "html_url": "https://github.com/rkuester",
+    "followers_url": "https://api.github.com/users/rkuester/followers",
+    "following_url": "https://api.github.com/users/rkuester/following{/other_user}",
+    "gists_url": "https://api.github.com/users/rkuester/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/rkuester/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/rkuester/subscriptions",
+    "organizations_url": "https://api.github.com/users/rkuester/orgs",
+    "repos_url": "https://api.github.com/users/rkuester/repos",
+    "events_url": "https://api.github.com/users/rkuester/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/rkuester/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "1885d6239edb8058deec799b1bca698967ff5f02",
+      "url": "https://api.github.com/repos/tensorflow/tflite-micro/commits/1885d6239edb8058deec799b1bca698967ff5f02",
+      "html_url": "https://github.com/tensorflow/tflite-micro/commit/1885d6239edb8058deec799b1bca698967ff5f02"
+    }
+  ],
+  "stats": {
+    "total": 48,
+    "additions": 1,
+    "deletions": 47
+  },
+  "files": [
+    {
+      "sha": "277c782f2c4e1a9218e10612220c0f8bc4424926",
+      "filename": "tensorflow/lite/micro/compression/BUILD",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 1,
+      "changes": 1,
+      "blob_url": "https://github.com/tensorflow/tflite-micro/blob/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow%2Flite%2Fmicro%2Fcompression%2FBUILD",
+      "raw_url": "https://github.com/tensorflow/tflite-micro/raw/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow%2Flite%2Fmicro%2Fcompression%2FBUILD",
+      "contents_url": "https://api.github.com/repos/tensorflow/tflite-micro/contents/tensorflow%2Flite%2Fmicro%2Fcompression%2FBUILD?ref=dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+      "patch": "@@ -41,7 +41,6 @@ tflm_py_library(\n         \":pruning\",\n         \":spec\",\n         \"//tensorflow/lite/micro/tools:model_editor\",\n-        \"//tensorflow/lite/micro/tools:tflite_flatbuffer_align\",\n     ],\n )\n "
+    },
+    {
+      "sha": "d576e08c656e79394ceffc469b8bfb1d7bcc69c2",
+      "filename": "tensorflow/lite/micro/compression/compress.py",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 46,
+      "changes": 47,
+      "blob_url": "https://github.com/tensorflow/tflite-micro/blob/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow%2Flite%2Fmicro%2Fcompression%2Fcompress.py",
+      "raw_url": "https://github.com/tensorflow/tflite-micro/raw/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1/tensorflow%2Flite%2Fmicro%2Fcompression%2Fcompress.py",
+      "contents_url": "https://api.github.com/repos/tensorflow/tflite-micro/contents/tensorflow%2Flite%2Fmicro%2Fcompression%2Fcompress.py?ref=dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1",
+      "patch": "@@ -17,9 +17,7 @@\n \"\"\"\n \n import argparse\n-import os\n import sys\n-import tempfile\n import warnings\n from typing import ByteString, Iterable, Type\n \n@@ -31,9 +29,6 @@\n from tflite_micro.tensorflow.lite.micro.compression import pruning\n from tflite_micro.tensorflow.lite.micro.compression import spec\n from tflite_micro.tensorflow.lite.micro.tools import model_editor\n-from tflite_micro.tensorflow.lite.micro.tools import (\n-  tflite_flatbuffer_align_wrapper,\n-)\n \n # argparse prints \"usage: \" ahead of this line.\n USAGE = \"\"\"\\\n@@ -85,44 +80,6 @@ def _get_compressor(method: spec.CompressionMethod) -> compressor.Compressor:\n   return compressor_instance\n \n \n-def _apply_flatbuffer_alignment(model_bytes: bytearray) -> bytearray:\n-  \"\"\"Applies proper FlatBuffer alignment to a model.\n-\n-  The Python flatbuffers library doesn't respect `force_align` schema attributes,\n-  so we use the C++ wrapper which properly handles alignment requirements.\n-\n-  Args:\n-    model_bytes: The model flatbuffer to align\n-\n-  Returns:\n-    The properly aligned model flatbuffer\n-  \"\"\"\n-  # C++ wrapper requires file paths, not byte buffers\n-  with tempfile.NamedTemporaryFile(suffix='.tflite', delete=False) as temp_in:\n-    temp_in.write(model_bytes)\n-    temp_in_path = temp_in.name\n-\n-  with tempfile.NamedTemporaryFile(suffix='.tflite', delete=False) as temp_out:\n-    temp_out_path = temp_out.name\n-\n-  try:\n-    # Unpack and repack with proper alignment\n-    tflite_flatbuffer_align_wrapper.align_tflite_model(\n-      temp_in_path, temp_out_path\n-    )\n-\n-    with open(temp_out_path, 'rb') as f:\n-      aligned_model = bytearray(f.read())\n-\n-    return aligned_model\n-  finally:\n-    # Clean up temporary files\n-    if os.path.exists(temp_in_path):\n-      os.unlink(temp_in_path)\n-    if os.path.exists(temp_out_path):\n-      os.unlink(temp_out_path)\n-\n-\n def compress(model_in: ByteString, specs: Iterable[spec.Tensor]) -> bytearray:\n   \"\"\"Compresses a model .tflite flatbuffer.\n \n@@ -196,9 +153,7 @@ def compress(model_in: ByteString, specs: Iterable[spec.Tensor]) -> bytearray:\n   # Insert DECODE operators into the graph\n   decode_insert.insert_decode_operators(model, compression_results)\n \n-  # Build the model and apply proper alignment\n-  unaligned_model = model.build()\n-  return _apply_flatbuffer_alignment(unaligned_model)\n+  return model.build()\n \n \n def _fail_w_usage(parser: argparse.ArgumentParser) -> int:"
+    }
+  ]
+}

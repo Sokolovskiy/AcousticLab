@@ -1,0 +1,647 @@
+{
+  "source_url": "https://www.youtube.com/watch?v=DUTQkbuzxtk",
+  "audio_path": "C:\\Projects\\AcousticLab\\reports\\yamnet_extended\\youtube-DUTQkbuzxtk\\decoded.wav",
+  "decoded_sha256": "b500c2649c7f00bc314ea677ea6c115b1d8fff2f7f945986a047705b9a98e032",
+  "duration": 79.7837641723356,
+  "rate": 44100,
+  "channels": 2,
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "windows": 158,
+  "label_source": "User describes continuous FPV audio; drone subtype not independently verified",
+  "license": "Not established; user-requested inference only; excluded from training/calibration and dataset redistribution",
+  "model_selection": "Frozen experiment models and thresholds; no training or tuning on this recording",
+  "models": {
+    "fp32": {
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "drone_threshold": 0.781,
+      "full_clip_drone_score": 0.9115486741065979,
+      "full_clip_top5": [
+        {
+          "index": 521,
+          "name": "Drone",
+          "score": 0.9115486741065979
+        },
+        {
+          "index": 290,
+          "name": "Steam",
+          "score": 0.11934106796979904
+        },
+        {
+          "index": 397,
+          "name": "Steam whistle",
+          "score": 0.11145733296871185
+        },
+        {
+          "index": 412,
+          "name": "Tools",
+          "score": 0.10869348049163818
+        },
+        {
+          "index": 382,
+          "name": "Alarm",
+          "score": 0.10520371794700623
+        }
+      ],
+      "live_window_drone": {
+        "min": 0.0011013771872967482,
+        "mean": 0.9142500758171082,
+        "median": 0.9471408128738403,
+        "max": 0.9898808002471924,
+        "p05": 0.7596215844154358,
+        "p95": 0.980184730887413,
+        "above_frozen_threshold": 149,
+        "fraction_above_threshold": 0.9430379746835443
+      },
+      "chunks_10s": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "drone_score": 0.8423444032669067,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.8423444032669067
+            },
+            {
+              "index": 382,
+              "name": "Alarm",
+              "score": 0.10723312944173813
+            },
+            {
+              "index": 494,
+              "name": "Silence",
+              "score": 0.0984407439827919
+            },
+            {
+              "index": 121,
+              "name": "Insect",
+              "score": 0.0955161526799202
+            },
+            {
+              "index": 397,
+              "name": "Steam whistle",
+              "score": 0.0922933965921402
+            }
+          ]
+        },
+        {
+          "start": 10.0,
+          "end": 20.0,
+          "drone_score": 0.949877142906189,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.949877142906189
+            },
+            {
+              "index": 290,
+              "name": "Steam",
+              "score": 0.1725560873746872
+            },
+            {
+              "index": 79,
+              "name": "Hiss",
+              "score": 0.16382761299610138
+            },
+            {
+              "index": 397,
+              "name": "Steam whistle",
+              "score": 0.15811315178871155
+            },
+            {
+              "index": 396,
+              "name": "Whistle",
+              "score": 0.1544044315814972
+            }
+          ]
+        },
+        {
+          "start": 20.0,
+          "end": 30.0,
+          "drone_score": 0.9422705769538879,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.9422705769538879
+            },
+            {
+              "index": 290,
+              "name": "Steam",
+              "score": 0.15016800165176392
+            },
+            {
+              "index": 282,
+              "name": "Water",
+              "score": 0.13409823179244995
+            },
+            {
+              "index": 79,
+              "name": "Hiss",
+              "score": 0.1323370635509491
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.11218402534723282
+            }
+          ]
+        },
+        {
+          "start": 30.0,
+          "end": 40.0,
+          "drone_score": 0.9465891718864441,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.9465891718864441
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.1931496560573578
+            },
+            {
+              "index": 382,
+              "name": "Alarm",
+              "score": 0.15595458447933197
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "score": 0.14543507993221283
+            },
+            {
+              "index": 397,
+              "name": "Steam whistle",
+              "score": 0.1362919807434082
+            }
+          ]
+        },
+        {
+          "start": 40.0,
+          "end": 50.0,
+          "drone_score": 0.9345947504043579,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.9345947504043579
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.08520206809043884
+            },
+            {
+              "index": 298,
+              "name": "Motorboat, speedboat",
+              "score": 0.07812734693288803
+            },
+            {
+              "index": 282,
+              "name": "Water",
+              "score": 0.06955273449420929
+            },
+            {
+              "index": 295,
+              "name": "Boat, Water vehicle",
+              "score": 0.06717737764120102
+            }
+          ]
+        },
+        {
+          "start": 50.0,
+          "end": 60.0,
+          "drone_score": 0.9467101097106934,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.9467101097106934
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.2120254784822464
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "score": 0.15701693296432495
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.10614384710788727
+            },
+            {
+              "index": 290,
+              "name": "Steam",
+              "score": 0.08797159790992737
+            }
+          ]
+        },
+        {
+          "start": 60.0,
+          "end": 70.0,
+          "drone_score": 0.9283071756362915,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.9283071756362915
+            },
+            {
+              "index": 282,
+              "name": "Water",
+              "score": 0.13229061663150787
+            },
+            {
+              "index": 397,
+              "name": "Steam whistle",
+              "score": 0.1263473629951477
+            },
+            {
+              "index": 290,
+              "name": "Steam",
+              "score": 0.1262425035238266
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.11921713501214981
+            }
+          ]
+        },
+        {
+          "start": 70.0,
+          "end": 79.78377083333334,
+          "drone_score": 0.769788384437561,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.769788384437561
+            },
+            {
+              "index": 494,
+              "name": "Silence",
+              "score": 0.20089516043663025
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.10589008033275604
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "score": 0.07624632120132446
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.06090853735804558
+            }
+          ]
+        }
+      ]
+    },
+    "int8": {
+      "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+      "drone_threshold": 0.768,
+      "full_clip_drone_score": 0.8034167885780334,
+      "full_clip_top5": [
+        {
+          "index": 521,
+          "name": "Drone",
+          "score": 0.8034167885780334
+        },
+        {
+          "index": 412,
+          "name": "Tools",
+          "score": 0.12984751164913177
+        },
+        {
+          "index": 125,
+          "name": "Buzz",
+          "score": 0.12299980968236923
+        },
+        {
+          "index": 431,
+          "name": "Wood",
+          "score": 0.09565605968236923
+        },
+        {
+          "index": 121,
+          "name": "Insect",
+          "score": 0.08344314992427826
+        }
+      ],
+      "live_window_drone": {
+        "min": 0.0,
+        "mean": 0.7922765016555786,
+        "median": 0.828125,
+        "max": 0.95703125,
+        "p05": 0.5687500000000001,
+        "p95": 0.92578125,
+        "above_frozen_threshold": 110,
+        "fraction_above_threshold": 0.6962025316455697
+      },
+      "chunks_10s": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "drone_score": 0.724609375,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.724609375
+            },
+            {
+              "index": 121,
+              "name": "Insect",
+              "score": 0.14082030951976776
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.12539061903953552
+            },
+            {
+              "index": 103,
+              "name": "Wild animals",
+              "score": 0.1162109375
+            },
+            {
+              "index": 67,
+              "name": "Animal",
+              "score": 0.10722656548023224
+            }
+          ]
+        },
+        {
+          "start": 10.0,
+          "end": 20.0,
+          "drone_score": 0.843945324420929,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.843945324420929
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.12871094048023224
+            },
+            {
+              "index": 79,
+              "name": "Hiss",
+              "score": 0.1142578125
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.08808593451976776
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "score": 0.08378906548023224
+            }
+          ]
+        },
+        {
+          "start": 20.0,
+          "end": 30.0,
+          "drone_score": 0.823437511920929,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.823437511920929
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.18964843451976776
+            },
+            {
+              "index": 121,
+              "name": "Insect",
+              "score": 0.11894531548023224
+            },
+            {
+              "index": 103,
+              "name": "Wild animals",
+              "score": 0.0966796875
+            },
+            {
+              "index": 129,
+              "name": "Snake",
+              "score": 0.09589843451976776
+            }
+          ]
+        },
+        {
+          "start": 30.0,
+          "end": 40.0,
+          "drone_score": 0.826171875,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.826171875
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.1611328125
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.1337890625
+            },
+            {
+              "index": 398,
+              "name": "Mechanisms",
+              "score": 0.12753906846046448
+            },
+            {
+              "index": 431,
+              "name": "Wood",
+              "score": 0.119140625
+            }
+          ]
+        },
+        {
+          "start": 40.0,
+          "end": 50.0,
+          "drone_score": 0.8119140863418579,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.8119140863418579
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.17949219048023224
+            },
+            {
+              "index": 132,
+              "name": "Music",
+              "score": 0.12558594346046448
+            },
+            {
+              "index": 121,
+              "name": "Insect",
+              "score": 0.09726562350988388
+            },
+            {
+              "index": 129,
+              "name": "Snake",
+              "score": 0.08710937201976776
+            }
+          ]
+        },
+        {
+          "start": 50.0,
+          "end": 60.0,
+          "drone_score": 0.844531238079071,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.844531238079071
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.21054688096046448
+            },
+            {
+              "index": 418,
+              "name": "Power tool",
+              "score": 0.13554687798023224
+            },
+            {
+              "index": 431,
+              "name": "Wood",
+              "score": 0.12812499701976776
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.11249999701976776
+            }
+          ]
+        },
+        {
+          "start": 60.0,
+          "end": 70.0,
+          "drone_score": 0.825390636920929,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.825390636920929
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.09746094048023224
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.087890625
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.08769531548023224
+            },
+            {
+              "index": 132,
+              "name": "Music",
+              "score": 0.08749999850988388
+            }
+          ]
+        },
+        {
+          "start": 70.0,
+          "end": 79.78377083333334,
+          "drone_score": 0.703906238079071,
+          "top5": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.703906238079071
+            },
+            {
+              "index": 494,
+              "name": "Silence",
+              "score": 0.20527343451976776
+            },
+            {
+              "index": 412,
+              "name": "Tools",
+              "score": 0.10136719048023224
+            },
+            {
+              "index": 125,
+              "name": "Buzz",
+              "score": 0.09531249850988388
+            },
+            {
+              "index": 431,
+              "name": "Wood",
+              "score": 0.0791015625
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "original_improved_int8": {
+    "classes": 521,
+    "contains_drone": false,
+    "top5": [
+      {
+        "index": 125,
+        "name": "Buzz",
+        "score": 0.14429593086242676
+      },
+      {
+        "index": 412,
+        "name": "Tools",
+        "score": 0.1338478922843933
+      },
+      {
+        "index": 431,
+        "name": "Wood",
+        "score": 0.0941971018910408
+      },
+      {
+        "index": 418,
+        "name": "Power tool",
+        "score": 0.09252635389566422
+      },
+      {
+        "index": 79,
+        "name": "Hiss",
+        "score": 0.09236163645982742
+      }
+    ]
+  }
+}

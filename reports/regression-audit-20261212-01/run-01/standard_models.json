@@ -1,0 +1,77 @@
+{
+  "inventory": [
+    {
+      "name": "original_fp32",
+      "path": "C:\\Projects\\AcousticLab\\models\\yamnet-reference.h5",
+      "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+      "classes": 521,
+      "metadata": {
+        "checkpoint": "Original Google yamnet.h5",
+        "precision": "FP32 CPU",
+        "bytes": 15296092,
+        "parameters": 3751369,
+        "input": "16 kHz mono → [N, 96, 64] float32 (official Google)",
+        "output": "[N, 521] independent sigmoid → mean patches",
+        "sample_rate": 16000,
+        "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+        "backend": "TensorFlow CPU",
+        "quantization": "None"
+      },
+      "policy_thresholds": [
+        0.04899999871850014,
+        0.08500000089406967
+      ],
+      "policy_note": "Live threshold 0.049 · 103 validated classes · other classes 0.085"
+    },
+    {
+      "name": "improved_int8",
+      "path": "C:\\Projects\\AcousticLab\\models\\yamnet-live-improved-int8\\yamnet-google-verified-int8.tflite",
+      "sha256": "96c61c5f144e449728843b89141e318e2749c6b96addf4621704abb9f38c38f4",
+      "classes": 521,
+      "metadata": {
+        "checkpoint": "Google YAMNet live-calibrated INT8 activation_bounded",
+        "precision": "INT8",
+        "bytes": 4044176,
+        "input": "[1, 96, 64] int8",
+        "output": "[1, 521] int8",
+        "input_quantization": [
+          0.04846632108092308,
+          15
+        ],
+        "output_quantization": [
+          0.00390625,
+          -128
+        ],
+        "parameters": 3729481,
+        "sample_rate": 16000,
+        "variant": "verified",
+        "provenance_verified": true,
+        "backend": "TFLite builtin integer kernels (XNNPACK disabled)",
+        "conversion_version": 4,
+        "int8_constant_elements": 3718016
+      },
+      "policy_thresholds": [
+        0.08500000089406967
+      ],
+      "policy_note": "Live threshold 0.085 · 103 validated classes · other classes 0.085"
+    }
+  ],
+  "comparisons": {
+    "original_fp32": {
+      "against": "Extended baseline fp32",
+      "windows": 1087,
+      "max_abs_error": 3.159046173095703e-06,
+      "mae": 5.165637695370151e-09,
+      "top1_agreement": 1.0,
+      "scope": "Identical mel patches; standard FP32 official frontend checked separately"
+    },
+    "improved_int8": {
+      "against": "Extended baseline int8",
+      "windows": 1087,
+      "max_abs_error": 0.97265625,
+      "mae": 0.003146260976791382,
+      "top1_agreement": 0.6154553817847286,
+      "scope": "Identical mel patches; standard FP32 official frontend checked separately"
+    }
+  }
+}

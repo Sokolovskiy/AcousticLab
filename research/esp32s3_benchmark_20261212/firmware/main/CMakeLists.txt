@@ -1,0 +1,18 @@
+idf_component_register(SRCS "benchmark.cc"
+    REQUIRES esp_timer esp_psram esp_system spi_flash heap esp-tflite-micro)
+if(NOT CMAKE_BUILD_EARLY_EXPANSION)
+    if(NOT DEFINED BENCH_DATA)
+        message(FATAL_ERROR "Pass -DBENCH_DATA=<absolute prepared candidate directory>")
+    endif()
+    target_include_directories(${COMPONENT_LIB} PRIVATE "${BENCH_DATA}")
+    configure_file(assets.S.in "${CMAKE_CURRENT_BINARY_DIR}/assets.S" @ONLY)
+    target_sources(${COMPONENT_LIB} PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/assets.S")
+    set_source_files_properties("${CMAKE_CURRENT_BINARY_DIR}/assets.S" PROPERTIES
+        OBJECT_DEPENDS "${BENCH_DATA}/model.tflite;${BENCH_DATA}/inputs.bin")
+    if(DEFINED BENCH_ARENA_BYTES)
+        target_compile_definitions(${COMPONENT_LIB} PRIVATE BENCH_ARENA_BYTES=${BENCH_ARENA_BYTES})
+    endif()
+    if(DEFINED BENCH_ARENA_INTERNAL)
+        target_compile_definitions(${COMPONENT_LIB} PRIVATE BENCH_ARENA_INTERNAL=${BENCH_ARENA_INTERNAL})
+    endif()
+endif()

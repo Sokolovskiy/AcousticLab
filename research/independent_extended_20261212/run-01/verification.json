@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "raw_sources": 610,
+  "evaluated_sources": 605,
+  "excluded_sources": 5,
+  "windows": 12679,
+  "models": 10,
+  "immutable_model_and_source_hashes": true,
+  "source_unique_and_known_history_excluded_for_fsd_esc": true,
+  "all_clip_means_recomputed": true,
+  "all_native_dequantizations_recomputed": true,
+  "topk_and_micro_f1_and_mAP_recomputed": true,
+  "window_MAE_RMSE_max_agreement_recomputed": true,
+  "paired_CIs_recomputed": true,
+  "protected_files_unchanged": true
+}

@@ -1,0 +1,51 @@
+{
+  "config": {
+    "seed": 20261211,
+    "window_seconds": 0.975,
+    "hop_seconds": 0.5,
+    "split_fractions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "regularization_candidates": [
+      0.01,
+      0.1,
+      1.0
+    ],
+    "thresholds": {
+      "fp32": 0.781,
+      "int8": 0.768
+    },
+    "max_iter": 2000,
+    "tol": 1e-08,
+    "fp32_original_output_tolerance": 1e-05,
+    "required_negative_families": [
+      "speech",
+      "podcast",
+      "diesel",
+      "engine",
+      "helicopter",
+      "vacuum_cleaner",
+      "chainsaw",
+      "whistle",
+      "household"
+    ],
+    "baseline_directory": "research/yamnet_extended/models",
+    "automatic_promotion": false
+  },
+  "split": {
+    "groups": 4,
+    "recording_counts": {
+      "validation": 8,
+      "train": 127
+    },
+    "window_counts": {
+      "validation": 222,
+      "train": 2001
+    }
+  },
+  "config_sha256": "c4596411df7b22790920d25af88f6f3fa8b9eb5149e666ce3de5b4719e8b038e",
+  "baseline_metadata_sha256": "76ca2543159900e4c4b363b49c9d89984c201f976e509f3c07af671656cf4f21",
+  "heldout_touched": false
+}

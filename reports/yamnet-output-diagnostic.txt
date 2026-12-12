@@ -1,0 +1,30 @@
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+OP 26 4 [84  8  7] [85]
+  T 84 b'yamnet_google_verified_mel/layer13/pointwise_conv/relu/Relu;yamnet_google_verified_mel/layer13/pointwise_conv/bn/FusedBatchNormV3;yamnet_google_verified_mel/layer14/pointwise_conv/Conv2D;yamnet_google_verified_mel/layer13/pointwise_conv/Conv2D' [   1    3    2 1024] [0.06069902] [-128]
+  T 8 b'yamnet_google_verified_mel/layer14/depthwise_conv/bn/FusedBatchNormV3;yamnet_google_verified_mel/layer14/depthwise_conv/depthwise;yamnet_google_verified_mel/layer14/pointwise_conv/Conv2D' [   1    3    3 1024] [0.00380828 0.00064268 0.00046569 ... 0.00033579 0.00721954 0.00785481] [0 0 0 ... 0 0 0]
+  T 7 b'yamnet_google_verified_mel/layer14/depthwise_conv/bn/FusedBatchNormV3' [1024] [2.3115912e-04 3.9010120e-05 2.8266626e-05 ... 2.0382404e-05 4.3821917e-04
+ 4.7677945e-04] [0 0 0 ... 0 0 0]
+  T 85 b'yamnet_google_verified_mel/layer14/depthwise_conv/relu/Relu;yamnet_google_verified_mel/layer14/depthwise_conv/bn/FusedBatchNormV3;yamnet_google_verified_mel/layer14/pointwise_conv/Conv2D;yamnet_google_verified_mel/layer14/depthwise_conv/depthwise' [   1    3    2 1024] [0.03731475] [-128]
+OP 27 3 [85  6  5] [86]
+  T 85 b'yamnet_google_verified_mel/layer14/depthwise_conv/relu/Relu;yamnet_google_verified_mel/layer14/depthwise_conv/bn/FusedBatchNormV3;yamnet_google_verified_mel/layer14/pointwise_conv/Conv2D;yamnet_google_verified_mel/layer14/depthwise_conv/depthwise' [   1    3    2 1024] [0.03731475] [-128]
+  T 6 b'yamnet_google_verified_mel/layer14/pointwise_conv/Conv2D' [1024    1    1 1024] [0.05071304 0.04385242 0.05757623 ... 0.06294923 0.04037511 0.01217121] [0 0 0 ... 0 0 0]
+  T 5 b'yamnet_google_verified_mel/layer14/pointwise_conv/bn/FusedBatchNormV3' [1024] [0.00189234 0.00163634 0.00214844 ... 0.00234893 0.00150659 0.00045417] [0 0 0 ... 0 0 0]
+  T 86 b'yamnet_google_verified_mel/layer14/pointwise_conv/relu/Relu;yamnet_google_verified_mel/layer14/pointwise_conv/bn/FusedBatchNormV3;yamnet_google_verified_mel/layer14/pointwise_conv/Conv2D' [   1    3    2 1024] [0.06189894] [-128]
+OP 28 40 [86  2] [87]
+  T 86 b'yamnet_google_verified_mel/layer14/pointwise_conv/relu/Relu;yamnet_google_verified_mel/layer14/pointwise_conv/bn/FusedBatchNormV3;yamnet_google_verified_mel/layer14/pointwise_conv/Conv2D' [   1    3    2 1024] [0.06189894] [-128]
+  T 2 b'yamnet_google_verified_mel/global_average_pooling2d_1/Mean/reduction_indices' [2] 0 0
+  T 87 b'yamnet_google_verified_mel/global_average_pooling2d_1/Mean' [   1 1024] [0.03555444] [-128]
+OP 29 9 [87  4  3] [88]
+  T 87 b'yamnet_google_verified_mel/global_average_pooling2d_1/Mean' [   1 1024] [0.03555444] [-128]
+  T 4 b'yamnet_google_verified_mel/dense_1/MatMul' [ 521 1024] [0.01481818] [0]
+  T 3 b'yamnet_google_verified_mel/dense_1/BiasAdd/ReadVariableOp' [521] [0.00052685] [0]
+  T 88 b'yamnet_google_verified_mel/dense_1/MatMul;yamnet_google_verified_mel/dense_1/BiasAdd' [  1 521] [2.8128688] [102]
+fused act 0
+OP 30 14 [88] [89]
+  T 88 b'yamnet_google_verified_mel/dense_1/MatMul;yamnet_google_verified_mel/dense_1/BiasAdd' [  1 521] [2.8128688] [102]
+  T 89 b'StatefulPartitionedCall:0' [  1 521] [0.00390625] [-128]
+silence 88 yamnet_google_verified_mel/dense_1/MatMul;yamnet_google_verified_mel/dense_1/BiasAdd raw -87 105 quant (2.81286883354187, 102) top [105 100  92  82  81]
+silence 89 StatefulPartitionedCall:0 raw -128 127 quant (0.00390625, -128) top [ 127 -127 -128 -128 -128]
+metro 88 yamnet_google_verified_mel/dense_1/MatMul;yamnet_google_verified_mel/dense_1/BiasAdd raw 90 101 quant (2.81286883354187, 102) top [101 101 101 100 100]
+metro 89 StatefulPartitionedCall:0 raw -128 -114 quant (0.00390625, -128) top [-114 -114 -114 -127 -127]

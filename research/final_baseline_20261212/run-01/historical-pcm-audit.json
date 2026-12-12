@@ -1,0 +1,8 @@
+{
+  "historical_paths": 5609,
+  "unique_audio_decoded": 5557,
+  "exact_overlap": [],
+  "scope": "All local WAV/FLAC under models/validation and prior format-study runs; exact same-rate/channel PCM only. No acoustic near-duplicate or resampled/shifted search.",
+  "selected_sources": 500,
+  "plan_sha256": "042348afa6597c36ce4fcc7bb71f6fe9691448b4735ef93aa30430e39c4524ce"
+}

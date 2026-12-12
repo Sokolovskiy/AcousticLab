@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-11T10:30:39.813429+00:00",
+  "plan_sha256": "651855e4ab8145844166c912c932aecb9975fa670e8a5f4575b8f5d456834d17",
+  "validation_truth_sha256": "4be7b32791d029ed15ccec7290c76b54a7ac721739412305959b37b4ebe13b90",
+  "models": {
+    "YAMNet FP32": {
+      "threshold": 0.049,
+      "validation_f1": 0.4314304207119741,
+      "validation_scores_sha256": "63b4583531105db60e5b4d4bae77313a969b51cb5a497807e5fe53268dd6935c"
+    },
+    "EfficientAT MN04": {
+      "threshold": 0.062,
+      "validation_f1": 0.3661900042474869,
+      "validation_scores_sha256": "43a41d0164fc913bbaa7a65a88b3e8b191ee1f56cde3ebf08eb309bcc73ad11a"
+    }
+  }
+}

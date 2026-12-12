@@ -1,0 +1,36 @@
+{
+  "repo": "enyoukai/AudioSet-Strong",
+  "revision": "e73e1318430f2ce3fce12cfd26229b0be203642e",
+  "assets": [
+    {
+      "file": "train-00000-of-00216.parquet",
+      "url": "https://huggingface.co/datasets/enyoukai/AudioSet-Strong/resolve/e73e1318430f2ce3fce12cfd26229b0be203642e/data/train-00000-of-00216.parquet",
+      "sha256": "2a94730e41a90895ff9b545adb3e28db0c5ff184e6516d8a69ace4227a7ad85e",
+      "bytes": 470633801
+    },
+    {
+      "file": "test-00000-of-00039.parquet",
+      "url": "https://huggingface.co/datasets/enyoukai/AudioSet-Strong/resolve/e73e1318430f2ce3fce12cfd26229b0be203642e/data/test-00000-of-00039.parquet",
+      "sha256": "c0a43dd982f790ff54e29e5a7ed27c9a979ce9c433afe6732798041e68da880b",
+      "bytes": 491219132
+    },
+    {
+      "file": "audioset_train_strong.tsv",
+      "url": "https://storage.googleapis.com/us_audioset/youtube_corpus/strong/audioset_train_strong.tsv",
+      "sha256": "29e4646c847c0285cde744cf884843de1fbb647fc24762eb2b244628d276c92b",
+      "bytes": 37712757
+    },
+    {
+      "file": "audioset_eval_strong.tsv",
+      "url": "https://storage.googleapis.com/us_audioset/youtube_corpus/strong/audioset_eval_strong.tsv",
+      "sha256": "ffda064647a3e7c7eb473d5fcde944f4800c5ce3a7c1f3dfcf131b95dcd30f60",
+      "bytes": 5618305
+    },
+    {
+      "file": "ontology.json",
+      "url": "https://raw.githubusercontent.com/audioset/ontology/master/ontology.json",
+      "sha256": "9c685f4403eecc3ca9be37fd7285cf212feaaea6ff7229d3e7ca89e0d1f2d15d",
+      "bytes": 342780
+    }
+  ]
+}

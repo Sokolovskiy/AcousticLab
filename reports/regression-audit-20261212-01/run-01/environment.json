@@ -1,0 +1,10 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "executable": "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "tensorflow": "2.15.1",
+  "numpy": "1.26.4",
+  "script_sha256": "216fd874dfcf52afa8d4eb8ccbe8bd7017240893d0227a6b191f3c1db40bc53e",
+  "command": "reports/regression-audit-20261212-01/audit.py --output reports/regression-audit-20261212-01/run-01",
+  "cwd": "C:\\Projects\\AcousticLab"
+}

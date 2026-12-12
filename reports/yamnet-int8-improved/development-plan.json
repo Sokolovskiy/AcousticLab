@@ -1,0 +1,21 @@
+{
+  "calibration_sha256": "b2675d520ff0d7985babc57fcfb189cbb9e4018fb70690aa1cd60a1ebd5088e9",
+  "representative_patches": 1846,
+  "calibration_disjoint": true,
+  "development_split": "Original 369-video live validation only",
+  "final_test": "Same original 361-video, 6768-window test; not loaded for development",
+  "max_bytes": 4200000,
+  "classes": 521,
+  "recipes": [
+    "real_raw",
+    "real_bounded",
+    "cle_bounded",
+    "activation_bounded"
+  ],
+  "selection": "Highest complete-validation micro-F1 at validation-selected global threshold; tie by lower Top5-union MAE",
+  "threshold_grid": "0..1 step .001, highest threshold on ties",
+  "source_plan_sha256": "651855e4ab8145844166c912c932aecb9975fa670e8a5f4575b8f5d456834d17",
+  "source_weights_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "baseline_int8_sha256": "ed80ea32a77ae786345b1d0ba228b18b754e49864633ba9cda0fbcf8810a55cb",
+  "script_sha256": "201b4f33c3b47bd902358ca064da3410e14ea2be4ec5e0d5d0a64ec8c4cf6c3d"
+}

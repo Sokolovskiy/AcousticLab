@@ -1,0 +1,7 @@
+#pragma once
+#define BENCH_NAME "FP16"
+#define BENCH_MODEL_SHA "1c617cc5d0a94e6b376297cb7d9bfc4a8575c3f4a9becb30decdc516fc46d6d7"
+#define BENCH_INPUT_SHA "216f96a29bbadb725f97ca1692fffdbae4653abe1e091fe5c500bfe95f41bb83"
+#define BENCH_SAMPLES 5
+#define BENCH_INPUT_BYTES 24576
+#define BENCH_OUTPUT_BYTES 2084

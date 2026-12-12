@@ -1,0 +1,87 @@
+{
+  "metadata_sha256": "76ca2543159900e4c4b363b49c9d89984c201f976e509f3c07af671656cf4f21",
+  "exports": {
+    "fp32": {
+      "filename": "yamnet_extended_fp32.tflite",
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "bytes": 14938916,
+      "drone_threshold": 0.781,
+      "calibration_patches": 0,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.float32'>",
+      "output_dtype": "<class 'numpy.float32'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.0,
+        0
+      ],
+      "output_quantization": [
+        0.0,
+        0
+      ],
+      "float_tensors": 103,
+      "pc_patch_inference_ms": {
+        "mean": 8.95114000037817,
+        "p95": 23.852290000650097
+      }
+    },
+    "int8": {
+      "filename": "yamnet_extended_int8.tflite",
+      "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+      "bytes": 4045200,
+      "drone_threshold": 0.768,
+      "calibration_patches": 1080,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.int8'>",
+      "output_dtype": "<class 'numpy.int8'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.04186844080686569,
+        37
+      ],
+      "output_quantization": [
+        0.00390625,
+        -128
+      ],
+      "float_tensors": 0,
+      "pc_patch_inference_ms": {
+        "mean": 10.57441333347621,
+        "p95": 15.800039996975073
+      }
+    }
+  },
+  "original_thresholds": {
+    "fp32": 0.049,
+    "int8": 0.085
+  }
+}

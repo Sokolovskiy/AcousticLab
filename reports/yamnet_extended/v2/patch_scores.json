@@ -1,0 +1,1693 @@
+[
+  {
+    "id": "BACKGROUND_001",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.1964329183101654,
+      "min": 0.0003663167299237102,
+      "max": 0.6305465698242188,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.20546874403953552,
+      "min": 0.0,
+      "max": 0.609375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_002",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.4240121841430664,
+      "min": 0.1168767586350441,
+      "max": 0.7461394667625427,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.4896484315395355,
+      "min": 0.11328125,
+      "max": 0.70703125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_003",
+    "label": "Background",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.4040997624397278,
+      "min": 0.21005219221115112,
+      "max": 0.6130130887031555,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.503125011920929,
+      "min": 0.22265625,
+      "max": 0.6796875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_004",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.1933433711528778,
+      "min": 0.0867832601070404,
+      "max": 0.36630547046661377,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.3128906190395355,
+      "min": 0.1328125,
+      "max": 0.515625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_005",
+    "label": "Background",
+    "split": "test",
+    "fp32": {
+      "mean": 0.3186696767807007,
+      "min": 0.01488021295517683,
+      "max": 0.6320171356201172,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.4164062440395355,
+      "min": 0.04296875,
+      "max": 0.63671875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_006",
+    "label": "Background",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.21909329295158386,
+      "min": 0.032337408512830734,
+      "max": 0.6264897584915161,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.24042968451976776,
+      "min": 0.0859375,
+      "max": 0.546875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_007",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.38692525029182434,
+      "min": 0.13695193827152252,
+      "max": 0.6590321063995361,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.44746094942092896,
+      "min": 0.2109375,
+      "max": 0.70703125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_008",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.32083117961883545,
+      "min": 0.09532992541790009,
+      "max": 0.7457897067070007,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.45527344942092896,
+      "min": 0.171875,
+      "max": 0.80859375,
+      "patches": 20,
+      "above_threshold": 2
+    }
+  },
+  {
+    "id": "BACKGROUND_009",
+    "label": "Background",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.22193951904773712,
+      "min": 0.06840749830007553,
+      "max": 0.38594791293144226,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.2783203125,
+      "min": 0.15625,
+      "max": 0.484375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_010",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.4564833641052246,
+      "min": 0.2511337697505951,
+      "max": 0.7967901229858398,
+      "patches": 20,
+      "above_threshold": 1
+    },
+    "int8": {
+      "mean": 0.48457032442092896,
+      "min": 0.3359375,
+      "max": 0.6796875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_011",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.14812634885311127,
+      "min": 0.00042394010233692825,
+      "max": 0.45975595712661743,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.20917968451976776,
+      "min": 0.0,
+      "max": 0.40625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_012",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.0431537926197052,
+      "min": 0.0002793840249069035,
+      "max": 0.5739557147026062,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.07656250149011612,
+      "min": 0.0,
+      "max": 0.63671875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_013",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.3651825785636902,
+      "min": 0.18031109869480133,
+      "max": 0.5623319745063782,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.5033203363418579,
+      "min": 0.2578125,
+      "max": 0.6796875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_014",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.37849265336990356,
+      "min": 0.11986732482910156,
+      "max": 0.5219666957855225,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.3531250059604645,
+      "min": 0.18359375,
+      "max": 0.5,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_015",
+    "label": "Background",
+    "split": "test",
+    "fp32": {
+      "mean": 0.39239490032196045,
+      "min": 0.10531798005104065,
+      "max": 0.6229369640350342,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.4916015565395355,
+      "min": 0.140625,
+      "max": 0.7421875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_016",
+    "label": "Background",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.3450624942779541,
+      "min": 0.1266593486070633,
+      "max": 0.7718583345413208,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.4828124940395355,
+      "min": 0.18359375,
+      "max": 0.7890625,
+      "patches": 20,
+      "above_threshold": 2
+    }
+  },
+  {
+    "id": "BACKGROUND_017",
+    "label": "Background",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.36064401268959045,
+      "min": 0.08622908592224121,
+      "max": 0.6502412557601929,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.38300782442092896,
+      "min": 0.140625,
+      "max": 0.6640625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_018",
+    "label": "Background",
+    "split": "test",
+    "fp32": {
+      "mean": 0.42873430252075195,
+      "min": 0.2436596155166626,
+      "max": 0.7327677011489868,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.48613280057907104,
+      "min": 0.1640625,
+      "max": 0.7890625,
+      "patches": 20,
+      "above_threshold": 1
+    }
+  },
+  {
+    "id": "BACKGROUND_020",
+    "label": "Background",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.4977690577507019,
+      "min": 0.1392831802368164,
+      "max": 0.8424023985862732,
+      "patches": 20,
+      "above_threshold": 2
+    },
+    "int8": {
+      "mean": 0.6058593988418579,
+      "min": 0.3203125,
+      "max": 0.80859375,
+      "patches": 20,
+      "above_threshold": 3
+    }
+  },
+  {
+    "id": "BACKGROUND_021",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.34803590178489685,
+      "min": 0.08486707508563995,
+      "max": 0.6345374584197998,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.349609375,
+      "min": 0.0859375,
+      "max": 0.73046875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_022",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.18659809231758118,
+      "min": 0.00010868175013456494,
+      "max": 0.43948909640312195,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.20449218153953552,
+      "min": 0.0,
+      "max": 0.453125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_023",
+    "label": "Background",
+    "split": "test",
+    "fp32": {
+      "mean": 0.4996950030326843,
+      "min": 0.174435093998909,
+      "max": 0.730808675289154,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.50390625,
+      "min": 0.24609375,
+      "max": 0.7421875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_024",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.16951481997966766,
+      "min": 0.017617573961615562,
+      "max": 0.585589587688446,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.33125001192092896,
+      "min": 0.12109375,
+      "max": 0.59375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_025",
+    "label": "Background",
+    "split": "test",
+    "fp32": {
+      "mean": 0.29605597257614136,
+      "min": 0.11454923450946808,
+      "max": 0.7082034945487976,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.45703125,
+      "min": 0.1328125,
+      "max": 0.796875,
+      "patches": 20,
+      "above_threshold": 1
+    }
+  },
+  {
+    "id": "BACKGROUND_026",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.16649386286735535,
+      "min": 0.001115362741984427,
+      "max": 0.4644205570220947,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.20937499403953552,
+      "min": 0.0,
+      "max": 0.59375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_027",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.21749098598957062,
+      "min": 0.01870676502585411,
+      "max": 0.5594442486763,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.33574217557907104,
+      "min": 0.05859375,
+      "max": 0.6640625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_028",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.354218989610672,
+      "min": 0.16947512328624725,
+      "max": 0.5869332551956177,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.4693359434604645,
+      "min": 0.26953125,
+      "max": 0.62109375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_029",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.446066290140152,
+      "min": 0.3171651065349579,
+      "max": 0.6512919664382935,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.523242175579071,
+      "min": 0.34765625,
+      "max": 0.765625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "BACKGROUND_030",
+    "label": "Background",
+    "split": "train",
+    "fp32": {
+      "mean": 0.1529119908809662,
+      "min": 0.041607461869716644,
+      "max": 0.4211633503437042,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.2679687440395355,
+      "min": 0.0390625,
+      "max": 0.484375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "DRONE_001",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.8684914708137512,
+      "min": 0.6541187763214111,
+      "max": 0.9586141705513,
+      "patches": 20,
+      "above_threshold": 18
+    },
+    "int8": {
+      "mean": 0.832226574420929,
+      "min": 0.7421875,
+      "max": 0.90625,
+      "patches": 20,
+      "above_threshold": 18
+    }
+  },
+  {
+    "id": "DRONE_002",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.8671160936355591,
+      "min": 0.7243750095367432,
+      "max": 0.9623709321022034,
+      "patches": 20,
+      "above_threshold": 17
+    },
+    "int8": {
+      "mean": 0.854687511920929,
+      "min": 0.73046875,
+      "max": 0.9765625,
+      "patches": 20,
+      "above_threshold": 18
+    }
+  },
+  {
+    "id": "DRONE_003",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.8699048757553101,
+      "min": 0.7903285622596741,
+      "max": 0.9348738193511963,
+      "patches": 20,
+      "above_threshold": 20
+    },
+    "int8": {
+      "mean": 0.811718761920929,
+      "min": 0.65234375,
+      "max": 0.93359375,
+      "patches": 20,
+      "above_threshold": 16
+    }
+  },
+  {
+    "id": "DRONE_004",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.6380090713500977,
+      "min": 0.3451040983200073,
+      "max": 0.9735530614852905,
+      "patches": 20,
+      "above_threshold": 6
+    },
+    "int8": {
+      "mean": 0.626171886920929,
+      "min": 0.36328125,
+      "max": 0.90625,
+      "patches": 20,
+      "above_threshold": 3
+    }
+  },
+  {
+    "id": "DRONE_005",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.8993797302246094,
+      "min": 0.7146593928337097,
+      "max": 0.9640882611274719,
+      "patches": 20,
+      "above_threshold": 19
+    },
+    "int8": {
+      "mean": 0.8736327886581421,
+      "min": 0.7421875,
+      "max": 0.9453125,
+      "patches": 20,
+      "above_threshold": 19
+    }
+  },
+  {
+    "id": "DRONE_006",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.6650731563568115,
+      "min": 0.418006032705307,
+      "max": 0.8055351972579956,
+      "patches": 20,
+      "above_threshold": 3
+    },
+    "int8": {
+      "mean": 0.551562488079071,
+      "min": 0.34765625,
+      "max": 0.828125,
+      "patches": 20,
+      "above_threshold": 1
+    }
+  },
+  {
+    "id": "DRONE_007",
+    "label": "Drone",
+    "split": "test",
+    "fp32": {
+      "mean": 0.32852619886398315,
+      "min": 0.0007041253848001361,
+      "max": 0.7022721767425537,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.31171876192092896,
+      "min": 0.0,
+      "max": 0.62109375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "DRONE_008",
+    "label": "Drone",
+    "split": "test",
+    "fp32": {
+      "mean": 0.6291404366493225,
+      "min": 0.17656269669532776,
+      "max": 0.9746266603469849,
+      "patches": 20,
+      "above_threshold": 4
+    },
+    "int8": {
+      "mean": 0.624218761920929,
+      "min": 0.453125,
+      "max": 0.91015625,
+      "patches": 20,
+      "above_threshold": 2
+    }
+  },
+  {
+    "id": "DRONE_009",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.701259434223175,
+      "min": 0.452763170003891,
+      "max": 0.8824639320373535,
+      "patches": 20,
+      "above_threshold": 7
+    },
+    "int8": {
+      "mean": 0.6552734375,
+      "min": 0.4375,
+      "max": 0.8359375,
+      "patches": 20,
+      "above_threshold": 5
+    }
+  },
+  {
+    "id": "DRONE_010",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.6770707368850708,
+      "min": 0.5080612301826477,
+      "max": 0.8152158856391907,
+      "patches": 20,
+      "above_threshold": 4
+    },
+    "int8": {
+      "mean": 0.686718761920929,
+      "min": 0.53125,
+      "max": 0.81640625,
+      "patches": 20,
+      "above_threshold": 6
+    }
+  },
+  {
+    "id": "DRONE_011",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.7566936016082764,
+      "min": 0.5333508849143982,
+      "max": 0.8962483406066895,
+      "patches": 20,
+      "above_threshold": 8
+    },
+    "int8": {
+      "mean": 0.6566406488418579,
+      "min": 0.453125,
+      "max": 0.875,
+      "patches": 20,
+      "above_threshold": 4
+    }
+  },
+  {
+    "id": "DRONE_012",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.6956452131271362,
+      "min": 0.41267311573028564,
+      "max": 0.9044483304023743,
+      "patches": 20,
+      "above_threshold": 4
+    },
+    "int8": {
+      "mean": 0.6429687738418579,
+      "min": 0.421875,
+      "max": 0.8671875,
+      "patches": 20,
+      "above_threshold": 1
+    }
+  },
+  {
+    "id": "DRONE_013",
+    "label": "Drone",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.87352454662323,
+      "min": 0.7737712264060974,
+      "max": 0.9667947888374329,
+      "patches": 20,
+      "above_threshold": 19
+    },
+    "int8": {
+      "mean": 0.870312511920929,
+      "min": 0.7421875,
+      "max": 0.953125,
+      "patches": 20,
+      "above_threshold": 18
+    }
+  },
+  {
+    "id": "DRONE_014",
+    "label": "Drone",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.8577367663383484,
+      "min": 0.6498392224311829,
+      "max": 0.9643250107765198,
+      "patches": 20,
+      "above_threshold": 17
+    },
+    "int8": {
+      "mean": 0.7945312261581421,
+      "min": 0.63671875,
+      "max": 0.9296875,
+      "patches": 20,
+      "above_threshold": 12
+    }
+  },
+  {
+    "id": "DRONE_015",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.902793288230896,
+      "min": 0.5994530320167542,
+      "max": 0.9808801412582397,
+      "patches": 20,
+      "above_threshold": 18
+    },
+    "int8": {
+      "mean": 0.8863281011581421,
+      "min": 0.63671875,
+      "max": 0.98046875,
+      "patches": 20,
+      "above_threshold": 16
+    }
+  },
+  {
+    "id": "DRONE_016",
+    "label": "Drone",
+    "split": "test",
+    "fp32": {
+      "mean": 0.7994328737258911,
+      "min": 0.662811279296875,
+      "max": 0.9726496934890747,
+      "patches": 20,
+      "above_threshold": 11
+    },
+    "int8": {
+      "mean": 0.7865234613418579,
+      "min": 0.546875,
+      "max": 0.96484375,
+      "patches": 20,
+      "above_threshold": 12
+    }
+  },
+  {
+    "id": "DRONE_017",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.8881376385688782,
+      "min": 0.6724982857704163,
+      "max": 0.9719364643096924,
+      "patches": 20,
+      "above_threshold": 18
+    },
+    "int8": {
+      "mean": 0.7978515625,
+      "min": 0.5625,
+      "max": 0.94140625,
+      "patches": 20,
+      "above_threshold": 13
+    }
+  },
+  {
+    "id": "DRONE_018",
+    "label": "Drone",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.9068142771720886,
+      "min": 0.815819501876831,
+      "max": 0.9698073863983154,
+      "patches": 20,
+      "above_threshold": 20
+    },
+    "int8": {
+      "mean": 0.830078125,
+      "min": 0.75390625,
+      "max": 0.94140625,
+      "patches": 20,
+      "above_threshold": 18
+    }
+  },
+  {
+    "id": "DRONE_019",
+    "label": "Drone",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.871076762676239,
+      "min": 0.48900267481803894,
+      "max": 0.9818837642669678,
+      "patches": 20,
+      "above_threshold": 18
+    },
+    "int8": {
+      "mean": 0.800000011920929,
+      "min": 0.5,
+      "max": 0.9609375,
+      "patches": 20,
+      "above_threshold": 12
+    }
+  },
+  {
+    "id": "DRONE_020",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.8598620295524597,
+      "min": 0.7101937532424927,
+      "max": 0.9651411175727844,
+      "patches": 20,
+      "above_threshold": 15
+    },
+    "int8": {
+      "mean": 0.8101562261581421,
+      "min": 0.53125,
+      "max": 0.94140625,
+      "patches": 20,
+      "above_threshold": 14
+    }
+  },
+  {
+    "id": "DRONE_021",
+    "label": "Drone",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.7818628549575806,
+      "min": 0.5591117143630981,
+      "max": 0.9000191688537598,
+      "patches": 20,
+      "above_threshold": 12
+    },
+    "int8": {
+      "mean": 0.7685546875,
+      "min": 0.515625,
+      "max": 0.87890625,
+      "patches": 20,
+      "above_threshold": 12
+    }
+  },
+  {
+    "id": "DRONE_022",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.6976853609085083,
+      "min": 0.5505078434944153,
+      "max": 0.8584063053131104,
+      "patches": 20,
+      "above_threshold": 4
+    },
+    "int8": {
+      "mean": 0.678906261920929,
+      "min": 0.5,
+      "max": 0.81640625,
+      "patches": 20,
+      "above_threshold": 3
+    }
+  },
+  {
+    "id": "DRONE_023",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.7753380537033081,
+      "min": 0.5339973568916321,
+      "max": 0.9231794476509094,
+      "patches": 20,
+      "above_threshold": 8
+    },
+    "int8": {
+      "mean": 0.8072265386581421,
+      "min": 0.59375,
+      "max": 0.9296875,
+      "patches": 20,
+      "above_threshold": 16
+    }
+  },
+  {
+    "id": "DRONE_024",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.7037562131881714,
+      "min": 0.33499976992607117,
+      "max": 0.9151722192764282,
+      "patches": 20,
+      "above_threshold": 7
+    },
+    "int8": {
+      "mean": 0.7994140386581421,
+      "min": 0.59375,
+      "max": 0.9296875,
+      "patches": 20,
+      "above_threshold": 13
+    }
+  },
+  {
+    "id": "DRONE_025",
+    "label": "Drone",
+    "split": "test",
+    "fp32": {
+      "mean": 0.6748099327087402,
+      "min": 0.23714184761047363,
+      "max": 0.907746434211731,
+      "patches": 20,
+      "above_threshold": 6
+    },
+    "int8": {
+      "mean": 0.6685546636581421,
+      "min": 0.34765625,
+      "max": 0.828125,
+      "patches": 20,
+      "above_threshold": 7
+    }
+  },
+  {
+    "id": "DRONE_026",
+    "label": "Drone",
+    "split": "test",
+    "fp32": {
+      "mean": 0.6393867135047913,
+      "min": 0.31199467182159424,
+      "max": 0.9345881342887878,
+      "patches": 20,
+      "above_threshold": 6
+    },
+    "int8": {
+      "mean": 0.661914050579071,
+      "min": 0.453125,
+      "max": 0.8984375,
+      "patches": 20,
+      "above_threshold": 5
+    }
+  },
+  {
+    "id": "DRONE_027",
+    "label": "Drone",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.8856517672538757,
+      "min": 0.6636677384376526,
+      "max": 0.9591488838195801,
+      "patches": 20,
+      "above_threshold": 19
+    },
+    "int8": {
+      "mean": 0.863476574420929,
+      "min": 0.69140625,
+      "max": 0.98046875,
+      "patches": 20,
+      "above_threshold": 16
+    }
+  },
+  {
+    "id": "DRONE_028",
+    "label": "Drone",
+    "split": "test",
+    "fp32": {
+      "mean": 0.8979069590568542,
+      "min": 0.7640173435211182,
+      "max": 0.9812601804733276,
+      "patches": 20,
+      "above_threshold": 18
+    },
+    "int8": {
+      "mean": 0.8046875,
+      "min": 0.546875,
+      "max": 0.9609375,
+      "patches": 20,
+      "above_threshold": 15
+    }
+  },
+  {
+    "id": "DRONE_029",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.836536705493927,
+      "min": 0.5940768718719482,
+      "max": 0.9237037301063538,
+      "patches": 20,
+      "above_threshold": 16
+    },
+    "int8": {
+      "mean": 0.7925781011581421,
+      "min": 0.63671875,
+      "max": 0.90625,
+      "patches": 20,
+      "above_threshold": 12
+    }
+  },
+  {
+    "id": "DRONE_030",
+    "label": "Drone",
+    "split": "train",
+    "fp32": {
+      "mean": 0.8941906094551086,
+      "min": 0.7408322691917419,
+      "max": 0.9649605751037598,
+      "patches": 20,
+      "above_threshold": 19
+    },
+    "int8": {
+      "mean": 0.8119140863418579,
+      "min": 0.578125,
+      "max": 0.90625,
+      "patches": 20,
+      "above_threshold": 14
+    }
+  },
+  {
+    "id": "HELICOPTER_001",
+    "label": "Helicopter",
+    "split": "test",
+    "fp32": {
+      "mean": 0.1928219497203827,
+      "min": 0.017786569893360138,
+      "max": 0.3877221345901489,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.3916015625,
+      "min": 0.07421875,
+      "max": 0.609375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_002",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.05087979510426521,
+      "min": 0.009730699472129345,
+      "max": 0.11601649969816208,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.15058593451976776,
+      "min": 0.05859375,
+      "max": 0.36328125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_003",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.08765122294425964,
+      "min": 0.005110872443765402,
+      "max": 0.3325488865375519,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.322265625,
+      "min": 0.0546875,
+      "max": 0.62109375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_004",
+    "label": "Helicopter",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.03163090720772743,
+      "min": 0.002076389966532588,
+      "max": 0.08008746802806854,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.21054688096046448,
+      "min": 0.01953125,
+      "max": 0.578125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_005",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.021622370928525925,
+      "min": 0.0010884414659813046,
+      "max": 0.09322173148393631,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.05546874925494194,
+      "min": 0.0,
+      "max": 0.28125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_006",
+    "label": "Helicopter",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.18110495805740356,
+      "min": 0.07679595053195953,
+      "max": 0.348391056060791,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.28730469942092896,
+      "min": 0.1484375,
+      "max": 0.5,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_007",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.2035762369632721,
+      "min": 0.024658435955643654,
+      "max": 0.6389413475990295,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.36308592557907104,
+      "min": 0.140625,
+      "max": 0.70703125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_008",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.04835335910320282,
+      "min": 0.004927263595163822,
+      "max": 0.21733854711055756,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.17148438096046448,
+      "min": 0.01953125,
+      "max": 0.578125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_009",
+    "label": "Helicopter",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.07730414718389511,
+      "min": 0.0024391436018049717,
+      "max": 0.15851105749607086,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.35234373807907104,
+      "min": 0.04296875,
+      "max": 0.6796875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_010",
+    "label": "Helicopter",
+    "split": "test",
+    "fp32": {
+      "mean": 0.3139433264732361,
+      "min": 0.05550863966345787,
+      "max": 0.7611437439918518,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.4398437440395355,
+      "min": 0.10546875,
+      "max": 0.81640625,
+      "patches": 20,
+      "above_threshold": 1
+    }
+  },
+  {
+    "id": "HELICOPTER_011",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.2169751673936844,
+      "min": 0.0444350391626358,
+      "max": 0.4386994540691376,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.3095703125,
+      "min": 0.1015625,
+      "max": 0.546875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_012",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.020961256697773933,
+      "min": 0.002224990166723728,
+      "max": 0.05410999432206154,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.06816406548023224,
+      "min": 0.0,
+      "max": 0.234375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_013",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.23611219227313995,
+      "min": 0.09563146531581879,
+      "max": 0.5178890824317932,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.4242187440395355,
+      "min": 0.18359375,
+      "max": 0.65234375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_014",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.04461587592959404,
+      "min": 0.018111759796738625,
+      "max": 0.117034412920475,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.1416015625,
+      "min": 0.03125,
+      "max": 0.36328125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_015",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.26661112904548645,
+      "min": 0.044432323426008224,
+      "max": 0.6262504458427429,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.46699219942092896,
+      "min": 0.125,
+      "max": 0.6640625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_016",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.15132206678390503,
+      "min": 0.005260540638118982,
+      "max": 0.6033657193183899,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.31230467557907104,
+      "min": 0.0234375,
+      "max": 0.7890625,
+      "patches": 20,
+      "above_threshold": 1
+    }
+  },
+  {
+    "id": "HELICOPTER_017",
+    "label": "Helicopter",
+    "split": "test",
+    "fp32": {
+      "mean": 0.1864120215177536,
+      "min": 0.0335562527179718,
+      "max": 0.43289849162101746,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.3570312559604645,
+      "min": 0.05078125,
+      "max": 0.73046875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_018",
+    "label": "Helicopter",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.29175853729248047,
+      "min": 0.12514109909534454,
+      "max": 0.4835697412490845,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.5005859136581421,
+      "min": 0.24609375,
+      "max": 0.75390625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_019",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.4531705975532532,
+      "min": 0.09301422536373138,
+      "max": 0.7239661812782288,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.625781238079071,
+      "min": 0.2578125,
+      "max": 0.859375,
+      "patches": 20,
+      "above_threshold": 2
+    }
+  },
+  {
+    "id": "HELICOPTER_020",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.3248858153820038,
+      "min": 0.10291966795921326,
+      "max": 0.5946801900863647,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.536328136920929,
+      "min": 0.203125,
+      "max": 0.71875,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_021",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.10415367782115936,
+      "min": 0.015786517411470413,
+      "max": 0.2509182095527649,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.2535156309604645,
+      "min": 0.0234375,
+      "max": 0.40625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_022",
+    "label": "Helicopter",
+    "split": "test",
+    "fp32": {
+      "mean": 0.15809616446495056,
+      "min": 0.0122829619795084,
+      "max": 0.45152270793914795,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.33984375,
+      "min": 0.05859375,
+      "max": 0.62109375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_023",
+    "label": "Helicopter",
+    "split": "test",
+    "fp32": {
+      "mean": 0.13061381876468658,
+      "min": 0.03692730888724327,
+      "max": 0.31195518374443054,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.32343751192092896,
+      "min": 0.09375,
+      "max": 0.59375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_024",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.058090221136808395,
+      "min": 0.011581401340663433,
+      "max": 0.19947990775108337,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.16386719048023224,
+      "min": 0.0078125,
+      "max": 0.5,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_025",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.11447417736053467,
+      "min": 0.008799385279417038,
+      "max": 0.37610766291618347,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.27910155057907104,
+      "min": 0.06640625,
+      "max": 0.59375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_026",
+    "label": "Helicopter",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.13439211249351501,
+      "min": 0.04688503220677376,
+      "max": 0.33614015579223633,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.33710938692092896,
+      "min": 0.1484375,
+      "max": 0.59375,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_027",
+    "label": "Helicopter",
+    "split": "test",
+    "fp32": {
+      "mean": 0.08584760129451752,
+      "min": 0.010445619001984596,
+      "max": 0.28873810172080994,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.20781250298023224,
+      "min": 0.015625,
+      "max": 0.53125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_028",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.12205184996128082,
+      "min": 0.015873374417424202,
+      "max": 0.576237678527832,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.359375,
+      "min": 0.05859375,
+      "max": 0.70703125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_029",
+    "label": "Helicopter",
+    "split": "validation",
+    "fp32": {
+      "mean": 0.21582095324993134,
+      "min": 0.020036254078149796,
+      "max": 0.5132961869239807,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.39453125,
+      "min": 0.07421875,
+      "max": 0.70703125,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  },
+  {
+    "id": "HELICOPTER_030",
+    "label": "Helicopter",
+    "split": "train",
+    "fp32": {
+      "mean": 0.12629368901252747,
+      "min": 0.02589898370206356,
+      "max": 0.32342836260795593,
+      "patches": 20,
+      "above_threshold": 0
+    },
+    "int8": {
+      "mean": 0.22539062798023224,
+      "min": 0.08203125,
+      "max": 0.40625,
+      "patches": 20,
+      "above_threshold": 0
+    }
+  }
+]

@@ -1,0 +1,1 @@
+{"completed":false,"reason":"BN beta parameters remained in QuantizeWrapper trainable weights despite freezing the inner BatchNormalization. Post-training integrity assertion prevented final artifact export and test evaluation.","optimizer_steps":180,"production_files_unchanged":true}

@@ -1,0 +1,39 @@
+{
+  "results": {
+    "original_fp32": {
+      "tp": 7145,
+      "fp": 8485,
+      "fn": 9669,
+      "micro_f1": 0.44045123905806927,
+      "recorded_micro_f1": 0.44045123905806927,
+      "counts_match": true
+    },
+    "improved_int8": {
+      "tp": 6402,
+      "fp": 8133,
+      "fn": 10412,
+      "micro_f1": 0.40843408083192445,
+      "recorded_micro_f1": 0.40843408083192445,
+      "counts_match": true
+    },
+    "fp32": {
+      "tp": 7145,
+      "fp": 8485,
+      "fn": 9669,
+      "micro_f1": 0.44045123905806927,
+      "recorded_micro_f1": 0.44045123905806927,
+      "counts_match": true
+    },
+    "int8": {
+      "tp": 6652,
+      "fp": 9403,
+      "fn": 10162,
+      "micro_f1": 0.40475828288052573,
+      "recorded_micro_f1": 0.40475828288052573,
+      "counts_match": true
+    }
+  },
+  "windows": 6768,
+  "classes": 103,
+  "limitation": "Cached score arithmetic verified; full 6768-window inference not repeated. No independent Drone ground truth in AudioSet labels."
+}

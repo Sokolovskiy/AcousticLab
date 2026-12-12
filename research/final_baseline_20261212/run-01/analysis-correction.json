@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-12T14:33:53.901272+00:00",
+  "reason": "Correct category namespace collision: FSD50K/footsteps and ESC-50/footsteps must be separate. Also clarify tied best point estimates and document supplemental audit.",
+  "primary_metrics_or_inference_changed": false,
+  "original_analysis_sha256": "fd60a038ba0fa7fb15c9bb2010b0acd59cd971fc1d265cfe3fa0a6153e871283",
+  "corrected_analysis_sha256": "45ae04954a0ecf89f2bdac79bd874ff676fcf3e42fdf2f3dc6591758c2d40a04",
+  "preserved_initial_analysis": "run-01/analysis-review-01"
+}

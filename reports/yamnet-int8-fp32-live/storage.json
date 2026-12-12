@@ -1,0 +1,34 @@
+{
+  "INT8": {
+    "bytes": 4049368,
+    "sha256": "ed80ea32a77ae786345b1d0ba228b18b754e49864633ba9cda0fbcf8810a55cb",
+    "constant_buffer_bytes": 3763900,
+    "largest_single_nonconstant_tensor_bytes": 98304,
+    "largest_tensor": "yamnet_google_verified_mel/layer2/pointwise_conv/relu/Relu;yamnet_google_verified_mel/layer2/pointwise_conv/bn/FusedBatchNormV3;yamnet_google_verified_mel/layer3/depthwise_conv/depthwise;yamnet_google_verified_mel/layer2/pointwise_conv/Conv2D",
+    "note": "Largest tensor is not the peak arena, scratch memory, or total RAM. No TFLM memory planning performed."
+  },
+  "FP32_TFLite": {
+    "bytes": 14935988,
+    "sha256": "d4b037ebfb250131b4fb9e9abc2244cb8fcee4844bc0c9e46d2778e865fa88df",
+    "constant_buffer_bytes": 14917948,
+    "largest_single_nonconstant_tensor_bytes": 393216,
+    "largest_tensor": "model/layer2/pointwise_conv/relu/Relu;model/layer2/pointwise_conv/bn/FusedBatchNormV3;model/layer3/depthwise_conv/depthwise;model/layer2/pointwise_conv/Conv2D",
+    "note": "Largest tensor is not the peak arena, scratch memory, or total RAM. No TFLM memory planning performed."
+  },
+  "FP32_HDF5": {
+    "bytes": 15296092,
+    "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744"
+  },
+  "fp32_export_validation": {
+    "files": 5,
+    "split": "validation only",
+    "max_absolute_error": 1.043081283569336e-06
+  },
+  "board": {
+    "name": "ESP32-S3 N16R8",
+    "flash_bytes": 16777216,
+    "psram_bytes": 8388608,
+    "measured_on_board": false
+  },
+  "note": "Flash/file sizes measured on host. HDF5 is not an MCU model. No ESP32 firmware, operator compatibility, tensor arena, or timing benchmark validated."
+}

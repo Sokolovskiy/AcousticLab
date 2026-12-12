@@ -1,0 +1,1128 @@
+{
+  "component": "espressif/esp-tflite-micro",
+  "version": "1.4.4",
+  "files": [
+    {
+      "file": "CMakeLists.txt",
+      "sha256": "1266076912e3a5226902894a7016ca0b31d7015b85c90fe2315e745a1121a91a",
+      "evidence": []
+    },
+    {
+      "file": "Kconfig",
+      "sha256": "46c277890d428cba57efb90257d2a647e07769b16af87baecf2bad7d2041b167",
+      "evidence": []
+    },
+    {
+      "file": "idf_component.yml",
+      "sha256": "93a7e3d1c0aec5226da70a1253ef42cec4f6361b1b54484e5b93f2f11d20b7f0",
+      "evidence": []
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/dequantize.cc",
+      "sha256": "a854ee07fe978810880bbb41c3324c4f1b26b28c18f8b04a3d0596ed3d87c19d",
+      "evidence": [
+        {
+          "line": 42,
+          "text": "// Output type ensured to be kTfLiteFloat32 at the Prepare stage"
+        },
+        {
+          "line": 43,
+          "text": "TFLITE_DCHECK(output->type == kTfLiteFloat32);"
+        },
+        {
+          "line": 46,
+          "text": "case kTfLiteInt8:"
+        },
+        {
+          "line": 53,
+          "text": "case kTfLiteInt16:"
+        },
+        {
+          "line": 68,
+          "text": "MicroPrintf(\"Input %s, output %s not supported.\","
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/dequantize_common.cc",
+      "sha256": "c4138ed8ccc6f4e3e12bae62e3c9017b191757b59d9e78769b94d277b1f4f3c2",
+      "evidence": [
+        {
+          "line": 31,
+          "text": "TF_LITE_ENSURE_EQ(context, NumInputs(node), 1);"
+        },
+        {
+          "line": 32,
+          "text": "TF_LITE_ENSURE_EQ(context, NumOutputs(node), 1);"
+        },
+        {
+          "line": 38,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 40,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 42,
+          "text": "TF_LITE_ENSURE(context, input->type == kTfLiteInt8 ||"
+        },
+        {
+          "line": 43,
+          "text": "input->type == kTfLiteInt16 ||"
+        },
+        {
+          "line": 45,
+          "text": "TF_LITE_ENSURE(context, output->type == kTfLiteFloat32);"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/reshape.cc",
+      "sha256": "e2f96f3db4f2c3e4e2acf75a86ba6bd4cf83ea8b675aa6b69b2207b18fe50c64",
+      "evidence": [
+        {
+          "line": 41,
+          "text": "TF_LITE_ENSURE_STATUS(TfLiteTypeSizeOf(input->type, &input_bytes));"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/reshape_common.cc",
+      "sha256": "55385976f8467d043474524ef69cc1e251d9e9af00025645a24aab1fb018e611",
+      "evidence": [
+        {
+          "line": 36,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 39,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 60,
+          "text": "TF_LITE_ENSURE_EQ(context, stretch_dim, -1);"
+        },
+        {
+          "line": 67,
+          "text": "TF_LITE_ENSURE(context, num_output_elements != 0);"
+        },
+        {
+          "line": 70,
+          "text": "TF_LITE_ENSURE_STATUS(tflite::micro::CreateWritableTensorDimsWithCopy("
+        },
+        {
+          "line": 77,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 78,
+          "text": "TF_LITE_ENSURE_EQ(context, num_input_elements, num_output_elements);"
+        },
+        {
+          "line": 88,
+          "text": "TF_LITE_ENSURE(context, NumInputs(node) == 1 || NumInputs(node) == 2);"
+        },
+        {
+          "line": 89,
+          "text": "TF_LITE_ENSURE_EQ(context, NumOutputs(node), 1);"
+        },
+        {
+          "line": 90,
+          "text": "TF_LITE_ENSURE_STATUS(ReshapeOutput(context, node));"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/shape.cc",
+      "sha256": "b34786ecc353ea10b06a686c9ed6cd51ae09218016b778fdacdd0573115f6006",
+      "evidence": [
+        {
+          "line": 38,
+          "text": "TF_LITE_ENSURE_EQ(context, NumInputs(node), 1);"
+        },
+        {
+          "line": 39,
+          "text": "TF_LITE_ENSURE_EQ(context, NumOutputs(node), 1);"
+        },
+        {
+          "line": 49,
+          "text": "if (output->type != kTfLiteInt32) {"
+        },
+        {
+          "line": 50,
+          "text": "MicroPrintf(\"Output type %s (%d) not supported.\","
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/strided_slice.cc",
+      "sha256": "06ca32baf0557b45825fdb8fdc9305071914dda67d5a07e2d7271d82d2f1288d",
+      "evidence": [
+        {
+          "line": 41,
+          "text": "case kTfLiteFloat32:"
+        },
+        {
+          "line": 48,
+          "text": "case kTfLiteInt8:"
+        },
+        {
+          "line": 55,
+          "text": "case kTfLiteInt16:"
+        },
+        {
+          "line": 62,
+          "text": "case kTfLiteInt32:"
+        },
+        {
+          "line": 77,
+          "text": "MicroPrintf(\"Type %s (%d) not supported.\", TfLiteTypeGetName(input->type),"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/strided_slice_common.cc",
+      "sha256": "f397527ceeb9337ae0eaa8aed07c1d62ad84f8b212e3c605756bf4cbb7fed4f9",
+      "evidence": [
+        {
+          "line": 101,
+          "text": "TF_LITE_ENSURE_MSG(context, stride != 0, \"stride value has to be non-zero\");"
+        },
+        {
+          "line": 118,
+          "text": "TF_LITE_ENSURE_EQ(context, output_shape->data[shape_size], dim_shape);"
+        },
+        {
+          "line": 122,
+          "text": "TF_LITE_ENSURE_EQ(context, output_shape->size, shape_size);"
+        },
+        {
+          "line": 137,
+          "text": "TF_LITE_ENSURE_EQ(context, NumInputs(node), 4);"
+        },
+        {
+          "line": 138,
+          "text": "TF_LITE_ENSURE_EQ(context, NumOutputs(node), 1);"
+        },
+        {
+          "line": 140,
+          "text": "TF_LITE_ENSURE_MSG(context, op_context.dims <= kMaxDim,"
+        },
+        {
+          "line": 142,
+          "text": "TF_LITE_ENSURE_MSG(context, IsConstantTensor(op_context.begin),"
+        },
+        {
+          "line": 143,
+          "text": "\"Non-constant >begin< tensor is not supported\");"
+        },
+        {
+          "line": 144,
+          "text": "TF_LITE_ENSURE_MSG(context, IsConstantTensor(op_context.end),"
+        },
+        {
+          "line": 145,
+          "text": "\"Non-constant >end< tensor is not supported\");"
+        },
+        {
+          "line": 146,
+          "text": "TF_LITE_ENSURE_MSG(context, IsConstantTensor(op_context.strides),"
+        },
+        {
+          "line": 147,
+          "text": "\"Non-constant >strides< tensor is not supported\");"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/pack.cc",
+      "sha256": "d6af0691b869cea481ce6e465a8c1adcb5f94ff6c83f5718d0d094db162f3ed6",
+      "evidence": [
+        {
+          "line": 80,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 84,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 88,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 92,
+          "text": "case kTfLiteInt32: {"
+        },
+        {
+          "line": 96,
+          "text": "case kTfLiteInt64: {"
+        },
+        {
+          "line": 101,
+          "text": "MicroPrintf(\"Type '%s' is not supported by pack.\","
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/reduce_common.cc",
+      "sha256": "ce7469e84d9a508c1aa38964539d43d5fe99375a3f346a2f2d43133b0da9e54c",
+      "evidence": [
+        {
+          "line": 46,
+          "text": "TF_LITE_ENSURE_EQ(context, node->inputs->size, 2);"
+        },
+        {
+          "line": 47,
+          "text": "TF_LITE_ENSURE_EQ(context, node->outputs->size, 1);"
+        },
+        {
+          "line": 52,
+          "text": "TF_LITE_ENSURE(context, axis != nullptr);"
+        },
+        {
+          "line": 53,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, axis->type, kTfLiteInt32);"
+        },
+        {
+          "line": 55,
+          "text": "if (input->type == kTfLiteInt8) {"
+        },
+        {
+          "line": 102,
+          "text": "TF_LITE_ENSURE(context, result);"
+        },
+        {
+          "line": 157,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 168,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 170,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 180,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 182,
+          "text": "TF_LITE_ENSURE_EQ(context, static_cast<double>(op_data->input_scale),"
+        },
+        {
+          "line": 184,
+          "text": "TF_LITE_ENSURE_EQ(context, op_data->input_zp, op_data->output_zp);"
+        },
+        {
+          "line": 185,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 206,
+          "text": "TF_LITE_ENSURE_OK(context, PrepareSimple(context, node, &op_data->multiplier,"
+        },
+        {
+          "line": 243,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 252,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 266,
+          "text": "TF_LITE_ENSURE_OK("
+        },
+        {
+          "line": 285,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, input->type, kTfLiteBool);"
+        },
+        {
+          "line": 287,
+          "text": "TF_LITE_ENSURE_OK(context, PrepareSimple(context, node, &op_data->multiplier,"
+        },
+        {
+          "line": 325,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 344,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 355,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 356,
+          "text": "TF_LITE_ENSURE_OK("
+        },
+        {
+          "line": 360,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 361,
+          "text": "TF_LITE_ENSURE_OK("
+        },
+        {
+          "line": 366,
+          "text": "TF_LITE_ENSURE_MSG(context, false,"
+        },
+        {
+          "line": 391,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 403,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 404,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 416,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 422,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 443,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 455,
+          "text": "TF_LITE_ENSURE("
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/conv_common.cc",
+      "sha256": "1990a8af4ca34872ff272c5e317d8a744e56f498be2c3eeb51645d031d2e493d",
+      "evidence": [
+        {
+          "line": 85,
+          "text": "TF_LITE_ENSURE(context, has_bias || node->inputs->size == 2);"
+        },
+        {
+          "line": 86,
+          "text": "TF_LITE_ENSURE_EQ(context, node->outputs->size, 1);"
+        },
+        {
+          "line": 99,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 102,
+          "text": "TF_LITE_ENSURE(context, filter != nullptr);"
+        },
+        {
+          "line": 107,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 111,
+          "text": "if (data_type != kTfLiteFloat32) {"
+        },
+        {
+          "line": 114,
+          "text": "TF_LITE_ENSURE_STATUS(PopulateConvolutionQuantizationParams("
+        },
+        {
+          "line": 147,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 150,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 153,
+          "text": "TF_LITE_ENSURE(context, filter != nullptr);"
+        },
+        {
+          "line": 155,
+          "text": "TF_LITE_ENSURE_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 156,
+          "text": "TF_LITE_ENSURE_MSG("
+        },
+        {
+          "line": 158,
+          "text": "(input->type == kTfLiteFloat32 && filter->type == kTfLiteFloat32) ||"
+        },
+        {
+          "line": 159,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8) ||"
+        },
+        {
+          "line": 160,
+          "text": "(input->type == kTfLiteInt8 &&"
+        },
+        {
+          "line": 161,
+          "text": "(filter->type == kTfLiteInt4 || filter->type == kTfLiteInt8)),"
+        },
+        {
+          "line": 162,
+          "text": "\"Hybrid models are not supported on TFLite Micro.\");"
+        },
+        {
+          "line": 181,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 182,
+          "text": "TF_LITE_ENSURE_EQ(context, filter->quantization.type,"
+        },
+        {
+          "line": 191,
+          "text": "TF_LITE_ENSURE(context,"
+        },
+        {
+          "line": 197,
+          "text": "TF_LITE_ENSURE_STATUS(CalculateOpDataConv("
+        },
+        {
+          "line": 216,
+          "text": "MicroPrintf(\"Compression not supported with INT4 tensors\");"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/depthwise_conv_common.cc",
+      "sha256": "df6e22e3634c2f003622b3997fb27e96b1b2a9a7026e156a6a054d9ed25ee4c2",
+      "evidence": [
+        {
+          "line": 87,
+          "text": "TF_LITE_ENSURE(context, has_bias || node->inputs->size == 2);"
+        },
+        {
+          "line": 88,
+          "text": "TF_LITE_ENSURE_EQ(context, node->outputs->size, 1);"
+        },
+        {
+          "line": 101,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 104,
+          "text": "TF_LITE_ENSURE(context, filter != nullptr);"
+        },
+        {
+          "line": 109,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 113,
+          "text": "if (data_type != kTfLiteFloat32) {"
+        },
+        {
+          "line": 116,
+          "text": "TF_LITE_ENSURE_STATUS(PopulateConvolutionQuantizationParams("
+        },
+        {
+          "line": 149,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 152,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 155,
+          "text": "TF_LITE_ENSURE(context, filter != nullptr);"
+        },
+        {
+          "line": 174,
+          "text": "if (input->type == kTfLiteInt8) {"
+        },
+        {
+          "line": 175,
+          "text": "TF_LITE_ENSURE_EQ(context, filter->quantization.type,"
+        },
+        {
+          "line": 184,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 189,
+          "text": "TF_LITE_ENSURE_EQ(context, affine_quantization->scale->size,"
+        },
+        {
+          "line": 193,
+          "text": "TF_LITE_ENSURE_MSG("
+        },
+        {
+          "line": 196,
+          "text": "(input->type == kTfLiteInt8 &&"
+        },
+        {
+          "line": 197,
+          "text": "(filter->type == kTfLiteInt4 || filter->type == kTfLiteInt8)) ||"
+        },
+        {
+          "line": 198,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8),"
+        },
+        {
+          "line": 199,
+          "text": "\"Hybrid models are not supported on TFLite Micro.\");"
+        },
+        {
+          "line": 210,
+          "text": "TF_LITE_ENSURE_STATUS(CalculateOpDataDepthwiseConv("
+        },
+        {
+          "line": 220,
+          "text": "MicroPrintf(\"Compression not supported with INT4 tensors\");"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/fully_connected_common.cc",
+      "sha256": "a3a611828f46a87da9471c51e7a4388f582a19a3e38b9a4023d8ddd36caa94a8",
+      "evidence": [
+        {
+          "line": 63,
+          "text": "if (data_type == kTfLiteFloat32) {"
+        },
+        {
+          "line": 73,
+          "text": "TF_LITE_ENSURE(context, affine_quantization);"
+        },
+        {
+          "line": 74,
+          "text": "TF_LITE_ENSURE(context, affine_quantization->scale);"
+        },
+        {
+          "line": 85,
+          "text": "TF_LITE_ENSURE_MSG("
+        },
+        {
+          "line": 98,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 100,
+          "text": "(input->type == kTfLiteInt8 && filter->type != kTfLiteInt4) ||"
+        },
+        {
+          "line": 101,
+          "text": "(input->type == kTfLiteInt16 && filter->type != kTfLiteInt4));"
+        },
+        {
+          "line": 103,
+          "text": "TF_LITE_ENSURE_EQ(context, affine_quantization->scale->size,"
+        },
+        {
+          "line": 106,
+          "text": "TF_LITE_ENSURE_EQ("
+        },
+        {
+          "line": 137,
+          "text": "TF_LITE_ENSURE_STATUS(GetQuantizedConvolutionMultipler("
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/logistic_common.cc",
+      "sha256": "ffc15b9e9fa4d7f52d037c2209f3b08ea33f1185be66457d2d934edb3a049542",
+      "evidence": [
+        {
+          "line": 43,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 44,
+          "text": "TF_LITE_ENSURE(context, HaveSameShapes(input, output));"
+        },
+        {
+          "line": 46,
+          "text": "if (input->type == kTfLiteInt8) {"
+        },
+        {
+          "line": 47,
+          "text": "TF_LITE_ENSURE_EQ(context, output->params.zero_point,"
+        },
+        {
+          "line": 62,
+          "text": "} else if (input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 69,
+          "text": "TF_LITE_ENSURE_EQ(context, input->params.zero_point, 0);"
+        },
+        {
+          "line": 70,
+          "text": "TF_LITE_ENSURE_EQ(context, output->params.zero_point, 0);"
+        },
+        {
+          "line": 100,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 102,
+          "text": "TF_LITE_ENSURE_EQ(context, output_scale_log2_rounded,"
+        },
+        {
+          "line": 104,
+          "text": "} else if (input->type != kTfLiteFloat32) {"
+        },
+        {
+          "line": 105,
+          "text": "MicroPrintf(\"Input %s, output %s not supported.\","
+        },
+        {
+          "line": 119,
+          "text": "TF_LITE_ENSURE_EQ(context, NumInputs(node), 1);"
+        },
+        {
+          "line": 120,
+          "text": "TF_LITE_ENSURE_EQ(context, NumOutputs(node), 1);"
+        },
+        {
+          "line": 126,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 129,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 131,
+          "text": "TF_LITE_ENSURE_OK(context, CalculateArithmeticOpDataLogisticImpl("
+        },
+        {
+          "line": 151,
+          "text": "TF_LITE_ENSURE(context, node->user_data != nullptr);"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/esp_nn/conv.cc",
+      "sha256": "e19587fee6769262e3dbbf666da379e102d86ee909092d803a123578c7d9804f",
+      "evidence": [
+        {
+          "line": 64,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 67,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 70,
+          "text": "TF_LITE_ENSURE(context, filter != nullptr);"
+        },
+        {
+          "line": 75,
+          "text": "TF_LITE_ENSURE(context, filter_input_channels > 0);"
+        },
+        {
+          "line": 76,
+          "text": "TF_LITE_ENSURE_EQ(context, input_channels % filter_input_channels, 0);"
+        },
+        {
+          "line": 78,
+          "text": "TF_LITE_ENSURE_EQ(context,"
+        },
+        {
+          "line": 83,
+          "text": "TF_LITE_ENSURE_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 84,
+          "text": "TF_LITE_ENSURE_MSG("
+        },
+        {
+          "line": 86,
+          "text": "(input->type == kTfLiteFloat32 && filter->type == kTfLiteFloat32) ||"
+        },
+        {
+          "line": 87,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8) ||"
+        },
+        {
+          "line": 88,
+          "text": "(input->type == kTfLiteInt8 &&"
+        },
+        {
+          "line": 89,
+          "text": "(filter->type == kTfLiteInt4 || filter->type == kTfLiteInt8)),"
+        },
+        {
+          "line": 90,
+          "text": "\"Hybrid models are not supported on TFLite Micro.\");"
+        },
+        {
+          "line": 109,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 110,
+          "text": "TF_LITE_ENSURE_EQ(context, filter->quantization.type,"
+        },
+        {
+          "line": 119,
+          "text": "TF_LITE_ENSURE(context,"
+        },
+        {
+          "line": 125,
+          "text": "TF_LITE_ENSURE_STATUS(CalculateOpDataConv("
+        },
+        {
+          "line": 139,
+          "text": "if (input->type == kTfLiteInt8) {"
+        },
+        {
+          "line": 162,
+          "text": "TF_LITE_ENSURE_STATUS(context->RequestScratchBufferInArena("
+        },
+        {
+          "line": 308,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 322,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 323,
+          "text": "if (bias == nullptr || bias->type == kTfLiteInt32) {"
+        },
+        {
+          "line": 336,
+          "text": "} else if (bias->type == kTfLiteInt64) {"
+        },
+        {
+          "line": 350,
+          "text": "MicroPrintf(\"Bias type %s (%d) not supported.\","
+        },
+        {
+          "line": 356,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 378,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 399,
+          "text": "MicroPrintf(\"Weight type %s (%d) not supported.\","
+        },
+        {
+          "line": 406,
+          "text": "MicroPrintf(\"Type %s (%d) not supported.\", TfLiteTypeGetName(input->type),"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/esp_nn/depthwise_conv.cc",
+      "sha256": "5986498b81691d3987691efe931af60d9f686c748e3986c3179b361a3c9587da",
+      "evidence": [
+        {
+          "line": 176,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 179,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 182,
+          "text": "TF_LITE_ENSURE(context, filter != nullptr);"
+        },
+        {
+          "line": 185,
+          "text": "TF_LITE_ENSURE_EQ(context, input->dims->size, 4);"
+        },
+        {
+          "line": 186,
+          "text": "TF_LITE_ENSURE_EQ(context, filter->dims->size, 4);"
+        },
+        {
+          "line": 187,
+          "text": "TF_LITE_ENSURE_EQ(context, output->dims->size, 4);"
+        },
+        {
+          "line": 188,
+          "text": "TF_LITE_ENSURE(context, params.dilation_height_factor > 0);"
+        },
+        {
+          "line": 189,
+          "text": "TF_LITE_ENSURE(context, params.dilation_width_factor > 0);"
+        },
+        {
+          "line": 192,
+          "text": "TF_LITE_ENSURE_EQ(context, filter->dims->data[0], 1);"
+        },
+        {
+          "line": 197,
+          "text": "TF_LITE_ENSURE(context, num_input_channels != 0);"
+        },
+        {
+          "line": 198,
+          "text": "TF_LITE_ENSURE_EQ(context, num_filter_channels % num_input_channels, 0);"
+        },
+        {
+          "line": 204,
+          "text": "TF_LITE_ENSURE(context, params.depth_multiplier > 0);"
+        },
+        {
+          "line": 205,
+          "text": "TF_LITE_ENSURE_EQ(context, num_filter_channels,"
+        },
+        {
+          "line": 207,
+          "text": "TF_LITE_ENSURE_EQ(context, output->dims->data[3], num_filter_channels);"
+        },
+        {
+          "line": 226,
+          "text": "if (input->type == kTfLiteInt8) {"
+        },
+        {
+          "line": 227,
+          "text": "TF_LITE_ENSURE_EQ(context, filter->quantization.type,"
+        },
+        {
+          "line": 236,
+          "text": "TF_LITE_ENSURE("
+        },
+        {
+          "line": 241,
+          "text": "TF_LITE_ENSURE_EQ(context, affine_quantization->scale->size,"
+        },
+        {
+          "line": 245,
+          "text": "TF_LITE_ENSURE_MSG("
+        },
+        {
+          "line": 248,
+          "text": "(input->type == kTfLiteInt8 &&"
+        },
+        {
+          "line": 249,
+          "text": "(filter->type == kTfLiteInt4 || filter->type == kTfLiteInt8)) ||"
+        },
+        {
+          "line": 250,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8),"
+        },
+        {
+          "line": 251,
+          "text": "\"Hybrid models are not supported on TFLite Micro.\");"
+        },
+        {
+          "line": 262,
+          "text": "TF_LITE_ENSURE_STATUS(CalculateOpDataDepthwiseConv("
+        },
+        {
+          "line": 267,
+          "text": "if (input->type == kTfLiteInt8) {"
+        },
+        {
+          "line": 291,
+          "text": "TF_LITE_ENSURE_STATUS(context->RequestScratchBufferInArena("
+        },
+        {
+          "line": 327,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 340,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 362,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 383,
+          "text": "MicroPrintf(\"Filter type %s (%d) for input type %s not supported.\","
+        },
+        {
+          "line": 390,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 392,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 408,
+          "text": "MicroPrintf(\"Filter type %s (%d) for input type %s not supported.\","
+        },
+        {
+          "line": 416,
+          "text": "MicroPrintf(\"Input type %s (%d) not supported.\","
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/esp_nn/fully_connected.cc",
+      "sha256": "c2d228c3f988b1bdc9dc0d65cfed967cdad84b59afec38dabcd10c845673c9ec",
+      "evidence": [
+        {
+          "line": 58,
+          "text": "TF_LITE_ENSURE(context, input != nullptr);"
+        },
+        {
+          "line": 61,
+          "text": "TF_LITE_ENSURE(context, filter != nullptr);"
+        },
+        {
+          "line": 66,
+          "text": "TF_LITE_ENSURE(context, output != nullptr);"
+        },
+        {
+          "line": 67,
+          "text": "TF_LITE_ENSURE_TYPES_EQ(context, input->type, output->type);"
+        },
+        {
+          "line": 69,
+          "text": "if ((input->type == kTfLiteFloat32 && filter->type != kTfLiteFloat32) ||"
+        },
+        {
+          "line": 70,
+          "text": "(input->type == kTfLiteInt8 &&"
+        },
+        {
+          "line": 71,
+          "text": "(filter->type != kTfLiteInt8 && filter->type != kTfLiteInt4)) ||"
+        },
+        {
+          "line": 72,
+          "text": "(input->type == kTfLiteInt16 && filter->type != kTfLiteInt8)) {"
+        },
+        {
+          "line": 73,
+          "text": "MicroPrintf(\"Input type: %s with filter type : %s not supported.\","
+        },
+        {
+          "line": 88,
+          "text": "TF_LITE_ENSURE_OK(context, CalculateOpDataFullyConnected("
+        },
+        {
+          "line": 123,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 137,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 157,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 309,
+          "text": "MicroPrintf(\"Filter type %s (%d) not supported.\","
+        },
+        {
+          "line": 317,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 319,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 324,
+          "text": "(bias != nullptr && bias->type == kTfLiteInt32) ||"
+        },
+        {
+          "line": 325,
+          "text": "(bias == nullptr && params->quantized_bias_type == kTfLiteInt32);"
+        },
+        {
+          "line": 380,
+          "text": "MicroPrintf(\"Filter type %s (%d) not supported.\","
+        },
+        {
+          "line": 389,
+          "text": "MicroPrintf(\"Input type %s (%d) not supported.\","
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/esp_nn/reduce.cc",
+      "sha256": "27eda4a65cfd77656e46b9c42a1613b8a28695fcef90318bbb2dcb07efc7dd86",
+      "evidence": [
+        {
+          "line": 166,
+          "text": "if (input->type == kTfLiteInt8 && output->type == kTfLiteInt8 &&"
+        },
+        {
+          "line": 189,
+          "text": "if (input->type == kTfLiteInt8 && output->type == kTfLiteInt8 &&"
+        }
+      ]
+    },
+    {
+      "file": "tensorflow/lite/micro/kernels/esp_nn/logistic.cc",
+      "sha256": "c5f63dbc3da76e6ae8379bb927f7fb5037a506ccf8533d93501a359c3f4fc86f",
+      "evidence": [
+        {
+          "line": 64,
+          "text": "if (input->type == kTfLiteFloat32) {"
+        },
+        {
+          "line": 66,
+          "text": "case kTfLiteFloat32: {"
+        },
+        {
+          "line": 74,
+          "text": "MicroPrintf(\"Input %s, output %s not supported.\","
+        },
+        {
+          "line": 79,
+          "text": "} else if (input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 81,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 90,
+          "text": "MicroPrintf(\"Input %s, output %s not supported.\","
+        },
+        {
+          "line": 95,
+          "text": "} else if (input->type == kTfLiteInt8) {"
+        },
+        {
+          "line": 97,
+          "text": "case kTfLiteInt8: {"
+        },
+        {
+          "line": 168,
+          "text": "MicroPrintf(\"Input %s, output %s not supported.\","
+        },
+        {
+          "line": 176,
+          "text": "MicroPrintf(\"Input %s, output %s not supported.\","
+        },
+        {
+          "line": 194,
+          "text": "if (input != nullptr && input->type == kTfLiteInt8) {"
+        }
+      ]
+    }
+  ],
+  "conclusions": {
+    "Original_FP32": "No type blocker identified in reviewed kernels; AllocateTensors/Invoke untested on target.",
+    "FP16": "Unsupported: DEQUANTIZE Prepare rejects FLOAT16; Eval has no FLOAT16 branch.",
+    "Improved_PTQ_INT8": "No type blocker identified in reviewed kernels; AllocateTensors/Invoke untested on target.",
+    "INT16x8": "INT16 activation/INT8 weight paths exist, including INT64 bias; target execution untested.",
+    "QAT_trained_INT8": "Additional SHAPE/STRIDED_SLICE/PACK are registered; shape/type review only, target execution untested."
+  }
+}

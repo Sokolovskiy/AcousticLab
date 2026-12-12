@@ -1,0 +1,357 @@
+{
+  "scope": "Previously used recordings: software/precision diagnostic, NOT independent quality validation",
+  "inventory_total": 5892,
+  "inventory_groups": {
+    "models/metro_station-paris.wav": 1,
+    "models/speech_whistling2.wav": 1,
+    "models/validation/audioset-strong-live": 730,
+    "models/validation/calibration-fold2": 100,
+    "models/validation/development-fold1": 50,
+    "models/validation/esc50": 50,
+    "models/validation/fsd50k": 4170,
+    "models/validation/holdout-fold3": 50,
+    "models/validation/holdout-fold4": 50,
+    "models/validation/yamnet-live-calibration": 369,
+    "reports/yamnet_extended/offline_comparison": 4,
+    "reports/yamnet_extended/youtube-DUTQkbuzxtk": 2,
+    "research/drone_only_v3/data": 135,
+    "research/yamnet_extended/datasets": 180
+  },
+  "verified_new_recordings": 0,
+  "unknown_paths": [],
+  "settings": {
+    "sample_rate": 48000,
+    "window_seconds": 0.975,
+    "hop_seconds": 0.5,
+    "plot_fps": 20,
+    "torch_threads": 2,
+    "tflite_threads": 2,
+    "queue_size": 1,
+    "threshold": 0.3,
+    "live_calibration": true,
+    "yamnet_live_threshold": 0.085,
+    "efficientat_live_threshold": 0.3,
+    "playback": true,
+    "cache_dir": "C:\\Projects\\AcousticLab\\models",
+    "yamnet_variant": "improved"
+  },
+  "models": {
+    "fp32": {
+      "filename": "yamnet_extended_fp32.tflite",
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "bytes": 14938916,
+      "drone_threshold": 0.781,
+      "calibration_patches": 0,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.float32'>",
+      "output_dtype": "<class 'numpy.float32'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.0,
+        0
+      ],
+      "output_quantization": [
+        0.0,
+        0
+      ],
+      "float_tensors": 103,
+      "pc_patch_inference_ms": {
+        "mean": 8.95114000037817,
+        "p95": 23.852290000650097
+      },
+      "parameters": 3752394,
+      "precision": "FP32",
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "checkpoint": "Frozen Google YAMNet + trained Drone column",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "model_id": "extended_fp32",
+      "version": "V1/V2",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_fp32.tflite",
+      "creation_date": "2026-12-11T15:16:31.177416+00:00",
+      "creation_date_source": "filesystem creation timestamp; original export date unverified",
+      "number_of_classes": 522,
+      "status": "BASELINE",
+      "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+      "manifest_path": "research/yamnet_extended/models/model_metadata.json"
+    },
+    "int8": {
+      "filename": "yamnet_extended_int8.tflite",
+      "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+      "bytes": 4045200,
+      "drone_threshold": 0.768,
+      "calibration_patches": 1080,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.int8'>",
+      "output_dtype": "<class 'numpy.int8'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.04186844080686569,
+        37
+      ],
+      "output_quantization": [
+        0.00390625,
+        -128
+      ],
+      "float_tensors": 0,
+      "pc_patch_inference_ms": {
+        "mean": 10.57441333347621,
+        "p95": 15.800039996975073
+      },
+      "parameters": 3752394,
+      "precision": "INT8",
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "checkpoint": "Frozen Google YAMNet + trained Drone column",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "model_id": "extended_int8",
+      "version": "V1/V2",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_int8.tflite",
+      "creation_date": "2026-12-11T15:18:32.292240+00:00",
+      "creation_date_source": "filesystem creation timestamp; original export date unverified",
+      "number_of_classes": 522,
+      "status": "BASELINE",
+      "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+      "manifest_path": "research/yamnet_extended/models/model_metadata.json"
+    }
+  },
+  "recordings": [
+    {
+      "file": "metro_station-paris.wav",
+      "sha256": "75d28a33f45fd6eebd862bb25a3738dd83b7aa92ad64c26d5b1879ff2a715b3f",
+      "rate": 44100,
+      "channels": 1,
+      "duration": 10.0,
+      "windows": 20,
+      "final_window": [
+        9.5,
+        10.0
+      ],
+      "independent": false,
+      "acoustic_content_verified": false,
+      "pcm_finite": true,
+      "identical_features": true,
+      "feature_sha256": [
+        "2926b9d3701d2438f792a80608f33c7b4eacf4631cdac5ed920973b886048d4b",
+        "067704488c01720e5165b1adcd47ab974c54873dee973da76ac7f2fab1358a35",
+        "558e8a35899fc943c1621aafbac63d51c5a3e0a152ede2d52b2b47172a3ee9a2",
+        "39c84b80a88bb957952e91e1add16953f1838ca1dcc20bab0e64856cf87ac142",
+        "53f9a8f6910bc36fbeaf1b24e71062ed341a05c0fa2ba11dca25923756785ca0",
+        "7cf3f907bb01515e8ef592a0b4946792c98a0ec423522230ab824a77df47a270",
+        "aa6d713c649c0f5c4d8132f7ca79c71e353d3e295c229b57ae7f350657518a41",
+        "ce621518e4cb6183d94da35351965cc59be963066b653bc267cb9c0f13f94dc4",
+        "3bc93271fe13cacc53c6ba0caf957e1e5bec8cae902bd97a1b9b50bae20e26f2",
+        "0ac2bbb228729dad3917b00d64f7390df05fc5c3f5d2b985c360bb0dcd4d6741",
+        "1d5e0acd3f9257c38985beed5d9e22d48e733c21e8dc68e0a5e6bd2599f7bd3b",
+        "590d6016f5700c5894f2a937446942af708e0b39bc87f127f90bfb7a13528f68",
+        "9f7c1fb837660fe3165b28a45ad52fc2ab27de7b801ed3cbb1c1c6229c3b3a9d",
+        "6dfe38b198d2d7d49f8a93446ea78c7a08a04e62671f32ddbac2bbab61bc006d",
+        "7f490217c3ce90335c73cd0de1ab4992645b0de7367a8cff79e6ad6839943d2c",
+        "1f86f0a76ffcda5dbc6226a2fe2b9531a1bc07848fbc1c63a4330de54f3b0b7f",
+        "61253d3b646fbd435998c2692b9d8c336597d2d39f1d92ee295656cc562f8418",
+        "f37a9a3c38e3fbd3aeb108618f3de56cff71823b51cbcb51036639fbe6fee94e",
+        "d9503c59175f4c1194e623105490695e281d8a8c4ba1001a28b9c700e1fb7c65",
+        "781ddf9f6448da4e5f8fd55767c619ab5c5d8928d6ebbb28ddc740a79169b3ed"
+      ],
+      "mean_absolute_difference": 0.005307087674736977,
+      "max_absolute_difference": 0.3799855709075928,
+      "changed_window_class_decisions": 9,
+      "top1_disagreements": 6,
+      "models": {
+        "fp32": {
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.4594784677028656
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.3167133927345276
+            },
+            {
+              "index": 322,
+              "name": "Rail transport",
+              "score": 0.12840966880321503
+            },
+            {
+              "index": 323,
+              "name": "Train",
+              "score": 0.11890479177236557
+            },
+            {
+              "index": 326,
+              "name": "Railroad car, train wagon",
+              "score": 0.07714922726154327
+            }
+          ],
+          "drone_max": 0.6468256711959839,
+          "drone_above": 0
+        },
+        "int8": {
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.57861328125
+            },
+            {
+              "index": 294,
+              "name": "Vehicle",
+              "score": 0.19472655653953552
+            },
+            {
+              "index": 322,
+              "name": "Rail transport",
+              "score": 0.09091796725988388
+            },
+            {
+              "index": 323,
+              "name": "Train",
+              "score": 0.08652343600988388
+            },
+            {
+              "index": 277,
+              "name": "Wind",
+              "score": 0.07578124850988388
+            }
+          ],
+          "drone_max": 0.671875,
+          "drone_above": 0
+        }
+      }
+    },
+    {
+      "file": "speech_whistling2.wav",
+      "sha256": "1f9db96a719cbe6dd32073d05173d06e25e71050539552f2ea4a0a26e2197e33",
+      "rate": 16000,
+      "channels": 1,
+      "duration": 4.92,
+      "windows": 9,
+      "final_window": [
+        4.0,
+        4.92
+      ],
+      "independent": false,
+      "acoustic_content_verified": false,
+      "pcm_finite": true,
+      "identical_features": true,
+      "feature_sha256": [
+        "a3ae1c4e7b6eb9dc2f0233f186ddfa6b2699d8bbf70e5e819d9de761e51301b5",
+        "050b259b0662b481cf9af2b57759b055921e955e9087f28b5ecce797e83ce27d",
+        "ae207a2884ceaf7ef8d4a6411d4dde8a215ddca8660994540f2ff8bae839a1a7",
+        "1da889a7f512b1876ceb56af1c2a0626b9a034507c13af557da35df3fcddd90a",
+        "329dc9d12433418d74feb3f2fcd9fd7b714c97497820f7523375408a32315c95",
+        "5a872e830a097e4ce0bc420cf395eef189b5ee36e6b214c436630380a2d3f342",
+        "823610826aab0b9a72de50b44d91f7b84a49a3525ad5decba59dd702928b71ab",
+        "f4e99ccb4f7e2210ed3773235e830dd3ba66591b20bc2fd603db2b6078c648c1",
+        "fe11e3dbccfafa1e2d44fb887430379608edb5a9804bf7a05ebffb71ef58206c"
+      ],
+      "mean_absolute_difference": 0.0025907624512910843,
+      "max_absolute_difference": 0.9892789125442505,
+      "changed_window_class_decisions": 10,
+      "top1_disagreements": 2,
+      "models": {
+        "fp32": {
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.7037871479988098
+            },
+            {
+              "index": 35,
+              "name": "Whistling",
+              "score": 0.4525371789932251
+            },
+            {
+              "index": 396,
+              "name": "Whistle",
+              "score": 0.37673893570899963
+            },
+            {
+              "index": 382,
+              "name": "Alarm",
+              "score": 0.3286943733692169
+            },
+            {
+              "index": 0,
+              "name": "Speech",
+              "score": 0.2227378487586975
+            }
+          ],
+          "drone_max": 0.9666206240653992,
+          "drone_above": 6
+        },
+        "int8": {
+          "top5_window_mean": [
+            {
+              "index": 521,
+              "name": "Drone",
+              "score": 0.6653645634651184
+            },
+            {
+              "index": 396,
+              "name": "Whistle",
+              "score": 0.1840277761220932
+            },
+            {
+              "index": 0,
+              "name": "Speech",
+              "score": 0.1514756977558136
+            },
+            {
+              "index": 382,
+              "name": "Alarm",
+              "score": 0.1488715261220932
+            },
+            {
+              "index": 35,
+              "name": "Whistling",
+              "score": 0.0672743022441864
+            }
+          ],
+          "drone_max": 0.8984375,
+          "drone_above": 4
+        }
+      }
+    }
+  ]
+}

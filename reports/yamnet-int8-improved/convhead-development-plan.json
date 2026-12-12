@@ -1,0 +1,12 @@
+{
+  "recipes": [
+    "convhead_real_bounded",
+    "convhead_activation_bounded"
+  ],
+  "calibration_sha256": "b2675d520ff0d7985babc57fcfb189cbb9e4018fb70690aa1cd60a1ebd5088e9",
+  "previous_development_sha256": "33c10a52c9846d3c0729ead0ed0bfa8149dd05af2b682a966fa27fa37d0b0424",
+  "method": "Replace Dense by equal 1x1 Conv on pooled embeddings. If necessary duplicate identical spatial locations to preserve per-class Conv weight quantization. Bound the equivalent post-classifier identity chain before sigmoid.",
+  "size_limit": 4200000,
+  "test_used": false,
+  "script_sha256": "f62bdb9f99563ee8de9443de2d2cbb9b1890c16bc3fc648e3cb03c14c5a9d956"
+}

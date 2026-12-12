@@ -1,0 +1,11 @@
+{
+  "seed": 20261211,
+  "dataset_revision": "442d0c6750708cc221636f7a1fd31cbd8cb0aeb8",
+  "regularization_candidates": [0.01, 0.1, 1.0],
+  "threshold_grid_steps": 1000,
+  "split_counts_per_label": [18, 6, 6],
+  "original_threshold_fp32": 0.049,
+  "original_threshold_int8": 0.085,
+  "new_class_id": "custom:drone",
+  "original_score_tolerance_fp32": 0.0001
+}

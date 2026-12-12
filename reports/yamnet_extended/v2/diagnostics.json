@@ -1,0 +1,821 @@
+{
+  "files": 89,
+  "cache_shapes": {
+    "fp32": [
+      89,
+      522
+    ],
+    "int8": [
+      89,
+      522
+    ]
+  },
+  "duplicates": {
+    "raw": [],
+    "pcm": []
+  },
+  "near_duplicate_screen": {
+    "threshold": 0.95,
+    "rate": 2000,
+    "min_overlap_seconds": 2,
+    "pairs_screened": 3916,
+    "flagged": [
+      {
+        "a": "BACKGROUND_016",
+        "b": "BACKGROUND_008",
+        "split_a": "validation",
+        "split_b": "train",
+        "abs_correlation": 0.9625469716542352,
+        "lag_seconds": 2.534,
+        "overlap_seconds": 7.4665
+      },
+      {
+        "a": "BACKGROUND_027",
+        "b": "BACKGROUND_005",
+        "split_a": "train",
+        "split_b": "test",
+        "abs_correlation": 0.9902511849950842,
+        "lag_seconds": -3.448,
+        "overlap_seconds": 6.5525
+      },
+      {
+        "a": "DRONE_011",
+        "b": "DRONE_009",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.9999984545865647,
+        "lag_seconds": -2.63,
+        "overlap_seconds": 7.3705
+      },
+      {
+        "a": "HELICOPTER_012",
+        "b": "HELICOPTER_005",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.9930984536017343,
+        "lag_seconds": 5.2775,
+        "overlap_seconds": 4.723
+      }
+    ],
+    "top20": [
+      {
+        "a": "DRONE_011",
+        "b": "DRONE_009",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.9999984545865647,
+        "lag_seconds": -2.63,
+        "overlap_seconds": 7.3705
+      },
+      {
+        "a": "HELICOPTER_012",
+        "b": "HELICOPTER_005",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.9930984536017343,
+        "lag_seconds": 5.2775,
+        "overlap_seconds": 4.723
+      },
+      {
+        "a": "BACKGROUND_027",
+        "b": "BACKGROUND_005",
+        "split_a": "train",
+        "split_b": "test",
+        "abs_correlation": 0.9902511849950842,
+        "lag_seconds": -3.448,
+        "overlap_seconds": 6.5525
+      },
+      {
+        "a": "BACKGROUND_016",
+        "b": "BACKGROUND_008",
+        "split_a": "validation",
+        "split_b": "train",
+        "abs_correlation": 0.9625469716542352,
+        "lag_seconds": 2.534,
+        "overlap_seconds": 7.4665
+      },
+      {
+        "a": "HELICOPTER_007",
+        "b": "HELICOPTER_001",
+        "split_a": "train",
+        "split_b": "test",
+        "abs_correlation": 0.9259421200494191,
+        "lag_seconds": 6.6875,
+        "overlap_seconds": 3.313
+      },
+      {
+        "a": "HELICOPTER_009",
+        "b": "HELICOPTER_003",
+        "split_a": "validation",
+        "split_b": "train",
+        "abs_correlation": 0.9206476317780876,
+        "lag_seconds": -3.814,
+        "overlap_seconds": 6.1865
+      },
+      {
+        "a": "DRONE_010",
+        "b": "DRONE_009",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.761653892128283,
+        "lag_seconds": 3.7465,
+        "overlap_seconds": 6.254
+      },
+      {
+        "a": "DRONE_011",
+        "b": "DRONE_010",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.7595552835815348,
+        "lag_seconds": -6.3765,
+        "overlap_seconds": 3.624
+      },
+      {
+        "a": "DRONE_019",
+        "b": "DRONE_014",
+        "split_a": "validation",
+        "split_b": "validation",
+        "abs_correlation": 0.5023994216850489,
+        "lag_seconds": -7.56,
+        "overlap_seconds": 2.4405
+      },
+      {
+        "a": "DRONE_019",
+        "b": "DRONE_016",
+        "split_a": "validation",
+        "split_b": "test",
+        "abs_correlation": 0.3696104870632025,
+        "lag_seconds": 5.0,
+        "overlap_seconds": 5.0005
+      },
+      {
+        "a": "DRONE_007",
+        "b": "BACKGROUND_014",
+        "split_a": "test",
+        "split_b": "train",
+        "abs_correlation": 0.355236773369778,
+        "lag_seconds": 7.8455,
+        "overlap_seconds": 2.155
+      },
+      {
+        "a": "HELICOPTER_025",
+        "b": "HELICOPTER_023",
+        "split_a": "train",
+        "split_b": "test",
+        "abs_correlation": 0.3409092879899557,
+        "lag_seconds": 7.978,
+        "overlap_seconds": 2.0225
+      },
+      {
+        "a": "DRONE_027",
+        "b": "DRONE_019",
+        "split_a": "validation",
+        "split_b": "validation",
+        "abs_correlation": 0.3059785831971199,
+        "lag_seconds": -2.44,
+        "overlap_seconds": 7.5605
+      },
+      {
+        "a": "BACKGROUND_025",
+        "b": "BACKGROUND_007",
+        "split_a": "test",
+        "split_b": "train",
+        "abs_correlation": 0.30554369769314416,
+        "lag_seconds": 7.0795,
+        "overlap_seconds": 2.921
+      },
+      {
+        "a": "DRONE_006",
+        "b": "BACKGROUND_014",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.29630741004705924,
+        "lag_seconds": 7.578,
+        "overlap_seconds": 2.4225
+      },
+      {
+        "a": "DRONE_007",
+        "b": "DRONE_006",
+        "split_a": "test",
+        "split_b": "train",
+        "abs_correlation": 0.28009441441123184,
+        "lag_seconds": 7.7025,
+        "overlap_seconds": 2.298
+      },
+      {
+        "a": "BACKGROUND_026",
+        "b": "BACKGROUND_006",
+        "split_a": "train",
+        "split_b": "validation",
+        "abs_correlation": 0.2681004198821182,
+        "lag_seconds": 6.508,
+        "overlap_seconds": 3.4925
+      },
+      {
+        "a": "BACKGROUND_028",
+        "b": "BACKGROUND_007",
+        "split_a": "train",
+        "split_b": "train",
+        "abs_correlation": 0.2599334255334024,
+        "lag_seconds": -7.928,
+        "overlap_seconds": 2.0725
+      },
+      {
+        "a": "DRONE_007",
+        "b": "BACKGROUND_005",
+        "split_a": "test",
+        "split_b": "test",
+        "abs_correlation": 0.24558175910416263,
+        "lag_seconds": -7.6895,
+        "overlap_seconds": 2.311
+      },
+      {
+        "a": "DRONE_007",
+        "b": "BACKGROUND_001",
+        "split_a": "test",
+        "split_b": "train",
+        "abs_correlation": 0.2409893477297733,
+        "lag_seconds": -7.835,
+        "overlap_seconds": 2.1655
+      }
+    ]
+  },
+  "scores": {
+    "fp32": {
+      "threshold": 0.781,
+      "groups": {
+        "train": {
+          "metrics": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 9,
+            "tn": 36,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "ap": 1.0000000000000002
+          },
+          "labels": {
+            "Drone": {
+              "n": 18,
+              "min": 0.6380090713500977,
+              "median": 0.8059372901916504,
+              "max": 0.902793288230896
+            },
+            "Background": {
+              "n": 18,
+              "min": 0.0431537926197052,
+              "median": 0.26916107535362244,
+              "max": 0.4564833641052246
+            },
+            "Helicopter": {
+              "n": 18,
+              "min": 0.020961256697773933,
+              "median": 0.11826301366090775,
+              "max": 0.4531705975532532
+            }
+          }
+        },
+        "validation": {
+          "metrics": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "tn": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "ap": 1.0
+          },
+          "labels": {
+            "Drone": {
+              "n": 6,
+              "min": 0.7818629145622253,
+              "median": 0.8723006248474121,
+              "max": 0.9068142175674438
+            },
+            "Background": {
+              "n": 6,
+              "min": 0.21909329295158386,
+              "median": 0.3528532385826111,
+              "max": 0.4977691173553467
+            },
+            "Helicopter": {
+              "n": 6,
+              "min": 0.03163090720772743,
+              "median": 0.15774855017662048,
+              "max": 0.29175856709480286
+            }
+          }
+        },
+        "test": {
+          "metrics": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "ap": 0.9444444444444444
+          },
+          "labels": {
+            "Drone": {
+              "n": 6,
+              "min": 0.32852616906166077,
+              "median": 0.6570984125137329,
+              "max": 0.8979069590568542
+            },
+            "Background": {
+              "n": 5,
+              "min": 0.29605594277381897,
+              "median": 0.39239487051963806,
+              "max": 0.4996950030326843
+            },
+            "Helicopter": {
+              "n": 6,
+              "min": 0.08584759384393692,
+              "median": 0.17225408554077148,
+              "max": 0.3139433264732361
+            }
+          }
+        }
+      },
+      "validation_perfect_threshold_interval": {
+        "lower_exclusive": 0.4977691173553467,
+        "upper_inclusive": 0.7818629145622253
+      },
+      "test_ranking": [
+        {
+          "id": "DRONE_028",
+          "positive": true,
+          "score": 0.8979069590568542
+        },
+        {
+          "id": "DRONE_016",
+          "positive": true,
+          "score": 0.7994327545166016
+        },
+        {
+          "id": "DRONE_025",
+          "positive": true,
+          "score": 0.6748100519180298
+        },
+        {
+          "id": "DRONE_026",
+          "positive": true,
+          "score": 0.639386773109436
+        },
+        {
+          "id": "DRONE_008",
+          "positive": true,
+          "score": 0.6291404366493225
+        },
+        {
+          "id": "BACKGROUND_023",
+          "positive": false,
+          "score": 0.4996950030326843
+        },
+        {
+          "id": "BACKGROUND_018",
+          "positive": false,
+          "score": 0.4287342429161072
+        },
+        {
+          "id": "BACKGROUND_015",
+          "positive": false,
+          "score": 0.39239487051963806
+        },
+        {
+          "id": "DRONE_007",
+          "positive": true,
+          "score": 0.32852616906166077
+        },
+        {
+          "id": "BACKGROUND_005",
+          "positive": false,
+          "score": 0.31866973638534546
+        },
+        {
+          "id": "HELICOPTER_010",
+          "positive": false,
+          "score": 0.3139433264732361
+        },
+        {
+          "id": "BACKGROUND_025",
+          "positive": false,
+          "score": 0.29605594277381897
+        },
+        {
+          "id": "HELICOPTER_001",
+          "positive": false,
+          "score": 0.19282196462154388
+        },
+        {
+          "id": "HELICOPTER_017",
+          "positive": false,
+          "score": 0.1864120215177536
+        },
+        {
+          "id": "HELICOPTER_022",
+          "positive": false,
+          "score": 0.15809616446495056
+        },
+        {
+          "id": "HELICOPTER_023",
+          "positive": false,
+          "score": 0.13061383366584778
+        },
+        {
+          "id": "HELICOPTER_027",
+          "positive": false,
+          "score": 0.08584759384393692
+        }
+      ]
+    },
+    "int8": {
+      "threshold": 0.768,
+      "groups": {
+        "train": {
+          "metrics": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 7,
+            "tn": 36,
+            "precision": 1.0,
+            "recall": 0.6111111111111112,
+            "f1": 0.7586206896551724,
+            "ap": 0.997076023391813
+          },
+          "labels": {
+            "Drone": {
+              "n": 18,
+              "min": 0.551562488079071,
+              "median": 0.798632800579071,
+              "max": 0.8863281011581421
+            },
+            "Background": {
+              "n": 18,
+              "min": 0.07656250149011612,
+              "median": 0.3426757752895355,
+              "max": 0.523242175579071
+            },
+            "Helicopter": {
+              "n": 18,
+              "min": 0.05546874925494194,
+              "median": 0.2943359315395355,
+              "max": 0.625781238079071
+            }
+          }
+        },
+        "validation": {
+          "metrics": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "tn": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "ap": 1.0
+          },
+          "labels": {
+            "Drone": {
+              "n": 6,
+              "min": 0.7685546875,
+              "median": 0.8150390386581421,
+              "max": 0.870312511920929
+            },
+            "Background": {
+              "n": 6,
+              "min": 0.24042968451976776,
+              "median": 0.43291014432907104,
+              "max": 0.6058593988418579
+            },
+            "Helicopter": {
+              "n": 6,
+              "min": 0.21054688096046448,
+              "median": 0.3447265625,
+              "max": 0.5005859136581421
+            }
+          }
+        },
+        "test": {
+          "metrics": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "tn": 11,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "ap": 0.8958333333333334
+          },
+          "labels": {
+            "Drone": {
+              "n": 6,
+              "min": 0.31171876192092896,
+              "median": 0.6652343273162842,
+              "max": 0.8046875
+            },
+            "Background": {
+              "n": 5,
+              "min": 0.4164062440395355,
+              "median": 0.48613280057907104,
+              "max": 0.50390625
+            },
+            "Helicopter": {
+              "n": 6,
+              "min": 0.20781250298023224,
+              "median": 0.34843748807907104,
+              "max": 0.4398437440395355
+            }
+          }
+        }
+      },
+      "validation_perfect_threshold_interval": {
+        "lower_exclusive": 0.6058593988418579,
+        "upper_inclusive": 0.7685546875
+      },
+      "test_ranking": [
+        {
+          "id": "DRONE_028",
+          "positive": true,
+          "score": 0.8046875
+        },
+        {
+          "id": "DRONE_016",
+          "positive": true,
+          "score": 0.7865234613418579
+        },
+        {
+          "id": "DRONE_025",
+          "positive": true,
+          "score": 0.6685546636581421
+        },
+        {
+          "id": "DRONE_026",
+          "positive": true,
+          "score": 0.661914050579071
+        },
+        {
+          "id": "DRONE_008",
+          "positive": true,
+          "score": 0.624218761920929
+        },
+        {
+          "id": "BACKGROUND_023",
+          "positive": false,
+          "score": 0.50390625
+        },
+        {
+          "id": "BACKGROUND_015",
+          "positive": false,
+          "score": 0.4916015565395355
+        },
+        {
+          "id": "BACKGROUND_018",
+          "positive": false,
+          "score": 0.48613280057907104
+        },
+        {
+          "id": "BACKGROUND_025",
+          "positive": false,
+          "score": 0.45703125
+        },
+        {
+          "id": "HELICOPTER_010",
+          "positive": false,
+          "score": 0.4398437440395355
+        },
+        {
+          "id": "BACKGROUND_005",
+          "positive": false,
+          "score": 0.4164062440395355
+        },
+        {
+          "id": "HELICOPTER_001",
+          "positive": false,
+          "score": 0.3916015625
+        },
+        {
+          "id": "HELICOPTER_017",
+          "positive": false,
+          "score": 0.3570312559604645
+        },
+        {
+          "id": "HELICOPTER_022",
+          "positive": false,
+          "score": 0.33984375
+        },
+        {
+          "id": "HELICOPTER_023",
+          "positive": false,
+          "score": 0.32343751192092896
+        },
+        {
+          "id": "DRONE_007",
+          "positive": true,
+          "score": 0.31171876192092896
+        },
+        {
+          "id": "HELICOPTER_027",
+          "positive": false,
+          "score": 0.20781250298023224
+        }
+      ]
+    }
+  },
+  "convergence_diagnostics": [
+    {
+      "C": 0.01,
+      "tol": 1e-08,
+      "max_iter": 2000,
+      "n_iter": [
+        38
+      ],
+      "warnings": [],
+      "objective_weighted_sum": 377.901645399544,
+      "normalized_gradient_inf": 1.8523865082983356e-08,
+      "kernel_float32_matches_saved": true,
+      "bias_float32_matches_saved": true,
+      "max_coef_abs_difference_from_saved": 1.1392649379438069e-08,
+      "threshold_from_validation": 0.781,
+      "train_clip": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 9,
+        "tn": 36,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "ap": 1.0000000000000002
+      },
+      "validation_clip": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0
+      },
+      "patch_log_loss_train": 0.26434268313488646,
+      "patch_log_loss_validation": 0.267281931538586
+    },
+    {
+      "C": 0.1,
+      "tol": 1e-08,
+      "max_iter": 2000,
+      "n_iter": [
+        74
+      ],
+      "warnings": [],
+      "objective_weighted_sum": 194.15412080433498,
+      "normalized_gradient_inf": 3.1695119063469266e-08,
+      "kernel_float32_matches_saved": false,
+      "bias_float32_matches_saved": false,
+      "max_coef_abs_difference_from_saved": 0.4548584718918398,
+      "threshold_from_validation": 0.856,
+      "train_clip": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 6,
+        "tn": 36,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "ap": 1.0000000000000002
+      },
+      "validation_clip": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0
+      },
+      "patch_log_loss_train": 0.12291647775192686,
+      "patch_log_loss_validation": 0.1395753765583431
+    },
+    {
+      "C": 1.0,
+      "tol": 1e-08,
+      "max_iter": 2000,
+      "n_iter": [
+        158
+      ],
+      "warnings": [],
+      "objective_weighted_sum": 83.2782599302729,
+      "normalized_gradient_inf": 2.6362441555163257e-08,
+      "kernel_float32_matches_saved": false,
+      "bias_float32_matches_saved": false,
+      "max_coef_abs_difference_from_saved": 1.5200378070382745,
+      "threshold_from_validation": 0.862,
+      "train_clip": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "tn": 36,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0000000000000002
+      },
+      "validation_clip": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0
+      },
+      "patch_log_loss_train": 0.04568484792117993,
+      "patch_log_loss_validation": 0.09200509626548406
+    },
+    {
+      "C": 0.01,
+      "tol": 1e-10,
+      "max_iter": 4000,
+      "n_iter": [
+        38
+      ],
+      "warnings": [],
+      "objective_weighted_sum": 377.901645399544,
+      "normalized_gradient_inf": 1.8523865082983356e-08,
+      "kernel_float32_matches_saved": true,
+      "bias_float32_matches_saved": true,
+      "max_coef_abs_difference_from_saved": 1.1392649379438069e-08,
+      "threshold_from_validation": 0.781,
+      "train_clip": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 9,
+        "tn": 36,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "ap": 1.0000000000000002
+      },
+      "validation_clip": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0
+      },
+      "patch_log_loss_train": 0.26434268313488646,
+      "patch_log_loss_validation": 0.267281931538586
+    }
+  ],
+  "quantization_test": {
+    "mean_signed_delta": 0.07645751535892487,
+    "mae": 0.09223554283380508,
+    "max_abs_delta": 0.19877959787845612,
+    "by_label": {
+      "Drone": -0.01859765686094761,
+      "Background": 0.0839056596159935,
+      "Helicopter": 0.16530591249465942
+    }
+  },
+  "uncertainty": {
+    "method": "CP exact 95%; stratified paired clip bootstrap 10000, seed 20261211; conditional on IID clips and fixed trained model",
+    "test_recall_2_of_6": [
+      0.043271868292741676,
+      0.7772219044964879
+    ],
+    "test_precision_2_of_2": [
+      0.15811388300841897,
+      1.0
+    ],
+    "test_specificity_11_of_11": [
+      0.7150858470818455,
+      1.0
+    ],
+    "validation_recall_6_of_6_naive": [
+      0.5407418735600995,
+      1.0
+    ],
+    "test_fp32_ap_bootstrap": [
+      0.8,
+      1.0
+    ],
+    "test_fp32_f1_bootstrap": [
+      0.0,
+      0.8
+    ],
+    "test_ap_delta_int8_minus_fp32_bootstrap": [
+      -0.1875,
+      0.0
+    ],
+    "validation_test_recall_fisher_two_sided_descriptive": 0.06060606060606061
+  }
+}

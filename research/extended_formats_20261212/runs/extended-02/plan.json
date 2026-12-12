@@ -1,0 +1,3274 @@
+{
+  "created_utc": "2026-12-12T14:57:27.183566+00:00",
+  "groups": {
+    "train": [
+      {
+        "filename": "1-100032-A-0.wav",
+        "fold": "1",
+        "target": "0",
+        "category": "dog",
+        "esc10": "True",
+        "src_file": "100032",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-100032-A-0.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-100032-A-0.wav",
+        "sha256": "f40a849a2375c8c63312a73dd2dd6c74007301fcc21b4be2ece29a642831e3d8",
+        "git_blob_sha1": "827f934e88bf940925546573d1386028efe019fe",
+        "expected": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "decoded_pcm_sha256": "73f5b098d938b27c116ad42ccd5515d2d1c104bc8b58e2c16ddd34abe3f7037a"
+      },
+      {
+        "filename": "1-34094-A-5.wav",
+        "fold": "1",
+        "target": "5",
+        "category": "cat",
+        "esc10": "False",
+        "src_file": "34094",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-34094-A-5.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-34094-A-5.wav",
+        "sha256": "ceddf296bcdda3996d35d3f4c292c338050bcb4c5a05a96ca22a69d33e33e4de",
+        "git_blob_sha1": "1eb0978b9cb4bd0b483e3cd5d4642c604790b11a",
+        "expected": [
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "decoded_pcm_sha256": "7626676cb9048ab1a6ef5dbb5be58f7ed6336d486c8ff7ae799998706566c9cc"
+      },
+      {
+        "filename": "1-12653-A-15.wav",
+        "fold": "1",
+        "target": "15",
+        "category": "water_drops",
+        "esc10": "False",
+        "src_file": "12653",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-12653-A-15.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-12653-A-15.wav",
+        "sha256": "9e8ec2f92df6dc2f9673f4c701ac327dc5455e6cfa8e108e0f5443aeaa535a65",
+        "git_blob_sha1": "0512175d2c5ec5893ab08b0fae4447b67c309eb4",
+        "expected": [
+          442
+        ],
+        "decoded_pcm_sha256": "28b6a979ea2cc25cba51bc36c5631e5a3b103e61d8060f93ff4397489c75cbd3"
+      },
+      {
+        "filename": "1-118559-A-17.wav",
+        "fold": "1",
+        "target": "17",
+        "category": "pouring_water",
+        "esc10": "False",
+        "src_file": "118559",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-118559-A-17.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-118559-A-17.wav",
+        "sha256": "556d465ef6d44075c1c6f881202f001e088c20415e600be9a83714aa5d86ea07",
+        "git_blob_sha1": "cf9730f8b43cdf122c1fc5fca6bf486a68603b6a",
+        "expected": [
+          443,
+          444
+        ],
+        "decoded_pcm_sha256": "cdc33d97fe5e672df272171d00e88e1cf174343da697273c438efdeb288f1a45"
+      },
+      {
+        "filename": "1-20736-A-18.wav",
+        "fold": "1",
+        "target": "18",
+        "category": "toilet_flush",
+        "esc10": "False",
+        "src_file": "20736",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-20736-A-18.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-20736-A-18.wav",
+        "sha256": "1c32cacfad33e87fdfc37b9ddbc047161827b86a72d6d0e9fcbef61bff804572",
+        "git_blob_sha1": "b11be14c20216e82f574cfc42f7c0ae94817be29",
+        "expected": [
+          368
+        ],
+        "decoded_pcm_sha256": "c73c56da0c73ab171d90f32fe32e8b53bb8359daae7cc2c07383d20a9b5daae9"
+      },
+      {
+        "filename": "1-187207-A-20.wav",
+        "fold": "1",
+        "target": "20",
+        "category": "crying_baby",
+        "esc10": "True",
+        "src_file": "187207",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-187207-A-20.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-187207-A-20.wav",
+        "sha256": "ddf5bf45f73bc73d1838bf0cb6af530584f324aef513112ee15c210e83ecbd6b",
+        "git_blob_sha1": "dbd6b179f4d495275e530ccd355d7bc2864ae696",
+        "expected": [
+          20
+        ],
+        "decoded_pcm_sha256": "efc3701c7a03757f141e82a7142cf0320bc372861539b7609a32e051acd89b19"
+      },
+      {
+        "filename": "1-26143-A-21.wav",
+        "fold": "1",
+        "target": "21",
+        "category": "sneezing",
+        "esc10": "True",
+        "src_file": "26143",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-26143-A-21.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-26143-A-21.wav",
+        "sha256": "8e32762c8c48e5414dbecc2979833748cb838ba476bac75d2a512262ef842eb0",
+        "git_blob_sha1": "1c9d865a81f0dd9be63295c0632c788b7414b4dc",
+        "expected": [
+          44
+        ],
+        "decoded_pcm_sha256": "af016d07d9c657d6d61b4100ea89726866c322db83440c838d8284cdff738b25"
+      },
+      {
+        "filename": "1-104089-A-22.wav",
+        "fold": "1",
+        "target": "22",
+        "category": "clapping",
+        "esc10": "False",
+        "src_file": "104089",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-104089-A-22.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-104089-A-22.wav",
+        "sha256": "2b6ec14aafc6ed98c833c5c7e56780d283f3ceaea0d4c3c142b2f49fcc2fd215",
+        "git_blob_sha1": "c20ab5012239c15c2cbbd71a2a5b2bb04a4cb522",
+        "expected": [
+          58
+        ],
+        "decoded_pcm_sha256": "d77c1a866a306a6e2f68c20dcbc78a5ac4255f3e1a4d569ee71f6c99a1fa0cae"
+      },
+      {
+        "filename": "1-18631-A-23.wav",
+        "fold": "1",
+        "target": "23",
+        "category": "breathing",
+        "esc10": "False",
+        "src_file": "18631",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-18631-A-23.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-18631-A-23.wav",
+        "sha256": "cdbd39617f2955d86ec18a4032ecd9090369c23f3d8c6d650f62e9e1ee19ea6a",
+        "git_blob_sha1": "faf7562cc6d5db2e9298f7b3669961878fe9fc0b",
+        "expected": [
+          36
+        ],
+        "decoded_pcm_sha256": "e00b7900f2179312b00de0b353b2b0e49b8ce78cf2cb68f9471da456a6583162"
+      },
+      {
+        "filename": "1-19111-A-24.wav",
+        "fold": "1",
+        "target": "24",
+        "category": "coughing",
+        "esc10": "False",
+        "src_file": "19111",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-19111-A-24.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-19111-A-24.wav",
+        "sha256": "ab2afe6d0ee0de5edc1f0107448077919c6ac94dcf59243497e6fcb333685438",
+        "git_blob_sha1": "82df2b8efee0fa879b957f6c33cee4152a073905",
+        "expected": [
+          42
+        ],
+        "decoded_pcm_sha256": "22050efa782f1e06c9e3b90f5040e5a44e33ca2d08ffcea1e0723f813ad62149"
+      },
+      {
+        "filename": "1-155858-A-25.wav",
+        "fold": "1",
+        "target": "25",
+        "category": "footsteps",
+        "esc10": "False",
+        "src_file": "155858",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-155858-A-25.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-155858-A-25.wav",
+        "sha256": "cb90f52c7fe7d0d994941b2e6de555cb36e898fb49b52cc31f08401ac464e7c6",
+        "git_blob_sha1": "b8c9b3a06d6da2c3ed18c926c37befb7f20890df",
+        "expected": [
+          48
+        ],
+        "decoded_pcm_sha256": "e6285b1fb990a21ad59c92f51c80bcac4af9f011aedca0933040b254d4c96777"
+      },
+      {
+        "filename": "1-1791-A-26.wav",
+        "fold": "1",
+        "target": "26",
+        "category": "laughing",
+        "esc10": "False",
+        "src_file": "1791",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-1791-A-26.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-1791-A-26.wav",
+        "sha256": "dc6cd665f3d20eed6089d9593a2b776104d8671c57ce6c48e6be030c75a53643",
+        "git_blob_sha1": "9c542de9ad8ed35d2f0158225307be6d34723287",
+        "expected": [
+          13
+        ],
+        "decoded_pcm_sha256": "547e9e76d3da80ec4f0e16e7ff24ce146dd067ae867f8a9a3c616362294392dc"
+      },
+      {
+        "filename": "1-17092-A-27.wav",
+        "fold": "1",
+        "target": "27",
+        "category": "brushing_teeth",
+        "esc10": "False",
+        "src_file": "17092",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-17092-A-27.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-17092-A-27.wav",
+        "sha256": "e33131d7061ffa8e8fa234083dfd5c95b7da7d233f4d5ffaf2c34758f936964e",
+        "git_blob_sha1": "9d302201f1b12e13676a2ac447ecd76ec7d89dcf",
+        "expected": [
+          369,
+          370
+        ],
+        "decoded_pcm_sha256": "9d29399825c9cd12fa456d253429bd3a7aeab8c8834b5fba52c8d154b8448a87"
+      },
+      {
+        "filename": "1-101336-A-30.wav",
+        "fold": "1",
+        "target": "30",
+        "category": "door_wood_knock",
+        "esc10": "False",
+        "src_file": "101336",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-101336-A-30.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-101336-A-30.wav",
+        "sha256": "e738266e395e378102f74e0920b05ff5937543788420d5b2a6b8d3df8bdb3910",
+        "git_blob_sha1": "d9587f8b6be7acad322344f767974f8220c32b07",
+        "expected": [
+          353
+        ],
+        "decoded_pcm_sha256": "51314bad6429a706c46a778b413f58b41be7f5c6f7c19e5bd76a80b3f691b6ea"
+      },
+      {
+        "filename": "1-137-A-32.wav",
+        "fold": "1",
+        "target": "32",
+        "category": "keyboard_typing",
+        "esc10": "False",
+        "src_file": "137",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-137-A-32.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-137-A-32.wav",
+        "sha256": "d68e4716f74f073be8f78f5fe8e45daf7c09b0ec0575b21f57989d803536abb3",
+        "git_blob_sha1": "a4627b2fff44a1955cd94fb309c4e9abc143f1dc",
+        "expected": [
+          378,
+          380
+        ],
+        "decoded_pcm_sha256": "55432b5075c9aa09031f4cb859740f17a917aa52978b6e152b7d23c7e95018b5"
+      },
+      {
+        "filename": "1-51805-A-33.wav",
+        "fold": "1",
+        "target": "33",
+        "category": "door_wood_creaks",
+        "esc10": "False",
+        "src_file": "51805",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-51805-A-33.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-51805-A-33.wav",
+        "sha256": "4cb5f7267a35b54ee111306445dd3cb1ee73dc4993c3d31ddb81ca9728fdc873",
+        "git_blob_sha1": "e76b7419086e1d057c8b4f39d2f2724990944efc",
+        "expected": [
+          355
+        ],
+        "decoded_pcm_sha256": "0f12cbbb478a0d5a39ef3b6ea906855de27d39b34c89a210207d66522ac17179"
+      },
+      {
+        "filename": "1-100210-A-36.wav",
+        "fold": "1",
+        "target": "36",
+        "category": "vacuum_cleaner",
+        "esc10": "False",
+        "src_file": "100210",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-100210-A-36.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-100210-A-36.wav",
+        "sha256": "f97e97b0fe0afce323d858503b6fa3ffd6c8cb1162c43cf3b24461300fb9abf6",
+        "git_blob_sha1": "75e6b6c77d1a25a26bbd6d3b845edc2ef54a54a8",
+        "expected": [
+          371
+        ],
+        "decoded_pcm_sha256": "9f6cd7710a4813e0ed087d5552f1f35f2087105b94d6911599a7dfe2766a87b4"
+      },
+      {
+        "filename": "1-13613-A-37.wav",
+        "fold": "1",
+        "target": "37",
+        "category": "clock_alarm",
+        "esc10": "False",
+        "src_file": "13613",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-13613-A-37.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-13613-A-37.wav",
+        "sha256": "2e28b25e14611723cdcc0becfa36468a8d0329a0c141e4f1d894bd6bb5773f34",
+        "git_blob_sha1": "bb19394d9ff398d31aab405c4ce12c25ff8cdff0",
+        "expected": [
+          389
+        ],
+        "decoded_pcm_sha256": "f98d6b2ec782d6fb301dea8ae33c1866706bbd3840870a2a1cc42e05969966fe"
+      },
+      {
+        "filename": "1-21934-A-38.wav",
+        "fold": "1",
+        "target": "38",
+        "category": "clock_tick",
+        "esc10": "True",
+        "src_file": "21934",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-21934-A-38.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-21934-A-38.wav",
+        "sha256": "8d26e40e0e382b0d2d7f6dafcb132cfe703ee3f7f32780e878fdb5a1aaffcc28",
+        "git_blob_sha1": "85eeede5793009005c5259afa68ff1ec1900ab10",
+        "expected": [
+          400,
+          401,
+          402
+        ],
+        "decoded_pcm_sha256": "6b4b7f231a39a15ebc90ad54930337b14e8cd9fa384989be5375e53b5c144d80"
+      },
+      {
+        "filename": "1-20133-A-39.wav",
+        "fold": "1",
+        "target": "39",
+        "category": "glass_breaking",
+        "esc10": "False",
+        "src_file": "20133",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\development-fold1\\1-20133-A-39.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-20133-A-39.wav",
+        "sha256": "db6946133c37fbd4513fe932dbb71e0b077bf7d240beaed339eb6c88e48c903b",
+        "git_blob_sha1": "79a0d34ef8ce8a25cc0eefb120422f1d77985102",
+        "expected": [
+          437
+        ],
+        "decoded_pcm_sha256": "5a5e6881f563dbcbd20ab818f51415433ed547da09c5ad933400e8dc6f6ce2c2"
+      },
+      {
+        "filename": "2-114280-A-0.wav",
+        "fold": "2",
+        "target": "0",
+        "category": "dog",
+        "esc10": "True",
+        "src_file": "114280",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-114280-A-0.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-114280-A-0.wav",
+        "sha256": "23cd06e6c8b2e054d13ad6392d34d91588cd8572041d6f4c1c337048fd5deb69",
+        "git_blob_sha1": "640300ef66b9eaea9d048d9eb9d621d4d7cbe9b8",
+        "expected": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "decoded_pcm_sha256": "14c54b6a1a21d5dcef6a8b9cebf201d0b806994bbdd3ba1960d675c8d5880be0"
+      },
+      {
+        "filename": "2-114587-A-0.wav",
+        "fold": "2",
+        "target": "0",
+        "category": "dog",
+        "esc10": "True",
+        "src_file": "114587",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-114587-A-0.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-114587-A-0.wav",
+        "sha256": "34d7f9c32c2cda9b6b68483028bb85326259d1c5f2956eac2ecc48b18b06f999",
+        "git_blob_sha1": "bff55488bf8b6ef59c460c4a0bfdc051647ebc0f",
+        "expected": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "decoded_pcm_sha256": "ec66bacf52768a43433433821da5844f360de7fce86dd06923db7dedee103408"
+      },
+      {
+        "filename": "2-110010-A-5.wav",
+        "fold": "2",
+        "target": "5",
+        "category": "cat",
+        "esc10": "False",
+        "src_file": "110010",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-110010-A-5.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-110010-A-5.wav",
+        "sha256": "e3777378fd307de79c32e6f3e035001343bb0e9d6726fd5d871833bd8522c731",
+        "git_blob_sha1": "ede97e72456a80ee753c123f598049866f368093",
+        "expected": [
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "decoded_pcm_sha256": "e3d5eb6019f6a0e495bc789e3348380ed5f36cb9925ad19efdd38527d3df8aca"
+      },
+      {
+        "filename": "2-110011-A-5.wav",
+        "fold": "2",
+        "target": "5",
+        "category": "cat",
+        "esc10": "False",
+        "src_file": "110011",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-110011-A-5.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-110011-A-5.wav",
+        "sha256": "8b5c8afd02a5a79ab464446bec0a06b345ca092eb408660c13e3d76e68e8cdba",
+        "git_blob_sha1": "acaab529c2918229bcd5c89223f0bb313c0b98f4",
+        "expected": [
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "decoded_pcm_sha256": "02671cebd4aab1c61d0b6b9ce3c5277ba6fc89caf07254fffc92471446c9d4be"
+      },
+      {
+        "filename": "2-124564-A-15.wav",
+        "fold": "2",
+        "target": "15",
+        "category": "water_drops",
+        "esc10": "False",
+        "src_file": "124564",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-124564-A-15.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-124564-A-15.wav",
+        "sha256": "9b8cba3bb95b883c392c6dada8b256a7a8aa708f464de23c4d377fd321a2c38b",
+        "git_blob_sha1": "75adc9cc19f739048ef4985c723677a79c2e1cfb",
+        "expected": [
+          442
+        ],
+        "decoded_pcm_sha256": "7fbd94e91c4e8489479524331e2c56a506d590c721f49f41922090e1a3045ece"
+      },
+      {
+        "filename": "2-139748-A-15.wav",
+        "fold": "2",
+        "target": "15",
+        "category": "water_drops",
+        "esc10": "False",
+        "src_file": "139748",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-139748-A-15.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-139748-A-15.wav",
+        "sha256": "a74cc5a21d30d16ec332bb086b6d1e42636bd8f277b3c7f904701839bc862c2f",
+        "git_blob_sha1": "d67e383e72ab8d0469736780beacc51b9fe50b17",
+        "expected": [
+          442
+        ],
+        "decoded_pcm_sha256": "e1ce6a442766500fdf17befe81fe9b8aceee58a316c1b6b36d3e3e90d8c39e7d"
+      },
+      {
+        "filename": "2-102414-A-17.wav",
+        "fold": "2",
+        "target": "17",
+        "category": "pouring_water",
+        "esc10": "False",
+        "src_file": "102414",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-102414-A-17.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-102414-A-17.wav",
+        "sha256": "2e8840176baf5e07f8f3239fe13f4f43c1c485e05c7f5795204f86d2e60df729",
+        "git_blob_sha1": "68ffd93d893a3013a1c4de25dcb964d51ce13631",
+        "expected": [
+          443,
+          444
+        ],
+        "decoded_pcm_sha256": "de3976686512c6abe8d8ac1c6f4886db238a9109e14d40253bb008ac9d85eca3"
+      },
+      {
+        "filename": "2-102414-B-17.wav",
+        "fold": "2",
+        "target": "17",
+        "category": "pouring_water",
+        "esc10": "False",
+        "src_file": "102414",
+        "take": "B",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-102414-B-17.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-102414-B-17.wav",
+        "sha256": "07eaaabafd8fa568d1899e721b6a8766d6f34ff817fdcde796eb9bfd6fd3ccea",
+        "git_blob_sha1": "62ec5531796775eb4685d1357ef8eb0c201cf44c",
+        "expected": [
+          443,
+          444
+        ],
+        "decoded_pcm_sha256": "122f5dab94a9b466ca0759e05fbc0e939ca425423604414fc463e704905f325f"
+      },
+      {
+        "filename": "2-64332-A-18.wav",
+        "fold": "2",
+        "target": "18",
+        "category": "toilet_flush",
+        "esc10": "False",
+        "src_file": "64332",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-64332-A-18.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-64332-A-18.wav",
+        "sha256": "1a06ca7a354ec65a6a07ad30d9b38bd3441a9d3f419d9bf4b30f87c83e8f2801",
+        "git_blob_sha1": "777632fca6f3c3dd7c9ee6bc07ce36689a929eaa",
+        "expected": [
+          368
+        ],
+        "decoded_pcm_sha256": "b28fa878c726ecfa7791e48c79912e82cdeda9f1ee4cafa93c49a33787e69a2a"
+      },
+      {
+        "filename": "2-65484-A-18.wav",
+        "fold": "2",
+        "target": "18",
+        "category": "toilet_flush",
+        "esc10": "False",
+        "src_file": "65484",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-65484-A-18.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-65484-A-18.wav",
+        "sha256": "34a4aedbfe753e8ee1d8ea4a2c99102fa4caaa08c359eb9b4e7123a47fe04163",
+        "git_blob_sha1": "786c844f6d411996ca0d82f254ccf005c6f609a2",
+        "expected": [
+          368
+        ],
+        "decoded_pcm_sha256": "6aa0d8470007494b31c1711e1d4f20a28054c75d07b5adf0421d2947fd70e19b"
+      },
+      {
+        "filename": "2-107351-A-20.wav",
+        "fold": "2",
+        "target": "20",
+        "category": "crying_baby",
+        "esc10": "True",
+        "src_file": "107351",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-107351-A-20.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-107351-A-20.wav",
+        "sha256": "f89a24c9494eab238d80013b9409e6da4058b8097c665a789e48de1aef1bcef5",
+        "git_blob_sha1": "1dd80440ef9b98f7d12f5186bcd2fc0ccf06447f",
+        "expected": [
+          20
+        ],
+        "decoded_pcm_sha256": "7744ef8d99865b871fac341077d792942f28ef93f1c730bd09429a7d043db530"
+      },
+      {
+        "filename": "2-107351-B-20.wav",
+        "fold": "2",
+        "target": "20",
+        "category": "crying_baby",
+        "esc10": "True",
+        "src_file": "107351",
+        "take": "B",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-107351-B-20.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-107351-B-20.wav",
+        "sha256": "ebb3365010813cec4b951d1294d3376fc598116a1f86115a3e279ea013160a6a",
+        "git_blob_sha1": "30ecd9207673805c8257ee3ff888ed51de4e60a8",
+        "expected": [
+          20
+        ],
+        "decoded_pcm_sha256": "0b07dda1d624686083a9cee3bb9ab3d222cff8862c69175bd24885eeb1a63baf"
+      },
+      {
+        "filename": "2-109505-A-21.wav",
+        "fold": "2",
+        "target": "21",
+        "category": "sneezing",
+        "esc10": "True",
+        "src_file": "109505",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-109505-A-21.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-109505-A-21.wav",
+        "sha256": "93f6ffc756ec82bf5e6be83ccc070415138b60fa00408734a78753089567e489",
+        "git_blob_sha1": "72e5eff72ec89fcd61fb56aa4ebaa3f010dc7ab1",
+        "expected": [
+          44
+        ],
+        "decoded_pcm_sha256": "b2767c13320db7418a28c61ade2b37b27fc20b52983aa5819bcfadf06e9da6a0"
+      },
+      {
+        "filename": "2-118104-A-21.wav",
+        "fold": "2",
+        "target": "21",
+        "category": "sneezing",
+        "esc10": "True",
+        "src_file": "118104",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-118104-A-21.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-118104-A-21.wav",
+        "sha256": "c32ccc6f408d6546132b177036d7a1881bb8f3d9d42f9a2c2a1708c1afc84317",
+        "git_blob_sha1": "e36fa902c10d499a67dd8e1ed76813fc8a299ed3",
+        "expected": [
+          44
+        ],
+        "decoded_pcm_sha256": "8d46b1f99a794b2123139965a20922e1360fed86444e716692eecf6a07dfb534"
+      },
+      {
+        "filename": "2-25292-A-22.wav",
+        "fold": "2",
+        "target": "22",
+        "category": "clapping",
+        "esc10": "False",
+        "src_file": "25292",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-25292-A-22.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-25292-A-22.wav",
+        "sha256": "a34f340fe36d0d55a5b47f69593e7f49d7ac59e68e26571f53784b79e37722eb",
+        "git_blob_sha1": "1517583f488f9bd6965efde190e89a9d087be8cc",
+        "expected": [
+          58
+        ],
+        "decoded_pcm_sha256": "8c727575bb5f3147f9c8268a9a405e439480b07c90a5408ff956959bcec4df52"
+      },
+      {
+        "filename": "2-25293-A-22.wav",
+        "fold": "2",
+        "target": "22",
+        "category": "clapping",
+        "esc10": "False",
+        "src_file": "25293",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-25293-A-22.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-25293-A-22.wav",
+        "sha256": "c8ddf76965ae2928c07e61d083825398c20ea06fe09d3a999c1a99492c771006",
+        "git_blob_sha1": "07fd727c7e5623ff0ab137df6ee300b33255e782",
+        "expected": [
+          58
+        ],
+        "decoded_pcm_sha256": "5c634f72de60d559bfe77b4855c27420cea065a8ff1c9bd54a01324d3eb8475f"
+      },
+      {
+        "filename": "2-50774-A-23.wav",
+        "fold": "2",
+        "target": "23",
+        "category": "breathing",
+        "esc10": "False",
+        "src_file": "50774",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-50774-A-23.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-50774-A-23.wav",
+        "sha256": "904b4b8ef9936cd620d2ae7cb2c973eef8721bdeedd82ff3f6f01efee4d12dd1",
+        "git_blob_sha1": "cae69b0dc5b4a58252985b1ca36d8b25acc52ee7",
+        "expected": [
+          36
+        ],
+        "decoded_pcm_sha256": "eecb982490dd3d1606e2b7c505cb0960a57be1452e19366eaf2384260f655451"
+      },
+      {
+        "filename": "2-54961-A-23.wav",
+        "fold": "2",
+        "target": "23",
+        "category": "breathing",
+        "esc10": "False",
+        "src_file": "54961",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-54961-A-23.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-54961-A-23.wav",
+        "sha256": "24b8f6d0546944665fac10e7f791a0eccfd069debfdfbe053fd03d44ec193598",
+        "git_blob_sha1": "93745671350a333d1ac0dafe72dc9abd3e54813c",
+        "expected": [
+          36
+        ],
+        "decoded_pcm_sha256": "1bff18cdecff08cae3edd063f90fca3c40fba400b59544e2a4803be14554b081"
+      },
+      {
+        "filename": "2-108017-A-24.wav",
+        "fold": "2",
+        "target": "24",
+        "category": "coughing",
+        "esc10": "False",
+        "src_file": "108017",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-108017-A-24.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-108017-A-24.wav",
+        "sha256": "0835f06693f5560d89f59de280351f1afbb90b839edacde718bb336726a5fa25",
+        "git_blob_sha1": "c8cfcd85109fc83fa4fd2cb2b3c960696633d511",
+        "expected": [
+          42
+        ],
+        "decoded_pcm_sha256": "4999962cc1e3d4b24ad308e14ba85d7a234a51ee79c8db408052e7a41ef7c342"
+      },
+      {
+        "filename": "2-123896-A-24.wav",
+        "fold": "2",
+        "target": "24",
+        "category": "coughing",
+        "esc10": "False",
+        "src_file": "123896",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-123896-A-24.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-123896-A-24.wav",
+        "sha256": "4e1720d93a23e4e005b688fdddeed30a6cb3ff04ebf706921de8d01d0d1dfa3e",
+        "git_blob_sha1": "21c6ff3425b3c78fd0b9e3e82ce2f87797be56d5",
+        "expected": [
+          42
+        ],
+        "decoded_pcm_sha256": "9b5a481e4f3924e2b7e71bc87b50cfc751cbfbbe2d03966a07f6574518e30ddf"
+      },
+      {
+        "filename": "2-209471-A-25.wav",
+        "fold": "2",
+        "target": "25",
+        "category": "footsteps",
+        "esc10": "False",
+        "src_file": "209471",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-209471-A-25.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-209471-A-25.wav",
+        "sha256": "cb524320343acf17254aea4035a3b83aaa3a92000720d6a90014816f7096d0bf",
+        "git_blob_sha1": "38e89498a8b63ea1de946a3c5f714d013ce0a7c3",
+        "expected": [
+          48
+        ],
+        "decoded_pcm_sha256": "9f774fb26d37bb9e963ae980b70847a4441c8e99962715ef5eae6ab65e20a09f"
+      },
+      {
+        "filename": "2-209472-A-25.wav",
+        "fold": "2",
+        "target": "25",
+        "category": "footsteps",
+        "esc10": "False",
+        "src_file": "209472",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-209472-A-25.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-209472-A-25.wav",
+        "sha256": "1c4aa8effdf21245b610377a7a94060c0661ceb002d2c37b35ae345de1f4cca0",
+        "git_blob_sha1": "b804d0d460e1a9b77fe993c72306ba929f9b37a2",
+        "expected": [
+          48
+        ],
+        "decoded_pcm_sha256": "6faf57c6e0699457fefb81cc12075a363ff72b2f311ff977759b41497bd274f4"
+      },
+      {
+        "filename": "2-109759-A-26.wav",
+        "fold": "2",
+        "target": "26",
+        "category": "laughing",
+        "esc10": "False",
+        "src_file": "109759",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-109759-A-26.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-109759-A-26.wav",
+        "sha256": "a254709bbf039a760772033127d7ddd1b1296827c1c4bf91397c4eed47630415",
+        "git_blob_sha1": "de84f9f3814ebdd85d692746f64d5b3a2b3ee1ed",
+        "expected": [
+          13
+        ],
+        "decoded_pcm_sha256": "09c53612ceb32928296e3649bfd2cb94286e4b9b04118359bf6b0be29d0d100d"
+      },
+      {
+        "filename": "2-109759-B-26.wav",
+        "fold": "2",
+        "target": "26",
+        "category": "laughing",
+        "esc10": "False",
+        "src_file": "109759",
+        "take": "B",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-109759-B-26.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-109759-B-26.wav",
+        "sha256": "b13e8ec284aaa51991b9de66ccf1ace3bc9d46fc8e76f6bc318dfa6ffddc7e52",
+        "git_blob_sha1": "260633d8fe157663acf9947e04af73fcac55196a",
+        "expected": [
+          13
+        ],
+        "decoded_pcm_sha256": "0f624d0b773bb25e32c293f138db495e6f685c84f0512aefec4fb895add69dfd"
+      },
+      {
+        "filename": "2-73544-A-27.wav",
+        "fold": "2",
+        "target": "27",
+        "category": "brushing_teeth",
+        "esc10": "False",
+        "src_file": "73544",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-73544-A-27.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-73544-A-27.wav",
+        "sha256": "1b975b204b54fdae01d980b65437a79fe335e8fed965792e70dc12c45504b3dd",
+        "git_blob_sha1": "9095e4518d21ef7679fe6ee3bd5f6b65b1777304",
+        "expected": [
+          369,
+          370
+        ],
+        "decoded_pcm_sha256": "d654399cce13ec9c7372d42312b77510553ff29a9fdc82cb80cbbdbdccb24b0b"
+      },
+      {
+        "filename": "2-82071-A-27.wav",
+        "fold": "2",
+        "target": "27",
+        "category": "brushing_teeth",
+        "esc10": "False",
+        "src_file": "82071",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-82071-A-27.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-82071-A-27.wav",
+        "sha256": "44e9fb08031664f031c2539e8797f72343be389b63babbf62cbdb77f2941fd35",
+        "git_blob_sha1": "37f36f1be4238375cdf5d28765800eb339deb6e8",
+        "expected": [
+          369,
+          370
+        ],
+        "decoded_pcm_sha256": "e715c432ed1489ef0b4fe8d7e5a5bd8de1c903cf9d9c0f5324b57bd67f06e183"
+      },
+      {
+        "filename": "2-114254-A-30.wav",
+        "fold": "2",
+        "target": "30",
+        "category": "door_wood_knock",
+        "esc10": "False",
+        "src_file": "114254",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-114254-A-30.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-114254-A-30.wav",
+        "sha256": "5717c5c7a3bce7f38c9c444ef54f4c702cca53a6e368a6dc5b1cfb8388f7f9eb",
+        "git_blob_sha1": "467cc33f9eb7612534a12b52b403892a138d073a",
+        "expected": [
+          353
+        ],
+        "decoded_pcm_sha256": "da9dd82333f94b6548db86c96951f7c8f00180bfc58a3e4b3971327960dee80a"
+      },
+      {
+        "filename": "2-118624-A-30.wav",
+        "fold": "2",
+        "target": "30",
+        "category": "door_wood_knock",
+        "esc10": "False",
+        "src_file": "118624",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-118624-A-30.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-118624-A-30.wav",
+        "sha256": "9da7306a102bb32df6375513c35f7211c002b078b5d1161e3d8ca234867216e6",
+        "git_blob_sha1": "ede2ec0513b2077775c98509b3caebc4d020cabb",
+        "expected": [
+          353
+        ],
+        "decoded_pcm_sha256": "5479b8bcbc47df86947b1020325243613f569484573865d572350f4c3d95fcd3"
+      },
+      {
+        "filename": "2-104168-A-32.wav",
+        "fold": "2",
+        "target": "32",
+        "category": "keyboard_typing",
+        "esc10": "False",
+        "src_file": "104168",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-104168-A-32.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-104168-A-32.wav",
+        "sha256": "62f9d3cd5d576e5dd6f956fe11d5c50fb04f054c38e32597a16e19021536943d",
+        "git_blob_sha1": "a779eff1c85ff083b4b19fb7134ebd7afb2a2fdd",
+        "expected": [
+          378,
+          380
+        ],
+        "decoded_pcm_sha256": "73feff7f10a09045ef6a2652418454f0b20e4fa22ddee96d10d3a0ade582984a"
+      },
+      {
+        "filename": "2-109316-A-32.wav",
+        "fold": "2",
+        "target": "32",
+        "category": "keyboard_typing",
+        "esc10": "False",
+        "src_file": "109316",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-109316-A-32.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-109316-A-32.wav",
+        "sha256": "29b85ff0c4551fff8893f1b70faee79f0de8edf383f15877cfdeedb4b9aeabce",
+        "git_blob_sha1": "5f6f1420f55bca7fd4cd8ee9e52abf441ff7402a",
+        "expected": [
+          378,
+          380
+        ],
+        "decoded_pcm_sha256": "b2079aaeed9b42ff5b25999d7516f697fe6fa9b1f95910cbdfc3f3579d5f3760"
+      },
+      {
+        "filename": "2-123712-A-33.wav",
+        "fold": "2",
+        "target": "33",
+        "category": "door_wood_creaks",
+        "esc10": "False",
+        "src_file": "123712",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-123712-A-33.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-123712-A-33.wav",
+        "sha256": "dbc24b5fb968382149fb92d8327c6d212bf473c08818d2557f81d4d4db67dc00",
+        "git_blob_sha1": "ee262de577775cc8c3d027e85117240abc4d197c",
+        "expected": [
+          355
+        ],
+        "decoded_pcm_sha256": "17defb2756148e0ebcd450562a5225ab97d6ed836bf729ea60b13d24966dc164"
+      },
+      {
+        "filename": "2-70344-A-33.wav",
+        "fold": "2",
+        "target": "33",
+        "category": "door_wood_creaks",
+        "esc10": "False",
+        "src_file": "70344",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-70344-A-33.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-70344-A-33.wav",
+        "sha256": "92265676ae4fc90fc3d48d4a7d90f0f839b0374772262ebd5e3bdadecfa38066",
+        "git_blob_sha1": "a4f715bfdca0370e30f28cdc59809d316edcb5b6",
+        "expected": [
+          355
+        ],
+        "decoded_pcm_sha256": "0e1ad5a48188ff6cd21089a5e5c8bbd099e91301c01a94d48888d883cb145aac"
+      },
+      {
+        "filename": "2-106072-A-36.wav",
+        "fold": "2",
+        "target": "36",
+        "category": "vacuum_cleaner",
+        "esc10": "False",
+        "src_file": "106072",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-106072-A-36.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-106072-A-36.wav",
+        "sha256": "48d6c73a9f124f3d9454d1c93bbd91e088c96e7cc88352419bdad3f73ba499cd",
+        "git_blob_sha1": "1253c720eb6517419280cb7a018dfdf4d0fbba84",
+        "expected": [
+          371
+        ],
+        "decoded_pcm_sha256": "e75e9003b2fd7e34da68f81e1e43ff295d48246e987b8842be0975923fdde9f0"
+      },
+      {
+        "filename": "2-106073-A-36.wav",
+        "fold": "2",
+        "target": "36",
+        "category": "vacuum_cleaner",
+        "esc10": "False",
+        "src_file": "106073",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-106073-A-36.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-106073-A-36.wav",
+        "sha256": "a578d3c4f74bc96341a041e63e8c3190b2c94d3ec3a306f4b7ac8fbe7e84c828",
+        "git_blob_sha1": "3a4a2f8a8a11805eaf60118fed335c7ce24f581e",
+        "expected": [
+          371
+        ],
+        "decoded_pcm_sha256": "26c6d3a0c2083e7ea0eb91ef48b34f2751ec1cd29401c5217a0831a772c4fa6f"
+      },
+      {
+        "filename": "2-102435-A-37.wav",
+        "fold": "2",
+        "target": "37",
+        "category": "clock_alarm",
+        "esc10": "False",
+        "src_file": "102435",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-102435-A-37.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-102435-A-37.wav",
+        "sha256": "6917ce398c3cb7cb426c65224f59e63794eeabd732ad2f399c23f5b091bbcd12",
+        "git_blob_sha1": "ba0a3b15a7203264f051ea9a7fee736f5308f33c",
+        "expected": [
+          389
+        ],
+        "decoded_pcm_sha256": "5f240355332f5ca88a0f2cf1db5e303a261645666adff244a39fdf8b94c61723"
+      },
+      {
+        "filename": "2-104475-A-37.wav",
+        "fold": "2",
+        "target": "37",
+        "category": "clock_alarm",
+        "esc10": "False",
+        "src_file": "104475",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-104475-A-37.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-104475-A-37.wav",
+        "sha256": "3b2f085ba02fd9a1070e28f42ba5c132bde45be96753349258f566bb24172d69",
+        "git_blob_sha1": "c3e410b2e4d4ced6a94416f27d5eab6d88a532ce",
+        "expected": [
+          389
+        ],
+        "decoded_pcm_sha256": "5c4ee27f76eb5f97e06952dc2fa7476ce8d496993c6ec88bd393e04b87c7c719"
+      },
+      {
+        "filename": "2-119748-A-38.wav",
+        "fold": "2",
+        "target": "38",
+        "category": "clock_tick",
+        "esc10": "True",
+        "src_file": "119748",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-119748-A-38.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-119748-A-38.wav",
+        "sha256": "7bb645903e539845643c4162d619f51b3648307fbe1966b19d15f01ceb8ecde5",
+        "git_blob_sha1": "df5cab40c9cee24bb6a10568cbfde67a0038b744",
+        "expected": [
+          400,
+          401,
+          402
+        ],
+        "decoded_pcm_sha256": "2aa891e5058eb1371de07c01c2b370aea4d0afcb96fbd2a3ed581998f89cbc56"
+      },
+      {
+        "filename": "2-127108-A-38.wav",
+        "fold": "2",
+        "target": "38",
+        "category": "clock_tick",
+        "esc10": "True",
+        "src_file": "127108",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-127108-A-38.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-127108-A-38.wav",
+        "sha256": "23f4cb882b12e8da2ab06a9b8f2f58affb715007b1846d6a041b0717aeb04ec0",
+        "git_blob_sha1": "ab68bf24c4bb36483f9516ffd1b6c9b42d2ffa22",
+        "expected": [
+          400,
+          401,
+          402
+        ],
+        "decoded_pcm_sha256": "384379d114563f87fcf6d65826c3cac4542cf6c92b3e6655c602e779fe35d989"
+      },
+      {
+        "filename": "2-106881-A-39.wav",
+        "fold": "2",
+        "target": "39",
+        "category": "glass_breaking",
+        "esc10": "False",
+        "src_file": "106881",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-106881-A-39.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-106881-A-39.wav",
+        "sha256": "e54a661c1fff8150b7c34d54da1686a18eaeaaf454394b866a251ceb68e3f886",
+        "git_blob_sha1": "60200ffeaa8a29c3f2a07f40f9c55865b3c97309",
+        "expected": [
+          437
+        ],
+        "decoded_pcm_sha256": "1f3f4add438c0be02239ad9bfb8ab6924af39cc28cbbc83b51a018cba79e5f3d"
+      },
+      {
+        "filename": "2-112213-A-39.wav",
+        "fold": "2",
+        "target": "39",
+        "category": "glass_breaking",
+        "esc10": "False",
+        "src_file": "112213",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\calibration-fold2\\2-112213-A-39.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-112213-A-39.wav",
+        "sha256": "a6b60fb2268d7f0ceda0ff6f798d2d51b4ceb08218b3ac5ca91980a42d9c706b",
+        "git_blob_sha1": "1106ef0b32d450eaead3d76b82363235aa01b7bf",
+        "expected": [
+          437
+        ],
+        "decoded_pcm_sha256": "6738093ab9a334e0e9181c70860429552bb5a3c1f5cc986b21f2271b9b529cb2"
+      }
+    ],
+    "validation": [
+      {
+        "filename": "3-136288-A-0.wav",
+        "fold": "3",
+        "target": "0",
+        "category": "dog",
+        "esc10": "True",
+        "src_file": "136288",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-136288-A-0.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-136288-A-0.wav",
+        "sha256": "8293b4fe3c40cf9bbe243fa27d153bbef86217f855e4295e89f41411267c9f8d",
+        "git_blob_sha1": "d30939bb52969e221d736bd7d228d01779a1e062",
+        "expected": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "decoded_pcm_sha256": "60e2b06d57a3a31203ba4718f8cb8d410ef04346682ffdb72ddbbaec5e84f2c2"
+      },
+      {
+        "filename": "3-146964-A-5.wav",
+        "fold": "3",
+        "target": "5",
+        "category": "cat",
+        "esc10": "False",
+        "src_file": "146964",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-146964-A-5.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-146964-A-5.wav",
+        "sha256": "75cb3eeb2419bd4bbcf43cfa5a94d1c5d2c25f48baf00cdf65bfb9f86d186b14",
+        "git_blob_sha1": "b2100177198321771f88b5691692fe11b1946b9a",
+        "expected": [
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "decoded_pcm_sha256": "cf25e06bddcb36294f67ffa870a13b4c9fc08c7159642bffdf62074444d80a0e"
+      },
+      {
+        "filename": "3-156907-A-15.wav",
+        "fold": "3",
+        "target": "15",
+        "category": "water_drops",
+        "esc10": "False",
+        "src_file": "156907",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-156907-A-15.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-156907-A-15.wav",
+        "sha256": "713f2d9acc4ea229c8cc0687e7d3b6282d21f861dedc96ced65cbb2389b0ad7c",
+        "git_blob_sha1": "56d925aeff850deb73959a9b3e61dd0cc2857949",
+        "expected": [
+          442
+        ],
+        "decoded_pcm_sha256": "4495bc109f088ddc5cd035a293547aa0f56914dbe758b63e30addf787b8b302c"
+      },
+      {
+        "filename": "3-108451-A-17.wav",
+        "fold": "3",
+        "target": "17",
+        "category": "pouring_water",
+        "esc10": "False",
+        "src_file": "108451",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-108451-A-17.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-108451-A-17.wav",
+        "sha256": "b03020a9662624137b529ea76eb7f5074ca4fd906e1526b747b0ec305988cda1",
+        "git_blob_sha1": "7dfbab7e879adeff0c68c406170dbc5cda78f03a",
+        "expected": [
+          443,
+          444
+        ],
+        "decoded_pcm_sha256": "bcbda79f0c51530bb8d600863812792680970da25d12380ab63eb94bb7ccd524"
+      },
+      {
+        "filename": "3-100018-A-18.wav",
+        "fold": "3",
+        "target": "18",
+        "category": "toilet_flush",
+        "esc10": "False",
+        "src_file": "100018",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-100018-A-18.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-100018-A-18.wav",
+        "sha256": "d234d3dfce197182b5b97291a262eb59bd1da646e279ad1ae45c3f351b032b41",
+        "git_blob_sha1": "d4cf41791fe33e85d7e990e2f6aeb1056c3ddb11",
+        "expected": [
+          368
+        ],
+        "decoded_pcm_sha256": "6b2a3f4908e50fb5b86008597d12b5121993400be3b5f18bd010507f8c639bef"
+      },
+      {
+        "filename": "3-151080-A-20.wav",
+        "fold": "3",
+        "target": "20",
+        "category": "crying_baby",
+        "esc10": "True",
+        "src_file": "151080",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-151080-A-20.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-151080-A-20.wav",
+        "sha256": "e673e80074c99c9a8426ff708ca40d5f7a146605cf7b1625532276a7b95fd801",
+        "git_blob_sha1": "165d7fc846545992f185201ad71d523f3a362fd3",
+        "expected": [
+          20
+        ],
+        "decoded_pcm_sha256": "489f1b6067fe9fe5e402dd1a5dbeea0791708a9c5a8286dc101d320693686276"
+      },
+      {
+        "filename": "3-141684-A-21.wav",
+        "fold": "3",
+        "target": "21",
+        "category": "sneezing",
+        "esc10": "True",
+        "src_file": "141684",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-141684-A-21.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-141684-A-21.wav",
+        "sha256": "6046ae5559d7ce126b25406ff8538214d66c73c77ba15cd9ecb4849513dd3d87",
+        "git_blob_sha1": "bf54c41bc8724fade5e4e818d79d32e2a88749fb",
+        "expected": [
+          44
+        ],
+        "decoded_pcm_sha256": "7196cd9df4d963036da55584182803cb773baa92ab9d54f4f13e41146770232f"
+      },
+      {
+        "filename": "3-130330-A-22.wav",
+        "fold": "3",
+        "target": "22",
+        "category": "clapping",
+        "esc10": "False",
+        "src_file": "130330",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-130330-A-22.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-130330-A-22.wav",
+        "sha256": "2b08bf04f38ce08b05f00ab62eeccb5b8dd1996020ade19a1e8e8505783340b5",
+        "git_blob_sha1": "46116b1f3e9bdd6f74aef8dd9a7c88d09da49c18",
+        "expected": [
+          58
+        ],
+        "decoded_pcm_sha256": "7bc369a6aca5eea687ff183ba57ceae7b25c7e4c93ef367b9a31d5f9c202de43"
+      },
+      {
+        "filename": "3-108160-A-23.wav",
+        "fold": "3",
+        "target": "23",
+        "category": "breathing",
+        "esc10": "False",
+        "src_file": "108160",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-108160-A-23.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-108160-A-23.wav",
+        "sha256": "ac2f39f46311814f3679cde364547ba2ae2c99007f608e73290456af72ac0871",
+        "git_blob_sha1": "331119ab4024ea9a0660fe9c26663f4cf1fea15d",
+        "expected": [
+          36
+        ],
+        "decoded_pcm_sha256": "384caa8d8eb895fad7e7a998291ec218109d624daaafbd8b119b220a32ddf3f3"
+      },
+      {
+        "filename": "3-125418-A-24.wav",
+        "fold": "3",
+        "target": "24",
+        "category": "coughing",
+        "esc10": "False",
+        "src_file": "125418",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-125418-A-24.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-125418-A-24.wav",
+        "sha256": "120275342f1cd23c1ace8f4c334dd7673b727821f9bdd9c710baff75c61123b4",
+        "git_blob_sha1": "9afbff882787ca003898c25f83d2357b1eb5cc05",
+        "expected": [
+          42
+        ],
+        "decoded_pcm_sha256": "9d3f00ead8342c75b226135db96492ee1eaeff0953080f2e2d65b070d98ea990"
+      },
+      {
+        "filename": "3-103597-A-25.wav",
+        "fold": "3",
+        "target": "25",
+        "category": "footsteps",
+        "esc10": "False",
+        "src_file": "103597",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-103597-A-25.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-103597-A-25.wav",
+        "sha256": "4d1fca3296291bcb12ca41ebf0a1f7edb2e2c8213cc04d61e8ebb62b98bf5638",
+        "git_blob_sha1": "25d798c31dc4923f45903c184065a367f14288d5",
+        "expected": [
+          48
+        ],
+        "decoded_pcm_sha256": "1fe60e38b9544ea1fab99d5afc558e6d1ccb45bc77de19fd3f04cec29fc64313"
+      },
+      {
+        "filename": "3-107123-A-26.wav",
+        "fold": "3",
+        "target": "26",
+        "category": "laughing",
+        "esc10": "False",
+        "src_file": "107123",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-107123-A-26.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-107123-A-26.wav",
+        "sha256": "9b6a405f45bad8af59b0c17aacbda14dc6162b434345353adaf28cd182334d0d",
+        "git_blob_sha1": "e51564c8c1d47de7898d110dece1848f4d89a267",
+        "expected": [
+          13
+        ],
+        "decoded_pcm_sha256": "5f07259e5144fbe37355b254dc95599b6cc4b290d9aa53bc320f92a92db517e0"
+      },
+      {
+        "filename": "3-100024-A-27.wav",
+        "fold": "3",
+        "target": "27",
+        "category": "brushing_teeth",
+        "esc10": "False",
+        "src_file": "100024",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-100024-A-27.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-100024-A-27.wav",
+        "sha256": "dbf2eb4ef849fb9c67fa6bdd3b87173f7cfe323993d13c030049cd32bd6cbd5b",
+        "git_blob_sha1": "12dec3750eb2ce7802579ee67461582547b67e23",
+        "expected": [
+          369,
+          370
+        ],
+        "decoded_pcm_sha256": "d176b9daf2f21f025df8f7f692db53bc1f4adbf6a00cab76fc094109557802da"
+      },
+      {
+        "filename": "3-144510-A-30.wav",
+        "fold": "3",
+        "target": "30",
+        "category": "door_wood_knock",
+        "esc10": "False",
+        "src_file": "144510",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-144510-A-30.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-144510-A-30.wav",
+        "sha256": "c7fbb4cbda9d1f2950bf205212115a372b840382228c3baeb6451ae83366ee34",
+        "git_blob_sha1": "f11da5242b3be24bd86bfc4eb8d20b387ce6b18c",
+        "expected": [
+          353
+        ],
+        "decoded_pcm_sha256": "f8a0af4bb0a0f4d463bc253f9bc889a8dd4f8d800e351e1275b97a74a5b1d374"
+      },
+      {
+        "filename": "3-125548-A-32.wav",
+        "fold": "3",
+        "target": "32",
+        "category": "keyboard_typing",
+        "esc10": "False",
+        "src_file": "125548",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-125548-A-32.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-125548-A-32.wav",
+        "sha256": "786c0ab915c44c716dd70971fc8f80f0cc501164423095e3e5c97929b3796f7d",
+        "git_blob_sha1": "f997b05406091a10ee63eec449db418c8db896b2",
+        "expected": [
+          378,
+          380
+        ],
+        "decoded_pcm_sha256": "4bd5b49134cf86c49a49803d6a1340b18c1ebe31c73ff664ffeae2d07db94224"
+      },
+      {
+        "filename": "3-101381-A-33.wav",
+        "fold": "3",
+        "target": "33",
+        "category": "door_wood_creaks",
+        "esc10": "False",
+        "src_file": "101381",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-101381-A-33.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-101381-A-33.wav",
+        "sha256": "426f8e0f4be9ecf0cb1c90ba93a32d8326b7a9f310d4e40922927984cec4d021",
+        "git_blob_sha1": "b561f1d6542ad00691a1c4467c5d076d5c70aa71",
+        "expected": [
+          355
+        ],
+        "decoded_pcm_sha256": "e21d2debd12c56939c77c60cfb97a2df2432c38e730a0f235585f77b43ece077"
+      },
+      {
+        "filename": "3-152020-A-36.wav",
+        "fold": "3",
+        "target": "36",
+        "category": "vacuum_cleaner",
+        "esc10": "False",
+        "src_file": "152020",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-152020-A-36.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-152020-A-36.wav",
+        "sha256": "7ddbf7a38dc48773279a392aa8914c313481422b21ccbb221bb2f8321f39f06c",
+        "git_blob_sha1": "c0bf222e37282e956277726205456652c0e10fad",
+        "expected": [
+          371
+        ],
+        "decoded_pcm_sha256": "c9c31d94778e9789f42e7fadc4a030fbe7d4e2c6caaa202f13ca8c2a99ee86ea"
+      },
+      {
+        "filename": "3-117793-A-37.wav",
+        "fold": "3",
+        "target": "37",
+        "category": "clock_alarm",
+        "esc10": "False",
+        "src_file": "117793",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-117793-A-37.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-117793-A-37.wav",
+        "sha256": "403a522c137b94195bdf3d9175aa3432a76018e41fd049f74cbd6da900f38cd4",
+        "git_blob_sha1": "9c34c6da29091e11fff80d6d3279757d2704b0eb",
+        "expected": [
+          389
+        ],
+        "decoded_pcm_sha256": "c15a29a9d00178f22d24838991716b5c33c4a637be285c3013a1a34213c4c4c1"
+      },
+      {
+        "filename": "3-142593-A-38.wav",
+        "fold": "3",
+        "target": "38",
+        "category": "clock_tick",
+        "esc10": "True",
+        "src_file": "142593",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-142593-A-38.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-142593-A-38.wav",
+        "sha256": "8eb0915dab65e09fd489c3ccac93e620892cb795abe4b16e7a103c5bbc92446b",
+        "git_blob_sha1": "766b6a8ea252be7f8454fc0bfce21dc1a879840e",
+        "expected": [
+          400,
+          401,
+          402
+        ],
+        "decoded_pcm_sha256": "7fab3e2bdd63c490161e804a62ba02875197f7ec9535c5a6864ee9ac093400be"
+      },
+      {
+        "filename": "3-203371-A-39.wav",
+        "fold": "3",
+        "target": "39",
+        "category": "glass_breaking",
+        "esc10": "False",
+        "src_file": "203371",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold3\\3-203371-A-39.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-203371-A-39.wav",
+        "sha256": "60a600ff3e1ac00b41c60b0e3979ee8b1b46ebfcbc370523389094e4fbda415b",
+        "git_blob_sha1": "28e217ea85414a57e05e48575edfebdcf4ec7f74",
+        "expected": [
+          437
+        ],
+        "decoded_pcm_sha256": "852ee8b7ac0f652973cff89ea2db57592d44cb4edf1518c4aa75a66462e8d379"
+      }
+    ],
+    "test": [
+      {
+        "filename": "4-182395-A-0.wav",
+        "fold": "4",
+        "target": "0",
+        "category": "dog",
+        "esc10": "True",
+        "src_file": "182395",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-182395-A-0.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-182395-A-0.wav",
+        "sha256": "c249bcb8ef81d12516ad17c8a77f88c01952cdf70b9413732af5fb8b803f9c7d",
+        "git_blob_sha1": "ab0dd81ce1598053f846dc728d8c72c514cb2a36",
+        "expected": [
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ],
+        "decoded_pcm_sha256": "b46330bd1e6b2d387eb4ce84c20021449edc9bb3747341b0743f2378ac1fdfb8"
+      },
+      {
+        "filename": "4-120160-A-5.wav",
+        "fold": "4",
+        "target": "5",
+        "category": "cat",
+        "esc10": "False",
+        "src_file": "120160",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-120160-A-5.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-120160-A-5.wav",
+        "sha256": "5828c0621dddd37ba88c08d99edb9c3860bf2e7f9c3b8adcc02f845bbf6e7211",
+        "git_blob_sha1": "0eaac7b954346af364420795a5228ec5ae55c212",
+        "expected": [
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "decoded_pcm_sha256": "8e705581cbec06f6b4e021775ecede22d00b44cc0f0ea51355c822c46d515c9d"
+      },
+      {
+        "filename": "4-168155-A-15.wav",
+        "fold": "4",
+        "target": "15",
+        "category": "water_drops",
+        "esc10": "False",
+        "src_file": "168155",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-168155-A-15.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-168155-A-15.wav",
+        "sha256": "2cd2ad18953fa15ac00e34417479f1021d9f01afdfc193aeaa486c1a3473313e",
+        "git_blob_sha1": "354f1ae6558dcff3327601740a8351f3cde159ec",
+        "expected": [
+          442
+        ],
+        "decoded_pcm_sha256": "a2cb3fefc98a7c663991e35e959ed70a1dcb45bd98f11e2ed7c73f8db526d3ad"
+      },
+      {
+        "filename": "4-168868-A-17.wav",
+        "fold": "4",
+        "target": "17",
+        "category": "pouring_water",
+        "esc10": "False",
+        "src_file": "168868",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-168868-A-17.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-168868-A-17.wav",
+        "sha256": "e9d0e25a0565a8a9ebe5e26bf2c0dd65bded68eda8268cf24d7cfeb417c7c3e4",
+        "git_blob_sha1": "a35888fbe4a1670141bc69ea60cc606e3590029e",
+        "expected": [
+          443,
+          444
+        ],
+        "decoded_pcm_sha256": "6a2210385d5203e71ecd78d8c1a8888ee28fc586b3f7936bc3b50a1fb0bb401d"
+      },
+      {
+        "filename": "4-119720-A-18.wav",
+        "fold": "4",
+        "target": "18",
+        "category": "toilet_flush",
+        "esc10": "False",
+        "src_file": "119720",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-119720-A-18.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-119720-A-18.wav",
+        "sha256": "7ba566572f51a9c851f4853bc6206efa6483262af6b99f7e7f90f83dc05800f8",
+        "git_blob_sha1": "87021147f074db15574308176377aec31dafb302",
+        "expected": [
+          368
+        ],
+        "decoded_pcm_sha256": "dbadeb996a410104d66fc40683fbcac72b40823ae86754aa8e728bdbd3dc2f2e"
+      },
+      {
+        "filename": "4-167077-A-20.wav",
+        "fold": "4",
+        "target": "20",
+        "category": "crying_baby",
+        "esc10": "True",
+        "src_file": "167077",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-167077-A-20.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-167077-A-20.wav",
+        "sha256": "43a894a23a4a1bed053e2ca040f7029a5d9029269173d8bac1c650c52c03e937",
+        "git_blob_sha1": "4c032e3d903c76b3d99c4c892eba2cd0ea920abb",
+        "expected": [
+          20
+        ],
+        "decoded_pcm_sha256": "0db22aeba1edb9ee46fb6dd2310c51afeeebc6f94ba93fab55b37dff705d3fdb"
+      },
+      {
+        "filename": "4-156843-A-21.wav",
+        "fold": "4",
+        "target": "21",
+        "category": "sneezing",
+        "esc10": "True",
+        "src_file": "156843",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-156843-A-21.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-156843-A-21.wav",
+        "sha256": "915d649c4fbc6df93b6b6a94f45732e02e4a15728531ac114f867c969e989cbd",
+        "git_blob_sha1": "29a72498e0a6be21f1e94aa8d3e587f3c66b5203",
+        "expected": [
+          44
+        ],
+        "decoded_pcm_sha256": "65ee84ef877c7ebf103ee8fe9c47875657c679a73c93ca8eba4827427f9abd75"
+      },
+      {
+        "filename": "4-189828-A-22.wav",
+        "fold": "4",
+        "target": "22",
+        "category": "clapping",
+        "esc10": "False",
+        "src_file": "189828",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-189828-A-22.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-189828-A-22.wav",
+        "sha256": "13a9c47cba0d2dab78358fa78a6ffe10d7fd209b94b4f062b260dd7ea1b67243",
+        "git_blob_sha1": "8a0b66d3fa2d5cfba380ff6980ef6dffb13fb132",
+        "expected": [
+          58
+        ],
+        "decoded_pcm_sha256": "22c07d65377e482c3997045beb2773a7e206ccce24a8dbdb2d89d7ac678fc7c0"
+      },
+      {
+        "filename": "4-171706-A-23.wav",
+        "fold": "4",
+        "target": "23",
+        "category": "breathing",
+        "esc10": "False",
+        "src_file": "171706",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-171706-A-23.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-171706-A-23.wav",
+        "sha256": "ee25fd0604d283d805076c3a5a0bbe807a8db5754bf19d0ed48e5d036d9ef646",
+        "git_blob_sha1": "c2abbbdc5df0aa2248f4e5e1bf17436f3740d3b4",
+        "expected": [
+          36
+        ],
+        "decoded_pcm_sha256": "b248d830f9c407f98b68bc87d9edc6c4f52664996cc522ad4882277ebe4dd546"
+      },
+      {
+        "filename": "4-152995-A-24.wav",
+        "fold": "4",
+        "target": "24",
+        "category": "coughing",
+        "esc10": "False",
+        "src_file": "152995",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-152995-A-24.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-152995-A-24.wav",
+        "sha256": "ca9a065e5c3c2427954a9d4fb74dff3891ce63e9bda66878e19448237e194e71",
+        "git_blob_sha1": "55c785b2e19ec4eaf185d5bc97c769d38e8322ce",
+        "expected": [
+          42
+        ],
+        "decoded_pcm_sha256": "9444d3e2b680897afec2ea54a0a2861f4b0cd58208f4c9cad153e268159cf823"
+      },
+      {
+        "filename": "4-117627-A-25.wav",
+        "fold": "4",
+        "target": "25",
+        "category": "footsteps",
+        "esc10": "False",
+        "src_file": "117627",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-117627-A-25.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-117627-A-25.wav",
+        "sha256": "bee53dc6ab282257b4a70a852d6235104ec74bdb380f0a83b706f1ab88b356ca",
+        "git_blob_sha1": "e925610724a961bac98fb756225abb4e7072c0bf",
+        "expected": [
+          48
+        ],
+        "decoded_pcm_sha256": "dfd07aac418fbc032ca0651dcbd183d7acade4366d4b374a1604b926d24d623e"
+      },
+      {
+        "filename": "4-132803-A-26.wav",
+        "fold": "4",
+        "target": "26",
+        "category": "laughing",
+        "esc10": "False",
+        "src_file": "132803",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-132803-A-26.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-132803-A-26.wav",
+        "sha256": "de5e596027c88e0e27334e4dfeb024238bc0b6028dba0f96c764017e534e8233",
+        "git_blob_sha1": "99ba534cc406e74209069629349bebfe3fb34a17",
+        "expected": [
+          13
+        ],
+        "decoded_pcm_sha256": "b532e279faab8dec047a809ab8c57c39113cb276318ff12999605b25eeae2681"
+      },
+      {
+        "filename": "4-144468-A-27.wav",
+        "fold": "4",
+        "target": "27",
+        "category": "brushing_teeth",
+        "esc10": "False",
+        "src_file": "144468",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-144468-A-27.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-144468-A-27.wav",
+        "sha256": "8b5c7835867b138b517ca6a94d8cdde57469cce6c8ed6fde731921aef31c9ef6",
+        "git_blob_sha1": "8bbf3612f08db02ad9f79785c91200c3148cc5d6",
+        "expected": [
+          369,
+          370
+        ],
+        "decoded_pcm_sha256": "a04fe2e7e8c8f565a2eaf556b5364bbe16ab2da3af3e4470a182b01e7ccb76a1"
+      },
+      {
+        "filename": "4-182034-A-30.wav",
+        "fold": "4",
+        "target": "30",
+        "category": "door_wood_knock",
+        "esc10": "False",
+        "src_file": "182034",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-182034-A-30.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-182034-A-30.wav",
+        "sha256": "8548390103bfa9097087ea552b42e6b493697f9fbe0b9d78a1aefdbf8b18219f",
+        "git_blob_sha1": "9aecfca45418f43d0582a319ca8165808b4c2d82",
+        "expected": [
+          353
+        ],
+        "decoded_pcm_sha256": "374ce7f55bdea1ab7189dae7bee44d5e6468c197a5c8c9a37da26bb4b76d08bc"
+      },
+      {
+        "filename": "4-158653-A-32.wav",
+        "fold": "4",
+        "target": "32",
+        "category": "keyboard_typing",
+        "esc10": "False",
+        "src_file": "158653",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-158653-A-32.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-158653-A-32.wav",
+        "sha256": "125691734898f9db80100600cb63a65203ac0948b4a234e136f0e369bffe3b6b",
+        "git_blob_sha1": "ecb049e5a529ad71bb4ae68aea15f80a9368b9fc",
+        "expected": [
+          378,
+          380
+        ],
+        "decoded_pcm_sha256": "6701520e711262c7680a56ba27c7eec3f684afe1762c140c54eb75b6203d94f4"
+      },
+      {
+        "filename": "4-107117-A-33.wav",
+        "fold": "4",
+        "target": "33",
+        "category": "door_wood_creaks",
+        "esc10": "False",
+        "src_file": "107117",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-107117-A-33.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-107117-A-33.wav",
+        "sha256": "d6a08ce8c51ecfa83c89bac9741e0af29f245230cbb60141a275f3464e6e521b",
+        "git_blob_sha1": "cebb674d89922e621d05c29c324a97580ea0a19e",
+        "expected": [
+          355
+        ],
+        "decoded_pcm_sha256": "0f5d23a8c54a988955d11f948d7d4e5541fe6b1b8d641b0d789f2eceaf105a3a"
+      },
+      {
+        "filename": "4-146200-A-36.wav",
+        "fold": "4",
+        "target": "36",
+        "category": "vacuum_cleaner",
+        "esc10": "False",
+        "src_file": "146200",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-146200-A-36.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-146200-A-36.wav",
+        "sha256": "41db87e753f13f238ba7f8ffca60421d08f8ab3e315c4d79f0557caed80ee9d8",
+        "git_blob_sha1": "8f45b5dd557ea0d70521de16197b891517fbbe42",
+        "expected": [
+          371
+        ],
+        "decoded_pcm_sha256": "88ca1bb922f5d2bcac9ad0186f04f4fc046370bf67ba9a9594d861e69b7e09e0"
+      },
+      {
+        "filename": "4-151242-A-37.wav",
+        "fold": "4",
+        "target": "37",
+        "category": "clock_alarm",
+        "esc10": "False",
+        "src_file": "151242",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-151242-A-37.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-151242-A-37.wav",
+        "sha256": "c83789199d3a2794323f9151cae42fa478b7ae408a624f483399316bd44cf899",
+        "git_blob_sha1": "0325f776e8de3ece0718d50e16f2d3c29bc960cd",
+        "expected": [
+          389
+        ],
+        "decoded_pcm_sha256": "cdef3900bf358c2e200b2ae419a4d7fc1a4ae57585c9b77f922794a03be4c89a"
+      },
+      {
+        "filename": "4-175945-A-38.wav",
+        "fold": "4",
+        "target": "38",
+        "category": "clock_tick",
+        "esc10": "True",
+        "src_file": "175945",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-175945-A-38.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-175945-A-38.wav",
+        "sha256": "e21894f4cd41eeb1423fe7d6eadda4dfd32cbd686c639bbadbf3ab3bbb90bc28",
+        "git_blob_sha1": "c48c517b475243d24c3c367a10180a0f2bb3eaa6",
+        "expected": [
+          400,
+          401,
+          402
+        ],
+        "decoded_pcm_sha256": "66880e7abcc559cf087543fd3ff9e5a72ed0b7da311fc67db4b900f57ea99fe4"
+      },
+      {
+        "filename": "4-204115-A-39.wav",
+        "fold": "4",
+        "target": "39",
+        "category": "glass_breaking",
+        "esc10": "False",
+        "src_file": "204115",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\holdout-fold4\\4-204115-A-39.wav",
+        "dataset": "ESC-50",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-204115-A-39.wav",
+        "sha256": "3d4a520122727b384d55738c254f33103e1eee73152f4c45893736089915eff9",
+        "git_blob_sha1": "84ff1d43bb4e73c1f8ab12624e2473e927a4eb2f",
+        "expected": [
+          437
+        ],
+        "decoded_pcm_sha256": "68c7222e020615109d364e35d4348afd15776e83e630fbb54747865b1cc77bde"
+      }
+    ],
+    "forgetting_guard": [
+      {
+        "dataset": "FSD50K",
+        "src_file": "421",
+        "filename": "421.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\421.wav",
+        "sha256": "6f5dc9d02eaef81715999dc9159fed21f784e3c9cad398274c528511a7545c84",
+        "expected": [
+          167,
+          166,
+          156,
+          133,
+          132
+        ],
+        "category": "Hi-hat,Cymbal,Percussion,Musical_instrument,Music",
+        "uploader": "TicTacShutUp",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "5ac29c06a3b1fcf3b6ca21acc0c4071fc4614b86a3b211c894e6da7a4fbcfc15"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "541",
+        "filename": "541.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\541.wav",
+        "sha256": "57e52453158b3bbde4657d5c483a24adf032a646ddf855bcf05a60bf32e5c190",
+        "expected": [
+          170,
+          156,
+          133,
+          132
+        ],
+        "category": "Rattle_(instrument),Percussion,Musical_instrument,Music",
+        "uploader": "james.brody",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "89afcd270e112bbffe9004c137454b70fe9eeedb4ff33bc0e0aed5e0a7b40506"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "639",
+        "filename": "639.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\639.wav",
+        "sha256": "2637513ffafbae9b74da216e10b4b4dd99d966165db89284ce9da38593727cfa",
+        "expected": [
+          190,
+          133,
+          132
+        ],
+        "category": "Wind_instrument_and_woodwind_instrument,Musical_instrument,Music",
+        "uploader": "memexikon",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "a7f233aac1c78979f33f66e076920c7d11c0f7d8b39737d03a7cf56ee93c49c4"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "754",
+        "filename": "754.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\754.wav",
+        "sha256": "712f4b85ee9c9a395da4fe3f26be206a510f6368f13b96110f472ca0e4fb8dbd",
+        "expected": [
+          184,
+          133,
+          132
+        ],
+        "category": "Bowed_string_instrument,Musical_instrument,Music",
+        "uploader": "elmomo",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "f1c907738daa1e4dcde6e8e156f0f9962c4176997e53330d7ea9d10b0453cb11"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "1255",
+        "filename": "1255.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\1255.wav",
+        "sha256": "8e381ee337fe3a285868ec851ddeeedadb72a2651ea1be0a2351a32ed69e9212",
+        "expected": [
+          453
+        ],
+        "category": "Whoosh_and_swoosh_and_swish",
+        "uploader": "Anton",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "7b29228de8f7b79ea71fb2f384acb000f103b8121de4b77c6c3690a71bf1d38b"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "2139",
+        "filename": "2139.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\2139.wav",
+        "sha256": "43c71628be6d723c8428f50a5ef89db6316d169cec40cbded3a1a961a6689505",
+        "expected": [
+          358,
+          436,
+          435
+        ],
+        "category": "Dishes_and_pots_and_pans,Chink_and_clink,Domestic_sounds_and_home_sounds,Glass",
+        "uploader": "smallsushi",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "1bc1274afaf312a277a91fb24430e4f2603f248c12d186783c52419646dc1354"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "2631",
+        "filename": "2631.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\2631.wav",
+        "sha256": "6970f8f5d9c45cf562cd305b2886ee654d7146278afee9aa129860f8f03505a8",
+        "expected": [
+          203,
+          133,
+          132
+        ],
+        "category": "Harmonica,Musical_instrument,Music",
+        "uploader": "TexasMusicForge",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "27a7da0a17e98a39833fcf6ff814bcf793c8cd5c3d761fbbce26c2dd7ae08f1d"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "2780",
+        "filename": "2780.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\2780.wav",
+        "sha256": "5f5f55ecbb1a06caffe77dd0623cbb851ba2dad760b71917d0f24849fa653e1b",
+        "expected": [
+          56
+        ],
+        "category": "Clapping,Hands",
+        "uploader": "indzin",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "c505967c7f29cb579e838999eeba3246c853e48393c98ab896bcc601626d5c29"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "2821",
+        "filename": "2821.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\2821.wav",
+        "sha256": "db3241136930ac4d8d13eb11c0e05ce0fa0fe22b54157f56c1aa12a25781f563",
+        "expected": [
+          5,
+          0
+        ],
+        "category": "Female_speech_and_woman_speaking,Speech_synthesizer,Speech,Human_voice",
+        "uploader": "NoiseCollector",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "a314c1119c7cd2e54461134baf8c85eefeb93e2a43a05c25f80034264db93d79"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "2833",
+        "filename": "2833.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\2833.wav",
+        "sha256": "2880a80b2e251ca3ecdecabf9178ad8d13b27126dcc9dba140ec585f0c977411",
+        "expected": [
+          107,
+          454,
+          106,
+          103,
+          67
+        ],
+        "category": "Bird_vocalization_and_bird_call_and_bird_song,Thump_and_thud,Bird,Wild_animals,Animal",
+        "uploader": "jascha",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "2a71cfc2188b49b777b14bb9851844d3b9a487525444cb5c1754ea80e9aa8fb4"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "2933",
+        "filename": "2933.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\2933.wav",
+        "sha256": "1e3d999015d71df9702ce5c6d25d074834407580aaaabd736a8d6d640b453ef8",
+        "expected": [
+          345,
+          301,
+          300,
+          294,
+          337
+        ],
+        "category": "Engine_starting,Car,Motor_vehicle_(road),Vehicle,Engine",
+        "uploader": "conny",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "fc3d6a43fe8bba47792ed277044090c59c7c29d6e77b6ddf41b5cf7e4399705f"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "3536",
+        "filename": "3536.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\3536.wav",
+        "sha256": "de22357870b1dc58ca01c8fa3bea94b0d1bf0e70b815368baad5afda3e09851b",
+        "expected": [
+          210,
+          133,
+          132
+        ],
+        "category": "Scratching_(performance_technique),Musical_instrument,Music",
+        "uploader": "luffy",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "4402c0950447a831eee093311ae6d4d66992b7729eac7505ff9707bf482cabfd"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "4251",
+        "filename": "4251.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\4251.wav",
+        "sha256": "aba4ec78cacc566dd8745e83714aed9d94f3a4742cfc2315bb199dad45dd313a",
+        "expected": [
+          194,
+          133,
+          132
+        ],
+        "category": "Harp,Musical_instrument,Music",
+        "uploader": "dobroide",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "5249b68356a31c50dd9ab224e6ef8f248abb32d7b8fefb917657834a8cc6118b"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "6483",
+        "filename": "6483.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\6483.wav",
+        "sha256": "78d4d29a9c53e9a0b4c6071d39f13b83d58abf3b5f0b0bcf986ad21ef3e6d1f8",
+        "expected": [
+          410,
+          398
+        ],
+        "category": "Camera,Mechanisms",
+        "uploader": "lauviss",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "58857c61bf6302e5616130372b546cca9a888c3e3211e75769edc9b576c32a96"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "7265",
+        "filename": "7265.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\7265.wav",
+        "sha256": "fce47d1e2c10602b23af492bd0def5b211763f0b131d1416abdbb0104aa6481e",
+        "expected": [
+          150,
+          147,
+          133,
+          132
+        ],
+        "category": "Organ,Keyboard_(musical),Musical_instrument,Music",
+        "uploader": "kingkrunk",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "c99b9e43096ea3b846ee998fa9d4d5cd0755cd8fc915ca47d317e18afd9764c8"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "7312",
+        "filename": "7312.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\7312.wav",
+        "sha256": "ef54d4267392dd64ee60ff7164294beada0bc244f6d72157b06c681b91c0d6cf",
+        "expected": [
+          277,
+          288,
+          282
+        ],
+        "category": "Wind,Ocean,Water",
+        "uploader": "peke",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "7d4a5a4923e1ad30fe57258f296b838e826d65bff03c3ba31db6730bd95fa0b2"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "7720",
+        "filename": "7720.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\7720.wav",
+        "sha256": "f38d58b33c79bb79473cf0fa686a7cbd7541e8cfbecdf065cfdee5b4704e80f8",
+        "expected": [
+          472
+        ],
+        "category": "Crushing",
+        "uploader": "DalomarGrimm",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "07de21b312ec9341aebf84a284f8661981552a024159691459d28ea772c92e1d"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "7722",
+        "filename": "7722.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\7722.wav",
+        "sha256": "aabdb326ebb83700be003e5766aed0b8e4f2b63cab43ca718daf5198ca328890",
+        "expected": [
+          320,
+          300,
+          294
+        ],
+        "category": "Motorcycle,Motor_vehicle_(road),Vehicle",
+        "uploader": "leiki",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "ce71b3b275ec14ffafb83f3a8530803c98af3d85000161b909f2566b8d9b2655"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "7883",
+        "filename": "7883.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\7883.wav",
+        "sha256": "d95a3a747b1d95ef9f3a74928d09ab8823cb9e8132639c733c73cb4bb27ca5c3",
+        "expected": [
+          157,
+          156,
+          133,
+          132
+        ],
+        "category": "Drum_kit,Percussion,Musical_instrument,Music",
+        "uploader": "DOCSURREAL",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "b00073968c639726787d6497462d85b1e31c771dfc206ff654dd51615dc15332"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "8381",
+        "filename": "8381.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\8381.wav",
+        "sha256": "5201c80f09c8b5bcc17f82935bb295c2efe23c1e6114ce79cdb07a5a591ddf75",
+        "expected": [
+          138,
+          135,
+          134,
+          133,
+          132
+        ],
+        "category": "Acoustic_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music",
+        "uploader": "SpeedY",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "446cb87efc5db8f5d691ccfd4207912cd2bc7f4b98035c7e7831dce26781dec5"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "9107",
+        "filename": "9107.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\9107.wav",
+        "sha256": "cdf6c4f5f3fa2b53720c3ee63d8412676a0eadcfd668f5e36129d8de565b9739",
+        "expected": [
+          68,
+          67
+        ],
+        "category": "Meow,Cat,Domestic_animals_and_pets,Animal",
+        "uploader": "sephinaopal",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "e2ece1034855cb4674d630fb5637a31c2d60cc6f3e30ad1696d6c8f26fcfb6d9"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "9201",
+        "filename": "9201.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\9201.wav",
+        "sha256": "14829549faab29be0507f8fd37951f2bb48829a71bc10e24c582fa08f5d60f53",
+        "expected": [
+          137,
+          135,
+          134,
+          133,
+          132
+        ],
+        "category": "Bass_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music",
+        "uploader": "harri",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "a5276a5d2631f00f01997d78f84ad0ea8978de6c506dec6ded417b60a28354de"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "9218",
+        "filename": "9218.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\9218.wav",
+        "sha256": "94cc21c4936c98de7dc9c30198fb9c89865f0db0a8600ecf62ef45cf0cfff130",
+        "expected": [
+          198,
+          195,
+          382,
+          335,
+          294
+        ],
+        "category": "Bicycle_bell,Bell,Alarm,Bicycle,Vehicle",
+        "uploader": "melack",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "38c0a9a5367219367260062380149c3c2a0bccde140e61b4ef8ddd620b689a52"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "9332",
+        "filename": "9332.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\9332.wav",
+        "sha256": "30c276fd476634da0327f6ac787ceefd4bafe21e5192eec53a4ee5e285b4f4f8",
+        "expected": [
+          289,
+          288,
+          282
+        ],
+        "category": "Waves_and_surf,Ocean,Water",
+        "uploader": "tigersound",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "e9375912cdedcafe4c05b7ae5ffaeb5a417631e71478688eac0d11e40a7c5194"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "9508",
+        "filename": "9508.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\9508.wav",
+        "sha256": "6f9052f2513f013aaa821c2e9e89e72d74581b3c980db7ef1fdda3307bc36665",
+        "expected": [
+          282,
+          439,
+          438
+        ],
+        "category": "Water,Splash_and_splatter,Liquid",
+        "uploader": "petenice",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "32601cf256cf8e48c03eea2560f07d36f911411622925c36e627816ce584ebc0"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "9704",
+        "filename": "9704.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\9704.wav",
+        "sha256": "92c9c8848444cb0aa0baae3d9a6740d5144b9e9034e95ac831bd670e6c9c5041",
+        "expected": [
+          11
+        ],
+        "category": "Screaming,Human_voice",
+        "uploader": "Lithe-Fider",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "e553ba2631b71320d529ce2e3905e5bf4b6e3f455e6b788a6b89bf51ba3ee3a8"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "10828",
+        "filename": "10828.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\10828.wav",
+        "sha256": "b0814c8be1a49acf12a4f3abeb10e67893c706305c34863503e6fa85770cc9fb",
+        "expected": [
+          182,
+          180,
+          133,
+          132
+        ],
+        "category": "Trumpet,Brass_instrument,Musical_instrument,Music",
+        "uploader": "batchku",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "50b621b4fc7c3e3aa571243ccdfc4ba092b7cbc5e000c501a245558c269a2050"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "11676",
+        "filename": "11676.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\11676.wav",
+        "sha256": "0eb6db6878384cacbab9889220b9bc44b1da8c8d8c2ebe606d7eab4e8a3dffb9",
+        "expected": [
+          159,
+          157,
+          156,
+          133,
+          132
+        ],
+        "category": "Drum,Drum_kit,Percussion,Musical_instrument,Music",
+        "uploader": "jks",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "96e87883d338cd9b4914b685696772fe4008b159ed6a97fd094f0fc8b8763d35"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "12500",
+        "filename": "12500.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\12500.wav",
+        "sha256": "40c65ab9421f9580c04b483c7318c1466a7c0b58459db7be5da485c09e233a80",
+        "expected": [
+          315,
+          300,
+          294
+        ],
+        "category": "Bus,Motor_vehicle_(road),Vehicle",
+        "uploader": "Koops",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "26d5ef245603e64d5c9e8043d95403deabc6052e24bbdf039dca7299ab455a2d"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "12712",
+        "filename": "12712.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\12712.wav",
+        "sha256": "1b4f8cbc998a1867a5849f3b54ca685b11c2262bcc0b55c963698626372a8e11",
+        "expected": [
+          12
+        ],
+        "category": "Whispering,Human_voice",
+        "uploader": "WIM",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "4fe5f61e35aa28960253b84c44796e4019cc8b69e45b32a3ce9eceae81ec4afd"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "13538",
+        "filename": "13538.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\13538.wav",
+        "sha256": "a500be0cdf2faaa445c8fb9340fa9ea4d1fdcdcb245e5a88717ed28571d39a88",
+        "expected": [
+          409,
+          398
+        ],
+        "category": "Printer,Mechanisms",
+        "uploader": "bjornredtail",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "b2aa20487a72a1662d25b3f7066f4a67afc7c9acbe13c59727acb2f98a101dea"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "14384",
+        "filename": "14384.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\14384.wav",
+        "sha256": "c1e77f9595bc69d9a2bb434e6267ca8f2c7700c22aacc6a0a077b835d4713317",
+        "expected": [
+          372
+        ],
+        "category": "Zipper_(clothing),Domestic_sounds_and_home_sounds",
+        "uploader": "ainals",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "d58cc7cf7c7e9b58a43cee2e93dd9cdd6f1dc4f76fa6a162683d4618fe355671"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "14640",
+        "filename": "14640.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\14640.wav",
+        "sha256": "b941f9e4115bf9ccfd5d9da3e2c6e4a1b4b0bc65070f8fc60b6ccd3fa7a2f6f7",
+        "expected": [
+          201,
+          200,
+          195
+        ],
+        "category": "Wind_chime,Chime,Bell",
+        "uploader": "psakion",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "fe61ef23ca946ecc78c3ddc9afc9cf22f3f5e8f070e5d147e692fa2bd6f98568"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "14742",
+        "filename": "14742.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\14742.wav",
+        "sha256": "ae3ed965863b46d2f69cddbfa7f995f4a5a8d5c6158b76bc6c62d8df3f4a1ad6",
+        "expected": [
+          426,
+          420
+        ],
+        "category": "Fireworks,Explosion",
+        "uploader": "Mr Sensible",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "ee767911b72f4582d313baf02f65a501f6b356d20716b325d306a51d972749d5"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "15288",
+        "filename": "15288.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\15288.wav",
+        "sha256": "651eb04d993a2f839db335e99386d151924a08b9465300b0d2d19801cf02a1a6",
+        "expected": [
+          18
+        ],
+        "category": "Chuckle_and_chortle,Laughter,Human_voice",
+        "uploader": "Ch0cchi",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "7cf6240a2c6fd7b2591cf5ae4c2e34e2eb837644ef0d08e8111a5995eda403a7"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "15314",
+        "filename": "15314.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\15314.wav",
+        "sha256": "25b35dea1c9d5d553f6cde79027e9373a8ed887f7d38bbc6b4dca72ee6ce9c2c",
+        "expected": [
+          160,
+          159,
+          156,
+          133,
+          132
+        ],
+        "category": "Snare_drum,Drum,Percussion,Musical_instrument,Music",
+        "uploader": "islandan",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "256da34182bf33b03a6c9d3a62b981c7450ef7e5c1d6c1f79a63ecc482898f57"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "15355",
+        "filename": "15355.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\15355.wav",
+        "sha256": "9e241bd00a92f1d3bafed9867423702a68d6d889c765a873aec72cf16845ea7a",
+        "expected": [
+          374
+        ],
+        "category": "Coin_(dropping),Domestic_sounds_and_home_sounds",
+        "uploader": "Melon",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "d1d459bce071bf400f261ed10b47043b5caa96cb82ab1a0ba7b43b63681fc596"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "15439",
+        "filename": "15439.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\15439.wav",
+        "sha256": "a0848e77346095c4f6a7e7b2d2625829375f49a12917c7912cfe7cac08244098",
+        "expected": [
+          141,
+          135,
+          134,
+          133,
+          132
+        ],
+        "category": "Strum,Guitar,Plucked_string_instrument,Musical_instrument,Music",
+        "uploader": "LG",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "ddc5ec8cc5b076c202566bdd05fa090df7bab133c5aaaeb1ab025dea25636b4d"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "16584",
+        "filename": "16584.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\16584.wav",
+        "sha256": "f73383dd290599770507c974426c75a7a75354a616a64ff072f860be500f7957",
+        "expected": [
+          450,
+          438
+        ],
+        "category": "Boiling,Liquid",
+        "uploader": "tedthetrumpet",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "ede01f7c629cf42d7199d08b1f12356c8b87280b665bc316786fd28ee6cd0ef9"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "17500",
+        "filename": "17500.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\17500.wav",
+        "sha256": "3a511edc9d1200b5c031e842590cb0bb658d10309c367c9036121c855493a627",
+        "expected": [
+          323,
+          322,
+          294
+        ],
+        "category": "Train,Rail_transport,Vehicle",
+        "uploader": "thefleshbecomesmykey",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "b8cd1cf51d282fd3fbc95036d512caa90ce044ed8c4fdf84bb43fd38adf95acd"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "17602",
+        "filename": "17602.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\17602.wav",
+        "sha256": "5903fcb919c8c92c9f2ecdaf8cf549c8e38178fe08a87138bd15cb0a5cf2f823",
+        "expected": [
+          6
+        ],
+        "category": "Human_group_actions,Shout,Human_voice",
+        "uploader": "acclivity",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "7d33eeaeb1d24de05377b89e1c64a2648e82b10756ace4ebc85c1badb46d9838"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "17909",
+        "filename": "17909.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\17909.wav",
+        "sha256": "41ab54871ef71c2e98f6212b1e75b8c4bd1e5417efcbdd87bd57905371c7a9c6",
+        "expected": [
+          81,
+          67
+        ],
+        "category": "Livestock_and_farm_animals_and_working_animals,Animal",
+        "uploader": "AlchemistJack",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "9538f9b9549a5d28323be578e57ad78a4038bc90dce51007fbe1393b82b65f9f"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "18025",
+        "filename": "18025.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\18025.wav",
+        "sha256": "9ef10ea9daa6d158afcdbfc5d84c07e06b5764cda0e309cdeba6be11f466a170",
+        "expected": [
+          310,
+          300,
+          294
+        ],
+        "category": "Truck,Motor_vehicle_(road),Vehicle",
+        "uploader": "billcanada",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "1f9304278f354339585685f7ba870436ed01dfe40969f4a6118534f19142d516"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "18350",
+        "filename": "18350.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\18350.wav",
+        "sha256": "756f5456cbcf3218725bf7e27b061af10290c932f8233e5729ab740a7fd79466",
+        "expected": [
+          136,
+          135,
+          134,
+          133,
+          132
+        ],
+        "category": "Electric_guitar,Guitar,Plucked_string_instrument,Musical_instrument,Music",
+        "uploader": "gadzooks",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "efb45708e5434ceeccb8a50c8d3bb2510eed83ae339e4af76f790ff4594711c0"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "18364",
+        "filename": "18364.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\18364.wav",
+        "sha256": "750a9d9f04add73e730bad4c805bde1f3888bb7a4c154db69a4a98cd7421be59",
+        "expected": [
+          64
+        ],
+        "category": "Crowd,Human_group_actions",
+        "uploader": "jasinski",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "9230e7e1c90d7e0fa4a0854b5999c82d44031ba2399703c6feb68d2ee1ce1341"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "18660",
+        "filename": "18660.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\18660.wav",
+        "sha256": "6e55bc660bcf7ebfde8c518e4cad8d2369198a145348a44f3e74aba010398217",
+        "expected": [
+          172,
+          156,
+          133,
+          132
+        ],
+        "category": "Gong,Percussion,Musical_instrument,Music",
+        "uploader": "cdrk",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "0e75e6d73a68c306ed8b56bea6e10a13818b54b1e6bf1c234bee4f263080ddd1"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "18665",
+        "filename": "18665.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\18665.wav",
+        "sha256": "8b4a950eb6d4b02c1973e9f9234a17032a52f0d88cb424e9241d64c597cbbc96",
+        "expected": [
+          62,
+          61
+        ],
+        "category": "Applause,Cheering,Human_group_actions",
+        "uploader": "Halleck",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "850d20f0669113f9933ae4b95f92477c6ae844ccd811b3e36ddf31e3751f1ac0"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "18781",
+        "filename": "18781.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\18781.wav",
+        "sha256": "8a7aa0b66c7b5b8c92d69e0ee11c2d06138b58edc348a59564e7bdb7a9a687ee",
+        "expected": [
+          127,
+          103,
+          67
+        ],
+        "category": "Frog,Wild_animals,Animal",
+        "uploader": "barredowl",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "9e021684d266e0af090eb73c8db883e214c08269d685c3c2f885edbf52c3019b"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "20212",
+        "filename": "20212.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\20212.wav",
+        "sha256": "e059829bf7b9a7b6fae3fcff6bc7690c7a6abd5bccb377102ab14400a12daf74",
+        "expected": [
+          373
+        ],
+        "category": "Keys_jangling,Domestic_sounds_and_home_sounds",
+        "uploader": "modcam",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "1d8c8db231aa696cdfaaf3f5d5e898a82fe458d1bb95ca8145c3f8f7cdbdbec4"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "20332",
+        "filename": "20332.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\20332.wav",
+        "sha256": "3253362f6827d7f747fae38620a6ecde4e12489b6aab9fe895c9a381dc7441ab",
+        "expected": [
+          46
+        ],
+        "category": "Run",
+        "uploader": "ignotus",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "155de77cb88edcbb6126c0a66e2f6749df060ff88ece50674d7d09c46571b622"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "21103",
+        "filename": "21103.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\21103.wav",
+        "sha256": "78f7e9a84a4701e89d2914d2cc4f722930addf13da2545803905da6ecff734cb",
+        "expected": [
+          474
+        ],
+        "category": "Tearing",
+        "uploader": "sagosen",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "cffdc0fd882afc90f116b437cb503c2f85a345a762823072488818f2551289ae"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "21687",
+        "filename": "21687.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\21687.wav",
+        "sha256": "b460e7b8041fee7c6ed365bee54697f925cb9ecd0a784fc99a0dad2572adb135",
+        "expected": [
+          302,
+          301,
+          300,
+          294,
+          382
+        ],
+        "category": "Vehicle_horn_and_car_horn_and_honking,Car,Motor_vehicle_(road),Vehicle,Alarm",
+        "uploader": "gbling",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "7027007098c102a4a66578b49a61f17911850fc1788fc4ca0d89f9615b2c0ddd"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "21765",
+        "filename": "21765.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\21765.wav",
+        "sha256": "c336c7d0c03fc0a8ce0bc03f6fbcf9c3dc59f6a0c75d20db5d48635868602565",
+        "expected": [
+          358,
+          365
+        ],
+        "category": "Dishes_and_pots_and_pans,Sink_(filling_or_washing),Domestic_sounds_and_home_sounds",
+        "uploader": "andriala",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "4c639629f08b2bb7e53ad8388360174f027b925cbabb4f50712bd96a00711c67"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "21847",
+        "filename": "21847.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\21847.wav",
+        "sha256": "3a970d9d5e82b945bd571a40469f8e7647dd4c51dd6a3e4d36080224d1cf44fb",
+        "expected": [
+          281,
+          283,
+          282,
+          280
+        ],
+        "category": "Thunder,Rain,Water,Thunderstorm",
+        "uploader": "mrtunes",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "09ac5a4dfde2223716127100d1ce0bb5fb777cba132ff54abed31d87887f57bc"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "21985",
+        "filename": "21985.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\21985.wav",
+        "sha256": "3c36f09144c2c9993913452292f719e6c70f37a71caddb1e549416679a2655bb",
+        "expected": [
+          349,
+          348,
+          382
+        ],
+        "category": "Doorbell,Door,Domestic_sounds_and_home_sounds,Alarm",
+        "uploader": "mzinsser",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "7d0d814b4213c3d9a6f89427c2d2da61a82c0d8888e8ccaf012944e603d499a6"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "22367",
+        "filename": "22367.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\22367.wav",
+        "sha256": "5df1a63009fee9815c602b17008ea67637b19b6bd32d2a0c7550954292be1080",
+        "expected": [
+          55
+        ],
+        "category": "Fart",
+        "uploader": "monterey2000",
+        "license": "http://creativecommons.org/licenses/sampling+/1.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "f5fc6d0e26a8468f4b47ebae33db2a5b38ab2d8fc8371d7fe2114973217e024f"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "22740",
+        "filename": "22740.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\22740.wav",
+        "sha256": "8b766a0d55f552e439191b55521f51e0b76a8d3a2cbb84dc534d9cca9cfa151f",
+        "expected": [
+          57,
+          56
+        ],
+        "category": "Finger_snapping,Hands",
+        "uploader": "FranciscoPadilla",
+        "license": "http://creativecommons.org/licenses/by-nc/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "ad65effc476d9a4d669cfdfda0907cb2a93154e461809a1156aa6b5f6c67e8c4"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "23452",
+        "filename": "23452.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\23452.wav",
+        "sha256": "a384b04a0429927ad222aacfaa9318002724de138b772ffdb66a47849a05135b",
+        "expected": [
+          295,
+          294
+        ],
+        "category": "Boat_and_Water_vehicle,Vehicle",
+        "uploader": "milo",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "0498d1fc81361b32a758147c4795071c53866129925cc1103c10f56a07c210af"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "25770",
+        "filename": "25770.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\25770.wav",
+        "sha256": "3e60deb7ee1e7ed420d96f1d9bfebbb467d99992ac9ef0a88f2c652f51df68bf",
+        "expected": [
+          148,
+          147,
+          133,
+          132
+        ],
+        "category": "Piano,Keyboard_(musical),Musical_instrument,Music",
+        "uploader": "jim68000",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "1500bb864f1a15bbcd801baa153c7908fdc880daf8f7f43f73c39d81d9e7c1ca"
+      },
+      {
+        "dataset": "FSD50K",
+        "src_file": "26086",
+        "filename": "26086.wav",
+        "path": "C:\\Projects\\AcousticLab\\models\\validation\\fsd50k\\val_audio\\26086.wav",
+        "sha256": "6eb275917ebdb397bc2ca76c1961b53493931e8d43f665b2b2740cd999ef4130",
+        "expected": [
+          94,
+          93,
+          81,
+          67
+        ],
+        "category": "Chicken_and_rooster,Fowl,Livestock_and_farm_animals_and_working_animals,Animal",
+        "uploader": "Al Magnifico",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "original_split": "val",
+        "decoded_pcm_sha256": "ff1933632fe5b011885ee608ead3b403c2ff3dbe6149401e648a650a74532d16"
+      }
+    ]
+  },
+  "source_plan": "C:\\Projects\\AcousticLab\\research\\qat_household_20261212\\runs\\pilot-03\\plan.json",
+  "source_plan_sha256": "131727bd169bc7760ea7deb49478cd04fa2b9f751d01057de0599105d83b7d03",
+  "mapping": {
+    "dog": [
+      {
+        "index": "69",
+        "mid": "/m/0bt9lr",
+        "display_name": "Dog"
+      },
+      {
+        "index": "70",
+        "mid": "/m/05tny_",
+        "display_name": "Bark"
+      },
+      {
+        "index": "71",
+        "mid": "/m/07r_k2n",
+        "display_name": "Yip"
+      },
+      {
+        "index": "72",
+        "mid": "/m/07qf0zm",
+        "display_name": "Howl"
+      },
+      {
+        "index": "73",
+        "mid": "/m/07rc7d9",
+        "display_name": "Bow-wow"
+      },
+      {
+        "index": "74",
+        "mid": "/m/0ghcn6",
+        "display_name": "Growling"
+      },
+      {
+        "index": "75",
+        "mid": "/t/dd00136",
+        "display_name": "Whimper (dog)"
+      }
+    ],
+    "cat": [
+      {
+        "index": "76",
+        "mid": "/m/01yrx",
+        "display_name": "Cat"
+      },
+      {
+        "index": "77",
+        "mid": "/m/02yds9",
+        "display_name": "Purr"
+      },
+      {
+        "index": "78",
+        "mid": "/m/07qrkrw",
+        "display_name": "Meow"
+      },
+      {
+        "index": "79",
+        "mid": "/m/07rjwbb",
+        "display_name": "Hiss"
+      },
+      {
+        "index": "80",
+        "mid": "/m/07r81j2",
+        "display_name": "Caterwaul"
+      }
+    ],
+    "brushing_teeth": [
+      {
+        "index": "369",
+        "mid": "/m/012xff",
+        "display_name": "Toothbrush"
+      },
+      {
+        "index": "370",
+        "mid": "/m/04fgwm",
+        "display_name": "Electric toothbrush"
+      }
+    ],
+    "toilet_flush": [
+      {
+        "index": "368",
+        "mid": "/m/01jt3m",
+        "display_name": "Toilet flush"
+      }
+    ],
+    "vacuum_cleaner": [
+      {
+        "index": "371",
+        "mid": "/m/0d31p",
+        "display_name": "Vacuum cleaner"
+      }
+    ],
+    "pouring_water": [
+      {
+        "index": "443",
+        "mid": "/m/07prgkl",
+        "display_name": "Pour"
+      },
+      {
+        "index": "444",
+        "mid": "/m/07pqc89",
+        "display_name": "Trickle, dribble"
+      }
+    ],
+    "water_drops": [
+      {
+        "index": "442",
+        "mid": "/m/07r5v4s",
+        "display_name": "Drip"
+      }
+    ],
+    "breathing": [
+      {
+        "index": "36",
+        "mid": "/m/0lyf6",
+        "display_name": "Breathing"
+      }
+    ],
+    "coughing": [
+      {
+        "index": "42",
+        "mid": "/m/01b_21",
+        "display_name": "Cough"
+      }
+    ],
+    "sneezing": [
+      {
+        "index": "44",
+        "mid": "/m/01hsr_",
+        "display_name": "Sneeze"
+      }
+    ],
+    "laughing": [
+      {
+        "index": "13",
+        "mid": "/m/01j3sz",
+        "display_name": "Laughter"
+      }
+    ],
+    "crying_baby": [
+      {
+        "index": "20",
+        "mid": "/t/dd00002",
+        "display_name": "Baby cry, infant cry"
+      }
+    ],
+    "footsteps": [
+      {
+        "index": "48",
+        "mid": "/m/07pbtc8",
+        "display_name": "Walk, footsteps"
+      }
+    ],
+    "door_wood_knock": [
+      {
+        "index": "353",
+        "mid": "/m/07r4wb8",
+        "display_name": "Knock"
+      }
+    ],
+    "door_wood_creaks": [
+      {
+        "index": "355",
+        "mid": "/m/07q6cd_",
+        "display_name": "Squeak"
+      }
+    ],
+    "keyboard_typing": [
+      {
+        "index": "378",
+        "mid": "/m/0316dw",
+        "display_name": "Typing"
+      },
+      {
+        "index": "380",
+        "mid": "/m/01m2v",
+        "display_name": "Computer keyboard"
+      }
+    ],
+    "clock_alarm": [
+      {
+        "index": "389",
+        "mid": "/m/046dlr",
+        "display_name": "Alarm clock"
+      }
+    ],
+    "clock_tick": [
+      {
+        "index": "400",
+        "mid": "/m/01x3z",
+        "display_name": "Clock"
+      },
+      {
+        "index": "401",
+        "mid": "/m/07qjznt",
+        "display_name": "Tick"
+      },
+      {
+        "index": "402",
+        "mid": "/m/07qjznl",
+        "display_name": "Tick-tock"
+      }
+    ],
+    "glass_breaking": [
+      {
+        "index": "437",
+        "mid": "/m/07rn7sz",
+        "display_name": "Shatter"
+      }
+    ],
+    "clapping": [
+      {
+        "index": "58",
+        "mid": "/m/0l15bq",
+        "display_name": "Clapping"
+      }
+    ]
+  },
+  "protocol": {
+    "epochs": 3,
+    "optimizer": "Adam",
+    "learning_rate": 1e-05,
+    "clipnorm": 1.0,
+    "batch": "One source clip, all unchanged live-window patches",
+    "seed": 20261212,
+    "loss": "10 * mean BCE(522 Extended FP32 soft targets, QAT) + 0.1 * positive-bag NLL for known original classes",
+    "missing_labels": "Unknown labels never assigned negative ground truth",
+    "drone": "No Drone audio or targeted Drone loss; equal distillation for all 522 outputs",
+    "bn": "Frozen affine parameters and moving statistics; explicitly excluded from optimizer",
+    "selection": "Lowest validation objective across epochs 1..3, earlier wins ties",
+    "range_warmup": "Train only, zero optimizer steps for untrained control",
+    "calibration": "Train only for INT16x8 and QAT",
+    "frontend": "src.models.yamnet.patches, unchanged",
+    "window_seconds": 0.975,
+    "hop_seconds": 0.5,
+    "patch_hop_frames": 48,
+    "thresholds": "Existing values preserved; no selection or recalibration",
+    "promotion": false
+  },
+  "limitations": [
+    "ESC-50 weak clip positives are not exhaustive multilabel or temporal annotations.",
+    "Small household pilot cannot establish quality across 521 classes.",
+    "All local sets were used in earlier evaluations; this is not a pristine external test.",
+    "Source IDs, byte and decoded-PCM hashes exclude known duplicates, not acoustic near-duplicates or shared recording sessions.",
+    "ESC uploader/session identities and overlap with original YAMNet AudioSet pretraining cannot be established.",
+    "FSD guard is a repurposed official validation subset; never used for this experiment selection.",
+    "No full replay of 521 original categories; distillation on household audio does not prove absence of forgetting.",
+    "No independent exhaustive 522-class evaluation or new unseen external test.",
+    "Drone head is real, but preservation under shared-backbone QAT requires separate diagnostics.",
+    "Existing Extended Drone data were used for its original training/selection; not independent evidence."
+  ],
+  "settings_snapshot": {
+    "sample_rate": 48000,
+    "window_seconds": 0.975,
+    "hop_seconds": 0.5,
+    "plot_fps": 20,
+    "torch_threads": 2,
+    "tflite_threads": 2,
+    "queue_size": 1,
+    "threshold": 0.3,
+    "live_calibration": true,
+    "yamnet_live_threshold": 0.085,
+    "efficientat_live_threshold": 0.3,
+    "playback": true,
+    "cache_dir": "C:\\Projects\\AcousticLab\\models",
+    "yamnet_variant": "improved"
+  },
+  "extended_metadata": {
+    "parameters": 3752394,
+    "original_weights_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+    "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "config_sha256": "809417b84c36b3396b5c98aa36a0acc3fcd1c2c265abdb5ee14a426bb8468da0",
+    "manifest_sha256": "e41aeb2c7071ff5ee3c807447dcf217e0562760e6e3cde9f542bceeaa9c2fe6f",
+    "frontend": "src.models.yamnet.patches: mono16k magnitude log-mel, 96x64, patch hop48",
+    "architecture": "One MobileNetV1 backbone, 1024-D embedding, Dense(522), independent sigmoid",
+    "original_classes": 521,
+    "drone_index": 521,
+    "drone_id": "custom:drone",
+    "python": "3.11.9",
+    "tensorflow": "2.15.1",
+    "exports": {
+      "fp32": {
+        "filename": "yamnet_extended_fp32.tflite",
+        "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+        "bytes": 14938916,
+        "drone_threshold": 0.781,
+        "calibration_patches": 0,
+        "operators": [
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "FULLY_CONNECTED",
+          "LOGISTIC",
+          "MEAN",
+          "RESHAPE"
+        ],
+        "input_dtype": "<class 'numpy.float32'>",
+        "output_dtype": "<class 'numpy.float32'>",
+        "input_shape": [
+          1,
+          96,
+          64
+        ],
+        "output_shape": [
+          1,
+          522
+        ],
+        "input_quantization": [
+          0.0,
+          0
+        ],
+        "output_quantization": [
+          0.0,
+          0
+        ],
+        "float_tensors": 103,
+        "pc_patch_inference_ms": {
+          "mean": 8.95114000037817,
+          "p95": 23.852290000650097
+        }
+      },
+      "int8": {
+        "filename": "yamnet_extended_int8.tflite",
+        "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+        "bytes": 4045200,
+        "drone_threshold": 0.768,
+        "calibration_patches": 1080,
+        "operators": [
+          "CONV_2D",
+          "DEPTHWISE_CONV_2D",
+          "FULLY_CONNECTED",
+          "LOGISTIC",
+          "MEAN",
+          "RESHAPE"
+        ],
+        "input_dtype": "<class 'numpy.int8'>",
+        "output_dtype": "<class 'numpy.int8'>",
+        "input_shape": [
+          1,
+          96,
+          64
+        ],
+        "output_shape": [
+          1,
+          522
+        ],
+        "input_quantization": [
+          0.04186844080686569,
+          37
+        ],
+        "output_quantization": [
+          0.00390625,
+          -128
+        ],
+        "float_tensors": 0,
+        "pc_patch_inference_ms": {
+          "mean": 10.57441333347621,
+          "p95": 15.800039996975073
+        }
+      }
+    },
+    "hardware_validated": false,
+    "status": "Experimental offline pilot; no certified parent-session-independent Drone evaluation",
+    "equalization_max_abs_error": 1.4603137969970703e-06
+  },
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "tensorflow": "2.15.1",
+    "tfmot": "0.7.5",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "threads": 2,
+    "delegates": false
+  },
+  "script_sha256": "c0d7d8cc163f8589ff69818b2caabb21626f710b2a43dc22befa5fbefa304c4a"
+}
