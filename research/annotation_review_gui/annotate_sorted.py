@@ -4,6 +4,8 @@ import math
 import sys
 from pathlib import Path
 
+import pyqtgraph as pg
+
 HERE = Path(__file__).resolve().parent
 AUDIT = HERE.parent / 'annotation_quality_audit_20261213'
 sys.path.insert(0, str(AUDIT))
@@ -16,6 +18,7 @@ class AnnotationWindow(AuditWindow):
     def __init__(self, **kwargs):
         self.sort_pending = False
         self.event_sort_pending = False
+        self.event_region = None
         super().__init__(**kwargs)
         self.original_details.hide()
         button = QtWidgets.QPushButton('Порядок: Positive → Negative → Unknown')
@@ -33,6 +36,56 @@ class AnnotationWindow(AuditWindow):
         for row in range(self.events.rowCount()):
             self.update_event_category(row)
         self.sort_events()
+        self.events.setSelectionBehavior(QtWidgets.QAbstractItemView.SelectionBehavior.SelectRows)
+        self.events.setSelectionMode(QtWidgets.QAbstractItemView.SelectionMode.SingleSelection)
+        self.events.cellClicked.connect(self.seek_event)
+        # Share available height between both tables; the user can resize them with the divider.
+        body = self.table.parentWidget().layout()
+        table_position = body.indexOf(self.table)
+        body.removeWidget(self.table)
+        body.removeWidget(self.events)
+        self.table.setMinimumHeight(140)
+        self.events.setMaximumHeight(16777215)
+        self.events.setMinimumHeight(200)
+        self.table.verticalHeader().setDefaultSectionSize(24)
+        self.events.verticalHeader().setDefaultSectionSize(24)
+        self.review_tables = QtWidgets.QSplitter(QtCore.Qt.Orientation.Vertical)
+        self.review_tables.addWidget(self.table)
+        self.review_tables.addWidget(self.events)
+        self.review_tables.setChildrenCollapsible(False)
+        self.review_tables.setSizes([170, 260])
+        body.insertWidget(table_position, self.review_tables, 1)
+
+    def load_record(self, item, previous=None):
+        old_record = self.current
+        super().load_record(item, previous)
+        if self.current != old_record:
+            self.event_region = None
+
+    def seek_event(self, row, column=0):
+        self.highlight_event(row, seek=True)
+
+    def highlight_event(self, row, seek=False):
+        try:
+            start = float(self.events.item(row, 1).text())
+            end = float(self.events.item(row, 2).text())
+            duration = self.records[self.current]['acoustics']['duration_seconds']
+            if not all(math.isfinite(value) for value in (start, end)) or not 0 <= start < end <= duration:
+                raise ValueError('Invalid event bounds')
+        except (ValueError, AttributeError, KeyError):
+            if self.event_region is not None:
+                self.wave.removeItem(self.event_region)
+                self.event_region = None
+            return
+        if self.event_region is None:
+            self.event_region = pg.LinearRegionItem(values=(start, end), movable=False,
+                brush=pg.mkBrush(50, 170, 255, 65), pen=pg.mkPen(50, 170, 255, 210))
+            self.event_region.setZValue(10)
+            self.wave.addItem(self.event_region)
+        else:
+            self.event_region.setRegion((start, end))
+        if seek:
+            self.player.setPosition(round(start * 1000))
 
     def add_event(self, event=None):
         super().add_event(event)
@@ -45,6 +98,8 @@ class AnnotationWindow(AuditWindow):
             self.update_event_category(item.row())
         if item.column() == 1:
             self.schedule_event_sort()
+        if item.column() in (1, 2) and item.row() == self.events.currentRow():
+            self.highlight_event(item.row())
 
     def schedule_event_sort(self):
         if not self.event_sort_pending:

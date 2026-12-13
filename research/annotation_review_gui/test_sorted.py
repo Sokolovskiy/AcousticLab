@@ -6,6 +6,7 @@ from pathlib import Path
 os.environ.setdefault('QT_QPA_PLATFORM', 'offscreen')
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from annotate_sorted import AnnotationWindow, QtCore, QtWidgets, STATE_PRIORITY
+from PySide6 import QtTest
 
 
 def test_visual_order_keeps_canonical_edits_and_resume(tmp_path):
@@ -63,3 +64,47 @@ def test_visual_order_keeps_canonical_edits_and_resume(tmp_path):
     assert resumed.timer.isActive()
     assert all(resumed.split.itemText(i) != 'holdout' for i in range(resumed.split.count()))
     resumed.close()
+
+
+def test_event_click_seeks_and_highlights_without_changing_annotations(tmp_path):
+    app = QtWidgets.QApplication.instance() or QtWidgets.QApplication([])
+    window = AnnotationWindow(review_directory=tmp_path)
+    window.audio_output.setMuted(True)
+    for i in range(window.record_list.count()):
+        if window.record_list.item(i).data(QtCore.Qt.ItemDataRole.UserRole) == 'realdesed:004184':
+            window.record_list.setCurrentRow(i)
+            break
+    window.show()
+    for _ in range(50):
+        if window.player.isSeekable():
+            break
+        QtTest.QTest.qWait(100)
+    assert window.player.isSeekable()
+    app.processEvents()
+    before = window.collect()
+    header = window.events.verticalHeader()
+    row = header.logicalIndex(0)
+    start = float(window.events.item(row, 1).text())
+    end = float(window.events.item(row, 2).text())
+    rect = window.events.visualItemRect(window.events.item(row, 4))
+    assert rect.isValid() and window.events.viewport().rect().contains(rect.center())
+    state = window.player.playbackState()
+    QtTest.QTest.mouseClick(window.events.viewport(), QtCore.Qt.MouseButton.LeftButton, pos=rect.center())
+    QtTest.QTest.qWait(100)
+    assert abs(window.player.position() - round(start * 1000)) < 30
+    assert window.player.playbackState() == state
+    assert window.event_region.getRegion() == (start, end)
+    assert not window.event_region.movable
+    after = window.collect()
+    assert after['clip_states'] == before['clip_states'] and after['events'] == before['events']
+    assert window.events.viewport().height() >= 5 * window.events.verticalHeader().defaultSectionSize()
+    assert window.review_tables.widget(1) is window.events
+    window.events.item(row, 2).setText(str(end - .01))
+    assert window.event_region.getRegion() == (start, end - .01)
+    window.events.item(row, 2).setText('nan')
+    assert window.event_region is None
+    window.events.item(row, 2).setText(str(end))
+    assert window.event_region.getRegion() == (start, end)
+    window.record_list.setCurrentRow(0)
+    assert window.event_region is None
+    window.close()
