@@ -1,0 +1,25 @@
+{
+  "version": "annotation-quality-v1",
+  "class_count": 522,
+  "states": [
+    "Positive",
+    "Negative",
+    "Unknown"
+  ],
+  "scope": "Explicit per-record checked indices; no exhaustive 522-class obligation",
+  "negative": "Only explicitly checked classes after listening to the complete clip; reject uncertain labels to Unknown",
+  "completion_requires": [
+    "reviewer",
+    "reviewed_at",
+    "protocol_version",
+    "review_scope",
+    "full_clip_listened"
+  ],
+  "independent_review": "10 seeded records; separate reviewer directories; no prior decisions visible",
+  "source_layers": {
+    "original": "source_original_annotation or original_annotation.source_label in locked source manifests",
+    "canonical": "original_annotation in locked source manifests",
+    "issues": "annotation-issues.csv",
+    "human": "local-review/<reviewer>/*.json"
+  }
+}

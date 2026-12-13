@@ -1,0 +1,2293 @@
+{
+  "seed": "AcousticLab/annotation-quality/20261213/v1",
+  "algorithm": "greedy unseen metadata features/duration cost; SHA256 seeded ties; unique parent; max 7200 seconds; exclude FMA",
+  "predictions_used": false,
+  "source_version": "non-music-20261213-v2",
+  "records": [
+    {
+      "record_id": "realdesed:004184",
+      "split": "development",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004184",
+      "path": "audio/004184.wav",
+      "sha256": "3998581959993048afddacccdd2755bf7a82533b27a4258874026b4b8fe8d366",
+      "duration_seconds": 14.441333333333333,
+      "tags": [
+        "ambiguous",
+        "class:348",
+        "class:373",
+        "class:48",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:domestic",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        348,
+        349,
+        368,
+        371,
+        373,
+        380
+      ]
+    },
+    {
+      "record_id": "librispeech:8555-284447-0011",
+      "split": "validation",
+      "dataset": "LibriSpeech",
+      "parent_recording_id": "librispeech:chapter:284447",
+      "path": "audio/librispeech-8555-284447-0011.flac",
+      "sha256": "af164feef2fb71988b559a2b0fcd5d4aa91c7529c09e801106596ebdb259d654",
+      "duration_seconds": 1.955,
+      "tags": [
+        "class:0",
+        "dataset:LibriSpeech",
+        "duration:short",
+        "source:Speech",
+        "split:validation"
+      ],
+      "review_scope": [
+        0
+      ]
+    },
+    {
+      "record_id": "esc50:249748",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:249748",
+      "path": "audio/5-249748-A-28.wav",
+      "sha256": "36db66093d7563321eb509659e09d60d99f7711111dd7491421e21b07775a906",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:38",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:snoring",
+        "split:validation"
+      ],
+      "review_scope": [
+        38
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a034",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:a034",
+      "path": "audio/tut2016-a034.wav",
+      "sha256": "ac5219291eb3b119a3ea9ba1e28b77c7e57666338a26e1a03a9b178010862ab6",
+      "duration_seconds": 181.27238095238096,
+      "tags": [
+        "ambiguous",
+        "class:130",
+        "class:132",
+        "class:356",
+        "class:357",
+        "class:359",
+        "class:36",
+        "class:362",
+        "class:364",
+        "class:443",
+        "class:48",
+        "class:481",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        36,
+        48,
+        130,
+        132,
+        356,
+        357,
+        358,
+        359,
+        362,
+        364,
+        443,
+        481
+      ]
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "split": "development",
+      "dataset": "TUT-SED2017",
+      "parent_recording_id": "tut:sed2017:b004",
+      "path": "audio/tut-sed2017-b004.wav",
+      "sha256": "5b5d3fe32751f498934ca3a6c6489b5b94659a066bf849c7b40451fca95b2a5d",
+      "duration_seconds": 156.21528344671202,
+      "tags": [
+        "ambiguous",
+        "class:0",
+        "class:301",
+        "class:48",
+        "dataset:TUT-SED2017",
+        "duration:long",
+        "overlap",
+        "source:street",
+        "split:development"
+      ],
+      "review_scope": [
+        0,
+        48,
+        301
+      ]
+    },
+    {
+      "record_id": "ami:meeting:IN1009",
+      "split": "development",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:IN1009",
+      "path": "audio/ami-IN1009.wav",
+      "sha256": "7ee90aac9105734ab40d3085dcb4d0ad4ba06adc1c24facb2ad843529b489506",
+      "duration_seconds": 1256.3466875,
+      "tags": [
+        "class:0",
+        "class:2",
+        "dataset:AMI",
+        "duration:long",
+        "source:natural conversation",
+        "split:development"
+      ],
+      "review_scope": [
+        0,
+        2
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b005",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:b005",
+      "path": "audio/tut2016-b005.wav",
+      "sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+      "duration_seconds": 201.10802721088436,
+      "tags": [
+        "ambiguous",
+        "class:0",
+        "class:10",
+        "class:107",
+        "class:130",
+        "class:277",
+        "class:308",
+        "class:335",
+        "class:42",
+        "class:460",
+        "class:48",
+        "class:57",
+        "class:6",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "overlap",
+        "source:residential_area",
+        "split:development"
+      ],
+      "review_scope": [
+        0,
+        6,
+        10,
+        42,
+        48,
+        57,
+        107,
+        130,
+        277,
+        308,
+        335,
+        460
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b030",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:b030",
+      "path": "audio/tut2016-b030.wav",
+      "sha256": "35b93e4fb6cfe67602e8ab4893a90276b56cfd39322b383ff3e0414674a3ed39",
+      "duration_seconds": 301.07573696145124,
+      "tags": [
+        "ambiguous",
+        "class:130",
+        "class:353",
+        "class:355",
+        "class:356",
+        "class:357",
+        "class:358",
+        "class:359",
+        "class:364",
+        "class:439",
+        "class:442",
+        "class:443",
+        "class:469",
+        "class:48",
+        "class:489",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "overlap",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        130,
+        353,
+        355,
+        356,
+        357,
+        358,
+        359,
+        364,
+        439,
+        442,
+        443,
+        469,
+        489
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b009",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:b009",
+      "path": "audio/tut2016-b009.wav",
+      "sha256": "50bd8704e457297f4d220a7f35c049504b9b2c80c87d38b1f7a42bdb3d44883e",
+      "duration_seconds": 232.39691609977325,
+      "tags": [
+        "ambiguous",
+        "class:107",
+        "class:308",
+        "class:310",
+        "class:315",
+        "class:329",
+        "class:335",
+        "class:345",
+        "class:460",
+        "class:48",
+        "class:57",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:residential_area",
+        "split:development"
+      ],
+      "review_scope": [
+        10,
+        48,
+        57,
+        107,
+        277,
+        308,
+        310,
+        315,
+        329,
+        335,
+        345,
+        460
+      ]
+    },
+    {
+      "record_id": "esc50:143929",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:143929",
+      "path": "audio/3-143929-A-10.wav",
+      "sha256": "5510934acbb493aee8e975d5b1c1b34b1a39ef0b870e6091778909995fef9004",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:283",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:rain",
+        "split:development"
+      ],
+      "review_scope": [
+        283
+      ]
+    },
+    {
+      "record_id": "esc50:19898",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:19898",
+      "path": "audio/1-19898-A-41.wav",
+      "sha256": "02afa3102978b5fb16f9c6237d90231abb74318873309600f01caf4776746944",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:341",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:chainsaw",
+        "split:validation"
+      ],
+      "review_scope": [
+        341
+      ]
+    },
+    {
+      "record_id": "esc50:188287",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:188287",
+      "path": "audio/4-188287-A-9.wav",
+      "sha256": "d5c647f22d6e62b7ab85e1d096bba70b9ca1bbab0115ef9bf123bce5658f814d",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:112",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:crow",
+        "split:development"
+      ],
+      "review_scope": [
+        112
+      ]
+    },
+    {
+      "record_id": "esc50:77347",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:77347",
+      "path": "audio/2-77347-A-46.wav",
+      "sha256": "e071e9a3fe23d98359303ba0a6e98531fd32060302988700de36798345b25de3",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:196",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:church_bells",
+        "split:validation"
+      ],
+      "review_scope": [
+        196
+      ]
+    },
+    {
+      "record_id": "esc50:220955",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:220955",
+      "path": "audio/5-220955-A-40.wav",
+      "sha256": "0f65b8ca406c78dffd82f8e7e4deed7613154de9ee58856b90327e0cf356ad18",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:333",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:helicopter",
+        "split:validation"
+      ],
+      "review_scope": [
+        333
+      ]
+    },
+    {
+      "record_id": "esc50:194899",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:194899",
+      "path": "audio/5-194899-A-3.wav",
+      "sha256": "5250b8ec60b7dec29eac9d8ea2edddf111405741bceb6a0efd43d85096421164",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:85",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:cow",
+        "split:validation"
+      ],
+      "review_scope": [
+        85
+      ]
+    },
+    {
+      "record_id": "esc50:39443",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:39443",
+      "path": "audio/2-39443-A-19.wav",
+      "sha256": "68d84d52cfdfe5ce0d9183074fbe068f27d46a1b817cf4b942fd43f1aa986444",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:280",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:thunderstorm",
+        "split:development"
+      ],
+      "review_scope": [
+        280
+      ]
+    },
+    {
+      "record_id": "esc50:189212",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:189212",
+      "path": "audio/5-189212-A-12.wav",
+      "sha256": "bd9983a6e739ea7df03c9363b17834a71ba0b74cbb59d8766d48ccb0fedd2138",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:292",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:crackling_fire",
+        "split:validation"
+      ],
+      "review_scope": [
+        292
+      ]
+    },
+    {
+      "record_id": "esc50:219342",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:219342",
+      "path": "audio/5-219342-A-38.wav",
+      "sha256": "08c0a65319a5bf24b1fe37bb3ed9dcbf3f384f6185f292d8fc8a532c37b6336b",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:402",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:clock_tick",
+        "split:validation"
+      ],
+      "review_scope": [
+        402
+      ]
+    },
+    {
+      "record_id": "esc50:112522",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:112522",
+      "path": "audio/3-112522-A-27.wav",
+      "sha256": "0eb73d3e15db2d5e4053e576b5a301fd2f6d5c2e55ebb58d67e73f828f83b0c7",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:369",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:brushing_teeth",
+        "split:development"
+      ],
+      "review_scope": [
+        369
+      ]
+    },
+    {
+      "record_id": "esc50:52085",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:52085",
+      "path": "audio/2-52085-A-4.wav",
+      "sha256": "5c7f5327e8ae6192b335597171cb6a9157cc5f282ff72c89dfa64dfe4d0a7628",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:127",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:frog",
+        "split:validation"
+      ],
+      "review_scope": [
+        127
+      ]
+    },
+    {
+      "record_id": "esc50:60794",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:60794",
+      "path": "audio/2-60794-A-26.wav",
+      "sha256": "4e108347a69a7e5079b18a08626bbc7e5cd7f26896535e62f3c883b131b24d09",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:13",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:laughing",
+        "split:development"
+      ],
+      "review_scope": [
+        13
+      ]
+    },
+    {
+      "record_id": "esc50:128465",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:128465",
+      "path": "audio/2-128465-A-43.wav",
+      "sha256": "3ea14ee5f81618b2f7575597fd5ea84b81e9f6cad8be31925c8146e593c4223c",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:302",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:car_horn",
+        "split:validation"
+      ],
+      "review_scope": [
+        302
+      ]
+    },
+    {
+      "record_id": "esc50:154758",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:154758",
+      "path": "audio/3-154758-A-44.wav",
+      "sha256": "ac4c00e6505ba0b7ce87bdc32580881e11d401d97d3d0a995a74933fa71983ba",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:337",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:engine",
+        "split:validation"
+      ],
+      "review_scope": [
+        337
+      ]
+    },
+    {
+      "record_id": "esc50:88409",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:88409",
+      "path": "audio/1-88409-A-45.wav",
+      "sha256": "84f8eda5915ab4587440decf8069b4b5413de7d9ffe9a92305ee31d32834b267",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:323",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:train",
+        "split:validation"
+      ],
+      "review_scope": [
+        323
+      ]
+    },
+    {
+      "record_id": "esc50:46938",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:46938",
+      "path": "audio/1-46938-A-7.wav",
+      "sha256": "d97f844fa224ecf18068598b5ad83027f6185720071da8e331d14f2e103dd43d",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:121",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:insects",
+        "split:validation"
+      ],
+      "review_scope": [
+        121
+      ]
+    },
+    {
+      "record_id": "esc50:234923",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:234923",
+      "path": "audio/5-234923-A-32.wav",
+      "sha256": "074d29a97388008bb7ca266b786f1b22552fc7bcac5d901625640b925aa8a101",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:380",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:keyboard_typing",
+        "split:development"
+      ],
+      "review_scope": [
+        380
+      ]
+    },
+    {
+      "record_id": "esc50:195805",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:195805",
+      "path": "audio/4-195805-A-13.wav",
+      "sha256": "e5d8b0efbdc1b7c828b6abae7376e7cc87c0212af4efde6378a8ab41fa420ef0",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:122",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:crickets",
+        "split:development"
+      ],
+      "review_scope": [
+        122
+      ]
+    },
+    {
+      "record_id": "esc50:188365",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:188365",
+      "path": "audio/5-188365-A-36.wav",
+      "sha256": "b18b10fd9ceb79b47445240e36b77651334a69fee351b9a47896f6cd0fd97ab8",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:371",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:vacuum_cleaner",
+        "split:development"
+      ],
+      "review_scope": [
+        371
+      ]
+    },
+    {
+      "record_id": "esc50:72688",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:72688",
+      "path": "audio/2-72688-A-42.wav",
+      "sha256": "406225783170623a673c8104c9eef1871d8a693f5f93372965e1041543530f30",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:390",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:siren",
+        "split:validation"
+      ],
+      "review_scope": [
+        390
+      ]
+    },
+    {
+      "record_id": "esc50:91359",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:91359",
+      "path": "audio/1-91359-A-11.wav",
+      "sha256": "dc68614d5082a595bce514b13304d91451cc6d570dddfb84a9283e5d77fc3148",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:289",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:sea_waves",
+        "split:development"
+      ],
+      "review_scope": [
+        289
+      ]
+    },
+    {
+      "record_id": "esc50:172881",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:172881",
+      "path": "audio/3-172881-A-48.wav",
+      "sha256": "28df9b3d7cf31985dbabae39d09e84e6f427ab7f4c3b012d185e5336effe786e",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:426",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:fireworks",
+        "split:validation"
+      ],
+      "review_scope": [
+        426
+      ]
+    },
+    {
+      "record_id": "esc50:183487",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:183487",
+      "path": "audio/4-183487-A-1.wav",
+      "sha256": "0cb40e860a07d9ef3843375df34033fcc7a655ffd01f1d693ae58f9ecfa0e1a3",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:94",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:rooster",
+        "split:development"
+      ],
+      "review_scope": [
+        94
+      ]
+    },
+    {
+      "record_id": "esc50:202540",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:202540",
+      "path": "audio/5-202540-A-18.wav",
+      "sha256": "5b17edc4f145e23851e90e837e5043bd1c7e31c7ce888d2a0f314ad68bbc12e5",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:368",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:toilet_flush",
+        "split:development"
+      ],
+      "review_scope": [
+        368
+      ]
+    },
+    {
+      "record_id": "esc50:169508",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:169508",
+      "path": "audio/4-169508-A-37.wav",
+      "sha256": "1b78f0e61352c9d8d4c95987ba852cc3f9e84c3d6a4f3be7424e2704057570a2",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:389",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:clock_alarm",
+        "split:development"
+      ],
+      "review_scope": [
+        389
+      ]
+    },
+    {
+      "record_id": "esc50:250864",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:250864",
+      "path": "audio/4-250864-A-8.wav",
+      "sha256": "61588f6390e01538119eff6ca23c9c0c9ead0ea8dc77d07cfff1ab77ab078872",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:92",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:sheep",
+        "split:development"
+      ],
+      "review_scope": [
+        92
+      ]
+    },
+    {
+      "record_id": "esc50:149940",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:149940",
+      "path": "audio/4-149940-A-5.wav",
+      "sha256": "0973a174f1af1198b9325283bd0e045ff0632d2550c38c196d31f7078625a7c5",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:76",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:cat",
+        "split:development"
+      ],
+      "review_scope": [
+        76
+      ]
+    },
+    {
+      "record_id": "esc50:253084",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:253084",
+      "path": "audio/3-253084-A-2.wav",
+      "sha256": "0513f5f29947f71b9cace01ce7a82dd309a8753bed388d8361f57c76208f9768",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:88",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:pig",
+        "split:development"
+      ],
+      "review_scope": [
+        88
+      ]
+    },
+    {
+      "record_id": "esc50:253094",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:253094",
+      "path": "audio/5-253094-A-49.wav",
+      "sha256": "adef71efcffdbc20d1889b60ad57b15b7b3df8fc10628ca1ccd9fe62f6be98ea",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:415",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:hand_saw",
+        "split:development"
+      ],
+      "review_scope": [
+        415
+      ]
+    },
+    {
+      "record_id": "esc50:149465",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:149465",
+      "path": "audio/3-149465-A-22.wav",
+      "sha256": "ee4fb4e272d455fba80256516334d4842a3d3206f3653fd5e3f37c42e1372bf1",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:58",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:clapping",
+        "split:development"
+      ],
+      "review_scope": [
+        58
+      ]
+    },
+    {
+      "record_id": "esc50:94355",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:94355",
+      "path": "audio/3-94355-A-33.wav",
+      "sha256": "085dadd17a2add607c3d86062a2e784fa8e5ff9f490d950130fcf526b6413e22",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:480",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:door_wood_creaks",
+        "split:development"
+      ],
+      "review_scope": [
+        480
+      ]
+    },
+    {
+      "record_id": "esc50:66637",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:66637",
+      "path": "audio/2-66637-A-20.wav",
+      "sha256": "7956582f54756ada936b22c5d2e810d7237ddc95897a1557a59417e3b1be0f99",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:20",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:crying_baby",
+        "split:validation"
+      ],
+      "review_scope": [
+        20
+      ]
+    },
+    {
+      "record_id": "esc50:184575",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:184575",
+      "path": "audio/4-184575-A-0.wav",
+      "sha256": "417a923837951edc374447528f1387b6bfb961a9605b165cfcb3d9d63735d179",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:69",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:dog",
+        "split:development"
+      ],
+      "review_scope": [
+        69
+      ]
+    },
+    {
+      "record_id": "realdesed:004187",
+      "split": "development",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004187",
+      "path": "audio/004187.wav",
+      "sha256": "ad060610b84fe8852f6db34cd56fbcd45526c2df10b6b308f95998cf8b414eca",
+      "duration_seconds": 16.148,
+      "tags": [
+        "ambiguous",
+        "class:282",
+        "class:349",
+        "class:48",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:domestic",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        282,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a036",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:a036",
+      "path": "audio/tut2016-a036.wav",
+      "sha256": "9ca1ab262ff508bbc55970d001a6d72f5d813cfe88553e8a7ec4919a492addb4",
+      "duration_seconds": 182.17795918367347,
+      "tags": [
+        "ambiguous",
+        "class:130",
+        "class:362",
+        "class:364",
+        "class:401",
+        "class:443",
+        "class:475",
+        "class:48",
+        "class:481",
+        "class:489",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        130,
+        358,
+        359,
+        362,
+        364,
+        401,
+        443,
+        475,
+        481,
+        489
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a010",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:a010",
+      "path": "audio/tut2016-a010.wav",
+      "sha256": "27dc4c90541e7390514dd484de5891b1e0fe91f74c2c90f9c40ca9ffe2e92989",
+      "duration_seconds": 210.95909297052154,
+      "tags": [
+        "ambiguous",
+        "class:107",
+        "class:278",
+        "class:308",
+        "class:335",
+        "class:337",
+        "class:48",
+        "class:70",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:residential_area",
+        "split:development"
+      ],
+      "review_scope": [
+        10,
+        48,
+        70,
+        107,
+        277,
+        278,
+        308,
+        335,
+        337
+      ]
+    },
+    {
+      "record_id": "esc50:223810",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:223810",
+      "path": "audio/5-223810-A-35.wav",
+      "sha256": "02e4e66d27a690a3bc994f799fe79c04826d205d7ba100920aacd4b80e283ba4",
+      "duration_seconds": 5.0,
+      "tags": [
+        "ambiguous",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:washing_machine",
+        "split:validation"
+      ],
+      "review_scope": []
+    },
+    {
+      "record_id": "esc50:51035",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:51035",
+      "path": "audio/1-51035-A-16.wav",
+      "sha256": "d8b851e1a4210e2a8ef92ce603b4dabe12743a51318a59d3b1d393e856de12b0",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:277",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:wind",
+        "split:development"
+      ],
+      "review_scope": [
+        277
+      ]
+    },
+    {
+      "record_id": "esc50:194979",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:194979",
+      "path": "audio/4-194979-A-25.wav",
+      "sha256": "ef46de922532c82310795bd5bd705a1837eb051b73997cddd0d39c1d8283d8e9",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:48",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:footsteps",
+        "split:validation"
+      ],
+      "review_scope": [
+        48
+      ]
+    },
+    {
+      "record_id": "esc50:170002",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:170002",
+      "path": "audio/3-170002-A-34.wav",
+      "sha256": "24c0db7d1993f48dce44a5168177adb3086a71d057cee0aae442561efb1fbd4b",
+      "duration_seconds": 5.0,
+      "tags": [
+        "ambiguous",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:can_opening",
+        "split:development"
+      ],
+      "review_scope": []
+    },
+    {
+      "record_id": "esc50:34497",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:34497",
+      "path": "audio/1-34497-A-14.wav",
+      "sha256": "fcb9f579a65a189a2b0e35a38c6711eaad931aa208c8c43de0bf3ba15cf8380f",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:107",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:chirping_birds",
+        "split:validation"
+      ],
+      "review_scope": [
+        107
+      ]
+    },
+    {
+      "record_id": "esc50:235593",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:235593",
+      "path": "audio/5-235593-A-23.wav",
+      "sha256": "d85da2b010cdbc5c8e4502cabd8dfbdea5b5e3410ae2e18d17f151948e2dc484",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:36",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:breathing",
+        "split:development"
+      ],
+      "review_scope": [
+        36
+      ]
+    },
+    {
+      "record_id": "esc50:158056",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:158056",
+      "path": "audio/3-158056-A-31.wav",
+      "sha256": "7e304e8eb910c86f54b749b0421072070eefef7b9b53ccd191b8cbba081ea3a4",
+      "duration_seconds": 5.0,
+      "tags": [
+        "ambiguous",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:mouse_click",
+        "split:validation"
+      ],
+      "review_scope": []
+    },
+    {
+      "record_id": "esc50:215445",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:215445",
+      "path": "audio/5-215445-A-47.wav",
+      "sha256": "e906fe37233150c750c2025849bf5b9fd2eeb96b6f9f9abe9f3a2e40d2704e54",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:329",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:airplane",
+        "split:validation"
+      ],
+      "review_scope": [
+        329
+      ]
+    },
+    {
+      "record_id": "esc50:161500",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:161500",
+      "path": "audio/3-161500-A-17.wav",
+      "sha256": "784ac0b121a0e4cde47c7c146872b20d06744bcc28b85e5fc6ed97509f57f30c",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:443",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:pouring_water",
+        "split:development"
+      ],
+      "review_scope": [
+        443
+      ]
+    },
+    {
+      "record_id": "esc50:182025",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:182025",
+      "path": "audio/3-182025-A-30.wav",
+      "sha256": "183c8545811df752f9c9a0a4c13ba03c9385dd87a645f5b84cff00b28b84eece",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:353",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:door_wood_knock",
+        "split:development"
+      ],
+      "review_scope": [
+        353
+      ]
+    },
+    {
+      "record_id": "esc50:85909",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:85909",
+      "path": "audio/1-85909-A-29.wav",
+      "sha256": "6128b0f42a300545ea170ce6b60a62405a3d8195bcaab3fab69d3f9a7349c0d5",
+      "duration_seconds": 5.0,
+      "tags": [
+        "ambiguous",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:drinking_sipping",
+        "split:development"
+      ],
+      "review_scope": []
+    },
+    {
+      "record_id": "esc50:263831",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:263831",
+      "path": "audio/5-263831-A-6.wav",
+      "sha256": "17b93306476581caf2d04306ab96ebc3bf70b6fd26010224d2adb9605356a1b1",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:94",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:hen",
+        "split:validation"
+      ],
+      "review_scope": [
+        94
+      ]
+    },
+    {
+      "record_id": "esc50:12654",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:12654",
+      "path": "audio/1-12654-A-15.wav",
+      "sha256": "d2dd3a33d3187b9b643a345e768c4286a12a36fc23a3a2c2aaa525d1ce6e8658",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:442",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:water_drops",
+        "split:development"
+      ],
+      "review_scope": [
+        442
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a031",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:a031",
+      "path": "audio/tut2016-a031.wav",
+      "sha256": "8665ff9b13ef5e7dab9e0534f8fd835d511c6a474543e1bcaf9dd9b894ec4242",
+      "duration_seconds": 180.66285714285715,
+      "tags": [
+        "ambiguous",
+        "class:130",
+        "class:353",
+        "class:355",
+        "class:358",
+        "class:359",
+        "class:364",
+        "class:44",
+        "class:443",
+        "class:48",
+        "class:489",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "overlap",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        44,
+        48,
+        130,
+        353,
+        355,
+        358,
+        359,
+        364,
+        443,
+        489
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a029",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:a029",
+      "path": "audio/tut2016-a029.wav",
+      "sha256": "6e308cd9e5fc17144938512882ecda371cd3c15a7d52fc005df76ec53a14e406",
+      "duration_seconds": 180.85442176870748,
+      "tags": [
+        "ambiguous",
+        "class:0",
+        "class:132",
+        "class:337",
+        "class:35",
+        "class:356",
+        "class:357",
+        "class:358",
+        "class:359",
+        "class:48",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        0,
+        35,
+        48,
+        132,
+        337,
+        356,
+        357,
+        358,
+        359,
+        364
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b029",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:b029",
+      "path": "audio/tut2016-b029.wav",
+      "sha256": "c80195e2fcfed6a9dca9d466f1d3ce0382a9a2b9e1a22d112c7401c225b5a0e1",
+      "duration_seconds": 242.41632653061225,
+      "tags": [
+        "ambiguous",
+        "class:107",
+        "class:357",
+        "class:36",
+        "class:381",
+        "class:48",
+        "class:481",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        36,
+        48,
+        107,
+        357,
+        358,
+        359,
+        364,
+        381,
+        481
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b032",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:b032",
+      "path": "audio/tut2016-b032.wav",
+      "sha256": "79e6614b6abccc2ba2cdc3f7e68adc964be8f22237a8d6f524e26d5d7b58e5da",
+      "duration_seconds": 300.8667573696145,
+      "tags": [
+        "ambiguous",
+        "class:130",
+        "class:353",
+        "class:356",
+        "class:357",
+        "class:358",
+        "class:359",
+        "class:364",
+        "class:378",
+        "class:443",
+        "class:481",
+        "class:489",
+        "class:58",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        58,
+        130,
+        353,
+        356,
+        357,
+        358,
+        359,
+        364,
+        378,
+        443,
+        481,
+        489
+      ]
+    },
+    {
+      "record_id": "esc50:109374",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:109374",
+      "path": "audio/2-109374-A-16.wav",
+      "sha256": "a4aaa0c3473b7db30a3738ad432299d2360d2236bb5816c9c5cf1f0fa855f52d",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:277",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:wind",
+        "split:development"
+      ],
+      "review_scope": [
+        277
+      ]
+    },
+    {
+      "record_id": "esc50:32373",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:32373",
+      "path": "audio/1-32373-A-35.wav",
+      "sha256": "b80e92b0c3b019a593601686fb2475e51294dfd9b1a36a1f34ce4e5edd9d5b0a",
+      "duration_seconds": 5.0,
+      "tags": [
+        "ambiguous",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:washing_machine",
+        "split:validation"
+      ],
+      "review_scope": []
+    },
+    {
+      "record_id": "librispeech:7729-102255-0045",
+      "split": "development",
+      "dataset": "LibriSpeech",
+      "parent_recording_id": "librispeech:chapter:102255",
+      "path": "audio/librispeech-7729-102255-0045.flac",
+      "sha256": "52b2863422cf066b046facaf8c9608e81179a61be437b8e321c2832b2119805c",
+      "duration_seconds": 6.805,
+      "tags": [
+        "class:0",
+        "dataset:LibriSpeech",
+        "duration:short",
+        "source:Speech",
+        "split:development"
+      ],
+      "review_scope": [
+        0
+      ]
+    },
+    {
+      "record_id": "realdesed:000087",
+      "split": "validation",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000087",
+      "path": "audio/000087.wav",
+      "sha256": "35998631aeb786212285e2f8f3e3395504b5698a7475923465bc1ba528671fc9",
+      "duration_seconds": 25.774149659863944,
+      "tags": [
+        "ambiguous",
+        "class:48",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "source:domestic",
+        "split:validation"
+      ],
+      "review_scope": [
+        48,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "esc50:78381",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:78381",
+      "path": "audio/2-78381-A-46.wav",
+      "sha256": "8b402796ab92ed28495b1f9f93c22db4c916cc40fa1459e1376078acf8f1bd43",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:196",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:church_bells",
+        "split:validation"
+      ],
+      "review_scope": [
+        196
+      ]
+    },
+    {
+      "record_id": "librispeech:2961-960-0012",
+      "split": "development",
+      "dataset": "LibriSpeech",
+      "parent_recording_id": "librispeech:chapter:960",
+      "path": "audio/librispeech-2961-960-0012.flac",
+      "sha256": "f826af04b7df4abba8fa174409ac319b5792d787066060042653cf38fa877f4c",
+      "duration_seconds": 6.89,
+      "tags": [
+        "class:0",
+        "dataset:LibriSpeech",
+        "duration:short",
+        "source:Speech",
+        "split:development"
+      ],
+      "review_scope": [
+        0
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a035",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:a035",
+      "path": "audio/tut2016-a035.wav",
+      "sha256": "124875e023766235d4778fa9f64a367608396f38e8df3d821da565617acd63c5",
+      "duration_seconds": 181.84126984126985,
+      "tags": [
+        "ambiguous",
+        "class:0",
+        "class:353",
+        "class:355",
+        "class:356",
+        "class:357",
+        "class:358",
+        "class:359",
+        "class:36",
+        "class:439",
+        "class:443",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:home",
+        "split:development"
+      ],
+      "review_scope": [
+        0,
+        36,
+        48,
+        353,
+        355,
+        356,
+        357,
+        358,
+        359,
+        364,
+        439,
+        443
+      ]
+    },
+    {
+      "record_id": "realdesed:003669",
+      "split": "development",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003669",
+      "path": "audio/003669.wav",
+      "sha256": "95efa9265fa80cd014ea759505a319a3a42c0a04adfd6f136feba20eebab9e7d",
+      "duration_seconds": 19.52,
+      "tags": [
+        "ambiguous",
+        "class:348",
+        "class:48",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "source:domestic",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        348,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "realdesed:003668",
+      "split": "development",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003668",
+      "path": "audio/003668.wav",
+      "sha256": "9df7f114e3cc12d0487dcacf7a5ef0fcb8c69bbfe4779508168f5c9fdff69bd5",
+      "duration_seconds": 16.064,
+      "tags": [
+        "class:373",
+        "class:48",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "source:domestic",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        349,
+        368,
+        371,
+        373,
+        380
+      ]
+    },
+    {
+      "record_id": "esc50:155584",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:155584",
+      "path": "audio/3-155584-A-14.wav",
+      "sha256": "f806bf97ee343fdec1eb56fa9347e3ea9a48143282f4b2f8753beb2717ad69ae",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:107",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:chirping_birds",
+        "split:development"
+      ],
+      "review_scope": [
+        107
+      ]
+    },
+    {
+      "record_id": "esc50:48298",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:48298",
+      "path": "audio/1-48298-A-46.wav",
+      "sha256": "da6a7b9e762834c586b6e4e273754a3255f9910b781cd4c29997df7aa7ecc9a6",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:196",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:church_bells",
+        "split:development"
+      ],
+      "review_scope": [
+        196
+      ]
+    },
+    {
+      "record_id": "realdesed:001630",
+      "split": "development",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001630",
+      "path": "audio/001630.wav",
+      "sha256": "274b994cc785279890e143c1fbb20955cc164846568285a1829e31c8397fb1b1",
+      "duration_seconds": 22.462666666666667,
+      "tags": [
+        "ambiguous",
+        "class:348",
+        "class:48",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:domestic",
+        "split:development"
+      ],
+      "review_scope": [
+        48,
+        348,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "esc50:59565",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:59565",
+      "path": "audio/2-59565-A-46.wav",
+      "sha256": "c592d9af027fb1e53d98bcb330f013854a498ab6953b0528d3606718a3a27a8e",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:196",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:church_bells",
+        "split:development"
+      ],
+      "review_scope": [
+        196
+      ]
+    },
+    {
+      "record_id": "esc50:238021",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:238021",
+      "path": "audio/5-238021-A-35.wav",
+      "sha256": "5b3fb9d4fa999f75e8e7ca37e96304322beb04a73949a64012eabba0834f6fbf",
+      "duration_seconds": 5.0,
+      "tags": [
+        "ambiguous",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:washing_machine",
+        "split:development"
+      ],
+      "review_scope": []
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "split": "development",
+      "dataset": "TUT-SED2017",
+      "parent_recording_id": "tut:sed2017:a005",
+      "path": "audio/tut-sed2017-a005.wav",
+      "sha256": "a1a8462cad88005f9d5ceebdc0dcf4b22f3477c3ba20d520dd869dc180021c67",
+      "duration_seconds": 253.96244897959184,
+      "tags": [
+        "ambiguous",
+        "class:0",
+        "class:301",
+        "dataset:TUT-SED2017",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:street",
+        "split:development"
+      ],
+      "review_scope": [
+        0,
+        48,
+        301
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b008",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:b008",
+      "path": "audio/tut2016-b008.wav",
+      "sha256": "30fc1e1b974699c9729948c57020f2739e0e5ca72b17cc2543c2ee4381280a99",
+      "duration_seconds": 210.802358276644,
+      "tags": [
+        "ambiguous",
+        "class:10",
+        "class:107",
+        "class:130",
+        "class:308",
+        "class:310",
+        "class:315",
+        "class:329",
+        "class:355",
+        "class:460",
+        "class:48",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:residential_area",
+        "split:development"
+      ],
+      "review_scope": [
+        10,
+        48,
+        107,
+        130,
+        277,
+        308,
+        310,
+        315,
+        329,
+        355,
+        460
+      ]
+    },
+    {
+      "record_id": "esc50:253085",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:253085",
+      "path": "audio/5-253085-A-3.wav",
+      "sha256": "f6f750fa6890ef0e3228dcbb6dee37d4615e3357918affb5ce1a080e2207e998",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:85",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:cow",
+        "split:development"
+      ],
+      "review_scope": [
+        85
+      ]
+    },
+    {
+      "record_id": "librispeech:4446-2273-0020",
+      "split": "validation",
+      "dataset": "LibriSpeech",
+      "parent_recording_id": "librispeech:chapter:2273",
+      "path": "audio/librispeech-4446-2273-0020.flac",
+      "sha256": "25162b52e09522f0dca12cf6fb6db5207fd5f8de1839bba6f3ea5f59d95c8bc1",
+      "duration_seconds": 2.74,
+      "tags": [
+        "class:0",
+        "dataset:LibriSpeech",
+        "duration:short",
+        "source:Speech",
+        "split:validation"
+      ],
+      "review_scope": [
+        0
+      ]
+    },
+    {
+      "record_id": "esc50:108761",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:108761",
+      "path": "audio/2-108761-A-14.wav",
+      "sha256": "e8ae4ed6faea0630e7c7f555a73c9dda5e67e37f108b26f8e15d4275dfd53d0c",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:107",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:chirping_birds",
+        "split:development"
+      ],
+      "review_scope": [
+        107
+      ]
+    },
+    {
+      "record_id": "realdesed:001633",
+      "split": "development",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001633",
+      "path": "audio/001633.wav",
+      "sha256": "29bb815a5ecbd97652700f7f0da2c3df60b1f731c663fb1a3c9bcd5d1f4e5815",
+      "duration_seconds": 34.1345625,
+      "tags": [
+        "ambiguous",
+        "class:282",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "source:domestic",
+        "split:development"
+      ],
+      "review_scope": [
+        282,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a013",
+      "split": "development",
+      "dataset": "TUT-SED2016",
+      "parent_recording_id": "tut:sed2016:a013",
+      "path": "audio/tut2016-a013.wav",
+      "sha256": "901c98df425a0e92cf83b14c9f0d2e3d477ca5ecd1cf10c63087d6909f6c0310",
+      "duration_seconds": 224.79818594104307,
+      "tags": [
+        "ambiguous",
+        "class:107",
+        "class:337",
+        "class:353",
+        "class:355",
+        "class:401",
+        "class:460",
+        "class:469",
+        "class:48",
+        "class:57",
+        "dataset:TUT-SED2016",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:residential_area",
+        "split:development"
+      ],
+      "review_scope": [
+        10,
+        48,
+        57,
+        107,
+        277,
+        308,
+        337,
+        353,
+        355,
+        401,
+        460,
+        469
+      ]
+    },
+    {
+      "record_id": "realdesed:003968",
+      "split": "validation",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003968",
+      "path": "audio/003968.wav",
+      "sha256": "b79be95e36ec41f5a3c1fe8e8839e3814e88f2c896c0ab7274caae7324b741b4",
+      "duration_seconds": 21.333333333333332,
+      "tags": [
+        "ambiguous",
+        "class:282",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "source:domestic",
+        "split:validation"
+      ],
+      "review_scope": [
+        282,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "esc50:17970",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:17970",
+      "path": "audio/1-17970-A-4.wav",
+      "sha256": "3ef1243cfebc5a6d45e8395c505349a1b3cfd5d97ad48ed4dcc68d3b0240e296",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:127",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:frog",
+        "split:development"
+      ],
+      "review_scope": [
+        127
+      ]
+    },
+    {
+      "record_id": "esc50:68630",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:68630",
+      "path": "audio/3-68630-A-40.wav",
+      "sha256": "f085e649b44c0ff59ce93228fd367da81c68f53e5f932fb3c2dbbcc66c997a66",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:333",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:helicopter",
+        "split:development"
+      ],
+      "review_scope": [
+        333
+      ]
+    },
+    {
+      "record_id": "tut-sed2017:a011",
+      "split": "development",
+      "dataset": "TUT-SED2017",
+      "parent_recording_id": "tut:sed2017:a011",
+      "path": "audio/tut-sed2017-a011.wav",
+      "sha256": "7977ed72900c4763c0f95cfcc3fc27d710bac213213db2d6d044e423be2ba024",
+      "duration_seconds": 215.9049433106576,
+      "tags": [
+        "ambiguous",
+        "class:0",
+        "class:301",
+        "class:48",
+        "dataset:TUT-SED2017",
+        "duration:long",
+        "overlap",
+        "source:street",
+        "split:development"
+      ],
+      "review_scope": [
+        0,
+        48,
+        301
+      ]
+    },
+    {
+      "record_id": "esc50:191297",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:191297",
+      "path": "audio/4-191297-A-28.wav",
+      "sha256": "7d7605c2337f8f5221fbc9e57850593178ff0de483ccf74c9d69613c997a8ae4",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:38",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:snoring",
+        "split:validation"
+      ],
+      "review_scope": [
+        38
+      ]
+    },
+    {
+      "record_id": "realdesed:000091",
+      "split": "validation",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000091",
+      "path": "audio/000091.wav",
+      "sha256": "bd195e07883b86e484e752aac804f66fd41dd10721d24a16ce7d45d9eafc9260",
+      "duration_seconds": 19.319002267573698,
+      "tags": [
+        "ambiguous",
+        "class:282",
+        "class:48",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:domestic",
+        "split:validation"
+      ],
+      "review_scope": [
+        48,
+        282,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "esc50:125072",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:125072",
+      "path": "audio/4-125072-A-19.wav",
+      "sha256": "5dabae26cf309348043fd04d95c829ea0944397d04b8db66108df28d8b27676e",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:280",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:thunderstorm",
+        "split:development"
+      ],
+      "review_scope": [
+        280
+      ]
+    },
+    {
+      "record_id": "esc50:238938",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:238938",
+      "path": "audio/5-238938-A-27.wav",
+      "sha256": "8b76e759d70cf8be8a438902179f14eb929aed85d12138c8fc378f243289c227",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:369",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:brushing_teeth",
+        "split:validation"
+      ],
+      "review_scope": [
+        369
+      ]
+    },
+    {
+      "record_id": "esc50:171937",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:171937",
+      "path": "audio/3-171937-A-34.wav",
+      "sha256": "422748eda117e7277d54e36aef4a951e4f5c82bb9a3e9c55d41ecd0b0b8594f7",
+      "duration_seconds": 5.0,
+      "tags": [
+        "ambiguous",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:can_opening",
+        "split:validation"
+      ],
+      "review_scope": []
+    },
+    {
+      "record_id": "esc50:103051",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:103051",
+      "path": "audio/3-103051-A-19.wav",
+      "sha256": "527de954dc9d28a742146db130fbb8143a446cf88a487c2d43cd0ef22bbd3a3b",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:280",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:thunderstorm",
+        "split:development"
+      ],
+      "review_scope": [
+        280
+      ]
+    },
+    {
+      "record_id": "esc50:244459",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:244459",
+      "path": "audio/5-244459-A-28.wav",
+      "sha256": "3bc844f479881e827c85b1b4de631a7888d80b495e2026c79757ef6d89321b2a",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:38",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:snoring",
+        "split:development"
+      ],
+      "review_scope": [
+        38
+      ]
+    },
+    {
+      "record_id": "esc50:56233",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:56233",
+      "path": "audio/1-56233-A-9.wav",
+      "sha256": "9cb4e70950714136aac1809bd1eb73faff0359343b68969743420a771d2c33aa",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:112",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:crow",
+        "split:validation"
+      ],
+      "review_scope": [
+        112
+      ]
+    },
+    {
+      "record_id": "esc50:171653",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:171653",
+      "path": "audio/5-171653-A-41.wav",
+      "sha256": "2fcbbc97d0ac376a8219ec709ee6d90ccfca3df7bcbd2abbbf9a60491cddbb5d",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:341",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:chainsaw",
+        "split:development"
+      ],
+      "review_scope": [
+        341
+      ]
+    },
+    {
+      "record_id": "esc50:40967",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:40967",
+      "path": "audio/1-40967-A-28.wav",
+      "sha256": "7e6a1cf20a1718876d267682930de4478199ef5cf6e790a5eab4d2dbda8b8c0f",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:38",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:snoring",
+        "split:development"
+      ],
+      "review_scope": [
+        38
+      ]
+    },
+    {
+      "record_id": "realdesed:001747",
+      "split": "validation",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001747",
+      "path": "audio/001747.wav",
+      "sha256": "ce6129702317c5fc131489f50f581b7277e286479848249d07698266d7973e1e",
+      "duration_seconds": 27.754666666666665,
+      "tags": [
+        "class:282",
+        "class:348",
+        "class:368",
+        "dataset:RealDESED",
+        "duration:long",
+        "negative",
+        "overlap",
+        "source:domestic",
+        "split:validation"
+      ],
+      "review_scope": [
+        282,
+        348,
+        349,
+        368,
+        371,
+        380
+      ]
+    },
+    {
+      "record_id": "esc50:24524",
+      "split": "validation",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:24524",
+      "path": "audio/1-24524-A-19.wav",
+      "sha256": "a0a8af38dc93186bdaef63b0eff44853604d4c2ba8a2f329109c784a8fab3f67",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:280",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:thunderstorm",
+        "split:validation"
+      ],
+      "review_scope": [
+        280
+      ]
+    },
+    {
+      "record_id": "esc50:7456",
+      "split": "development",
+      "dataset": "ESC-50",
+      "parent_recording_id": "freesound:7456",
+      "path": "audio/1-7456-A-13.wav",
+      "sha256": "e0d183004905b786e6e5e48aa9b6e0aa7630b4b4dfbaeae5da900c041b5e7408",
+      "duration_seconds": 5.0,
+      "tags": [
+        "class:122",
+        "dataset:ESC-50",
+        "duration:short",
+        "source:crickets",
+        "split:development"
+      ],
+      "review_scope": [
+        122
+      ]
+    }
+  ],
+  "total_duration_seconds": 5294.0033679138305,
+  "independent_second_review": [
+    "esc50:249748",
+    "esc50:143929",
+    "esc50:223810",
+    "esc50:51035",
+    "esc50:194979",
+    "esc50:19898",
+    "esc50:109374",
+    "esc50:32373",
+    "librispeech:7729-102255-0045",
+    "esc50:188287"
+  ]
+}

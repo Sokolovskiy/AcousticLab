@@ -1,0 +1,36 @@
+{
+  "records": 820,
+  "splits": {
+    "development": 549,
+    "validation": 271
+  },
+  "datasets": {
+    "ESC-50": 407,
+    "FMA": 215,
+    "LibriSpeech": 50,
+    "TUT-SED2017": 8,
+    "TUT-SED2016": 27,
+    "RealDESED": 109,
+    "AMI": 4
+  },
+  "source_locks_verified": 69,
+  "issues_by_category": {
+    "scope": 622,
+    "semantic_ambiguity": 494,
+    "provenance": 50,
+    "source_interval": 27,
+    "temporal_precision": 4
+  },
+  "issues_by_severity": {
+    "warning": 1197
+  },
+  "affected_records": 794,
+  "structural_problems": 0,
+  "semantic_ambiguities": 494,
+  "problematic_negatives": 0,
+  "invalid_active_intervals": 0,
+  "manual_listening": false,
+  "inference": false,
+  "holdout_annotations_read": false,
+  "limitation": "Metadata/policy consistency only. Acoustic correctness requires listening; warnings are candidates, not proven mislabels."
+}

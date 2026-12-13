@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "dataset": "AMI",
+      "record_id": "ami:meeting:IN1009",
+      "playback_advanced": true,
+      "paused": true,
+      "seek_ok": true,
+      "backend_error": "",
+      "autosaved": true,
+      "pass": true
+    },
+    {
+      "dataset": "ESC-50",
+      "record_id": "esc50:249748",
+      "playback_advanced": true,
+      "paused": true,
+      "seek_ok": true,
+      "backend_error": "",
+      "autosaved": true,
+      "pass": true
+    },
+    {
+      "dataset": "LibriSpeech",
+      "record_id": "librispeech:8555-284447-0011",
+      "playback_advanced": true,
+      "paused": true,
+      "seek_ok": true,
+      "backend_error": "",
+      "autosaved": true,
+      "pass": true
+    },
+    {
+      "dataset": "RealDESED",
+      "record_id": "realdesed:004184",
+      "playback_advanced": true,
+      "paused": true,
+      "seek_ok": true,
+      "backend_error": "",
+      "autosaved": true,
+      "pass": true
+    },
+    {
+      "dataset": "TUT-SED2016",
+      "record_id": "tut-sed2016:a034",
+      "playback_advanced": true,
+      "paused": true,
+      "seek_ok": true,
+      "backend_error": "",
+      "autosaved": true,
+      "pass": true
+    },
+    {
+      "dataset": "TUT-SED2017",
+      "record_id": "tut-sed2017:b004",
+      "playback_advanced": true,
+      "paused": true,
+      "seek_ok": true,
+      "backend_error": "",
+      "autosaved": true,
+      "pass": true
+    }
+  ],
+  "holdout_locked": true,
+  "scope_guard": true,
+  "resumed": true,
+  "history_preserved": true,
+  "pending_excluded_from_export": true,
+  "human_reviewed": 0,
+  "manual_listening": false,
+  "application_audio_muted": true,
+  "native": true,
+  "system_volume_changed": false,
+  "pass": true
+}
