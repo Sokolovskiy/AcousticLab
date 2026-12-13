@@ -1,0 +1,166 @@
+Data Annotation Instructions
+The following are the instructions given to annotators during the labeling of this dataset, lightly adapted for
+publication.
+Context
+This dataset consists of audio recordings from domestic environments with strong temporal annotations for a set
+of pre-defined target sound event classes. The goal is to capture a diverse range of sound events across varied
+domestic settings in order to reflect real-world acoustic conditions and enable robust sound event detection
+systems for different use cases (see Figure 1 for a schematic illustration of sound event detection).
+Figure 1:Sound Event Detection (SED)systems take an audio recording as input and predict acoustic
+events of interest (here: Speech, Dishes, and Vacuum Cleaner),includingtheir temporal onsets and offsets.
+Figure taken from the DCASE website.
+Task Outline
+In this phase, the previously collected audio recordings are annotated using Label Studio, a web-based annotation
+tool. Each annotator labels a subset of the recordings, identifying target sound events and marking their
+temporal onsets and offsets.
+Below is a step-by-step guide for the annotation task.
+Step 1: Preparation
+Before starting the annotation task, make sure you have a suitable working environment.
+1
+•Read this instructions document:Review the annotation guidelines before starting your first record-
+ings to avoid systematic mistakes.
+•Use a computer:Complete the task on alaptop or desktop computer. The interface is not designed
+for tablets and mobile phones.
+•Use headphones:Please useheadphonesinstead of laptop speakers. This makes it much easier to
+identify subtle sounds and determine precise onsets and offsets.
+•Quiet environment:Work in aquiet roomwhere you can clearly hear the recordings without back-
+ground noise or distractions.
+Step 2: Get Familiar with the Annotation Interface
+Figure 2: The annotation interface.
+Fig. 2 highlights the most important sections of the labeling interface. The following paragraphs explain each
+component in greater detail.
+1.Lower Menu Bar:Left Side: Use the left and right arrow buttons to navigate through your queue
+of annotation tasks. If you move to the next task, your progress will be saved; you can always return
+and complete the task later. An overview of all tasks is shown in theData Manager. The next few
+buttons allow you to undo or redo interactions with the interface, reset the interface, view the labeling
+instructions, and change default interface behavior.Right side: Use theSubmitbutton once you are
+finished annotating the audio recording. You can update your annotation after submitting; you can find
+completed annotations by clicking the left and right arrow in the lower menu bar or in theData Manager.
+2.Metadata:The metadata section contains useful hints about the content of the audio recording.However,
+be careful: metadata was specified by the uploading contributor and may be incorrect or incomplete.If you
+find incorrect metadata, add a comment via the right sidebar.
+2 / 6
+3.Class Selection:This section shows all potential target classes. Select the region’s event class before or
+after marking onset and offset of an event. Hover over the class label to display a short description. The
+class description specifies what sounds should be included into the annotated region.
+4.Waveform Plot:Annotate regions here (or in the spectrogram plot) by clicking on the onset position
+of a sound and dragging your mouse to the offset position. To annotate inside a region that is already
+marked, click the timeline above or toggle visibility of the overlapping region withAlt + H. You can
+modify the event boundaries afterward with your mouse. Select and deselect regions in theRegions
+Overview(right side) or by clicking on it directly (note: clicking is not possible for overlapping sounds).
+5.Spectrogram Plot:The spectrogram plot provides an audiovisual representation of the sound. The
+plot is aligned with the waveform and is helpful in finding precise onsets and offsets. The menu below
+the plot allows you to adjust the visualization (frequency resolution, playback speed, color scheme, . . . ).
+Resizing the browser window’s content might cause misalignment between the sound and the animation.
+For proper alignment, reload the page (e.g., withF5).
+6.Region Overview:The region overview shows all annotated regions. Use this to select, deselect, lock,
+hide and delete regions. Before you submit your annotations,check here to ensure everything is
+correct!
+The annotation interface includes a short guide titled “Interface Hints” with practical usage tips.
+Step 3: The Annotation Process
+Get familiar with the annotation interface by annotating a handful of recordings. You can always move back
+and forth between your tasks. Your progress will be saved automatically, even without submitting the result.
+OnlySubmita task once you have annotated all sounds properly!
+For a given recording, find and annotate all target acoustic events. For every event:
+1) Mark the event’s temporal occurrence in the waveform/spectrogram using your mouse.
+•Separate Regions for Separate Sounds:Annotate each sound as a new region. Regions may
+overlap. To annotate overlapping events, select the onset in the timeline above the waveform or hide
+the overlapping region.
+•Gaps between repeated events:Separate two events of the same class if there is a noticeable
+gap or pause between them. If pauses are shorter than a second, you may merge them into a single
+annotation.
+•Echo:If the recording captures the echo of a sound event, include the echo within the temporal and
+textual annotation.
+2) Select the correct event class from the list.
+•Select the Correct Region:Ensure the correct region is selected before clicking a class label. Use
+theRegion Overviewto select regions that are hidden behind larger ones.
+•Class Definitions:Hover over the class buttons to display descriptions. Read these carefully to
+avoid incorrect annotations. Class definitions and some special cases are given in the Appendix A.
+•Non-Target Classes:Ignore acoustic event categories that are not included in the list.
+•Sanity Check:Before submitting, open the right sidebar and check that all regions are associated
+with the correct class.
+Once you have completed the annotation and verified all regions, click theSubmitbutton.
+Please avoid submitting inaccurate or sloppy annotations, as this can harm our collective effort.
+The more rigor you apply to your annotations, the higher the quality of our dataset will be.
+3 / 6
+Step 4: Annotate All Recordings in Your Queue
+Carefully annotate all recordings in your queue. TheData Managerprovides an overview of all your tasks.
+Remember that you can always move back and forth between tasks. Your progress will be saved automatically,
+even without submitting the result.Only submit a task once you have annotated all sounds properly!
+Quality Control
+Annotations were reviewed later. Annotations that were clearly not best-effort or deviated from the instructions
+were discarded and redone.
+Disclaimer
+All recordings and metadata descriptions were created by the dataset contributors. It was not possible to verify
+all recordings for problematic content; if you find any content inappropriate, please provide a short comment in
+the interface.
+Acknowledgment
+We would like to thankHumanSignalfor providing the Enterprise version of Label Studio free of charge.
+4 / 6
+A APPENDIX: CLASS DESCRIPTIONS & SPECIAL CASES
+A Appendix: Class Descriptions & Special Cases
+Below is the list of class definitions and clarifications of issues that arose during initial trials:
+•Bell ringing(bell ringing): The sound emitted by a doorbell system after pressing or activating the
+doorbell button.
+–If the gaps between sounds are not longer than one second, annotate the entire chime sequence as a
+single event.
+–Include audible reverberation or echo if it clearly belongs to the bell event.
+–This includes both traditional mechanical bells and electronic or digital chime sounds produced by
+modern doorbell systems.
+•Coffee machine(coffee machine): Sounds emitted by a coffee preparation machine during operation,
+including brewing, pumping, grinding (if integrated), steaming, or capsule ejection.
+–Include electronic signals emitted by the machine itself, such as button beeps or completion tones.
+–Donotinclude coffee machine maintenance sounds like refilling the water tank or emptying the
+capsule tray.
+•Cutlery and dishes(cutlery dishes): Clattering or handling sounds involving cutlery, plates, cups,
+or other kitchenware.
+•Door opening or closing(door open close): Audible sounds caused by the movement of a door during
+opening or closing, including latch release and hinge movement.
+–Sounds produced by turning a key in the door lock (e.g., unlocking or locking) are included here as
+well.
+–If keys jingle while unlocking or opening the door, annotate the jingling as a separatekeychain
+event. These sounds may overlap with thedoor open closeevent.
+–Donotlabel door movements of appliances (e.g., microwave, refrigerator) asdoor open close.
+•Footsteps(footsteps): Sounds generated by a person walking within the recording environment. Foot-
+steps must be clearly audible.
+–Separate footsteps into different regions only if there is a clear pause (more than one second). Oth-
+erwise annotate the entire sequence as one region, even if it consists of multiple individual steps.
+•Keyboard typing(keyboard typing): Repetitive keystroke sounds generated when typing on a com-
+puter or laptop keyboard.
+•Keychain(keychain): Short metallic jingling sounds caused by handling or moving a keychain.
+–If keys jingle while unlocking or opening a door, annotate separatekeychainanddoor open close
+events.
+•Light switch(light switch): Short clicking sounds produced when switching lights on or off.
+•Microwave(microwave): Sounds emitted by a microwave oven or similar small countertop kitchen
+appliance during operation, including button presses, active heating or fan noise, and completion beeps.
+–Beeping and handling sounds (like door opening) produced by the kitchen appliance should be an-
+notated as part of themicrowaveevent. If there is a clear pause (more than one second) before or
+after the microwave is running, mark the beeping or handling as a separatemicrowaveevent.
+–Donotlabel microwave door movement asdoor open closeorwardrobe drawer open close.
+–If clearly audible dish or cutlery sounds occur together with microwave usage, annotate them sepa-
+rately ascutlery dishes, even if they are not listed in the metadata.
+•Phone ringing or notification(phone ringing): Audible ringtone, alarm, or notification sounds emit-
+ted by a smartphone or mobile device, excluding spoken content.
+–Include phone vibration sounds if audible.
+–If gaps between ringtone sounds are longer than a second, split them into separate regions.
+5 / 6
+A APPENDIX: CLASS DESCRIPTIONS & SPECIAL CASES
+•Running water(running water): Continuous sounds produced by running water from household plumb-
+ing fixtures such as taps, showers, or sinks.
+–Include the sound of draining water.
+–Donotinclude dripping water.
+–Donotinclude running water sounds from the toilet.
+•Toilet flushing(toilet flushing): Characteristic flushing sounds produced by a toilet after activation.
+–Include the sound of toilet refilling.
+–Include the sound of pressing the flush button or lever if it is clearly audible.
+•Vacuum cleaner(vacuum cleaner): Continuous high-energy noise produced by a vacuum cleaner during
+cleaning.
+–Include the sound of switching the vacuum on and off.
+–Donotinclude handling sounds while the vacuum is turned off.
+•Wardrobe or drawer opening or closing(wardrobe drawer open close): Sounds caused by opening
+or closing wardrobes, cabinets, or drawers.
+–Donotlabel door movements of other objects (e.g., refrigerator, microwave) as
+wardrobe drawer open close.
+•Window opening or closing(window open close): Sounds produced by opening or closing windows,
+including latching or sliding mechanisms.
+6 / 6

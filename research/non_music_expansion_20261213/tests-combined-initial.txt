@@ -1,0 +1,13 @@
+................F.....................                                   [100%]
+================================== FAILURES ===================================
+_____________________ test_frozen_real_corpus_integration _____________________
+
+    def test_frozen_real_corpus_integration():
+>       from verify import verify
+E       ImportError: cannot import name 'verify' from 'verify' (C:\Projects\AcousticLab\research\independent_audio_dataset_20261213\verify.py)
+
+research\independent_audio_dataset_expansion_20261213\test_expansion.py:74: ImportError
+- generated xml file: C:\Projects\AcousticLab\research\non_music_expansion_20261213\tests.xml -
+=========================== short test summary info ===========================
+FAILED research/independent_audio_dataset_expansion_20261213/test_expansion.py::test_frozen_real_corpus_integration
+1 failed, 37 passed in 18.63s

@@ -1,0 +1,142 @@
+{
+  "before_scoped_classes": 8,
+  "after_scoped_classes": 12,
+  "before_all_split_classes": 0,
+  "after_all_split_classes": 4,
+  "realdesed_classes": [
+    {
+      "index": 349,
+      "display_name": "Doorbell",
+      "by_split": {
+        "development": {
+          "Positive": 6,
+          "Negative": 57,
+          "Unknown": 0,
+          "positive_groups": 4,
+          "negative_groups": 8
+        },
+        "validation": {
+          "Positive": 2,
+          "Negative": 44,
+          "Unknown": 0,
+          "positive_groups": 2,
+          "negative_groups": 5
+        },
+        "holdout": {
+          "Positive": 1,
+          "Negative": 49,
+          "Unknown": 0,
+          "positive_groups": 1,
+          "negative_groups": 6
+        }
+      },
+      "scoped_support": {
+        "Positive": 9,
+        "Negative": 150,
+        "Unknown": 0
+      },
+      "positive_and_negative_in_all_splits": true
+    },
+    {
+      "index": 380,
+      "display_name": "Computer keyboard",
+      "by_split": {
+        "development": {
+          "Positive": 12,
+          "Negative": 51,
+          "Unknown": 0,
+          "positive_groups": 7,
+          "negative_groups": 8
+        },
+        "validation": {
+          "Positive": 10,
+          "Negative": 36,
+          "Unknown": 0,
+          "positive_groups": 5,
+          "negative_groups": 5
+        },
+        "holdout": {
+          "Positive": 9,
+          "Negative": 41,
+          "Unknown": 0,
+          "positive_groups": 6,
+          "negative_groups": 6
+        }
+      },
+      "scoped_support": {
+        "Positive": 31,
+        "Negative": 128,
+        "Unknown": 0
+      },
+      "positive_and_negative_in_all_splits": true
+    },
+    {
+      "index": 368,
+      "display_name": "Toilet flush",
+      "by_split": {
+        "development": {
+          "Positive": 6,
+          "Negative": 57,
+          "Unknown": 0,
+          "positive_groups": 6,
+          "negative_groups": 8
+        },
+        "validation": {
+          "Positive": 5,
+          "Negative": 41,
+          "Unknown": 0,
+          "positive_groups": 5,
+          "negative_groups": 5
+        },
+        "holdout": {
+          "Positive": 4,
+          "Negative": 46,
+          "Unknown": 0,
+          "positive_groups": 4,
+          "negative_groups": 6
+        }
+      },
+      "scoped_support": {
+        "Positive": 15,
+        "Negative": 144,
+        "Unknown": 0
+      },
+      "positive_and_negative_in_all_splits": true
+    },
+    {
+      "index": 371,
+      "display_name": "Vacuum cleaner",
+      "by_split": {
+        "development": {
+          "Positive": 6,
+          "Negative": 57,
+          "Unknown": 0,
+          "positive_groups": 5,
+          "negative_groups": 8
+        },
+        "validation": {
+          "Positive": 5,
+          "Negative": 41,
+          "Unknown": 0,
+          "positive_groups": 4,
+          "negative_groups": 5
+        },
+        "holdout": {
+          "Positive": 1,
+          "Negative": 49,
+          "Unknown": 0,
+          "positive_groups": 1,
+          "negative_groups": 6
+        }
+      },
+      "scoped_support": {
+        "Positive": 12,
+        "Negative": 147,
+        "Unknown": 0
+      },
+      "positive_and_negative_in_all_splits": true
+    }
+  ],
+  "scope": "Known labels only in each documented target vocabulary; no unrestricted 522-class metrics; no metrics computed",
+  "support_is_not_statistical_power": true
+}

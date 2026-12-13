@@ -1,0 +1,154 @@
+{
+  "policy": "Same explicit class families as frozen v2; not exhaustive scene semantics",
+  "families": [
+    {
+      "family": "Speech",
+      "indices": [
+        0
+      ],
+      "before": 101,
+      "after": 108
+    },
+    {
+      "family": "Conversation",
+      "indices": [
+        2
+      ],
+      "before": 0,
+      "after": 7
+    },
+    {
+      "family": "Music",
+      "indices": [
+        132
+      ],
+      "before": 365,
+      "after": 365
+    },
+    {
+      "family": "Musical instruments",
+      "indices": [
+        133
+      ],
+      "before": 0,
+      "after": 0
+    },
+    {
+      "family": "Household appliances",
+      "indices": [
+        362,
+        364,
+        369,
+        371
+      ],
+      "before": 28,
+      "after": 40
+    },
+    {
+      "family": "Household objects",
+      "indices": [
+        356,
+        357,
+        358,
+        359
+      ],
+      "before": 14,
+      "after": 14
+    },
+    {
+      "family": "Electronic sounds",
+      "indices": [
+        383,
+        389,
+        392,
+        475
+      ],
+      "before": 5,
+      "after": 5
+    },
+    {
+      "family": "Human vocalizations",
+      "indices": [
+        6,
+        10,
+        13,
+        20,
+        36,
+        38,
+        42,
+        44
+      ],
+      "before": 58,
+      "after": 58
+    },
+    {
+      "family": "Office sounds",
+      "indices": [
+        353,
+        378,
+        380,
+        381,
+        480
+      ],
+      "before": 34,
+      "after": 65
+    },
+    {
+      "family": "Transport sounds",
+      "indices": [
+        301,
+        302,
+        308,
+        310,
+        315,
+        323,
+        329,
+        333,
+        335
+      ],
+      "before": 82,
+      "after": 82
+    },
+    {
+      "family": "Mechanical sounds",
+      "indices": [
+        337,
+        341,
+        345,
+        415
+      ],
+      "before": 44,
+      "after": 44
+    },
+    {
+      "family": "Animal sounds",
+      "indices": [
+        69,
+        76,
+        85,
+        88,
+        92,
+        94,
+        107,
+        112,
+        121,
+        122,
+        127
+      ],
+      "before": 173,
+      "after": 173
+    },
+    {
+      "family": "Environmental sounds",
+      "indices": [
+        277,
+        280,
+        283,
+        289,
+        292
+      ],
+      "before": 111,
+      "after": 111
+    }
+  ]
+}

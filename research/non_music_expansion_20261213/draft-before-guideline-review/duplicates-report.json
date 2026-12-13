@@ -1,0 +1,11 @@
+{
+  "candidates": 166,
+  "accepted": 166,
+  "quarantine": [],
+  "matches": [],
+  "correlation_comparisons": 1356,
+  "historical_references": 7240,
+  "historical_decode_errors": [],
+  "method": "Reuse frozen mean-spectrum top10 retrieval >=0.95 and stable nondegenerate correlation >=0.985; quarantine entire connected collector group on a cross-split match",
+  "absolute_independence_proven": false
+}

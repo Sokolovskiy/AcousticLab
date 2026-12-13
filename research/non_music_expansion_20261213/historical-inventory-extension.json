@@ -1,0 +1,1334 @@
+{
+  "parent_manifest_sha256": "7c8d49cab0abadb182a2fd63caff4361843a14b54262b7aa7655b3482f637e43",
+  "sources": [
+    {
+      "record_id": "realdesed:000083",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000083",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "4d5dbfcac66e3aa7932a29104e3e3af811b7135b6e043a0a5e75a91e0e62c6e9"
+    },
+    {
+      "record_id": "realdesed:000084",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000084",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "407bc0fa109859d6f02a5cedf230c21246cbe32b50cf91cf00570a8e6ac6a3df"
+    },
+    {
+      "record_id": "realdesed:000085",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000085",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "1bd3e0569a6fe2fed91d69498c74931ee5ff446d718f8ffa685d4b1832c515b0"
+    },
+    {
+      "record_id": "realdesed:000086",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000086",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "789412a7478cfa04c564832d3b2dffb1071b5a339b7b98d149e18f0cedaa5cfd"
+    },
+    {
+      "record_id": "realdesed:000087",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000087",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "35998631aeb786212285e2f8f3e3395504b5698a7475923465bc1ba528671fc9"
+    },
+    {
+      "record_id": "realdesed:000088",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000088",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "566e1a420844e7a81abb076532ded9e55bc2f96a5ec4d44b585d711d3a33c5b4"
+    },
+    {
+      "record_id": "realdesed:000089",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000089",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "2cee44315ee737154065d42fa8f7275eadcfd3271d1cd64374d3186e5299d535"
+    },
+    {
+      "record_id": "realdesed:000090",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000090",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "7cbd7c8f03dd4d1bf9357d8ba4b5a688d6f11beaa0e977508b3cf86e6c287344"
+    },
+    {
+      "record_id": "realdesed:000091",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000091",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "bd195e07883b86e484e752aac804f66fd41dd10721d24a16ce7d45d9eafc9260"
+    },
+    {
+      "record_id": "realdesed:000092",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000092",
+      "related_group": "realdesed:collector:387",
+      "split": "validation",
+      "sha256": "d3ac99f7239d2774019c6b35c1c36ca490fe7ed224e98c595de61b2568fb47ff"
+    },
+    {
+      "record_id": "realdesed:000266",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000266",
+      "related_group": "realdesed:collector:195",
+      "split": "development",
+      "sha256": "e40ac1af8679987e2ae7dd64dd70231b5a8505f5d60ee8cce04b5ad491a17139"
+    },
+    {
+      "record_id": "realdesed:000267",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000267",
+      "related_group": "realdesed:collector:195",
+      "split": "development",
+      "sha256": "231686357020979628956e4a5ddcc4449fa1ea88e6c2ea9c056357c7dfdd76cf"
+    },
+    {
+      "record_id": "realdesed:000437",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000437",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "68dc4b3cfeca638bbd73aaf86549fc905026e5488853f5123a25b96ec9391e9d"
+    },
+    {
+      "record_id": "realdesed:000438",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000438",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "67c1d27b19c9cb2048808f8744a2c488ff2bcffc686611fe6952c963f745da5a"
+    },
+    {
+      "record_id": "realdesed:000439",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000439",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "269a6b29407763a76ad445b971f05717e97e85ed47ee47e1bd23f5be8224640f"
+    },
+    {
+      "record_id": "realdesed:000440",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000440",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "0e22024231b2a90625fcdf449fa861ebf3d838a59aee1017d8674cea3f671de0"
+    },
+    {
+      "record_id": "realdesed:000441",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000441",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "01d359d7bad81a6b82a37b8ba17c27c89ca4a726967cda0259b1d44ea676dd30"
+    },
+    {
+      "record_id": "realdesed:000442",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000442",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "799a1e9e63a6b7466a92ee06184f073b89ec82738bdf900a2def25bad40e348c"
+    },
+    {
+      "record_id": "realdesed:000443",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000443",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "3070eb4c06f161bd89bef8b746bd4944b81869f0ca5f97489a5444e3c0fd678f"
+    },
+    {
+      "record_id": "realdesed:000444",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000444",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "afd903f537659cd1bf5b17c1ee335e02197baed0376c23d695abd49567d13cbd"
+    },
+    {
+      "record_id": "realdesed:000445",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000445",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "a1e1f1a8b44a7c19cd81c07fe6b80f8883831f95e25d93bbe35e386eadcb0175"
+    },
+    {
+      "record_id": "realdesed:000446",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000446",
+      "related_group": "realdesed:collector:178",
+      "split": "development",
+      "sha256": "3abbca9ffe6e4fc677437f9e458b0c15bef3bfbca8ebf77dbdcf9198aa339dae"
+    },
+    {
+      "record_id": "realdesed:000933",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000933",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "d617493da5225e94c80a289dcdc523e3df9e85bbfcd7ddb455e6853df98569f0"
+    },
+    {
+      "record_id": "realdesed:000934",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000934",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "05854829e0b7ff64c651c4780011d94280401c1d14126a833a4a7d670d09b25c"
+    },
+    {
+      "record_id": "realdesed:000935",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000935",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "e46dc6462635643b08c95495d7c0af4902850592e0b32156e4181cca0e9623e6"
+    },
+    {
+      "record_id": "realdesed:000936",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000936",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "586a6cafe83df29f90dc6d71ce0721795482cd3a52a721bcc7a8bdd68a5b2cd3"
+    },
+    {
+      "record_id": "realdesed:000937",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000937",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "c501bc5a18b434c31f303441c0f627479d1cb5563aab0f31d41831b3f3cac479"
+    },
+    {
+      "record_id": "realdesed:000938",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000938",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "c8968734d32fbf40b85b236713745c08ad51b6617d4a76112e351921920e3ea1"
+    },
+    {
+      "record_id": "realdesed:000939",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000939",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "fd2aafe8075c3eff995971b305d20ae409114103d760f95ce8f4e0e6cfbcb763"
+    },
+    {
+      "record_id": "realdesed:000940",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000940",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "bb5b397b88b24dac1c9be528fe429dd85341da13d0f9f49ebcb9fc7bd30d9436"
+    },
+    {
+      "record_id": "realdesed:000941",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000941",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "d5a8d6db4c2bf1acdb09727d893312422b35e750a691f3135fa82cb9e165a780"
+    },
+    {
+      "record_id": "realdesed:000942",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:000942",
+      "related_group": "realdesed:collector:176",
+      "split": "holdout",
+      "sha256": "2b6b1744b4182e840f95a0af6335af57b78b235ae2ae8f51264bd8d7995044c4"
+    },
+    {
+      "record_id": "realdesed:001192",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001192",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "05a2885a896deef4ecc0b1f3b069a2b473b23ab00f7ae33878ca9ad6c264add7"
+    },
+    {
+      "record_id": "realdesed:001193",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001193",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "1dc54e9f4dd1a62ffeb184bccc6c626202fb5aa9a88431ae4d28b28f923dad86"
+    },
+    {
+      "record_id": "realdesed:001194",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001194",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "9767d2a6137ea9bff0dda643566dd490c284ead3f450acf77aa97e9d25989cc0"
+    },
+    {
+      "record_id": "realdesed:001195",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001195",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "a2214bdb69eab210268a7623e22b623866dfa1497ae36bed029254eace464ff1"
+    },
+    {
+      "record_id": "realdesed:001196",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001196",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "5c9f5b239a31ac801e01917b5800ad977bd3045f420b17744b2530a2a21ac259"
+    },
+    {
+      "record_id": "realdesed:001197",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001197",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "5c6e4f186fdc04a759f0dbdfd8cef4a985b7f644b736fb08e2dd216cf9ca30b9"
+    },
+    {
+      "record_id": "realdesed:001198",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001198",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "f9676d16fb3341d9c45c26c0127f08e4af7c952cd0aeb2dea7acd4d47a13e21a"
+    },
+    {
+      "record_id": "realdesed:001199",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001199",
+      "related_group": "realdesed:collector:473",
+      "split": "holdout",
+      "sha256": "0bd74ac7f6997a8d9367199cecea4f25b272097287f65470e35a771c06c39efd"
+    },
+    {
+      "record_id": "realdesed:001355",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001355",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "3632af68502a3c9a347a3e09e8b639e76da3c01f572cc690442393dfe95084f3"
+    },
+    {
+      "record_id": "realdesed:001356",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001356",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "a5b60db941bc320a1adc429befeb688c447a68aba2ef0a478ca7be9627215b92"
+    },
+    {
+      "record_id": "realdesed:001357",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001357",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "7d6f13c58d95d969d463b491263f61f343fe92a17eb3bf7405fe2297d20ee319"
+    },
+    {
+      "record_id": "realdesed:001358",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001358",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "340c73c68900e4341c28355c821965ad37a490bd5bbc9b50cd059d8193a29b32"
+    },
+    {
+      "record_id": "realdesed:001359",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001359",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "bc5a669acc0ce1de1bc47c5734212bbbb25d1787e42956052f24a54721153fcc"
+    },
+    {
+      "record_id": "realdesed:001360",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001360",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "e76a96a99ebde8c46a3997fbcade1a04159c02a504a0918b8b341dac67b7ed54"
+    },
+    {
+      "record_id": "realdesed:001361",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001361",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "32a959d6fe6441451843759d752cf3e71e309557e73d5293ad8c0ea70c8428db"
+    },
+    {
+      "record_id": "realdesed:001362",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001362",
+      "related_group": "realdesed:collector:150",
+      "split": "holdout",
+      "sha256": "8dad253affec80adebd8f494f7b167483a9761db312d2237b8ce228fcbe2ca5a"
+    },
+    {
+      "record_id": "realdesed:001627",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001627",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "b3f9b795daba50d2ba3fdf7434d48667df05c4b844b486ca8c7e7ccd63caca61"
+    },
+    {
+      "record_id": "realdesed:001628",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001628",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "a3e7015eac0898bd7ec74d552a2972ba83aaef98e246dbe1d1fa26725c57a2e5"
+    },
+    {
+      "record_id": "realdesed:001629",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001629",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "9846de510f6a1600e9a62a20b6149840d4198d8636b6382f76c89c4ba94f4560"
+    },
+    {
+      "record_id": "realdesed:001630",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001630",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "274b994cc785279890e143c1fbb20955cc164846568285a1829e31c8397fb1b1"
+    },
+    {
+      "record_id": "realdesed:001631",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001631",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "edb4447c8c3c1c7fa46130e97b3da0a6f8b7e2fda315b5c45aa1d40538a3b901"
+    },
+    {
+      "record_id": "realdesed:001632",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001632",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "c6d136fccdf41ef24f1168134ce25d054f04b9f4a5d2b463f20dc109ce70bdbe"
+    },
+    {
+      "record_id": "realdesed:001633",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001633",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "29bb815a5ecbd97652700f7f0da2c3df60b1f731c663fb1a3c9bcd5d1f4e5815"
+    },
+    {
+      "record_id": "realdesed:001634",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001634",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "6c9a4a03758f6ef9d85a24dabc1769e5146fe5a2f300857f7d45a4078805be51"
+    },
+    {
+      "record_id": "realdesed:001635",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001635",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "5b55c73505a5ae2027a482009d33ba5a46dbf8b82dad010f5b367e117c884315"
+    },
+    {
+      "record_id": "realdesed:001636",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001636",
+      "related_group": "realdesed:collector:462",
+      "split": "development",
+      "sha256": "cf70de051226e7f28fea5b07a9c8db549d0f0cc7427463ac7bf767e5f651d5e3"
+    },
+    {
+      "record_id": "realdesed:001746",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001746",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "9aff90f3704abc4f8f7ebb74109db3f84b833fc3766281aa68ec5dd21d5ff244"
+    },
+    {
+      "record_id": "realdesed:001747",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001747",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "ce6129702317c5fc131489f50f581b7277e286479848249d07698266d7973e1e"
+    },
+    {
+      "record_id": "realdesed:001748",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001748",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "5de65182ee400914982d016c0574d64b45cfbc2432b1a85874cd384564c10a53"
+    },
+    {
+      "record_id": "realdesed:001749",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001749",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "fd566a2909b9e30a8cd8bbfa93b0a4e9085ae546924c81191ff91b63d32fe4fc"
+    },
+    {
+      "record_id": "realdesed:001750",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001750",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "ca7520bbf3ef876bf899de57e922fb7f803792b9e73c7dbbcdb6307fbc5689b3"
+    },
+    {
+      "record_id": "realdesed:001751",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001751",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "ea5786b0abdc2bdc13ae11504f568a111970c31d1dabfd64f7be478ba7a550c6"
+    },
+    {
+      "record_id": "realdesed:001752",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001752",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "7d6b56136de7aca9ef64586b46aaa4f9df2194ac289f47777b46f76d6ef045ef"
+    },
+    {
+      "record_id": "realdesed:001753",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001753",
+      "related_group": "realdesed:collector:562",
+      "split": "validation",
+      "sha256": "092fbb07fb4cc736c56d4ba33fb1d3838ad8895564006282f340ee6b4f07bac7"
+    },
+    {
+      "record_id": "realdesed:001798",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001798",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "1069134ed4e653d866bf46a1617abd1c0b12fd2b76b2e0bf263533ba89b25298"
+    },
+    {
+      "record_id": "realdesed:001799",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001799",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "19e380b5993efaa363630c2015602c43711eadce27bb0ba89672e90e8ab54603"
+    },
+    {
+      "record_id": "realdesed:001800",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001800",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "7d6c77967b8d3b0602a03939d8ea874a994150a3afffd2a8a76d6ad906bfbb29"
+    },
+    {
+      "record_id": "realdesed:001801",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001801",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "df51b2b8fc6f75d79c9cf3cb2c2f9db13d039fe81b6d8dc63fd55916d83e3583"
+    },
+    {
+      "record_id": "realdesed:001802",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001802",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "7d1e63b7ebb07ad75d759063006ba21ff49c7777787cd75910561715dec14428"
+    },
+    {
+      "record_id": "realdesed:001803",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001803",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "3e3e8923267b33c9a92722d3a80df88cfe63eedcca98d7d8465498a8ea94dad9"
+    },
+    {
+      "record_id": "realdesed:001804",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001804",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "9cb1830caeef6afa6d8f080909dbda0051f79e206edb2d422b034469295b0927"
+    },
+    {
+      "record_id": "realdesed:001805",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001805",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "791eeb13c555e74faa42c45150a5c31dfbda5ade1e7ca2e7a34f04656558150b"
+    },
+    {
+      "record_id": "realdesed:001806",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001806",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "4f0769519dc5200bf479222e52a3d4613458a707974e1ef88290d4017eca518b"
+    },
+    {
+      "record_id": "realdesed:001807",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001807",
+      "related_group": "realdesed:collector:436",
+      "split": "development",
+      "sha256": "2359b2932c5015e465f1b1edb8b0207810441b58ef0b970b9d74798375365edd"
+    },
+    {
+      "record_id": "realdesed:001990",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001990",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "9b3181d1a671da516ac80bcffdfa7db88d544ffa9827fd711bb33ef4e4948dc1"
+    },
+    {
+      "record_id": "realdesed:001991",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001991",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "d0e4b89a8784792eb959217c4b763809b88eaf984b84c0d8edac60194a740aec"
+    },
+    {
+      "record_id": "realdesed:001992",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001992",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "5fa530bf383d8ed68ff50094c44df6b58b408b9b27ba94fe82d4398ef711f88e"
+    },
+    {
+      "record_id": "realdesed:001993",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001993",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "82d74e412ba72618a52f8a3315b67c46e28798ad8b1819acf21fa92f3c2ecab5"
+    },
+    {
+      "record_id": "realdesed:001994",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001994",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "48eb46532e61f00bb35bf6e9c78f4316e3e06cd38f5d72133294c9c35dd23909"
+    },
+    {
+      "record_id": "realdesed:001995",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001995",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "21bf84103a970b00a3feb7cb48b5b23b949c542d64d757328d0cb2990c64c7d2"
+    },
+    {
+      "record_id": "realdesed:001996",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001996",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "b5bef67d124766082b2778a7271ed6b7e21387fe2856612acb3bc2764f7530d9"
+    },
+    {
+      "record_id": "realdesed:001997",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:001997",
+      "related_group": "realdesed:collector:630",
+      "split": "holdout",
+      "sha256": "d516135fd3eb91855bc482f47cace9d725213293dc313511918814c1b307fe07"
+    },
+    {
+      "record_id": "realdesed:002832",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002832",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "27b314ef49cea6b859d3de1b859399b3f1e95c1da89fb0d02b114da7dac6d3b6"
+    },
+    {
+      "record_id": "realdesed:002833",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002833",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "b31c1f81d9e352c3847aa3215639361fe4a555271f8bd5efa65a73122340e5d4"
+    },
+    {
+      "record_id": "realdesed:002834",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002834",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "ffb0940fd00ca23ee01dd9457db38bfafab2b83f504010c1ff2cb32bb2fc18f1"
+    },
+    {
+      "record_id": "realdesed:002835",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002835",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "d0407a7ae13f6923dfc4cbbdfd81a4711cbabf67e24e6ed7416fd6c64d96bbb4"
+    },
+    {
+      "record_id": "realdesed:002836",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002836",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "01664e7a1a3f4332c9ccc86b5cf700a5c6f1469f93e2d928028532b95dc484bf"
+    },
+    {
+      "record_id": "realdesed:002837",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002837",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "045c0667945e3419ced2160837cf08e98e1ac426a955dd761f6c5cbe15984c20"
+    },
+    {
+      "record_id": "realdesed:002838",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002838",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "664e0fffac6729a7a77e3ae36a425f7dfa81d981351738f175ebed403e144319"
+    },
+    {
+      "record_id": "realdesed:002839",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002839",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "db119a9db76c2c6dbb47dd4c8133e71ecccf27b34d55b272f276ed2436f90091"
+    },
+    {
+      "record_id": "realdesed:002840",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002840",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "8f8005f91c6db087b43500befdfb62aa153ff533b6cf1a5549000d8c2066c84b"
+    },
+    {
+      "record_id": "realdesed:002841",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:002841",
+      "related_group": "realdesed:collector:213",
+      "split": "validation",
+      "sha256": "abe99f4b9bbb42d5d1fdc7375a634df0adca87bb90f61093588a8baf72a1b34c"
+    },
+    {
+      "record_id": "realdesed:003057",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003057",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "11608b42970cd952c8f29fc2fa631f2de6b59a77f5482512abde69f126b7e29c"
+    },
+    {
+      "record_id": "realdesed:003058",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003058",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "10fa949d83246b77bcd063d369849692ff9305fcf5cc5b2f41354f1dc8335091"
+    },
+    {
+      "record_id": "realdesed:003059",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003059",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "dd1169ca611c3fb673e3f9b623a5236832d1095006252cad053c9a8b14c7805a"
+    },
+    {
+      "record_id": "realdesed:003060",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003060",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "e847044b53ba892fb762d4d0f2bf079e4e52779ed164a19ee2ab48a135eb81bf"
+    },
+    {
+      "record_id": "realdesed:003061",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003061",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "bcc79952974d8c8933a17382768a50419af7de976d7aa16d7c7794ef33823ad5"
+    },
+    {
+      "record_id": "realdesed:003062",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003062",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "b9fab1da74dda66036f43be5dcfe3d602fad3fb31df38bac3b14a3641915b46c"
+    },
+    {
+      "record_id": "realdesed:003063",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003063",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "9ec270642519a45b0388478673b4cba5b93dce14cc3e844c26ef660850a85495"
+    },
+    {
+      "record_id": "realdesed:003064",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003064",
+      "related_group": "realdesed:collector:6",
+      "split": "development",
+      "sha256": "a8abc49d51dc9a667e6d70ac623355319c6694404fd5ef31aa2f78236d8da09c"
+    },
+    {
+      "record_id": "realdesed:003103",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003103",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "2b994804e0fd81f8d4a7d56158da4e79f00d331d9d4d72c317870b175b632b10"
+    },
+    {
+      "record_id": "realdesed:003104",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003104",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "a2bd3b175bd11789cba4d96c01d5d98e774d2c642d595953a5a9616e34e1c7aa"
+    },
+    {
+      "record_id": "realdesed:003105",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003105",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "23859b21a69da85424ab56f734de747fc1439a8c1dda8871ff1dedc7d323a0b7"
+    },
+    {
+      "record_id": "realdesed:003106",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003106",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "20781f9d5094163278d8f9e935f74757b4a70cecbb269a033b8e4b215530f39a"
+    },
+    {
+      "record_id": "realdesed:003107",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003107",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "250462b1ff24473bc105e2db7c630e5de8efa333c0ab8be90e9322b53c9aedaf"
+    },
+    {
+      "record_id": "realdesed:003108",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003108",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "b0bf3a162a5fc083cf4af93c3a6e0b8d31ea09e8a8cfd380c4e63a44d4ba74d6"
+    },
+    {
+      "record_id": "realdesed:003109",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003109",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "1de1f121627245da102368095a19a08155231bf2c8a3d83d5a7062f0bf3885ae"
+    },
+    {
+      "record_id": "realdesed:003110",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003110",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "d09e78f1cc420e0b9ed5f6b32f3eddc06a01866a413b1d6df125c2f6fa16d785"
+    },
+    {
+      "record_id": "realdesed:003111",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003111",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "4c75ac873941d5c04f8bfbcf7672036fbe60778e6d2679186e35675ffe39b6ae"
+    },
+    {
+      "record_id": "realdesed:003112",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003112",
+      "related_group": "realdesed:collector:70",
+      "split": "validation",
+      "sha256": "65c2d4d83a2a370bbe6a483428d05276637239ba8bc038b680bb835f1c15e173"
+    },
+    {
+      "record_id": "realdesed:003668",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003668",
+      "related_group": "realdesed:collector:632",
+      "split": "development",
+      "sha256": "9df7f114e3cc12d0487dcacf7a5ef0fcb8c69bbfe4779508168f5c9fdff69bd5"
+    },
+    {
+      "record_id": "realdesed:003669",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003669",
+      "related_group": "realdesed:collector:632",
+      "split": "development",
+      "sha256": "95efa9265fa80cd014ea759505a319a3a42c0a04adfd6f136feba20eebab9e7d"
+    },
+    {
+      "record_id": "realdesed:003670",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003670",
+      "related_group": "realdesed:collector:632",
+      "split": "development",
+      "sha256": "dd6287c2bce5509aaca58810e181f00a88b3de7a3f278bf3e45283afc3bea958"
+    },
+    {
+      "record_id": "realdesed:003671",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003671",
+      "related_group": "realdesed:collector:632",
+      "split": "development",
+      "sha256": "6f795d043baa369c2b01355793a5be9c743bdbcc2ad3a1721d4da0b3d7d197e3"
+    },
+    {
+      "record_id": "realdesed:003672",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003672",
+      "related_group": "realdesed:collector:632",
+      "split": "development",
+      "sha256": "39196d284dcdfce56ede825448aa62578ae6f1fb2dde0141c0d6f42c939165b0"
+    },
+    {
+      "record_id": "realdesed:003673",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003673",
+      "related_group": "realdesed:collector:632",
+      "split": "development",
+      "sha256": "a7a54f546ec8ded40aaafa0ff0d96a019ceef36bc5ac12886f1cc42a9c76b45b"
+    },
+    {
+      "record_id": "realdesed:003674",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003674",
+      "related_group": "realdesed:collector:632",
+      "split": "development",
+      "sha256": "08e93447976179e1637c745cabca250769efa3e7d8ab4b4e78b646776ab969c8"
+    },
+    {
+      "record_id": "realdesed:003968",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003968",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "b79be95e36ec41f5a3c1fe8e8839e3814e88f2c896c0ab7274caae7324b741b4"
+    },
+    {
+      "record_id": "realdesed:003969",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003969",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "855698a71d9e0a791568834e04f5f0eed62b647692d5f661736f412aca4ee964"
+    },
+    {
+      "record_id": "realdesed:003970",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003970",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "ae82437d4423e84bf5eed228a96a2c6a74f851fde096f7beb0d493035555868a"
+    },
+    {
+      "record_id": "realdesed:003971",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003971",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "e1483143ef6474b913a3b7ba1c6144ca43b829332509c1813d1dd74544d76bb2"
+    },
+    {
+      "record_id": "realdesed:003972",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003972",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "39eb2359fd4dc4cb15a2e4f422987b89512ac2feadad026055cb540e2b20c445"
+    },
+    {
+      "record_id": "realdesed:003973",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003973",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "ec9bd3546cde7d4efaae9db477b9ca90e4e71b727e3baec7c34602340679fbd3"
+    },
+    {
+      "record_id": "realdesed:003974",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003974",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "4bb1c8728e8e97aeedf40a58977785fc2ac24801be0733900a1e8698c3383f9f"
+    },
+    {
+      "record_id": "realdesed:003975",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:003975",
+      "related_group": "realdesed:collector:320",
+      "split": "validation",
+      "sha256": "5f09f951db4552356b328b890a2db43fdb13055c864f5588445f5e3280a4054c"
+    },
+    {
+      "record_id": "realdesed:004154",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004154",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "e9c0a90c9dd2ab5004ce3fc62068de273fb9931e960b394ae8b5c7ce0f3a95ab"
+    },
+    {
+      "record_id": "realdesed:004155",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004155",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "fd8cf89f7ae2fb57601667cb3fdced50c6baf1249083d28bca09222da0200c5e"
+    },
+    {
+      "record_id": "realdesed:004156",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004156",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "ae4300ac699e87a850486c4e794dc01a634d566d7929562d4662a351281271b8"
+    },
+    {
+      "record_id": "realdesed:004157",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004157",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "2b768fa635d2a1bd47340d7049cc55f76d8fb67c128fda64dd5ac1cb5adfab1d"
+    },
+    {
+      "record_id": "realdesed:004158",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004158",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "c38ad5f64d49dc4d93a93f8739a762517a076493bcfe096368dd3e525c217b69"
+    },
+    {
+      "record_id": "realdesed:004159",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004159",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "7ed64cd11389678cce2bfc5208bc83ff0fd793b0dd551bf5aeffe640a526f6d3"
+    },
+    {
+      "record_id": "realdesed:004160",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004160",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "b86d2c890535f593b9922bf79ae844a9edf7c62c149514d5108f2bdc13910061"
+    },
+    {
+      "record_id": "realdesed:004161",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004161",
+      "related_group": "realdesed:collector:64",
+      "split": "development",
+      "sha256": "d9676b4117591cd50e57eb46b6f06c622be5459a91d1c7a33b0fbd09b379fb00"
+    },
+    {
+      "record_id": "realdesed:004182",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004182",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "a186c950533c36df29fe29579161376cbdafff742fea30232da4caeaf5515e4d"
+    },
+    {
+      "record_id": "realdesed:004183",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004183",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "bc2fb2bebecfb11087b771d513386dcd76e841b9b490c187328cf0c4b9fb4966"
+    },
+    {
+      "record_id": "realdesed:004184",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004184",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "3998581959993048afddacccdd2755bf7a82533b27a4258874026b4b8fe8d366"
+    },
+    {
+      "record_id": "realdesed:004185",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004185",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "2fbf90cab13a8f8ef121e4cfd94a052a9c34181615d2c933577855d4a2aed2ca"
+    },
+    {
+      "record_id": "realdesed:004186",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004186",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "ec6e7dc4c6ff8df441e607426bdd9d516b2d51ca385293ea61a6bb48a042cd93"
+    },
+    {
+      "record_id": "realdesed:004187",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004187",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "ad060610b84fe8852f6db34cd56fbcd45526c2df10b6b308f95998cf8b414eca"
+    },
+    {
+      "record_id": "realdesed:004188",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004188",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "1ed39d24ba26d0b2ebf738d3def647a7ff5918f05899e27a9331c2220fee4e16"
+    },
+    {
+      "record_id": "realdesed:004189",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004189",
+      "related_group": "realdesed:collector:448",
+      "split": "development",
+      "sha256": "ceabccd13d34319da927d7d06fa40fbbe3d34219b54c691c7fd8f15d3939c0e7"
+    },
+    {
+      "record_id": "realdesed:004563",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004563",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "0251018ca686520d16245796cbf1d109f0754834919e5add4b38a4aa1ee8593a"
+    },
+    {
+      "record_id": "realdesed:004564",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004564",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "fda680af61b2369de5a408964abb485f963cd4890a97da50d17d26e1ee68e0a7"
+    },
+    {
+      "record_id": "realdesed:004565",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004565",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "e34be7401e6aec724c5ce2e90c53676015bdac24d37cca467bcc91fc8acc0f20"
+    },
+    {
+      "record_id": "realdesed:004566",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004566",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "5b4d4efd704a3ffe582e5794c52a89fbd6f2ceff9827b0045780655d63440c0f"
+    },
+    {
+      "record_id": "realdesed:004567",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004567",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "91ff5e597c2c8693b3ce52479ad664b4347e15fd118bf1026647ef91f1110272"
+    },
+    {
+      "record_id": "realdesed:004568",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004568",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "319ebd62adc05bcb17587c5f62ec1c3ec3b1b67c1cd509c29551776ea91f2cec"
+    },
+    {
+      "record_id": "realdesed:004569",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004569",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "706f5b95896bd99b8a5b69789332584896ed2884cbdcd7efb31c7d3a1e17c4be"
+    },
+    {
+      "record_id": "realdesed:004570",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004570",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "9a1aeb9a775d32dbac357068b7ccc9dc278a27aa3460ac67c1f749a0067fbaf1"
+    },
+    {
+      "record_id": "realdesed:004571",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004571",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "5d3ce789bddedfa51b2140c33a54f94ce0fba666e4d122f6639502c05f0c00b2"
+    },
+    {
+      "record_id": "realdesed:004572",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004572",
+      "related_group": "realdesed:collector:452",
+      "split": "holdout",
+      "sha256": "1795e5ee090f576ee3e90858e27bc17870b3acb070eae17964e1d2eba43d506c"
+    },
+    {
+      "record_id": "realdesed:004731",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004731",
+      "related_group": "realdesed:collector:443",
+      "split": "holdout",
+      "sha256": "7d4424f853704086d5a808c420c130ce107dd819b7beb6b4944d781b316f1b5c"
+    },
+    {
+      "record_id": "realdesed:004732",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004732",
+      "related_group": "realdesed:collector:443",
+      "split": "holdout",
+      "sha256": "f9e894488cd4bd54af6925c4585993860487aa961e042c61cab7a9fd60f3aae5"
+    },
+    {
+      "record_id": "realdesed:004734",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004734",
+      "related_group": "realdesed:collector:443",
+      "split": "holdout",
+      "sha256": "e7d7cbcfc2b59469e0687f9af893bb50408f6fba411133dcdd9c4b49fb1fb196"
+    },
+    {
+      "record_id": "realdesed:004735",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004735",
+      "related_group": "realdesed:collector:443",
+      "split": "holdout",
+      "sha256": "e99f9ad629f37746a2e61d4e26f25d2b33ce751162cfa69ffbd3d06fd2670a8f"
+    },
+    {
+      "record_id": "realdesed:004736",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004736",
+      "related_group": "realdesed:collector:443",
+      "split": "holdout",
+      "sha256": "a8ea121f172ee018fb1e98402a0e20459285d7091616c38cbaff9e7bd890be36"
+    },
+    {
+      "record_id": "realdesed:004737",
+      "dataset": "RealDESED",
+      "parent_recording_id": "realdesed:004737",
+      "related_group": "realdesed:collector:443",
+      "split": "holdout",
+      "sha256": "9f45c26b17ee177a822b9cfec9d89a4081a822fc8ac76682fd285078a7a170f8"
+    },
+    {
+      "record_id": "ami:meeting:IN1009",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:IN1009",
+      "related_group": "ami:meeting:IN1016",
+      "split": "development",
+      "sha256": "7ee90aac9105734ab40d3085dcb4d0ad4ba06adc1c24facb2ad843529b489506"
+    },
+    {
+      "record_id": "ami:meeting:EN2001b",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:EN2001b",
+      "related_group": "ami:meeting:EN2001e",
+      "split": "holdout",
+      "sha256": "1db444de2d5b2eaa73d1831bff84ae97b9d73cc286c51cf6c8c588ca44d41296"
+    },
+    {
+      "record_id": "ami:meeting:EN2002b",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:EN2002b",
+      "related_group": "ami:meeting:EN2002d",
+      "split": "holdout",
+      "sha256": "50e2c8e4737850c4bf3cc24e7087c755e1c733cd91822106afd0df485ba64893"
+    },
+    {
+      "record_id": "ami:meeting:EN2003a",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:EN2003a",
+      "related_group": "ami:meeting:EN2003a",
+      "split": "holdout",
+      "sha256": "008bc0cc470f33e81eaad8c4167c7a24852e85ac3a577fc1edf9865cc7339d64"
+    },
+    {
+      "record_id": "ami:meeting:EN2004a",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:EN2004a",
+      "related_group": "ami:meeting:EN2004a",
+      "split": "development",
+      "sha256": "d188219aff66264adc8d6a8192f272ca4155b483cf7eaa9498a8f0f6ac0ed9dc"
+    },
+    {
+      "record_id": "ami:meeting:EN2009b",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:EN2009b",
+      "related_group": "ami:meeting:EN2009d",
+      "split": "development",
+      "sha256": "fe1c5f8251b932422623d0081ba3faac14ed46fdb5c694c01b5a2b5862583b3a"
+    },
+    {
+      "record_id": "ami:meeting:EN2006b",
+      "dataset": "AMI",
+      "parent_recording_id": "ami:meeting:EN2006b",
+      "related_group": "ami:meeting:EN2006b",
+      "split": "validation",
+      "sha256": "2998358d8ee9524252ad3d5864cea3c66d07c5ca97a6b3a3f3cb42173acb71b2"
+    }
+  ],
+  "role": "Evaluation corpus preparation only; no inference, training, calibration or quantization"
+}

@@ -1,0 +1,27 @@
+{
+  "version": "non-music-20261213-v1",
+  "parent": "research/independent_audio_dataset_expansion_20261213/v2/dataset-manifest.json",
+  "initial_head": "4a9141d3abf02469880cd7ca83fe53fb6721d49e",
+  "sampling": "SHA256('AcousticLab/non-music/v1/collector:' + creator_id) modulo 16 equals 0; all eligible files of selected collectors; no label-based selection",
+  "split_mapping": {"train": "development", "validation": "validation", "test": "holdout"},
+  "training_source_requirement": "At least one accepted reviewed annotation; use publisher annotations.csv, never raw unreviewed labels",
+  "positive_mapping": {
+    "bell_ringing": "Bell",
+    "door_open_close": "Door",
+    "footsteps": "Walk, footsteps",
+    "keyboard_typing": "Computer keyboard",
+    "keychain": "Keys jangling",
+    "microwave": "Microwave oven",
+    "running_water": "Water",
+    "toilet_flushing": "Toilet flush",
+    "vacuum_cleaner": "Vacuum cleaner"
+  },
+  "negative_targets": ["keyboard_typing", "keychain", "microwave", "toilet_flushing", "vacuum_cleaner"],
+  "unmapped": ["coffee_machine", "cutlery_dishes", "light_switch", "phone_ringing", "wardrobe_drawer_open_close", "window_open_close"],
+  "ami_selection": "All transitive speaker components of nonscenario meetings; one shortest complete meeting per component, ties by meeting ID; deterministic group allocation using existing allocator; no labels used",
+  "ami_mapping": {"meeting_type_nonscenario": "Conversation", "manual_transcriber_segments_containing_words": "Speech"},
+  "ami_publisher_timing_warnings": ["TS3009c", "EN2002a", "EN2002c", "EN2003a"],
+  "negative_scope": "Published reviewed exhaustive 15-target domestic annotation protocol only; broader ancestors and disjunctive labels remain Unknown",
+  "holdout_policy": "No listening, inference, counterexample analysis or label-based selection; integrity, leakage checks and aggregate annotation inventory only",
+  "near_duplicate_policy": "Reuse frozen mean-spectrum top10 retrieval >=0.95 and stable nondegenerate correlation >=0.985; quarantine entire connected collector group on a cross-split match"
+}

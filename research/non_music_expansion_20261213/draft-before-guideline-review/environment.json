@@ -1,0 +1,11 @@
+{
+  "initial_head": "4a9141d3abf02469880cd7ca83fe53fb6721d49e",
+  "python": "3.11.9",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "soundfile": "0.13.1",
+    "requests": "2.34.2",
+    "pytest": "8.3.5"
+  }
+}

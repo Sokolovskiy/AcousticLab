@@ -1,0 +1,2151 @@
+{
+  "annotation_archive_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+  "annotation_archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+  "all_meeting_groups": [
+    {
+      "meeting": "IS1000a",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO016",
+        "MIO082",
+        "FIE081",
+        "MIO050"
+      ]
+    },
+    {
+      "meeting": "IS1000b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO016",
+        "MIO082",
+        "FIE081",
+        "MIO050"
+      ]
+    },
+    {
+      "meeting": "IS1000c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO016",
+        "MIO082",
+        "FIE081",
+        "MIO050"
+      ]
+    },
+    {
+      "meeting": "IS1000d",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO050",
+        "MIO082",
+        "FIE081",
+        "MIO016"
+      ]
+    },
+    {
+      "meeting": "IS1001a",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "FIO074",
+        "MIO012",
+        "MIO043",
+        "MIO020"
+      ]
+    },
+    {
+      "meeting": "IS1001b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "FIO074",
+        "MIO012",
+        "MIO043",
+        "MIO020"
+      ]
+    },
+    {
+      "meeting": "IS1001c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "FIO074",
+        "MIO020",
+        "MIO043",
+        "MIO012"
+      ]
+    },
+    {
+      "meeting": "IS1001d",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "FIO074",
+        "MIO020",
+        "MIO043",
+        "MIO012"
+      ]
+    },
+    {
+      "meeting": "IS1002b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE083",
+        "MIE029",
+        "MIE080",
+        "MIO026"
+      ]
+    },
+    {
+      "meeting": "IS1002c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE083",
+        "MIE029",
+        "MIE080",
+        "MIO026"
+      ]
+    },
+    {
+      "meeting": "IS1002d",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE083",
+        "MIE029",
+        "MIE080",
+        "MIO026"
+      ]
+    },
+    {
+      "meeting": "IS1003a",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO023",
+        "MIO035",
+        "FIO017",
+        "MIO005"
+      ]
+    },
+    {
+      "meeting": "IS1003b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO023",
+        "MIO035",
+        "FIO017",
+        "MIO005"
+      ]
+    },
+    {
+      "meeting": "IS1003c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO023",
+        "MIO005",
+        "FIO017",
+        "MIO035"
+      ]
+    },
+    {
+      "meeting": "IS1003d",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO023",
+        "MIO005",
+        "FIO017",
+        "MIO035"
+      ]
+    },
+    {
+      "meeting": "IS1004a",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO047",
+        "MIE090",
+        "MIO019",
+        "MIO022"
+      ]
+    },
+    {
+      "meeting": "IS1004b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO047",
+        "MIE090",
+        "MIO019",
+        "MIO022"
+      ]
+    },
+    {
+      "meeting": "IS1004c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO047",
+        "MIE090",
+        "MIO019",
+        "MIO022"
+      ]
+    },
+    {
+      "meeting": "IS1004d",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO047",
+        "MIE090",
+        "MIO019",
+        "MIO022"
+      ]
+    },
+    {
+      "meeting": "IS1005a",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE002",
+        "MIO077",
+        "MIO055",
+        "MIO076"
+      ]
+    },
+    {
+      "meeting": "IS1005b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE002",
+        "MIO077",
+        "MIO055",
+        "MIO076"
+      ]
+    },
+    {
+      "meeting": "IS1005c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE002",
+        "MIO077",
+        "MIO055",
+        "MIO076"
+      ]
+    },
+    {
+      "meeting": "IS1006a",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO008",
+        "MIO040",
+        "FIO041",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IS1006b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO008",
+        "MIO040",
+        "FIO041",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IS1006c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO008",
+        "MIO040",
+        "FIO041",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IS1006d",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO008",
+        "MIO040",
+        "FIO041",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IS1007a",
+      "group": "ami:meeting:IS1007d",
+      "speakers": [
+        "MIO072",
+        "MIO025",
+        "MIO049",
+        "MIO075"
+      ]
+    },
+    {
+      "meeting": "IS1007b",
+      "group": "ami:meeting:IS1007d",
+      "speakers": [
+        "MIO072",
+        "MIO025",
+        "MIO049",
+        "MIO075"
+      ]
+    },
+    {
+      "meeting": "IS1007c",
+      "group": "ami:meeting:IS1007d",
+      "speakers": [
+        "MIO072",
+        "MIO025",
+        "MIO049",
+        "MIO075"
+      ]
+    },
+    {
+      "meeting": "IS1007d",
+      "group": "ami:meeting:IS1007d",
+      "speakers": [
+        "MIO072",
+        "MIO025",
+        "MIO049",
+        "MIO075"
+      ]
+    },
+    {
+      "meeting": "IS1008a",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE085",
+        "FIE038",
+        "MIO086",
+        "FIE073"
+      ]
+    },
+    {
+      "meeting": "IS1008b",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE085",
+        "FIE073",
+        "MIO086",
+        "FIE038"
+      ]
+    },
+    {
+      "meeting": "IS1008c",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE085",
+        "FIE038",
+        "MIO086",
+        "FIE073"
+      ]
+    },
+    {
+      "meeting": "IS1008d",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIE085",
+        "FIE073",
+        "MIO086",
+        "FIE038"
+      ]
+    },
+    {
+      "meeting": "IS1009a",
+      "group": "ami:meeting:IS1009d",
+      "speakers": [
+        "FIO089",
+        "FIO087",
+        "FIE088",
+        "FIO084"
+      ]
+    },
+    {
+      "meeting": "IS1009b",
+      "group": "ami:meeting:IS1009d",
+      "speakers": [
+        "FIO089",
+        "FIO087",
+        "FIE088",
+        "FIO084"
+      ]
+    },
+    {
+      "meeting": "IS1009c",
+      "group": "ami:meeting:IS1009d",
+      "speakers": [
+        "FIO089",
+        "FIO087",
+        "FIE088",
+        "FIO084"
+      ]
+    },
+    {
+      "meeting": "IS1009d",
+      "group": "ami:meeting:IS1009d",
+      "speakers": [
+        "FIO089",
+        "FIO087",
+        "FIE088",
+        "FIO084"
+      ]
+    },
+    {
+      "meeting": "ES2002a",
+      "group": "ami:meeting:ES2002d",
+      "speakers": [
+        "FEE005",
+        "MEE006",
+        "MEE007",
+        "MEE008"
+      ]
+    },
+    {
+      "meeting": "ES2002b",
+      "group": "ami:meeting:ES2002d",
+      "speakers": [
+        "FEE005",
+        "MEE006",
+        "MEE007",
+        "MEE008"
+      ]
+    },
+    {
+      "meeting": "ES2002c",
+      "group": "ami:meeting:ES2002d",
+      "speakers": [
+        "FEE005",
+        "MEE006",
+        "MEE007",
+        "MEE008"
+      ]
+    },
+    {
+      "meeting": "ES2002d",
+      "group": "ami:meeting:ES2002d",
+      "speakers": [
+        "FEE005",
+        "MEE006",
+        "MEE007",
+        "MEE008"
+      ]
+    },
+    {
+      "meeting": "ES2003a",
+      "group": "ami:meeting:ES2003d",
+      "speakers": [
+        "MEE009",
+        "MEE010",
+        "MEE011",
+        "MEE012"
+      ]
+    },
+    {
+      "meeting": "ES2003b",
+      "group": "ami:meeting:ES2003d",
+      "speakers": [
+        "MEE009",
+        "MEE010",
+        "MEE011",
+        "MEE012"
+      ]
+    },
+    {
+      "meeting": "ES2003c",
+      "group": "ami:meeting:ES2003d",
+      "speakers": [
+        "MEE009",
+        "MEE010",
+        "MEE011",
+        "MEE012"
+      ]
+    },
+    {
+      "meeting": "ES2003d",
+      "group": "ami:meeting:ES2003d",
+      "speakers": [
+        "MEE009",
+        "MEE010",
+        "MEE011",
+        "MEE012"
+      ]
+    },
+    {
+      "meeting": "ES2004a",
+      "group": "ami:meeting:ES2004d",
+      "speakers": [
+        "FEE013",
+        "MEE014",
+        "MEO015",
+        "FEE016"
+      ]
+    },
+    {
+      "meeting": "ES2004b",
+      "group": "ami:meeting:ES2004d",
+      "speakers": [
+        "FEE013",
+        "MEE014",
+        "MEO015",
+        "FEE016"
+      ]
+    },
+    {
+      "meeting": "ES2004c",
+      "group": "ami:meeting:ES2004d",
+      "speakers": [
+        "FEE013",
+        "MEE014",
+        "MEO015",
+        "FEE016"
+      ]
+    },
+    {
+      "meeting": "ES2004d",
+      "group": "ami:meeting:ES2004d",
+      "speakers": [
+        "FEE013",
+        "MEE014",
+        "MEO015",
+        "FEE016"
+      ]
+    },
+    {
+      "meeting": "ES2005a",
+      "group": "ami:meeting:ES2005d",
+      "speakers": [
+        "MEE017",
+        "MEE018",
+        "FEE019",
+        "MEO020"
+      ]
+    },
+    {
+      "meeting": "ES2005b",
+      "group": "ami:meeting:ES2005d",
+      "speakers": [
+        "MEE017",
+        "MEE018",
+        "FEE019",
+        "MEO020"
+      ]
+    },
+    {
+      "meeting": "ES2005c",
+      "group": "ami:meeting:ES2005d",
+      "speakers": [
+        "MEE017",
+        "MEE018",
+        "FEE019",
+        "MEO020"
+      ]
+    },
+    {
+      "meeting": "ES2005d",
+      "group": "ami:meeting:ES2005d",
+      "speakers": [
+        "MEE017",
+        "MEE018",
+        "FEE019",
+        "MEO020"
+      ]
+    },
+    {
+      "meeting": "ES2006a",
+      "group": "ami:meeting:ES2006d",
+      "speakers": [
+        "FEE021",
+        "MEO022",
+        "FEO023",
+        "FEE024"
+      ]
+    },
+    {
+      "meeting": "ES2006b",
+      "group": "ami:meeting:ES2006d",
+      "speakers": [
+        "FEE021",
+        "MEO022",
+        "FEO023",
+        "FEE024"
+      ]
+    },
+    {
+      "meeting": "ES2006c",
+      "group": "ami:meeting:ES2006d",
+      "speakers": [
+        "FEE021",
+        "MEO022",
+        "FEO023",
+        "FEE024"
+      ]
+    },
+    {
+      "meeting": "ES2006d",
+      "group": "ami:meeting:ES2006d",
+      "speakers": [
+        "FEE021",
+        "MEO022",
+        "FEO023",
+        "FEE024"
+      ]
+    },
+    {
+      "meeting": "ES2007a",
+      "group": "ami:meeting:ES2007d",
+      "speakers": [
+        "MEE025",
+        "FEO026",
+        "MEE027",
+        "FEE028"
+      ]
+    },
+    {
+      "meeting": "ES2007b",
+      "group": "ami:meeting:ES2007d",
+      "speakers": [
+        "MEE025",
+        "FEO026",
+        "MEE027",
+        "FEE028"
+      ]
+    },
+    {
+      "meeting": "ES2007c",
+      "group": "ami:meeting:ES2007d",
+      "speakers": [
+        "MEE025",
+        "FEO026",
+        "MEE027",
+        "FEE028"
+      ]
+    },
+    {
+      "meeting": "ES2007d",
+      "group": "ami:meeting:ES2007d",
+      "speakers": [
+        "MEE025",
+        "FEO026",
+        "MEE027",
+        "FEE028"
+      ]
+    },
+    {
+      "meeting": "ES2008a",
+      "group": "ami:meeting:ES2008d",
+      "speakers": [
+        "FEE029",
+        "FEE030",
+        "MEE031",
+        "FEE032"
+      ]
+    },
+    {
+      "meeting": "ES2008b",
+      "group": "ami:meeting:ES2008d",
+      "speakers": [
+        "FEE029",
+        "FEE030",
+        "MEE031",
+        "FEE032"
+      ]
+    },
+    {
+      "meeting": "ES2008c",
+      "group": "ami:meeting:ES2008d",
+      "speakers": [
+        "FEE029",
+        "FEE030",
+        "MEE031",
+        "FEE032"
+      ]
+    },
+    {
+      "meeting": "ES2008d",
+      "group": "ami:meeting:ES2008d",
+      "speakers": [
+        "FEE029",
+        "FEE030",
+        "MEE031",
+        "FEE032"
+      ]
+    },
+    {
+      "meeting": "ES2009a",
+      "group": "ami:meeting:ES2009d",
+      "speakers": [
+        "MEE033",
+        "MEE034",
+        "MEE035",
+        "FEE036"
+      ]
+    },
+    {
+      "meeting": "ES2009b",
+      "group": "ami:meeting:ES2009d",
+      "speakers": [
+        "MEE033",
+        "MEE034",
+        "MEE035",
+        "FEE036"
+      ]
+    },
+    {
+      "meeting": "ES2009c",
+      "group": "ami:meeting:ES2009d",
+      "speakers": [
+        "MEE033",
+        "MEE034",
+        "MEE035",
+        "FEE036"
+      ]
+    },
+    {
+      "meeting": "ES2009d",
+      "group": "ami:meeting:ES2009d",
+      "speakers": [
+        "MEE033",
+        "MEE034",
+        "MEE035",
+        "FEE036"
+      ]
+    },
+    {
+      "meeting": "ES2010a",
+      "group": "ami:meeting:ES2010d",
+      "speakers": [
+        "FEE037",
+        "FEE038",
+        "FEE039",
+        "FEE040"
+      ]
+    },
+    {
+      "meeting": "ES2010b",
+      "group": "ami:meeting:ES2010d",
+      "speakers": [
+        "FEE037",
+        "FEE038",
+        "FEE039",
+        "FEE040"
+      ]
+    },
+    {
+      "meeting": "ES2010c",
+      "group": "ami:meeting:ES2010d",
+      "speakers": [
+        "FEE037",
+        "FEE038",
+        "FEE039",
+        "FEE040"
+      ]
+    },
+    {
+      "meeting": "ES2010d",
+      "group": "ami:meeting:ES2010d",
+      "speakers": [
+        "FEE037",
+        "FEE038",
+        "FEE039",
+        "FEE040"
+      ]
+    },
+    {
+      "meeting": "ES2011a",
+      "group": "ami:meeting:ES2011d",
+      "speakers": [
+        "FEE041",
+        "FEE042",
+        "FEE043",
+        "FEE044"
+      ]
+    },
+    {
+      "meeting": "ES2011b",
+      "group": "ami:meeting:ES2011d",
+      "speakers": [
+        "FEE041",
+        "FEE042",
+        "FEE043",
+        "FEE044"
+      ]
+    },
+    {
+      "meeting": "ES2011c",
+      "group": "ami:meeting:ES2011d",
+      "speakers": [
+        "FEE041",
+        "FEE042",
+        "FEE043",
+        "FEE044"
+      ]
+    },
+    {
+      "meeting": "ES2011d",
+      "group": "ami:meeting:ES2011d",
+      "speakers": [
+        "FEE041",
+        "FEE042",
+        "FEE043",
+        "FEE044"
+      ]
+    },
+    {
+      "meeting": "ES2012a",
+      "group": "ami:meeting:ES2012d",
+      "speakers": [
+        "MEE045",
+        "FEE046",
+        "FEE047",
+        "MEE048"
+      ]
+    },
+    {
+      "meeting": "ES2012b",
+      "group": "ami:meeting:ES2012d",
+      "speakers": [
+        "MEE045",
+        "FEE046",
+        "FEE047",
+        "MEE048"
+      ]
+    },
+    {
+      "meeting": "ES2012c",
+      "group": "ami:meeting:ES2012d",
+      "speakers": [
+        "MEE045",
+        "FEE046",
+        "FEE047",
+        "MEE048"
+      ]
+    },
+    {
+      "meeting": "ES2012d",
+      "group": "ami:meeting:ES2012d",
+      "speakers": [
+        "MEE045",
+        "FEE046",
+        "FEE047",
+        "MEE048"
+      ]
+    },
+    {
+      "meeting": "ES2013a",
+      "group": "ami:meeting:ES2013d",
+      "speakers": [
+        "FEE049",
+        "FEE050",
+        "FEE051",
+        "FEE052"
+      ]
+    },
+    {
+      "meeting": "ES2013b",
+      "group": "ami:meeting:ES2013d",
+      "speakers": [
+        "FEE049",
+        "FEE050",
+        "FEE051",
+        "FEE052"
+      ]
+    },
+    {
+      "meeting": "ES2013c",
+      "group": "ami:meeting:ES2013d",
+      "speakers": [
+        "FEE049",
+        "FEE050",
+        "FEE051",
+        "FEE052"
+      ]
+    },
+    {
+      "meeting": "ES2013d",
+      "group": "ami:meeting:ES2013d",
+      "speakers": [
+        "FEE049",
+        "FEE050",
+        "FEE051",
+        "FEE052"
+      ]
+    },
+    {
+      "meeting": "ES2014a",
+      "group": "ami:meeting:ES2014d",
+      "speakers": [
+        "MEE053",
+        "MEE054",
+        "FEE055",
+        "MEE056"
+      ]
+    },
+    {
+      "meeting": "ES2014b",
+      "group": "ami:meeting:ES2014d",
+      "speakers": [
+        "MEE053",
+        "MEE054",
+        "FEE055",
+        "MEE056"
+      ]
+    },
+    {
+      "meeting": "ES2014c",
+      "group": "ami:meeting:ES2014d",
+      "speakers": [
+        "MEE053",
+        "MEE054",
+        "FEE055",
+        "MEE056"
+      ]
+    },
+    {
+      "meeting": "ES2014d",
+      "group": "ami:meeting:ES2014d",
+      "speakers": [
+        "MEE053",
+        "MEE054",
+        "FEE055",
+        "MEE056"
+      ]
+    },
+    {
+      "meeting": "ES2015a",
+      "group": "ami:meeting:ES2015d",
+      "speakers": [
+        "FEE057",
+        "FEE058",
+        "FEE059",
+        "FEE060"
+      ]
+    },
+    {
+      "meeting": "ES2015b",
+      "group": "ami:meeting:ES2015d",
+      "speakers": [
+        "FEE057",
+        "FEE058",
+        "FEE059",
+        "FEE060"
+      ]
+    },
+    {
+      "meeting": "ES2015c",
+      "group": "ami:meeting:ES2015d",
+      "speakers": [
+        "FEE057",
+        "FEE058",
+        "FEE059",
+        "FEE060"
+      ]
+    },
+    {
+      "meeting": "ES2015d",
+      "group": "ami:meeting:ES2015d",
+      "speakers": [
+        "FEE057",
+        "FEE058",
+        "FEE059",
+        "FEE060"
+      ]
+    },
+    {
+      "meeting": "ES2016a",
+      "group": "ami:meeting:ES2016d",
+      "speakers": [
+        "MEE061",
+        "MEO062",
+        "MEE063",
+        "FEE064"
+      ]
+    },
+    {
+      "meeting": "ES2016b",
+      "group": "ami:meeting:ES2016d",
+      "speakers": [
+        "MEE061",
+        "MEO062",
+        "MEE063",
+        "FEE064"
+      ]
+    },
+    {
+      "meeting": "ES2016c",
+      "group": "ami:meeting:ES2016d",
+      "speakers": [
+        "MEE061",
+        "MEO062",
+        "MEE063",
+        "FEE064"
+      ]
+    },
+    {
+      "meeting": "ES2016d",
+      "group": "ami:meeting:ES2016d",
+      "speakers": [
+        "MEE061",
+        "MEO062",
+        "MEE063",
+        "FEE064"
+      ]
+    },
+    {
+      "meeting": "TS3003a",
+      "group": "ami:meeting:TS3003d",
+      "speakers": [
+        "MTD009PM",
+        "MTD0010ID",
+        "MTD011UID",
+        "MTD012ME"
+      ]
+    },
+    {
+      "meeting": "TS3003b",
+      "group": "ami:meeting:TS3003d",
+      "speakers": [
+        "MTD009PM",
+        "MTD0010ID",
+        "MTD011UID",
+        "MTD012ME"
+      ]
+    },
+    {
+      "meeting": "TS3003c",
+      "group": "ami:meeting:TS3003d",
+      "speakers": [
+        "MTD009PM",
+        "MTD0010ID",
+        "MTD011UID",
+        "MTD012ME"
+      ]
+    },
+    {
+      "meeting": "TS3003d",
+      "group": "ami:meeting:TS3003d",
+      "speakers": [
+        "MTD009PM",
+        "MTD0010ID",
+        "MTD011UID",
+        "MTD012ME"
+      ]
+    },
+    {
+      "meeting": "TS3004a",
+      "group": "ami:meeting:TS3004d",
+      "speakers": [
+        "MTD013PM",
+        "MTD014ID",
+        "MTD015UID",
+        "MTD016ME"
+      ]
+    },
+    {
+      "meeting": "TS3004b",
+      "group": "ami:meeting:TS3004d",
+      "speakers": [
+        "MTD013PM",
+        "MTD014ID",
+        "MTD015UID",
+        "MTD016ME"
+      ]
+    },
+    {
+      "meeting": "TS3004c",
+      "group": "ami:meeting:TS3004d",
+      "speakers": [
+        "MTD013PM",
+        "MTD014ID",
+        "MTD015UID",
+        "MTD016ME"
+      ]
+    },
+    {
+      "meeting": "TS3004d",
+      "group": "ami:meeting:TS3004d",
+      "speakers": [
+        "MTD013PM",
+        "MTD014ID",
+        "MTD015UID",
+        "MTD016ME"
+      ]
+    },
+    {
+      "meeting": "TS3005a",
+      "group": "ami:meeting:TS3005d",
+      "speakers": [
+        "MTD017PM",
+        "MTD018ID",
+        "FTD019UID",
+        "MTD020ME"
+      ]
+    },
+    {
+      "meeting": "TS3005b",
+      "group": "ami:meeting:TS3005d",
+      "speakers": [
+        "MTD017PM",
+        "MTD018ID",
+        "FTD019UID",
+        "MTD020ME"
+      ]
+    },
+    {
+      "meeting": "TS3005c",
+      "group": "ami:meeting:TS3005d",
+      "speakers": [
+        "MTD017PM",
+        "MTD018ID",
+        "FTD019UID",
+        "MTD020ME"
+      ]
+    },
+    {
+      "meeting": "TS3005d",
+      "group": "ami:meeting:TS3005d",
+      "speakers": [
+        "MTD017PM",
+        "MTD018ID",
+        "FTD019UID",
+        "MTD020ME"
+      ]
+    },
+    {
+      "meeting": "TS3006a",
+      "group": "ami:meeting:TS3006d",
+      "speakers": [
+        "MTD021PM",
+        "MTD022ID",
+        "MTD023UID",
+        "MTD024ME"
+      ]
+    },
+    {
+      "meeting": "TS3006b",
+      "group": "ami:meeting:TS3006d",
+      "speakers": [
+        "MTD021PM",
+        "MTD022ID",
+        "MTD023UID",
+        "MTD024ME"
+      ]
+    },
+    {
+      "meeting": "TS3006c",
+      "group": "ami:meeting:TS3006d",
+      "speakers": [
+        "MTD021PM",
+        "MTD022ID",
+        "MTD023UID",
+        "MTD024ME"
+      ]
+    },
+    {
+      "meeting": "TS3006d",
+      "group": "ami:meeting:TS3006d",
+      "speakers": [
+        "MTD021PM",
+        "MTD022ID",
+        "MTD023UID",
+        "MTD024ME"
+      ]
+    },
+    {
+      "meeting": "TS3007a",
+      "group": "ami:meeting:TS3007d",
+      "speakers": [
+        "MTD025PM",
+        "MTD026UID",
+        "MTD027ID",
+        "MTD028ME"
+      ]
+    },
+    {
+      "meeting": "TS3007b",
+      "group": "ami:meeting:TS3007d",
+      "speakers": [
+        "MTD025PM",
+        "MTD026UID",
+        "MTD027ID",
+        "MTD028ME"
+      ]
+    },
+    {
+      "meeting": "TS3007c",
+      "group": "ami:meeting:TS3007d",
+      "speakers": [
+        "MTD025PM",
+        "MTD026UID",
+        "MTD027ID",
+        "MTD028ME"
+      ]
+    },
+    {
+      "meeting": "TS3007d",
+      "group": "ami:meeting:TS3007d",
+      "speakers": [
+        "MTD025PM",
+        "MTD026UID",
+        "MTD027ID",
+        "MTD028ME"
+      ]
+    },
+    {
+      "meeting": "TS3008a",
+      "group": "ami:meeting:TS3008d",
+      "speakers": [
+        "MTD029PM",
+        "MTD030ID",
+        "MTD031UID",
+        "MTD032ME"
+      ]
+    },
+    {
+      "meeting": "TS3008b",
+      "group": "ami:meeting:TS3008d",
+      "speakers": [
+        "MTD029PM",
+        "MTD030ID",
+        "MTD031UID",
+        "MTD032ME"
+      ]
+    },
+    {
+      "meeting": "TS3008c",
+      "group": "ami:meeting:TS3008d",
+      "speakers": [
+        "MTD029PM",
+        "MTD030ID",
+        "MTD031UID",
+        "MTD032ME"
+      ]
+    },
+    {
+      "meeting": "TS3008d",
+      "group": "ami:meeting:TS3008d",
+      "speakers": [
+        "MTD029PM",
+        "MTD030ID",
+        "MTD031UID",
+        "MTD032ME"
+      ]
+    },
+    {
+      "meeting": "TS3009a",
+      "group": "ami:meeting:TS3009d",
+      "speakers": [
+        "MTD033PM",
+        "MTD034ID",
+        "MTD035UID",
+        "MTD036ME"
+      ]
+    },
+    {
+      "meeting": "TS3009b",
+      "group": "ami:meeting:TS3009d",
+      "speakers": [
+        "MTD033PM",
+        "MTD034ID",
+        "MTD035UID",
+        "MTD036ME"
+      ]
+    },
+    {
+      "meeting": "TS3009c",
+      "group": "ami:meeting:TS3009d",
+      "speakers": [
+        "MTD033PM",
+        "MTD034ID",
+        "MTD035UID",
+        "MTD036ME"
+      ]
+    },
+    {
+      "meeting": "TS3009d",
+      "group": "ami:meeting:TS3009d",
+      "speakers": [
+        "MTD033PM",
+        "MTD034ID",
+        "MTD035UID",
+        "MTD036ME"
+      ]
+    },
+    {
+      "meeting": "TS3010a",
+      "group": "ami:meeting:TS3010d",
+      "speakers": [
+        "MTD037PM",
+        "MTD038ID",
+        "MTD039UID",
+        "MTD040ME"
+      ]
+    },
+    {
+      "meeting": "TS3010b",
+      "group": "ami:meeting:TS3010d",
+      "speakers": [
+        "MTD037PM",
+        "MTD038ID",
+        "MTD039UID",
+        "MTD040ME"
+      ]
+    },
+    {
+      "meeting": "TS3010c",
+      "group": "ami:meeting:TS3010d",
+      "speakers": [
+        "MTD037PM",
+        "MTD038ID",
+        "MTD039UID",
+        "MTD040ME"
+      ]
+    },
+    {
+      "meeting": "TS3010d",
+      "group": "ami:meeting:TS3010d",
+      "speakers": [
+        "MTD037PM",
+        "MTD038ID",
+        "MTD039UID",
+        "MTD040ME"
+      ]
+    },
+    {
+      "meeting": "TS3011a",
+      "group": "ami:meeting:TS3011d",
+      "speakers": [
+        "MTD041PM",
+        "MTD042ID",
+        "MTD043UID",
+        "MTD044ME"
+      ]
+    },
+    {
+      "meeting": "TS3011b",
+      "group": "ami:meeting:TS3011d",
+      "speakers": [
+        "MTD041PM",
+        "MTD042ID",
+        "MTD043UID",
+        "MTD044ME"
+      ]
+    },
+    {
+      "meeting": "TS3011c",
+      "group": "ami:meeting:TS3011d",
+      "speakers": [
+        "MTD041PM",
+        "MTD042ID",
+        "MTD043UID",
+        "MTD044ME"
+      ]
+    },
+    {
+      "meeting": "TS3011d",
+      "group": "ami:meeting:TS3011d",
+      "speakers": [
+        "MTD041PM",
+        "MTD042ID",
+        "MTD043UID",
+        "MTD044ME"
+      ]
+    },
+    {
+      "meeting": "TS3012a",
+      "group": "ami:meeting:TS3012d",
+      "speakers": [
+        "MTD045PM",
+        "MTD046ID",
+        "MTD047UID",
+        "MTD048ME"
+      ]
+    },
+    {
+      "meeting": "TS3012b",
+      "group": "ami:meeting:TS3012d",
+      "speakers": [
+        "MTD045PM",
+        "MTD046ID",
+        "MTD047UID",
+        "MTD048ME"
+      ]
+    },
+    {
+      "meeting": "TS3012c",
+      "group": "ami:meeting:TS3012d",
+      "speakers": [
+        "MTD045PM",
+        "MTD046ID",
+        "MTD047UID",
+        "MTD048ME"
+      ]
+    },
+    {
+      "meeting": "TS3012d",
+      "group": "ami:meeting:TS3012d",
+      "speakers": [
+        "MTD045PM",
+        "MTD046ID",
+        "MTD047UID",
+        "MTD048ME"
+      ]
+    },
+    {
+      "meeting": "IB4001",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO092",
+        "MIO091",
+        "FIE038",
+        "FIO093"
+      ]
+    },
+    {
+      "meeting": "IB4002",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO092",
+        "MIO091",
+        "FIE038",
+        "FIO093"
+      ]
+    },
+    {
+      "meeting": "IB4003",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO036",
+        "FIE037",
+        "MIO039",
+        "MIO094"
+      ]
+    },
+    {
+      "meeting": "IB4004",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO036",
+        "FIE037",
+        "MIO039",
+        "MIO094"
+      ]
+    },
+    {
+      "meeting": "IB4005",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO036",
+        "FIE038",
+        "MIE032",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IB4010",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO036",
+        "MIO095",
+        "MIO046",
+        "FIE038"
+      ]
+    },
+    {
+      "meeting": "IB4011",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO036",
+        "MIO095",
+        "MIO046",
+        "FIE038"
+      ]
+    },
+    {
+      "meeting": "IN1001",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO016",
+        "MIO066",
+        "MIO024"
+      ]
+    },
+    {
+      "meeting": "IN1002",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO076",
+        "MIO022",
+        "MIO050",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IN1005",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "FIO041",
+        "MIE080",
+        "MIO023",
+        "MIO043"
+      ]
+    },
+    {
+      "meeting": "IN1007",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO106",
+        "MIO077",
+        "MIO098",
+        "MIO097"
+      ]
+    },
+    {
+      "meeting": "IN1008",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO099",
+        "MIO100",
+        "MIO018",
+        "MIO101"
+      ]
+    },
+    {
+      "meeting": "IN1009",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO099",
+        "MIO100",
+        "MIO018",
+        "MIO101"
+      ]
+    },
+    {
+      "meeting": "IN1012",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO018",
+        "MIO077",
+        "MIO097",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IN1013",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO105",
+        "MIE034",
+        "MIO097",
+        "MIO078"
+      ]
+    },
+    {
+      "meeting": "IN1014",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO016",
+        "MIO031",
+        "MIO024",
+        "MIO020"
+      ]
+    },
+    {
+      "meeting": "IN1016",
+      "group": "ami:meeting:IN1016",
+      "speakers": [
+        "MIO031",
+        "MIE034",
+        "MIO104",
+        "MIO050"
+      ]
+    },
+    {
+      "meeting": "EN2001a",
+      "group": "ami:meeting:EN2001e",
+      "speakers": [
+        "MEE068",
+        "FEO066",
+        "FEO065",
+        "MEE067",
+        "MEO069"
+      ]
+    },
+    {
+      "meeting": "EN2001b",
+      "group": "ami:meeting:EN2001e",
+      "speakers": [
+        "FEO066",
+        "MEO069",
+        "FEO065",
+        "MEE068"
+      ]
+    },
+    {
+      "meeting": "EN2001d",
+      "group": "ami:meeting:EN2001e",
+      "speakers": [
+        "FEO066",
+        "MEO069",
+        "FEO065",
+        "MEE067",
+        "MEE068"
+      ]
+    },
+    {
+      "meeting": "EN2001e",
+      "group": "ami:meeting:EN2001e",
+      "speakers": [
+        "FEO066",
+        "MEO069",
+        "FEO065",
+        "MEE067",
+        "MEE068"
+      ]
+    },
+    {
+      "meeting": "EN2002a",
+      "group": "ami:meeting:EN2002d",
+      "speakers": [
+        "FEO070",
+        "MEE071",
+        "FEO072",
+        "MEE073"
+      ]
+    },
+    {
+      "meeting": "EN2002b",
+      "group": "ami:meeting:EN2002d",
+      "speakers": [
+        "FEO070",
+        "MEE071",
+        "FEO072",
+        "MEE073"
+      ]
+    },
+    {
+      "meeting": "EN2002c",
+      "group": "ami:meeting:EN2002d",
+      "speakers": [
+        "MEE071",
+        "FEO072",
+        "MEE073"
+      ]
+    },
+    {
+      "meeting": "EN2002d",
+      "group": "ami:meeting:EN2002d",
+      "speakers": [
+        "FEO070",
+        "MEE071",
+        "FEO072",
+        "MEE073"
+      ]
+    },
+    {
+      "meeting": "EN2003a",
+      "group": "ami:meeting:EN2003a",
+      "speakers": [
+        "MEO074",
+        "MEE075",
+        "MEE076"
+      ]
+    },
+    {
+      "meeting": "EN2004a",
+      "group": "ami:meeting:EN2004a",
+      "speakers": [
+        "FEE078",
+        "FEO079",
+        "FEE080",
+        "FEE081"
+      ]
+    },
+    {
+      "meeting": "EN2005a",
+      "group": "ami:meeting:EN2009d",
+      "speakers": [
+        "MEO082",
+        "FEE083",
+        "FEO084",
+        "FEE085"
+      ]
+    },
+    {
+      "meeting": "EN2006a",
+      "group": "ami:meeting:EN2006b",
+      "speakers": [
+        "MEO086",
+        "FEE087",
+        "FEE088",
+        "MEE089"
+      ]
+    },
+    {
+      "meeting": "EN2006b",
+      "group": "ami:meeting:EN2006b",
+      "speakers": [
+        "MEO086",
+        "FEE087",
+        "FEE088",
+        "MEE089"
+      ]
+    },
+    {
+      "meeting": "EN2009b",
+      "group": "ami:meeting:EN2009d",
+      "speakers": [
+        "FEE083",
+        "MEE094",
+        "MEE095"
+      ]
+    },
+    {
+      "meeting": "EN2009c",
+      "group": "ami:meeting:EN2009d",
+      "speakers": [
+        "FEE083",
+        "MEE094",
+        "MEE095"
+      ]
+    },
+    {
+      "meeting": "EN2009d",
+      "group": "ami:meeting:EN2009d",
+      "speakers": [
+        "FEE083",
+        "MEE094",
+        "MEE095",
+        "FEE096"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "metadata": {
+        "{http://nite.sourceforge.net/}id": "meet_168",
+        "type": "nonscenario",
+        "observation": "IN1009",
+        "name": "AMI hub non-scenario meeting",
+        "dateOnly": "19-10-2005",
+        "topic": "Research discussion on interactive tables.",
+        "duration": "1256.3480625"
+      },
+      "speakers": [
+        {
+          "{http://nite.sourceforge.net/}id": "IN1009_1",
+          "nxt_agent": "B",
+          "global_name": "MIO099",
+          "camera": "Closeup2",
+          "channel": "1"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "IN1009_2",
+          "nxt_agent": "A",
+          "global_name": "MIO100",
+          "camera": "Closeup1",
+          "channel": "0"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "IN1009_3",
+          "nxt_agent": "D",
+          "global_name": "MIO018",
+          "camera": "Closeup4",
+          "channel": "3"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "IN1009_4",
+          "nxt_agent": "C",
+          "global_name": "MIO101",
+          "camera": "Closeup3",
+          "channel": "2"
+        }
+      ],
+      "group_keys": [
+        "ami:meeting:IN1009",
+        "ami:speaker:MIO099",
+        "ami:speaker:MIO100",
+        "ami:speaker:MIO018",
+        "ami:speaker:MIO101"
+      ],
+      "related_group": "ami:meeting:IN1016",
+      "source_category": "natural conversation",
+      "split": "development",
+      "annotation_files": [
+        "sources/ami/IN1009.B.segments.xml",
+        "sources/ami/IN1009.B.words.xml",
+        "sources/ami/IN1009.A.segments.xml",
+        "sources/ami/IN1009.A.words.xml",
+        "sources/ami/IN1009.D.segments.xml",
+        "sources/ami/IN1009.D.words.xml",
+        "sources/ami/IN1009.C.segments.xml",
+        "sources/ami/IN1009.C.words.xml"
+      ],
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IN1009/audio/IN1009.Mix-Headset.wav",
+      "path": "audio/ami-IN1009.wav",
+      "sha256": "7ee90aac9105734ab40d3085dcb4d0ad4ba06adc1c24facb2ad843529b489506",
+      "bytes": 40203138
+    },
+    {
+      "metadata": {
+        "{http://nite.sourceforge.net/}id": "meet_173",
+        "type": "nonscenario",
+        "observation": "EN2001b",
+        "name": "AMI hub non-scenario meeting",
+        "dateOnly": "15-02-2005",
+        "topic": "Steve Renals's NLSSD MSc group 1 discussing project to build a meeting browser. Each week the group would review progress and plan the next week's tasks.",
+        "duration": "3451.946"
+      },
+      "speakers": [
+        {
+          "{http://nite.sourceforge.net/}id": "EN2001b_2",
+          "nxt_agent": "A",
+          "global_name": "FEO066",
+          "channel": "0",
+          "camera": "Closeup4"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2001b_4",
+          "nxt_agent": "B",
+          "global_name": "MEO069",
+          "channel": "1",
+          "camera": "Closeup2"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2001b_1",
+          "nxt_agent": "C",
+          "global_name": "FEO065",
+          "channel": "2",
+          "camera": "Closeup3"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2001b_3",
+          "nxt_agent": "D",
+          "global_name": "MEE068",
+          "channel": "3",
+          "camera": "Closeup1"
+        }
+      ],
+      "group_keys": [
+        "ami:meeting:EN2001b",
+        "ami:speaker:FEO066",
+        "ami:speaker:MEO069",
+        "ami:speaker:FEO065",
+        "ami:speaker:MEE068"
+      ],
+      "related_group": "ami:meeting:EN2001e",
+      "source_category": "natural conversation",
+      "split": "holdout",
+      "annotation_files": [
+        "sources/ami/EN2001b.A.segments.xml",
+        "sources/ami/EN2001b.A.words.xml",
+        "sources/ami/EN2001b.B.segments.xml",
+        "sources/ami/EN2001b.B.words.xml",
+        "sources/ami/EN2001b.C.segments.xml",
+        "sources/ami/EN2001b.C.words.xml",
+        "sources/ami/EN2001b.D.segments.xml",
+        "sources/ami/EN2001b.D.words.xml"
+      ],
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2001b/audio/EN2001b.Mix-Headset.wav",
+      "path": "audio/ami-EN2001b.wav",
+      "sha256": "1db444de2d5b2eaa73d1831bff84ae97b9d73cc286c51cf6c8c588ca44d41296",
+      "bytes": 110460290
+    },
+    {
+      "metadata": {
+        "{http://nite.sourceforge.net/}id": "meet_177",
+        "type": "nonscenario",
+        "observation": "EN2002b",
+        "name": "AMI hub non-scenario meeting",
+        "dateOnly": "22-02-2005",
+        "topic": "Steve Renals's NLSSD MSc group 2 discussing project to build a meeting browser. Each week the group would review progress and plan the next week's tasks.",
+        "duration": "1786.922"
+      },
+      "speakers": [
+        {
+          "{http://nite.sourceforge.net/}id": "EN2002b_1",
+          "nxt_agent": "A",
+          "global_name": "FEO070",
+          "channel": "0",
+          "camera": "Closeup4"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2002b_2",
+          "nxt_agent": "B",
+          "global_name": "MEE071",
+          "channel": "1",
+          "camera": "Closeup2"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2002b_3",
+          "nxt_agent": "C",
+          "global_name": "FEO072",
+          "channel": "2",
+          "camera": "Closeup3"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2002b_4",
+          "nxt_agent": "D",
+          "global_name": "MEE073",
+          "channel": "3",
+          "camera": "Closeup1"
+        }
+      ],
+      "group_keys": [
+        "ami:meeting:EN2002b",
+        "ami:speaker:FEO070",
+        "ami:speaker:MEE071",
+        "ami:speaker:FEO072",
+        "ami:speaker:MEE073"
+      ],
+      "related_group": "ami:meeting:EN2002d",
+      "source_category": "natural conversation",
+      "split": "holdout",
+      "annotation_files": [
+        "sources/ami/EN2002b.A.segments.xml",
+        "sources/ami/EN2002b.A.words.xml",
+        "sources/ami/EN2002b.B.segments.xml",
+        "sources/ami/EN2002b.B.words.xml",
+        "sources/ami/EN2002b.C.segments.xml",
+        "sources/ami/EN2002b.C.words.xml",
+        "sources/ami/EN2002b.D.segments.xml",
+        "sources/ami/EN2002b.D.words.xml"
+      ],
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002b/audio/EN2002b.Mix-Headset.wav",
+      "path": "audio/ami-EN2002b.wav",
+      "sha256": "50e2c8e4737850c4bf3cc24e7087c755e1c733cd91822106afd0df485ba64893",
+      "bytes": 57179180
+    },
+    {
+      "metadata": {
+        "{http://nite.sourceforge.net/}id": "meet_180",
+        "type": "nonscenario",
+        "observation": "EN2003a",
+        "name": "AMI hub non-scenario meeting",
+        "dateOnly": "24-02-2005",
+        "topic": "Local workshop planning. 3 people, planning a full day conference for postgraduates in the area of linguistics.",
+        "duration": "2240.341"
+      },
+      "speakers": [
+        {
+          "{http://nite.sourceforge.net/}id": "EN2003_1",
+          "nxt_agent": "C",
+          "global_name": "MEO074",
+          "channel": "3",
+          "camera": "Closeup1"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2003_2",
+          "nxt_agent": "A",
+          "global_name": "MEE075",
+          "channel": "0",
+          "camera": "Closeup4"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2003_3",
+          "nxt_agent": "B",
+          "global_name": "MEE076",
+          "channel": "1",
+          "camera": "Closeup2"
+        }
+      ],
+      "group_keys": [
+        "ami:meeting:EN2003a",
+        "ami:speaker:MEO074",
+        "ami:speaker:MEE075",
+        "ami:speaker:MEE076"
+      ],
+      "related_group": "ami:meeting:EN2003a",
+      "source_category": "natural conversation",
+      "split": "holdout",
+      "annotation_files": [
+        "sources/ami/EN2003a.C.segments.xml",
+        "sources/ami/EN2003a.C.words.xml",
+        "sources/ami/EN2003a.A.segments.xml",
+        "sources/ami/EN2003a.A.words.xml",
+        "sources/ami/EN2003a.B.segments.xml",
+        "sources/ami/EN2003a.B.words.xml"
+      ],
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2003a/audio/EN2003a.Mix-Headset.wav",
+      "path": "audio/ami-EN2003a.wav",
+      "sha256": "008bc0cc470f33e81eaad8c4167c7a24852e85ac3a577fc1edf9865cc7339d64",
+      "bytes": 71688920
+    },
+    {
+      "metadata": {
+        "{http://nite.sourceforge.net/}id": "meet_181",
+        "type": "nonscenario",
+        "observation": "EN2004a",
+        "name": "AMI hub non-scenario meeting",
+        "dateOnly": "28-02-2005",
+        "topic": "Transcribers and manager, discussing transcription conventions. AMI-related.",
+        "duration": "3445.717"
+      },
+      "speakers": [
+        {
+          "{http://nite.sourceforge.net/}id": "EN2004_1",
+          "nxt_agent": "B",
+          "global_name": "FEE078",
+          "channel": "1",
+          "camera": "Closeup2"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2004_2",
+          "nxt_agent": "C",
+          "global_name": "FEO079",
+          "channel": "2",
+          "camera": "Closeup3"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2004_3",
+          "nxt_agent": "A",
+          "global_name": "FEE080",
+          "channel": "0",
+          "camera": "Closeup4"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2004_4",
+          "nxt_agent": "D",
+          "global_name": "FEE081",
+          "channel": "3",
+          "camera": "Closeup1"
+        }
+      ],
+      "group_keys": [
+        "ami:meeting:EN2004a",
+        "ami:speaker:FEE078",
+        "ami:speaker:FEO079",
+        "ami:speaker:FEE080",
+        "ami:speaker:FEE081"
+      ],
+      "related_group": "ami:meeting:EN2004a",
+      "source_category": "natural conversation",
+      "split": "development",
+      "annotation_files": [
+        "sources/ami/EN2004a.B.segments.xml",
+        "sources/ami/EN2004a.B.words.xml",
+        "sources/ami/EN2004a.C.segments.xml",
+        "sources/ami/EN2004a.C.words.xml",
+        "sources/ami/EN2004a.A.segments.xml",
+        "sources/ami/EN2004a.A.words.xml",
+        "sources/ami/EN2004a.D.segments.xml",
+        "sources/ami/EN2004a.D.words.xml"
+      ],
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2004a/audio/EN2004a.Mix-Headset.wav",
+      "path": "audio/ami-EN2004a.wav",
+      "sha256": "d188219aff66264adc8d6a8192f272ca4155b483cf7eaa9498a8f0f6ac0ed9dc",
+      "bytes": 110261634
+    },
+    {
+      "metadata": {
+        "{http://nite.sourceforge.net/}id": "meet_185",
+        "type": "nonscenario",
+        "observation": "EN2009b",
+        "name": "AMI hub non-scenario meeting",
+        "dateOnly": "24-10-2005",
+        "topic": "Software development: planning software support for annotation of eye-tracking and language data. Contains JC.",
+        "duration": "2474.325"
+      },
+      "speakers": [
+        {
+          "{http://nite.sourceforge.net/}id": "EN2009b_1",
+          "nxt_agent": "B",
+          "global_name": "FEE083",
+          "channel": "1",
+          "camera": "Closeup2"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2009b_2",
+          "nxt_agent": "C",
+          "global_name": "MEE094",
+          "channel": "2",
+          "camera": "Closeup3"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2009b_3",
+          "nxt_agent": "A",
+          "global_name": "MEE095",
+          "channel": "0",
+          "camera": "Closeup4"
+        }
+      ],
+      "group_keys": [
+        "ami:meeting:EN2009b",
+        "ami:speaker:FEE083",
+        "ami:speaker:MEE094",
+        "ami:speaker:MEE095"
+      ],
+      "related_group": "ami:meeting:EN2009d",
+      "source_category": "natural conversation",
+      "split": "development",
+      "annotation_files": [
+        "sources/ami/EN2009b.B.segments.xml",
+        "sources/ami/EN2009b.B.words.xml",
+        "sources/ami/EN2009b.C.segments.xml",
+        "sources/ami/EN2009b.C.words.xml",
+        "sources/ami/EN2009b.A.segments.xml",
+        "sources/ami/EN2009b.A.words.xml"
+      ],
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2009b/audio/EN2009b.Mix-Headset.wav",
+      "path": "audio/ami-EN2009b.wav",
+      "sha256": "fe1c5f8251b932422623d0081ba3faac14ed46fdb5c694c01b5a2b5862583b3a",
+      "bytes": 79177090
+    },
+    {
+      "metadata": {
+        "{http://nite.sourceforge.net/}id": "meet_184",
+        "type": "nonscenario",
+        "observation": "EN2006b",
+        "name": "AMI hub non-scenario meeting",
+        "dateOnly": "05-05-2005",
+        "topic": "Discussing annotation conventions; domain is astronomy.",
+        "duration": "3052.259"
+      },
+      "speakers": [
+        {
+          "{http://nite.sourceforge.net/}id": "EN2006b_1",
+          "nxt_agent": "D",
+          "global_name": "MEO086",
+          "channel": "3",
+          "camera": "Closeup1"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2006b_2",
+          "nxt_agent": "B",
+          "global_name": "FEE087",
+          "channel": "1",
+          "camera": "Closeup2"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2006b_3",
+          "nxt_agent": "C",
+          "global_name": "FEE088",
+          "channel": "2",
+          "camera": "Closeup3"
+        },
+        {
+          "{http://nite.sourceforge.net/}id": "EN2006b_4",
+          "nxt_agent": "A",
+          "global_name": "MEE089",
+          "channel": "0",
+          "camera": "Closeup4"
+        }
+      ],
+      "group_keys": [
+        "ami:meeting:EN2006b",
+        "ami:speaker:MEO086",
+        "ami:speaker:FEE087",
+        "ami:speaker:FEE088",
+        "ami:speaker:MEE089"
+      ],
+      "related_group": "ami:meeting:EN2006b",
+      "source_category": "natural conversation",
+      "split": "validation",
+      "annotation_files": [
+        "sources/ami/EN2006b.D.segments.xml",
+        "sources/ami/EN2006b.D.words.xml",
+        "sources/ami/EN2006b.B.segments.xml",
+        "sources/ami/EN2006b.B.words.xml",
+        "sources/ami/EN2006b.C.segments.xml",
+        "sources/ami/EN2006b.C.words.xml",
+        "sources/ami/EN2006b.A.segments.xml",
+        "sources/ami/EN2006b.A.words.xml"
+      ],
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2006b/audio/EN2006b.Mix-Headset.wav",
+      "path": "audio/ami-EN2006b.wav",
+      "sha256": "2998358d8ee9524252ad3d5864cea3c66d07c5ca97a6b3a3f3cb42173acb71b2",
+      "bytes": 97672322
+    }
+  ]
+}

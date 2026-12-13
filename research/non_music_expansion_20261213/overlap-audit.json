@@ -1,0 +1,48 @@
+{
+  "parent_manifest_sha256": "7c8d49cab0abadb182a2fd63caff4361843a14b54262b7aa7655b3482f637e43",
+  "historical_inventory_sha256": "45705e4122149e063ad952a6eaedae7f3d2897377288591d5d1ce1e9c8c3ff6d",
+  "historical_extension_sha256": "da781504c23f6b87ebba10a0b7a8328e5a8733fcc44610fd75be98d48fb184e4",
+  "historical_audio_inventory_sha256": "462d4017933124e39fd6fb2bfc884b78c4badce0b3cb036d0f1ab95aa3397836",
+  "old_records_and_assignments_preserved": true,
+  "splits": {
+    "development": {
+      "before_records": 483,
+      "after_records": 549,
+      "before_groups": 322,
+      "after_groups": 333,
+      "new_groups": 11,
+      "before_timed_groups": 1,
+      "after_timed_groups": 12
+    },
+    "validation": {
+      "before_records": 224,
+      "after_records": 271,
+      "before_groups": 174,
+      "after_groups": 180,
+      "new_groups": 6,
+      "before_timed_groups": 0,
+      "after_timed_groups": 6
+    },
+    "holdout": {
+      "before_records": 449,
+      "after_records": 502,
+      "before_groups": 328,
+      "after_groups": 337,
+      "new_groups": 9,
+      "before_timed_groups": 0,
+      "after_timed_groups": 8
+    }
+  },
+  "source_namespaces": [
+    "realdesed:collector",
+    "ami:meeting",
+    "ami:speaker"
+  ],
+  "known_cross_split_group_conflicts": 0,
+  "limitations": [
+    "Approximate spectral top10 retrieval has no measured recall",
+    "Partial overlaps, codecs, speed changes and reuploads can escape detection",
+    "Unknown identities in archived audio and pretraining cannot be ruled out",
+    "AMI components are speaker-disjoint but can share rooms and equipment; no statistical independence proof"
+  ]
+}

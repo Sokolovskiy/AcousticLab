@@ -1,0 +1,523 @@
+index,mid,display_name,before_positive,before_negative,after_positive,after_negative,after_unknown
+0,/m/09x0r,Speech,101,0,108,0,1214
+1,/m/0ytgt,"Child speech, kid speaking",0,0,0,0,1322
+2,/m/01h8n0,Conversation,0,0,7,0,1315
+3,/m/02qldy,"Narration, monologue",0,0,0,0,1322
+4,/m/0261r1,Babbling,0,0,0,0,1322
+5,/m/0brhx,Speech synthesizer,0,0,0,0,1322
+6,/m/07p6fty,Shout,2,0,2,0,1320
+7,/m/07q4ntr,Bellow,0,0,0,0,1322
+8,/m/07rwj3x,Whoop,0,0,0,0,1322
+9,/m/07sr1lc,Yell,0,0,0,0,1322
+10,/t/dd00135,Children shouting,3,9,3,9,1310
+11,/m/03qc9zr,Screaming,0,0,0,0,1322
+12,/m/02rtxlg,Whispering,0,0,0,0,1322
+13,/m/01j3sz,Laughter,10,0,10,0,1312
+14,/t/dd00001,Baby laughter,0,0,0,0,1322
+15,/m/07r660_,Giggle,0,0,0,0,1322
+16,/m/07s04w4,Snicker,0,0,0,0,1322
+17,/m/07sq110,Belly laugh,0,0,0,0,1322
+18,/m/07rgt08,"Chuckle, chortle",0,0,0,0,1322
+19,/m/0463cq4,"Crying, sobbing",0,0,0,0,1322
+20,/t/dd00002,"Baby cry, infant cry",1,0,1,0,1321
+21,/m/07qz6j3,Whimper,0,0,0,0,1322
+22,/m/07qw_06,"Wail, moan",0,0,0,0,1322
+23,/m/07plz5l,Sigh,0,0,0,0,1322
+24,/m/015lz1,Singing,0,0,0,0,1322
+25,/m/0l14jd,Choir,0,0,0,0,1322
+26,/m/01swy6,Yodeling,0,0,0,0,1322
+27,/m/02bk07,Chant,0,0,0,0,1322
+28,/m/01c194,Mantra,0,0,0,0,1322
+29,/t/dd00005,Child singing,0,0,0,0,1322
+30,/t/dd00006,Synthetic singing,0,0,0,0,1322
+31,/m/06bxc,Rapping,0,0,0,0,1322
+32,/m/02fxyj,Humming,0,0,0,0,1322
+33,/m/07s2xch,Groan,0,0,0,0,1322
+34,/m/07r4k75,Grunt,0,0,0,0,1322
+35,/m/01w250,Whistling,2,0,2,0,1320
+36,/m/0lyf6,Breathing,18,0,18,0,1304
+37,/m/07mzm6,Wheeze,0,0,0,0,1322
+38,/m/01d3sd,Snoring,25,0,25,0,1297
+39,/m/07s0dtb,Gasp,0,0,0,0,1322
+40,/m/07pyy8b,Pant,0,0,0,0,1322
+41,/m/07q0yl5,Snort,0,0,0,0,1322
+42,/m/01b_21,Cough,2,0,2,0,1320
+43,/m/0dl9sf8,Throat clearing,0,0,0,0,1322
+44,/m/01hsr_,Sneeze,1,0,1,0,1321
+45,/m/07ppn3j,Sniff,0,0,0,0,1322
+46,/m/06h7j,Run,0,0,0,0,1322
+47,/m/07qv_x_,Shuffle,0,0,0,0,1322
+48,/m/07pbtc8,"Walk, footsteps",42,7,125,7,1190
+49,/m/03cczk,"Chewing, mastication",0,0,0,0,1322
+50,/m/07pdhp0,Biting,0,0,0,0,1322
+51,/m/0939n_,Gargling,0,0,0,0,1322
+52,/m/01g90h,Stomach rumble,0,0,0,0,1322
+53,/m/03q5_w,"Burping, eructation",0,0,0,0,1322
+54,/m/02p3nc,Hiccup,0,0,0,0,1322
+55,/m/02_nn,Fart,0,0,0,0,1322
+56,/m/0k65p,Hands,0,0,0,0,1322
+57,/m/025_jnm,Finger snapping,6,0,6,0,1316
+58,/m/0l15bq,Clapping,9,0,9,0,1313
+59,/m/01jg02,"Heart sounds, heartbeat",0,0,0,0,1322
+60,/m/01jg1z,Heart murmur,0,0,0,0,1322
+61,/m/053hz1,Cheering,0,0,0,0,1322
+62,/m/028ght,Applause,0,0,0,0,1322
+63,/m/07rkbfh,Chatter,0,0,0,0,1322
+64,/m/03qtwd,Crowd,0,0,0,0,1322
+65,/m/07qfr4h,"Hubbub, speech noise, speech babble",0,0,0,0,1322
+66,/t/dd00013,Children playing,0,0,0,0,1322
+67,/m/0jbk,Animal,0,0,0,0,1322
+68,/m/068hy,"Domestic animals, pets",0,0,0,0,1322
+69,/m/0bt9lr,Dog,7,0,7,0,1315
+70,/m/05tny_,Bark,1,0,1,0,1321
+71,/m/07r_k2n,Yip,0,0,0,0,1322
+72,/m/07qf0zm,Howl,0,0,0,0,1322
+73,/m/07rc7d9,Bow-wow,0,0,0,0,1322
+74,/m/0ghcn6,Growling,0,0,0,0,1322
+75,/t/dd00136,Whimper (dog),0,0,0,0,1322
+76,/m/01yrx,Cat,3,0,3,0,1319
+77,/m/02yds9,Purr,0,0,0,0,1322
+78,/m/07qrkrw,Meow,0,0,0,0,1322
+79,/m/07rjwbb,Hiss,0,0,0,0,1322
+80,/m/07r81j2,Caterwaul,0,0,0,0,1322
+81,/m/0ch8v,"Livestock, farm animals, working animals",0,0,0,0,1322
+82,/m/03k3r,Horse,0,0,0,0,1322
+83,/m/07rv9rh,Clip-clop,0,0,0,0,1322
+84,/m/07q5rw0,"Neigh, whinny",0,0,0,0,1322
+85,/m/01xq0k1,"Cattle, bovinae",14,0,14,0,1308
+86,/m/07rpkh9,Moo,0,0,0,0,1322
+87,/m/0239kh,Cowbell,0,0,0,0,1322
+88,/m/068zj,Pig,8,0,8,0,1314
+89,/t/dd00018,Oink,0,0,0,0,1322
+90,/m/03fwl,Goat,0,0,0,0,1322
+91,/m/07q0h5t,Bleat,0,0,0,0,1322
+92,/m/07bgp,Sheep,10,0,10,0,1312
+93,/m/025rv6n,Fowl,0,0,0,0,1322
+94,/m/09b5t,"Chicken, rooster",27,0,27,0,1295
+95,/m/07st89h,Cluck,0,0,0,0,1322
+96,/m/07qn5dc,"Crowing, cock-a-doodle-doo",0,0,0,0,1322
+97,/m/01rd7k,Turkey,0,0,0,0,1322
+98,/m/07svc2k,Gobble,0,0,0,0,1322
+99,/m/09ddx,Duck,0,0,0,0,1322
+100,/m/07qdb04,Quack,0,0,0,0,1322
+101,/m/0dbvp,Goose,0,0,0,0,1322
+102,/m/07qwf61,Honk,0,0,0,0,1322
+103,/m/01280g,Wild animals,0,0,0,0,1322
+104,/m/0cdnk,"Roaring cats (lions, tigers)",0,0,0,0,1322
+105,/m/04cvmfc,Roar,0,0,0,0,1322
+106,/m/015p6,Bird,0,0,0,0,1322
+107,/m/020bb7,"Bird vocalization, bird call, bird song",35,0,35,0,1287
+108,/m/07pggtn,"Chirp, tweet",0,0,0,0,1322
+109,/m/07sx8x_,Squawk,0,0,0,0,1322
+110,/m/0h0rv,"Pigeon, dove",0,0,0,0,1322
+111,/m/07r_25d,Coo,0,0,0,0,1322
+112,/m/04s8yn,Crow,15,0,15,0,1307
+113,/m/07r5c2p,Caw,0,0,0,0,1322
+114,/m/09d5_,Owl,0,0,0,0,1322
+115,/m/07r_80w,Hoot,0,0,0,0,1322
+116,/m/05_wcq,"Bird flight, flapping wings",0,0,0,0,1322
+117,/m/01z5f,"Canidae, dogs, wolves",0,0,0,0,1322
+118,/m/06hps,"Rodents, rats, mice",0,0,0,0,1322
+119,/m/04rmv,Mouse,0,0,0,0,1322
+120,/m/07r4gkf,Patter,0,0,0,0,1322
+121,/m/03vt0,Insect,12,0,12,0,1310
+122,/m/09xqv,Cricket,25,0,25,0,1297
+123,/m/09f96,Mosquito,0,0,0,0,1322
+124,/m/0h2mp,"Fly, housefly",0,0,0,0,1322
+125,/m/07pjwq1,Buzz,0,0,0,0,1322
+126,/m/01h3n,"Bee, wasp, etc.",0,0,0,0,1322
+127,/m/09ld4,Frog,17,0,17,0,1305
+128,/m/07st88b,Croak,0,0,0,0,1322
+129,/m/078jl,Snake,0,0,0,0,1322
+130,/m/07qn4z3,Rattle,13,0,13,0,1309
+131,/m/032n05,Whale vocalization,0,0,0,0,1322
+132,/m/04rlf,Music,365,0,365,0,957
+133,/m/04szw,Musical instrument,0,0,0,0,1322
+134,/m/0fx80y,Plucked string instrument,0,0,0,0,1322
+135,/m/0342h,Guitar,0,0,0,0,1322
+136,/m/02sgy,Electric guitar,0,0,0,0,1322
+137,/m/018vs,Bass guitar,0,0,0,0,1322
+138,/m/042v_gx,Acoustic guitar,0,0,0,0,1322
+139,/m/06w87,"Steel guitar, slide guitar",0,0,0,0,1322
+140,/m/01glhc,Tapping (guitar technique),0,0,0,0,1322
+141,/m/07s0s5r,Strum,0,0,0,0,1322
+142,/m/018j2,Banjo,0,0,0,0,1322
+143,/m/0jtg0,Sitar,0,0,0,0,1322
+144,/m/04rzd,Mandolin,0,0,0,0,1322
+145,/m/01bns_,Zither,0,0,0,0,1322
+146,/m/07xzm,Ukulele,0,0,0,0,1322
+147,/m/05148p4,Keyboard (musical),0,0,0,0,1322
+148,/m/05r5c,Piano,0,0,0,0,1322
+149,/m/01s0ps,Electric piano,0,0,0,0,1322
+150,/m/013y1f,Organ,0,0,0,0,1322
+151,/m/03xq_f,Electronic organ,0,0,0,0,1322
+152,/m/03gvt,Hammond organ,0,0,0,0,1322
+153,/m/0l14qv,Synthesizer,0,0,0,0,1322
+154,/m/01v1d8,Sampler,0,0,0,0,1322
+155,/m/03q5t,Harpsichord,0,0,0,0,1322
+156,/m/0l14md,Percussion,0,0,0,0,1322
+157,/m/02hnl,Drum kit,0,0,0,0,1322
+158,/m/0cfdd,Drum machine,0,0,0,0,1322
+159,/m/026t6,Drum,0,0,0,0,1322
+160,/m/06rvn,Snare drum,0,0,0,0,1322
+161,/m/03t3fj,Rimshot,0,0,0,0,1322
+162,/m/02k_mr,Drum roll,0,0,0,0,1322
+163,/m/0bm02,Bass drum,0,0,0,0,1322
+164,/m/011k_j,Timpani,0,0,0,0,1322
+165,/m/01p970,Tabla,0,0,0,0,1322
+166,/m/01qbl,Cymbal,0,0,0,0,1322
+167,/m/03qtq,Hi-hat,0,0,0,0,1322
+168,/m/01sm1g,Wood block,0,0,0,0,1322
+169,/m/07brj,Tambourine,0,0,0,0,1322
+170,/m/05r5wn,Rattle (instrument),0,0,0,0,1322
+171,/m/0xzly,Maraca,0,0,0,0,1322
+172,/m/0mbct,Gong,0,0,0,0,1322
+173,/m/016622,Tubular bells,0,0,0,0,1322
+174,/m/0j45pbj,Mallet percussion,0,0,0,0,1322
+175,/m/0dwsp,"Marimba, xylophone",0,0,0,0,1322
+176,/m/0dwtp,Glockenspiel,0,0,0,0,1322
+177,/m/0dwt5,Vibraphone,0,0,0,0,1322
+178,/m/0l156b,Steelpan,0,0,0,0,1322
+179,/m/05pd6,Orchestra,0,0,0,0,1322
+180,/m/01kcd,Brass instrument,0,0,0,0,1322
+181,/m/0319l,French horn,0,0,0,0,1322
+182,/m/07gql,Trumpet,0,0,0,0,1322
+183,/m/07c6l,Trombone,0,0,0,0,1322
+184,/m/0l14_3,Bowed string instrument,0,0,0,0,1322
+185,/m/02qmj0d,String section,0,0,0,0,1322
+186,/m/07y_7,"Violin, fiddle",0,0,0,0,1322
+187,/m/0d8_n,Pizzicato,0,0,0,0,1322
+188,/m/01xqw,Cello,0,0,0,0,1322
+189,/m/02fsn,Double bass,0,0,0,0,1322
+190,/m/085jw,"Wind instrument, woodwind instrument",0,0,0,0,1322
+191,/m/0l14j_,Flute,0,0,0,0,1322
+192,/m/06ncr,Saxophone,0,0,0,0,1322
+193,/m/01wy6,Clarinet,0,0,0,0,1322
+194,/m/03m5k,Harp,0,0,0,0,1322
+195,/m/0395lw,Bell,0,0,0,0,1322
+196,/m/03w41f,Church bell,29,0,29,0,1293
+197,/m/027m70_,Jingle bell,0,0,0,0,1322
+198,/m/0gy1t2s,Bicycle bell,0,0,0,0,1322
+199,/m/07n_g,Tuning fork,0,0,0,0,1322
+200,/m/0f8s22,Chime,0,0,0,0,1322
+201,/m/026fgl,Wind chime,0,0,0,0,1322
+202,/m/0150b9,Change ringing (campanology),0,0,0,0,1322
+203,/m/03qjg,Harmonica,0,0,0,0,1322
+204,/m/0mkg,Accordion,0,0,0,0,1322
+205,/m/0192l,Bagpipes,0,0,0,0,1322
+206,/m/02bxd,Didgeridoo,0,0,0,0,1322
+207,/m/0l14l2,Shofar,0,0,0,0,1322
+208,/m/07kc_,Theremin,0,0,0,0,1322
+209,/m/0l14t7,Singing bowl,0,0,0,0,1322
+210,/m/01hgjl,Scratching (performance technique),0,0,0,0,1322
+211,/m/064t9,Pop music,45,0,45,0,1277
+212,/m/0glt670,Hip hop music,45,0,45,0,1277
+213,/m/02cz_7,Beatboxing,0,0,0,0,1322
+214,/m/06by7,Rock music,45,0,45,0,1277
+215,/m/03lty,Heavy metal,0,0,0,0,1322
+216,/m/05r6t,Punk rock,0,0,0,0,1322
+217,/m/0dls3,Grunge,0,0,0,0,1322
+218,/m/0dl5d,Progressive rock,0,0,0,0,1322
+219,/m/07sbbz2,Rock and roll,0,0,0,0,1322
+220,/m/05w3f,Psychedelic rock,0,0,0,0,1322
+221,/m/06j6l,Rhythm and blues,0,0,0,0,1322
+222,/m/0gywn,Soul music,0,0,0,0,1322
+223,/m/06cqb,Reggae,0,0,0,0,1322
+224,/m/01lyv,Country,0,0,0,0,1322
+225,/m/015y_n,Swing music,0,0,0,0,1322
+226,/m/0gg8l,Bluegrass,0,0,0,0,1322
+227,/m/02x8m,Funk,0,0,0,0,1322
+228,/m/02w4v,Folk music,45,0,45,0,1277
+229,/m/06j64v,Middle Eastern music,0,0,0,0,1322
+230,/m/03_d0,Jazz,0,0,0,0,1322
+231,/m/026z9,Disco,0,0,0,0,1322
+232,/m/0ggq0m,Classical music,0,0,0,0,1322
+233,/m/05lls,Opera,0,0,0,0,1322
+234,/m/02lkt,Electronic music,45,0,45,0,1277
+235,/m/03mb9,House music,0,0,0,0,1322
+236,/m/07gxw,Techno,0,0,0,0,1322
+237,/m/07s72n,Dubstep,0,0,0,0,1322
+238,/m/0283d,Drum and bass,0,0,0,0,1322
+239,/m/0m0jc,Electronica,0,0,0,0,1322
+240,/m/08cyft,Electronic dance music,0,0,0,0,1322
+241,/m/0fd3y,Ambient music,0,0,0,0,1322
+242,/m/07lnk,Trance music,0,0,0,0,1322
+243,/m/0g293,Music of Latin America,0,0,0,0,1322
+244,/m/0ln16,Salsa music,0,0,0,0,1322
+245,/m/0326g,Flamenco,0,0,0,0,1322
+246,/m/0155w,Blues,0,0,0,0,1322
+247,/m/05fw6t,Music for children,0,0,0,0,1322
+248,/m/02v2lh,New-age music,0,0,0,0,1322
+249,/m/0y4f8,Vocal music,0,0,0,0,1322
+250,/m/0z9c,A capella,0,0,0,0,1322
+251,/m/0164x2,Music of Africa,0,0,0,0,1322
+252,/m/0145m,Afrobeat,0,0,0,0,1322
+253,/m/02mscn,Christian music,0,0,0,0,1322
+254,/m/016cjb,Gospel music,0,0,0,0,1322
+255,/m/028sqc,Music of Asia,0,0,0,0,1322
+256,/m/015vgc,Carnatic music,0,0,0,0,1322
+257,/m/0dq0md,Music of Bollywood,0,0,0,0,1322
+258,/m/06rqw,Ska,0,0,0,0,1322
+259,/m/02p0sh1,Traditional music,0,0,0,0,1322
+260,/m/05rwpb,Independent music,0,0,0,0,1322
+261,/m/074ft,Song,0,0,0,0,1322
+262,/m/025td0t,Background music,0,0,0,0,1322
+263,/m/02cjck,Theme music,0,0,0,0,1322
+264,/m/03r5q_,Jingle (music),0,0,0,0,1322
+265,/m/0l14gg,Soundtrack music,0,0,0,0,1322
+266,/m/07pkxdp,Lullaby,0,0,0,0,1322
+267,/m/01z7dr,Video game music,0,0,0,0,1322
+268,/m/0140xf,Christmas music,0,0,0,0,1322
+269,/m/0ggx5q,Dance music,0,0,0,0,1322
+270,/m/04wptg,Wedding music,0,0,0,0,1322
+271,/t/dd00031,Happy music,0,0,0,0,1322
+272,/t/dd00033,Sad music,0,0,0,0,1322
+273,/t/dd00034,Tender music,0,0,0,0,1322
+274,/t/dd00035,Exciting music,0,0,0,0,1322
+275,/t/dd00036,Angry music,0,0,0,0,1322
+276,/t/dd00037,Scary music,0,0,0,0,1322
+277,/m/03m9d0z,Wind,24,9,24,9,1289
+278,/m/09t49,Rustling leaves,1,0,1,0,1321
+279,/t/dd00092,Wind noise (microphone),0,0,0,0,1322
+280,/m/0jb2l,Thunderstorm,18,0,18,0,1304
+281,/m/0ngt1,Thunder,0,0,0,0,1322
+282,/m/0838f,Water,0,0,40,0,1282
+283,/m/06mb1,Rain,31,0,31,0,1291
+284,/m/07r10fb,Raindrop,0,0,0,0,1322
+285,/t/dd00038,Rain on surface,0,0,0,0,1322
+286,/m/0j6m2,Stream,0,0,0,0,1322
+287,/m/0j2kx,Waterfall,0,0,0,0,1322
+288,/m/05kq4,Ocean,0,0,0,0,1322
+289,/m/034srq,"Waves, surf",21,0,21,0,1301
+290,/m/06wzb,Steam,0,0,0,0,1322
+291,/m/07swgks,Gurgling,0,0,0,0,1322
+292,/m/02_41,Fire,17,0,17,0,1305
+293,/m/07pzfmf,Crackle,0,0,0,0,1322
+294,/m/07yv9,Vehicle,0,0,0,0,1322
+295,/m/019jd,"Boat, Water vehicle",0,0,0,0,1322
+296,/m/0hsrw,"Sailboat, sailing ship",0,0,0,0,1322
+297,/m/056ks2,"Rowboat, canoe, kayak",0,0,0,0,1322
+298,/m/02rlv9,"Motorboat, speedboat",0,0,0,0,1322
+299,/m/06q74,Ship,0,0,0,0,1322
+300,/m/012f08,Motor vehicle (road),0,0,0,0,1322
+301,/m/0k4j,Car,7,1,7,1,1314
+302,/m/0912c9,"Vehicle horn, car horn, honking",13,0,13,0,1309
+303,/m/07qv_d5,Toot,0,0,0,0,1322
+304,/m/02mfyn,Car alarm,0,0,0,0,1322
+305,/m/04gxbd,"Power windows, electric windows",0,0,0,0,1322
+306,/m/07rknqz,Skidding,0,0,0,0,1322
+307,/m/0h9mv,Tire squeal,0,0,0,0,1322
+308,/t/dd00134,Car passing by,10,2,10,2,1310
+309,/m/0ltv,"Race car, auto racing",0,0,0,0,1322
+310,/m/07r04,Truck,3,0,3,0,1319
+311,/m/0gvgw0,Air brake,0,0,0,0,1322
+312,/m/05x_td,"Air horn, truck horn",0,0,0,0,1322
+313,/m/02rhddq,Reversing beeps,0,0,0,0,1322
+314,/m/03cl9h,"Ice cream truck, ice cream van",0,0,0,0,1322
+315,/m/01bjv,Bus,3,0,3,0,1319
+316,/m/03j1ly,Emergency vehicle,0,0,0,0,1322
+317,/m/04qvtq,Police car (siren),0,0,0,0,1322
+318,/m/012n7d,Ambulance (siren),0,0,0,0,1322
+319,/m/012ndj,"Fire engine, fire truck (siren)",0,0,0,0,1322
+320,/m/04_sv,Motorcycle,0,0,0,0,1322
+321,/m/0btp2,"Traffic noise, roadway noise",0,0,0,0,1322
+322,/m/06d_3,Rail transport,0,0,0,0,1322
+323,/m/07jdr,Train,24,0,24,0,1298
+324,/m/04zmvq,Train whistle,0,0,0,0,1322
+325,/m/0284vy3,Train horn,0,0,0,0,1322
+326,/m/01g50p,"Railroad car, train wagon",0,0,0,0,1322
+327,/t/dd00048,Train wheels squealing,0,0,0,0,1322
+328,/m/0195fx,"Subway, metro, underground",0,0,0,0,1322
+329,/m/0k5j,Aircraft,21,0,21,0,1301
+330,/m/014yck,Aircraft engine,0,0,0,0,1322
+331,/m/04229,Jet engine,0,0,0,0,1322
+332,/m/02l6bg,"Propeller, airscrew",0,0,0,0,1322
+333,/m/09ct_,Helicopter,8,0,8,0,1314
+334,/m/0cmf2,"Fixed-wing aircraft, airplane",0,0,0,0,1322
+335,/m/0199g,Bicycle,5,0,5,0,1317
+336,/m/06_fw,Skateboard,0,0,0,0,1322
+337,/m/02mk9,Engine,20,0,20,0,1302
+338,/t/dd00065,Light engine (high frequency),0,0,0,0,1322
+339,/m/08j51y,"Dental drill, dentist's drill",0,0,0,0,1322
+340,/m/01yg9g,Lawn mower,0,0,0,0,1322
+341,/m/01j4z9,Chainsaw,13,0,13,0,1309
+342,/t/dd00066,Medium engine (mid frequency),0,0,0,0,1322
+343,/t/dd00067,Heavy engine (low frequency),0,0,0,0,1322
+344,/m/01h82_,Engine knocking,0,0,0,0,1322
+345,/t/dd00130,Engine starting,1,0,1,0,1321
+346,/m/07pb8fc,Idling,0,0,0,0,1322
+347,/m/07q2z82,"Accelerating, revving, vroom",0,0,0,0,1322
+348,/m/02dgv,Door,0,0,53,0,1269
+349,/m/03wwcy,Doorbell,0,0,9,150,1163
+350,/m/07r67yg,Ding-dong,0,0,0,0,1322
+351,/m/02y_763,Sliding door,0,0,0,0,1322
+352,/m/07rjzl8,Slam,0,0,0,0,1322
+353,/m/07r4wb8,Knock,13,0,13,0,1309
+354,/m/07qcpgn,Tap,0,0,0,0,1322
+355,/m/07q6cd_,Squeak,9,0,9,0,1313
+356,/m/0642b4,Cupboard open or close,11,0,11,0,1311
+357,/m/0fqfqc,Drawer open or close,11,0,11,0,1311
+358,/m/04brg2,"Dishes, pots, and pans",8,7,8,7,1307
+359,/m/023pjk,"Cutlery, silverware",8,7,8,7,1307
+360,/m/07pn_8q,Chopping (food),0,0,0,0,1322
+361,/m/0dxrf,Frying (food),0,0,0,0,1322
+362,/m/0fx9l,Microwave oven,2,0,2,0,1320
+363,/m/02pjr4,Blender,0,0,0,0,1322
+364,/m/02jz0l,"Water tap, faucet",6,9,6,9,1307
+365,/m/0130jx,Sink (filling or washing),0,0,0,0,1322
+366,/m/03dnzn,Bathtub (filling or washing),0,0,0,0,1322
+367,/m/03wvsk,Hair dryer,0,0,0,0,1322
+368,/m/01jt3m,Toilet flush,5,0,20,144,1158
+369,/m/012xff,Toothbrush,11,0,11,0,1311
+370,/m/04fgwm,Electric toothbrush,0,0,0,0,1322
+371,/m/0d31p,Vacuum cleaner,11,0,23,147,1152
+372,/m/01s0vc,Zipper (clothing),0,0,0,0,1322
+373,/m/03v3yw,Keys jangling,0,0,22,0,1300
+374,/m/0242l,Coin (dropping),0,0,0,0,1322
+375,/m/01lsmm,Scissors,0,0,0,0,1322
+376,/m/02g901,"Electric shaver, electric razor",0,0,0,0,1322
+377,/m/05rj2,Shuffling cards,0,0,0,0,1322
+378,/m/0316dw,Typing,1,0,1,0,1321
+379,/m/0c2wf,Typewriter,0,0,0,0,1322
+380,/m/01m2v,Computer keyboard,11,0,42,128,1152
+381,/m/081rb,Writing,1,0,1,0,1321
+382,/m/07pp_mv,Alarm,0,0,0,0,1322
+383,/m/07cx4,Telephone,0,0,0,0,1322
+384,/m/07pp8cl,Telephone bell ringing,0,0,0,0,1322
+385,/m/01hnzm,Ringtone,0,0,0,0,1322
+386,/m/02c8p,"Telephone dialing, DTMF",0,0,0,0,1322
+387,/m/015jpf,Dial tone,0,0,0,0,1322
+388,/m/01z47d,Busy signal,0,0,0,0,1322
+389,/m/046dlr,Alarm clock,4,0,4,0,1318
+390,/m/03kmc9,Siren,16,0,16,0,1306
+391,/m/0dgbq,Civil defense siren,0,0,0,0,1322
+392,/m/030rvx,Buzzer,0,0,0,0,1322
+393,/m/01y3hg,"Smoke detector, smoke alarm",0,0,0,0,1322
+394,/m/0c3f7m,Fire alarm,0,0,0,0,1322
+395,/m/04fq5q,Foghorn,0,0,0,0,1322
+396,/m/0l156k,Whistle,0,0,0,0,1322
+397,/m/06hck5,Steam whistle,0,0,0,0,1322
+398,/t/dd00077,Mechanisms,0,0,0,0,1322
+399,/m/02bm9n,"Ratchet, pawl",0,0,0,0,1322
+400,/m/01x3z,Clock,0,0,0,0,1322
+401,/m/07qjznt,Tick,2,0,2,0,1320
+402,/m/07qjznl,Tick-tock,14,0,14,0,1308
+403,/m/0l7xg,Gears,0,0,0,0,1322
+404,/m/05zc1,Pulleys,0,0,0,0,1322
+405,/m/0llzx,Sewing machine,0,0,0,0,1322
+406,/m/02x984l,Mechanical fan,0,0,0,0,1322
+407,/m/025wky1,Air conditioning,0,0,0,0,1322
+408,/m/024dl,Cash register,0,0,0,0,1322
+409,/m/01m4t,Printer,0,0,0,0,1322
+410,/m/0dv5r,Camera,0,0,0,0,1322
+411,/m/07bjf,Single-lens reflex camera,0,0,0,0,1322
+412,/m/07k1x,Tools,0,0,0,0,1322
+413,/m/03l9g,Hammer,0,0,0,0,1322
+414,/m/03p19w,Jackhammer,0,0,0,0,1322
+415,/m/01b82r,Sawing,10,0,10,0,1312
+416,/m/02p01q,Filing (rasp),0,0,0,0,1322
+417,/m/023vsd,Sanding,0,0,0,0,1322
+418,/m/0_ksk,Power tool,0,0,0,0,1322
+419,/m/01d380,Drill,0,0,0,0,1322
+420,/m/014zdl,Explosion,0,0,0,0,1322
+421,/m/032s66,"Gunshot, gunfire",0,0,0,0,1322
+422,/m/04zjc,Machine gun,0,0,0,0,1322
+423,/m/02z32qm,Fusillade,0,0,0,0,1322
+424,/m/0_1c,Artillery fire,0,0,0,0,1322
+425,/m/073cg4,Cap gun,0,0,0,0,1322
+426,/m/0g6b5,Fireworks,10,0,10,0,1312
+427,/g/122z_qxw,Firecracker,0,0,0,0,1322
+428,/m/07qsvvw,"Burst, pop",0,0,0,0,1322
+429,/m/07pxg6y,Eruption,0,0,0,0,1322
+430,/m/07qqyl4,Boom,0,0,0,0,1322
+431,/m/083vt,Wood,0,0,0,0,1322
+432,/m/07pczhz,Chop,0,0,0,0,1322
+433,/m/07pl1bw,Splinter,0,0,0,0,1322
+434,/m/07qs1cx,Crack,0,0,0,0,1322
+435,/m/039jq,Glass,0,0,0,0,1322
+436,/m/07q7njn,"Chink, clink",0,0,0,0,1322
+437,/m/07rn7sz,Shatter,1,0,1,0,1321
+438,/m/04k94,Liquid,0,0,0,0,1322
+439,/m/07rrlb6,"Splash, splatter",3,0,3,0,1319
+440,/m/07p6mqd,Slosh,0,0,0,0,1322
+441,/m/07qlwh6,Squish,0,0,0,0,1322
+442,/m/07r5v4s,Drip,9,0,9,0,1313
+443,/m/07prgkl,Pour,19,0,19,0,1303
+444,/m/07pqc89,"Trickle, dribble",0,0,0,0,1322
+445,/t/dd00088,Gush,0,0,0,0,1322
+446,/m/07p7b8y,Fill (with liquid),0,0,0,0,1322
+447,/m/07qlf79,Spray,0,0,0,0,1322
+448,/m/07ptzwd,Pump (liquid),0,0,0,0,1322
+449,/m/07ptfmf,Stir,0,0,0,0,1322
+450,/m/0dv3j,Boiling,0,0,0,0,1322
+451,/m/0790c,Sonar,0,0,0,0,1322
+452,/m/0dl83,Arrow,0,0,0,0,1322
+453,/m/07rqsjt,"Whoosh, swoosh, swish",0,0,0,0,1322
+454,/m/07qnq_y,"Thump, thud",0,0,0,0,1322
+455,/m/07rrh0c,Thunk,0,0,0,0,1322
+456,/m/0b_fwt,Electronic tuner,0,0,0,0,1322
+457,/m/02rr_,Effects unit,0,0,0,0,1322
+458,/m/07m2kt,Chorus effect,0,0,0,0,1322
+459,/m/018w8,Basketball bounce,0,0,0,0,1322
+460,/m/07pws3f,Bang,9,0,9,0,1313
+461,/m/07ryjzk,"Slap, smack",0,0,0,0,1322
+462,/m/07rdhzs,"Whack, thwack",0,0,0,0,1322
+463,/m/07pjjrj,"Smash, crash",0,0,0,0,1322
+464,/m/07pc8lb,Breaking,0,0,0,0,1322
+465,/m/07pqn27,Bouncing,0,0,0,0,1322
+466,/m/07rbp7_,Whip,0,0,0,0,1322
+467,/m/07pyf11,Flap,0,0,0,0,1322
+468,/m/07qb_dv,Scratch,0,0,0,0,1322
+469,/m/07qv4k0,Scrape,2,0,2,0,1320
+470,/m/07pdjhy,Rub,0,0,0,0,1322
+471,/m/07s8j8t,Roll,0,0,0,0,1322
+472,/m/07plct2,Crushing,0,0,0,0,1322
+473,/t/dd00112,"Crumpling, crinkling",0,0,0,0,1322
+474,/m/07qcx4z,Tearing,0,0,0,0,1322
+475,/m/02fs_r,"Beep, bleep",1,0,1,0,1321
+476,/m/07qwdck,Ping,0,0,0,0,1322
+477,/m/07phxs1,Ding,0,0,0,0,1322
+478,/m/07rv4dm,Clang,0,0,0,0,1322
+479,/m/07s02z0,Squeal,0,0,0,0,1322
+480,/m/07qh7jl,Creak,9,0,9,0,1313
+481,/m/07qwyj0,Rustle,9,0,9,0,1313
+482,/m/07s34ls,Whir,0,0,0,0,1322
+483,/m/07qmpdm,Clatter,0,0,0,0,1322
+484,/m/07p9k1k,Sizzle,0,0,0,0,1322
+485,/m/07qc9xj,Clicking,0,0,0,0,1322
+486,/m/07rwm0c,Clickety-clack,0,0,0,0,1322
+487,/m/07phhsh,Rumble,0,0,0,0,1322
+488,/m/07qyrcz,Plop,0,0,0,0,1322
+489,/m/07qfgpx,"Jingle, tinkle",7,0,7,0,1315
+490,/m/07rcgpl,Hum,0,0,0,0,1322
+491,/m/07p78v5,Zing,0,0,0,0,1322
+492,/t/dd00121,Boing,0,0,0,0,1322
+493,/m/07s12q4,Crunch,0,0,0,0,1322
+494,/m/028v0c,Silence,0,0,0,0,1322
+495,/m/01v_m0,Sine wave,0,0,0,0,1322
+496,/m/0b9m1,Harmonic,0,0,0,0,1322
+497,/m/0hdsk,Chirp tone,0,0,0,0,1322
+498,/m/0c1dj,Sound effect,0,0,0,0,1322
+499,/m/07pt_g0,Pulse,0,0,0,0,1322
+500,/t/dd00125,"Inside, small room",0,0,0,0,1322
+501,/t/dd00126,"Inside, large room or hall",0,0,0,0,1322
+502,/t/dd00127,"Inside, public space",0,0,0,0,1322
+503,/t/dd00128,"Outside, urban or manmade",0,0,0,0,1322
+504,/t/dd00129,"Outside, rural or natural",0,0,0,0,1322
+505,/m/01b9nn,Reverberation,0,0,0,0,1322
+506,/m/01jnbd,Echo,0,0,0,0,1322
+507,/m/096m7z,Noise,0,0,0,0,1322
+508,/m/06_y0by,Environmental noise,0,0,0,0,1322
+509,/m/07rgkc5,Static,0,0,0,0,1322
+510,/m/06xkwv,Mains hum,0,0,0,0,1322
+511,/m/0g12c5,Distortion,0,0,0,0,1322
+512,/m/08p9q4,Sidetone,0,0,0,0,1322
+513,/m/07szfh9,Cacophony,0,0,0,0,1322
+514,/m/0chx_,White noise,0,0,0,0,1322
+515,/m/0cj0r,Pink noise,0,0,0,0,1322
+516,/m/07p_0gm,Throbbing,0,0,0,0,1322
+517,/m/01jwx6,Vibration,0,0,0,0,1322
+518,/m/07c52,Television,0,0,0,0,1322
+519,/m/06bz3,Radio,0,0,0,0,1322
+520,/m/07hvw1,Field recording,0,0,0,0,1322
+521,custom:drone,Drone,0,0,0,0,1322

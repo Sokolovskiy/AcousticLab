@@ -1,0 +1,185 @@
+Data Collection Instructions
+The following are the instructions given to contributors during the collection of this dataset, lightly adapted for
+publication.
+Context
+This dataset consists of audio recordings from domestic environments with strong temporal annotations for a set
+of pre-defined target sound event classes. The goal is to capture a diverse range of sound events across varied
+domestic settings in order to reflect real-world acoustic conditions and enable robust sound event detection
+systems for different use cases (see Figure 1 for a schematic illustration of sound event detection).
+Figure 1:Sound Event Detection (SED)systems take an audio recording as input and predict acoustic
+events of interest (here: Speech, Dishes, and Vacuum Cleaner),includingtheir temporal onsets and offsets.
+Figure taken from the DCASE website.
+Task Outline
+Recordings are contributed by a large group of volunteers, capturing a wide variety of domestic settings and
+recording devices. This diversity is essential for training sound event detection systems that generalize well to
+real-world deployment conditions.
+Below is the step-by-step guide for recording the scenes.
+1
+Step 1: Select a License
+You are the copyright holder of the recordings you collect.We therefore require your explicit permission to use
+and share these files.
+We would like to use your recordings for research and educational purposes, and, if the quality is sufficient, to
+share the recordings with the scientific communityas part of a research dataset for Sound Event Detection.
+To enable such sharing, we offer two widely used Creative Commons (CC) licensing options. CC licenses are
+well-established tools for publishing datasets in a simple and standardized way. Both licensing optionsallow
+reuse for any lawful purpose, in accordance with their terms. The main difference between the two options is
+the attribution requirement:CC-BY 4.0 requires appropriate attributionto you as the creator (by mentioning
+your name), whereas CC0 does not require attribution and dedicates the work to the public domain.
+By choosing one of the CC licenses, you additionally confirm that:
+•you have the right to license the recording (e.g., the recordingdoes not contain third-party material
+such as copyrighted music),
+•the recordings do not include any personal data (e.g.,such as recorded speech) or violate the rights of
+any third party.
+Step 2: Prepare the Recording Device
+Your sound event detection system is expected to operate on audio recorded in real domestic environments
+using everyday devices. Therefore, use a recording device that naturally reflects such conditions.
+Suitable devices include smartphones, tablets, laptops, smart glasses, action cameras (e.g., GoPro), or other
+consumer devices capable of recording audio. The goal is to reflectrealistic domestic recording conditions
+rather than laboratory-quality audio.
+To simulate different real-world usage scenarios, recordings may be performed using either static or mobile
+device placement. Astaticrecording means that the device is placed on a stable surface (e.g., table or shelf)
+and does not change position during the scene. Amobilerecording means that the device is held or carried
+naturally and changes position during the scene.Both static and mobile recordings are required across
+your submitted scenes (see Step 4 for the exact requirements).
+If you have access to more than one recording device (e.g., smartphone and laptop), you are encouraged to
+use different devices across scenes. This increases acoustic diversity and helps simulate realistic deployment
+conditions.
+Audio files may be submitted in the following formats:.wav,.m4a,.mp3,.mp4,.3gp,.ogg,.flac,.aac,.caf.
+All submitted recordings are converted internally to a unified.wavformat during preprocessing.
+Step 3: Understanding the Target Classes and Recording Objectives
+Before starting the recording process, familiarize yourself with the target sound event classes defined in Step 4.
+While going through these classes, think of possible everyday scenarios or action sequences that naturally
+accommodate them.
+The objective of the data collection phase is not only to record isolated sounds, but to capturerealistic
+domestic acoustic scenes. In real-world environments, sound events often occur insequences, overlap in
+time (polyphony), and appear with varying frequency across different households. To reflect this, the recording
+instructions (Step 4) are designed to encourage:
+•a roughlybalanced representationof target classes across the dataset,
+•sequential occurrencesof multiple sound events within a scene,
+2 / 6
+•overlapping sound eventsto model polyphonic situations.
+Background sounds and non-target events areallowed, as they naturally occur in domestic environments and
+contribute to the realism of the recordings. Examples include distant traffic noise, room reverberation, appliance
+hums, or other ambient sounds. However, ensure that the target sound events remain clearly audible and that
+the recordings comply with the restrictions regarding speech and music.
+Step 4: Record Everyday Scenes
+Record8 everyday domestic scenes, each between15 and 35 secondslong. Each scene must be recorded
+as asingle continuousaudio file.
+Target classes
+The following 15 target sound event classes define the label space of the project. When specifying target classes
+in the metadata (Step 5), use thecanonical labelsgiven in parentheses.
+•Bell ringing (bell ringing)
+•Coffee machine (coffee machine)
+•Cutlery and dishes (cutlery dishes)
+•Door opening or closing (door open close)
+•Footsteps (footsteps)
+•Keyboard typing (keyboard typing)
+•Keychain (keychain)
+•Light switch (light switch)
+•Microwave (microwave)
+•Phone ringing or notification (phone ringing)
+•Running water (running water)
+•Toilet flushing (toilet flushing)
+•Vacuum cleaner (vacuum cleaner)
+•Wardrobe or drawer opening or closing (wardrobe drawer open close)
+•Window opening or closing (window open close)
+Across the 8 scenes, your recordings must collectively coverat least 10 different target classes. You must
+include at leasttwoof the following classes:bell ringing,keychain,phone ringing. If available in your
+household, you are encouraged to includecoffee machineandmicrowaveto increase overall class diversity in
+the dataset.
+Scene construction requirements
+The following requirements apply across the8 scenes in total:
+•At least6 out of the 8 scenesmust containmore than one target class.
+•At least2 out of the 8 scenesmust containtemporally overlapping target events from two
+different classes(polyphony).
+3 / 6
+•At least3 scenes must be recorded with static device placementand at least3 scenes with
+mobile device placement, as defined in Step 2.
+Additional constraints
+•Scenes should berealisticand reflect sequences or overlapping sound events that would naturally occur
+in domestic environments.
+•Target events should be clearly audible and distinguishable.
+•Do not include more than5 target classesin a single scene.
+•Background sounds and non-target events (i.e., sound sources not included in the 15 defined target classes)
+are allowed anddesirable, provided the target events remain audible. Examples include distant traffic
+noise, appliance hum, chair movement, paper handling, clothing rustle, or room reverberation.
+Step 4 (Optional): Additional High-Polyphony Scenes
+You may optionally submit up to2 additional everyday domestic scenes. Submitting these isoptional
+and has no negative impact if omitted.
+These scenes are intended to enrich the dataset withhighly polyphonic acoustic situations. If you choose
+to submit them, the following requirements apply:
+•Each scene must containthree target event occurrences from different target classes that tem-
+porally overlap.
+•The overlapping target events must be clearly audible during a shared time interval. Identical onset or
+offset times are not required, but the temporal overlap should be sufficiently long to be perceptually
+noticeable.
+For these scenes, target classes may be chosen freely from all15 target classes. Each scene must still have a
+duration between 15 and 35 seconds and must comply with all scene construction requirements and additional
+constraints defined in Step 4. Background sounds and non-target events are allowed, provided the overlapping
+target events remain clearly audible.
+Step 5: Prepare Metadata
+For each recorded scene, provide metadata describing the content of the recording. The metadata must be
+provided as a singleCSV filenamedmetadata.csv.
+Required columns
+The first row of the CSV file must contain exactly the column names listed below, in the specified order.
+•filename: Name of the audio file (e.g.,scene 01.mp3)
+•target classes: Semicolon-separated list of target classes occurring in the scene, using thecanonical
+labelsdefined in Step 4
+•non target sounds: Semicolon-separated labels of non-target sound sources (i.e., sound events not be-
+longing to the 15 defined target classes). These may include distinct foreground or background sounds
+(e.g.,clothing rustle,drawer search noise,siren). Continuous low-level ambient noise (e.g., room
+tone) does not need to be specified. May be empty.
+•recording device: Recording device model (e.g.,iPhone 13,Samsung Galaxy S21,MacBook Pro)
+4 / 6
+•device placement: Eitherstaticormobile, as defined in Step 2.
+•recording environment: Semicolon-separated list of environments. Use the predefined labelskitchen,
+bathroom,toilet,hallway,bedroom,living room, andofficewhenever possible. Deviations from this
+list should only be used in special cases and must be clearly self-explanatory (e.g.,balcony,garage).
+•scene description: Short textual description (2–5 sentences) summarizing the sequence of actions and
+sound events occurring in the scene. The description should help a human annotator understand the
+temporal structure of the scene. Do not include personal or sensitive information.Example:“I opened
+the office door, turned on the light, and walked to my desk. I moved the desk chair aside and opened the
+window. I then sat down, grabbed a sheet of paper, and started writing notes.”
+Formatting rules
+•Use semicolons (;) to separate multiple entries within a column.
+•Do not add spaces around separators.
+•Do not modify column names.
+•Do not include personal or sensitive information.
+The metadata file must be consistent with the submitted audio files.
+Step 6: Verify Submission Files
+Before submitting your recordings, ensure that your submission package is complete and correctly formatted.
+A valid submission consists of the recorded audio files and a correspondingmetadata.csvfile.
+Expected file structure
+Your submission folder should have the following structure:
+submission/
+|-- scene_01.<ext>
+|-- scene_02.<ext>
+|-- scene_03.<ext>
+|-- scene_04.<ext>
+|-- scene_05.<ext>
+|-- scene_06.<ext>
+|-- scene_07.<ext>
+|-- scene_08.<ext>
+|-- scene_09.<ext> (optional)
+|-- scene_10.<ext> (optional)
+|-- metadata.csv
+Here,<ext>denotes any supported audio file extension (e.g.,.wav,.m4a,.mp3,.mp4,.3gp,.ogg,.flac,.aac,
+.caf).
+The folder must contain:
+•exactly8 mandatory scene recordings,
+•up to2 optional scene recordings,
+•onemetadata.csvfile describing all submitted scenes.
+Zip the complete submission folder (containing all audio files and themetadata.csvfile) before submitting.
+Submissions are checked for correct file format, scene length, and metadata completeness before being included
+in the dataset.
+5 / 6
+Summary
+•Select a licensefor your recordings (Step 1).
+•Prepare a suitablerecording device(Step 2).
+•Familiarize yourself with thetarget sound event classesand therecording objectives(Step 3).
+•Record8 mandatory everyday scenesaccording to the requirements defined in Step 4.
+•Optionally record up to2 additional sceneswith increased polyphony (Step 4, Optional).
+•Create ametadata.csvfile describing all submitted scenes using the specified format and canonical labels
+(Step 5).
+•Zip the complete submission folder before submitting (Step 6).
+6 / 6

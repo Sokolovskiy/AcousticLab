@@ -1,0 +1,14 @@
+{
+  "candidates": 166,
+  "accepted": 166,
+  "quarantine": [],
+  "matches": [],
+  "correlation_comparisons": 1356,
+  "historical_references": 7240,
+  "historical_decode_errors": [],
+  "method": "Reuse frozen mean-spectrum top10 retrieval >=0.95 and stable nondegenerate correlation >=0.985; quarantine entire connected collector group on a cross-split match",
+  "absolute_independence_proven": false,
+  "reused_audit_sha256": "849a614402df26627ef032f686574d4495726a51491aa92541c45b16d48afb19",
+  "reused_audio_manifest_sha256": "2f01eeb8b4c6b82574247f0f5edcf8889ae5d2ae9da3f5b17d432878ff77f69b",
+  "reason": "Only source label mapping changed; all source bytes, groups, inputs and duplicate detector unchanged"
+}
