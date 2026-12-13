@@ -1,0 +1,25 @@
+{
+  "initial_head": "c83e32a80c63965e7a76d5a8cf1ea7017b6e844a",
+  "checked_existing_files": 1707,
+  "intentional_changes": [
+    "research/drone_manual_review_20261213/README.uk.md",
+    "research/drone_manual_review_20261213/review.py",
+    "research/drone_manual_review_20261213/test_manual_review.py"
+  ],
+  "unrelated_files_changed": [],
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "155",
+    "time": "83.244",
+    "timestamp": "2026-12-13T18:07:50.701348+02:00",
+    "hostname": "Sokolovskyi"
+  },
+  "local_backup": "research/drone_manual_review_20261213/local-review/before-ui-update-20261213/",
+  "audio_and_parent_queues_changed": false,
+  "system_volume_changed": false,
+  "manual_decisions_generated_by_tests": false,
+  "running_ui_verified": true
+}

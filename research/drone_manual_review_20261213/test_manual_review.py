@@ -94,3 +94,84 @@ def test_real_queue_save_resume_and_playback(app, tmp_path):
     assert restored.annotations[first]["reviewed_at"] == saved["reviewed_at"]
     restored.close()
     assert all(review.sha(review.ROOT/p) == checksum for p, checksum in before.items())
+
+
+def test_reviewer_persists_across_records_and_restarts(app, tmp_path):
+    window = review.ReviewWindow(review_directory=tmp_path)
+    window.reviewer.setText("session-reviewer")
+    window.reviewer.editingFinished.emit()
+    window.record_list.setCurrentRow(1)
+    assert window.reviewer.text() == "session-reviewer"
+    window.record_list.setCurrentRow(2)
+    assert window.reviewer.text() == "session-reviewer"
+    window.close()
+    restored = review.ReviewWindow(review_directory=tmp_path)
+    assert restored.reviewer.text() == "session-reviewer"
+    restored.close()
+
+
+def test_status_buttons_and_saved_list_refresh_preserve_playback(app, tmp_path):
+    window = review.ReviewWindow(review_directory=tmp_path)
+    window.audio_output.setVolume(0.)
+    window.player.play()
+    QTest.qWait(350)
+    window.player.pause()
+    position = window.player.position()
+    current = window.current
+    assert window.status.isHidden()
+    window.status_buttons["flagged"].click()
+    assert window.status_buttons["flagged"].isChecked()
+    assert not window.status_buttons["pending"].isChecked()
+    assert window.save_current()
+    assert "[flagged]" in window.record_list.currentItem().text()
+    assert window.current == current and window.player.position() == position
+    window.status_buttons["pending"].click()
+    assert window.save_current()
+    assert "[pending]" in window.record_list.currentItem().text()
+    window.close()
+
+
+def test_playback_end_checks_listened_but_pause_and_next_record_do_not(app, tmp_path):
+    window = review.ReviewWindow(review_directory=tmp_path)
+    window.audio_output.setVolume(0.)
+    assert not window.listened.isChecked()
+    window.player.play()
+    QTest.qWait(300)
+    window.player.pause()
+    assert not window.listened.isChecked()
+    window.record_list.setCurrentRow(9)
+    assert not window.listened.isChecked()
+    window.player.play()
+    QTest.qWait(1800)
+    assert window.player.mediaStatus() == window.player.MediaStatus.EndOfMedia
+    assert window.listened.isChecked()
+    window.record_list.setCurrentRow(10)
+    assert not window.listened.isChecked()
+    window.close()
+
+
+def test_saved_status_obeys_pending_filter(app, tmp_path):
+    window = review.ReviewWindow(review_directory=tmp_path)
+    window.status_filter.setCurrentText("pending")
+    old = window.current
+    window.status_buttons["flagged"].click()
+    assert window.save_current()
+    assert window.current != old
+    assert all("[flagged]" not in window.record_list.item(i).text()
+               for i in range(window.record_list.count()) if not window.record_list.item(i).isHidden())
+    window.close()
+
+
+def test_session_identity_does_not_reattribute_unchanged_reviews(app, tmp_path):
+    window = review.ReviewWindow(review_directory=tmp_path)
+    window.reviewer.setText("original-reviewer")
+    window.comments.setText("Original draft")
+    assert window.save_current()
+    rid = window.current
+    window.reviewer.setText("next-reviewer")
+    assert window.save_current()
+    assert review.read(window.review_path)["annotations"][rid]["reviewer"] == "original-reviewer"
+    window.comments.setText("Rechecked by a different reviewer")
+    assert window.save_current()
+    assert review.read(window.review_path)["annotations"][rid]["reviewer"] == "next-reviewer"
+    window.close()

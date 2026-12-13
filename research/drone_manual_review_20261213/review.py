@@ -143,7 +143,11 @@ class ReviewWindow(legacy.AnnotationWindow):
             if families:
                 QtWidgets.QApplication.instance().setFont(QtGui.QFont(families[0], 10))
         self.ready = False
-        self.last_reviewer = ""
+        self._switching = False
+        self._refreshing_list = False
+        session = Path(review_directory or Path(directory)/"local-review/default")
+        self.reviewer_profile = session / "reviewer.json"
+        self.last_reviewer = read(self.reviewer_profile).get("reviewer", "") if self.reviewer_profile.exists() else ""
         self.playback_end = None
         verify(directory)
         super().__init__(directory=directory, review_directory=review_directory or Path(directory)/"local-review/default")
@@ -159,6 +163,35 @@ class ReviewWindow(legacy.AnnotationWindow):
             self.table.cellWidget(index, 4).setEnabled(False)
         self.events.setMaximumHeight(200)
         self.export_button.hide()
+        self.reviewer.setPlaceholderText("Анотатор — ім’я зберігається для всієї сесії")
+        if not self.last_reviewer:
+            saved = sorted(self.annotations.values(), key=lambda a: a.get("reviewed_at", ""), reverse=True)
+            self.last_reviewer = next((a["reviewer"] for a in saved if a.get("reviewer", "").strip()), "")
+        self.reviewer.setText(self.last_reviewer)
+        self.reviewer.editingFinished.connect(self.remember_reviewer)
+        self.status.hide()
+        self.status_buttons = {}
+        self.status_group = QtWidgets.QButtonGroup(self)
+        self.status_group.setExclusive(True)
+        panel = QtWidgets.QWidget()
+        buttons = QtWidgets.QHBoxLayout(panel)
+        buttons.setContentsMargins(0, 0, 0, 0)
+        for name in ("reviewed", "pending", "flagged"):
+            button = QtWidgets.QPushButton(name)
+            button.setCheckable(True)
+            button.setStyleSheet("QPushButton { padding: 6px 10px; } QPushButton:checked { background: #2463a6; color: white; border: 2px solid #164779; }")
+            button.clicked.connect(lambda checked, value=name: self.status.setCurrentText(value))
+            self.status_group.addButton(button)
+            self.status_buttons[name] = button
+            buttons.addWidget(button)
+        body = self.save_button.parentWidget().layout()
+        for i in range(body.count()):
+            controls = body.itemAt(i).layout()
+            if controls is not None and controls.indexOf(self.status) >= 0:
+                controls.insertWidget(controls.indexOf(self.status), panel)
+                break
+        self.status.currentTextChanged.connect(self.sync_status_buttons)
+        self.sync_status_buttons(self.status.currentText())
         row = QtWidgets.QHBoxLayout()
         self.centralWidget().layout().insertLayout(2, row)
         self.listened = QtWidgets.QCheckBox("Прослухано весь запис")
@@ -176,9 +209,11 @@ class ReviewWindow(legacy.AnnotationWindow):
         self.centralWidget().layout().insertWidget(3, help_text)
         self.events.cellClicked.connect(self.play_interval)
         self.player.positionChanged.connect(self.limit_interval)
+        self.player.mediaStatusChanged.connect(self.mark_playback_complete)
         self.seek.sliderMoved.connect(lambda _: self.cancel_interval())
         self.play.clicked.connect(self.cancel_interval)
         self.ready = True
+        self.remember_reviewer()
         self.update_extra()
         if self.review_path.exists():
             for rid, annotation in self.annotations.items():
@@ -202,18 +237,70 @@ class ReviewWindow(legacy.AnnotationWindow):
         self.listened.setChecked(annotation.get("full_clip_listened", False))
         self.family.setCurrentIndex(max(0, self.family.findData(annotation.get("family_audibility", "Unknown"))))
         self.family.setEnabled(self.records[self.current]["kind"] == "negative")
-        if not self.reviewer.text():
-            self.reviewer.setText(self.last_reviewer)
+        self.reviewer.setText(self.last_reviewer)
         self.table.setCurrentCell(521, 4)
         self.cancel_interval()
 
     def load_record(self, item, previous=None):
-        if hasattr(self, "reviewer") and self.reviewer.text().strip():
-            self.last_reviewer = self.reviewer.text().strip()
+        if self.ready:
+            self.remember_reviewer()
         old = self.current
-        super().load_record(item, previous)
+        self._switching = True
+        try:
+            super().load_record(item, previous)
+        finally:
+            self._switching = False
         if self.current != old:
             self.update_extra()
+
+    def remember_reviewer(self):
+        name = self.reviewer.text().strip()
+        if not name:
+            return
+        self.last_reviewer = name
+        self.reviewer_profile.parent.mkdir(parents=True, exist_ok=True)
+        temporary = self.reviewer_profile.with_suffix(".tmp")
+        temporary.write_text(json.dumps(dict(reviewer=name), ensure_ascii=False), encoding="utf-8")
+        temporary.replace(self.reviewer_profile)
+
+    def sync_status_buttons(self, status):
+        self.status_buttons[status].setChecked(True)
+
+    def mark_playback_complete(self, status):
+        if not self.ready or self._switching or not self.current or self.playback_end is not None:
+            return
+        expected = QtCore.QUrl.fromLocalFile(str((self.directory/self.records[self.current]["path"]).resolve()))
+        if (status == self.player.MediaStatus.EndOfMedia and self.player.source() == expected
+                and self.player.duration() > 0 and self.player.position() >= self.player.duration()-100):
+            self.listened.setChecked(True)
+
+    def refresh_record_list(self):
+        if not self.ready or self._refreshing_list:
+            return
+        self._refreshing_list = True
+        try:
+            colors = {"reviewed": "#17643b", "pending": "#555555", "flagged": "#986000"}
+            for i in range(self.record_list.count()):
+                item = self.record_list.item(i)
+                rid = item.data(QtCore.Qt.ItemDataRole.UserRole)
+                state = self.annotations.get(rid, {}).get("status", "pending")
+                item.setText(f"{rid} — {self.records[rid]['source_category']} [{state}]")
+                item.setForeground(QtGui.QColor(colors[state]))
+                item.setHidden(self.status_filter.currentIndex() > 0 and self.status_filter.currentText() != state)
+            current = self.record_list.currentItem()
+            if not self._switching and current is not None and current.isHidden():
+                visible = [self.record_list.item(i) for i in range(self.record_list.count()) if not self.record_list.item(i).isHidden()]
+                self.record_list.blockSignals(True)
+                self.record_list.setCurrentItem(visible[0] if visible else None)
+                self.record_list.blockSignals(False)
+                self.current = None
+                self.player.stop()
+                if visible:
+                    self.load_record(visible[0])
+                else:
+                    self.description.setText("За цим фільтром записів немає")
+        finally:
+            self._refreshing_list = False
 
     def collect(self):
         annotation = super().collect()
@@ -222,17 +309,23 @@ class ReviewWindow(legacy.AnnotationWindow):
             audio_sha256=self.records[self.current]["sha256"],
             source_group=self.records[self.current]["source_group"],
             quarantined=self.records[self.current]["quarantined"], license_review_resolved=False)
+        previous = self.annotations.get(self.current, {})
+        without_identity = lambda a: {k:v for k,v in a.items() if k not in ("reviewer", "reviewed_at")}
+        if previous and without_identity(annotation) == without_identity(previous):
+            annotation["reviewer"] = previous["reviewer"]
         return annotation
 
     def save_current(self):
         if not self.ready or not self.current:
             return True
         try:
+            self.remember_reviewer()
             annotation = self.collect()
             validate_review(annotation, self.records[self.current])
             previous = self.annotations.get(self.current)
             comparable = {k:v for k,v in (previous or {}).items() if k != "reviewed_at"}
             if comparable == annotation:
+                self.refresh_record_list()
                 return True
             annotation["reviewed_at"] = datetime.now(timezone.utc).isoformat()
             self.review_directory.mkdir(parents=True, exist_ok=True)
@@ -248,16 +341,21 @@ class ReviewWindow(legacy.AnnotationWindow):
             reviewed = sum(a["status"] == "reviewed" for a in updated.values())
             self.progress.setText(f"{reviewed}/{len(self.records)} reviewed")
             self.message.setText("Збережено окремо від пілота; автозбереження кожні 5 с")
+            self.refresh_record_list()
             return True
         except (ValueError, OSError, AttributeError) as error:
             self.message.setText("Не збережено: " + str(error))
             return False
 
     def add_whole_interval(self):
+        if not self.current:
+            return
         duration = self.records[self.current]["acoustics"]["duration_seconds"]
         self.add_event(dict(index=521, start=0., end=duration, state=self.table.cellWidget(521, 4).currentText()))
 
     def add_event(self, event=None):
+        if not self.current:
+            return
         super().add_event(event)
         row = self.events.rowCount()-1
         item = self.events.item(row, 3)
@@ -270,6 +368,8 @@ class ReviewWindow(legacy.AnnotationWindow):
         index.setFlags(index.flags() & ~QtCore.Qt.ItemFlag.ItemIsEditable)
 
     def play_interval(self, row, column):
+        if not self.current:
+            return
         try:
             start, end = [float(self.events.item(row, c).text()) for c in (1, 2)]
             if not all(math.isfinite(v) for v in (start,end)) or not 0 <= start < end <= self.records[self.current]["acoustics"]["duration_seconds"]:
