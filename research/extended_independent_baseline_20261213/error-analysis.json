@@ -1,0 +1,1632 @@
+{
+  "protocol": "Only explicit human pairs at fixed .3; FMA separate",
+  "by_class": [
+    {
+      "split": "development",
+      "index": 0,
+      "name": "Speech",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 2,
+      "name": "Conversation",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 6,
+      "name": "Shout",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 10,
+      "name": "Children shouting",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 13,
+      "name": "Laughter",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 36,
+      "name": "Breathing",
+      "false_negative": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 38,
+      "name": "Snoring",
+      "false_negative": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 42,
+      "name": "Cough",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 48,
+      "name": "Walk, footsteps",
+      "false_negative": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 3,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 57,
+      "name": "Finger snapping",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 58,
+      "name": "Clapping",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 76,
+      "name": "Cat",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 85,
+      "name": "Cattle, bovinae",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 92,
+      "name": "Sheep",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 94,
+      "name": "Chicken, rooster",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 107,
+      "name": "Bird vocalization, bird call, bird song",
+      "false_negative": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 3,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 122,
+      "name": "Cricket",
+      "false_negative": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 2,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 127,
+      "name": "Frog",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 130,
+      "name": "Rattle",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 196,
+      "name": "Church bell",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "index": 277,
+      "name": "Wind",
+      "false_negative": [
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 2,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 280,
+      "name": "Thunderstorm",
+      "false_negative": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 3,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 282,
+      "name": "Water",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 283,
+      "name": "Rain",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 289,
+      "name": "Waves, surf",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 301,
+      "name": "Car",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 308,
+      "name": "Car passing by",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 335,
+      "name": "Bicycle",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 341,
+      "name": "Chainsaw",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 348,
+      "name": "Door",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 349,
+      "name": "Doorbell",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 353,
+      "name": "Knock",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 371,
+      "name": "Vacuum cleaner",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 373,
+      "name": "Keys jangling",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 389,
+      "name": "Alarm clock",
+      "false_negative": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 442,
+      "name": "Drip",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 443,
+      "name": "Pour",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 460,
+      "name": "Bang",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "index": 480,
+      "name": "Creak",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 0,
+      "name": "Speech",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 20,
+      "name": "Baby cry, infant cry",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 38,
+      "name": "Snoring",
+      "false_negative": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 48,
+      "name": "Walk, footsteps",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 85,
+      "name": "Cattle, bovinae",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 107,
+      "name": "Bird vocalization, bird call, bird song",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 196,
+      "name": "Church bell",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 280,
+      "name": "Thunderstorm",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 282,
+      "name": "Water",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 292,
+      "name": "Fire",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 302,
+      "name": "Vehicle horn, car horn, honking",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 323,
+      "name": "Train",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 337,
+      "name": "Engine",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 341,
+      "name": "Chainsaw",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 348,
+      "name": "Door",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 368,
+      "name": "Toilet flush",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 369,
+      "name": "Toothbrush",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 402,
+      "name": "Tick-tock",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 419,
+      "name": "Drill",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 426,
+      "name": "Fireworks",
+      "false_negative": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 0,
+      "additional": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "validation",
+      "index": 485,
+      "name": "Clicking",
+      "false_negative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "false_positive": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fp32_existing": 1,
+      "additional": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "annotation_ambiguity": {
+    "reviewed_pairs": 118,
+    "changed_pairs": 8,
+    "unknown_pairs": 5,
+    "excluded_intervals": 23
+  },
+  "insufficient_evidence": "All Unknown pairs; no false-positive conclusion from high Unknown scores"
+}

@@ -1,0 +1,426 @@
+[
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 356,
+    "groups": 164
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.008426966292134831,
+    "ci95": [
+      -0.025237700705348597,
+      0.005813953488372093
+    ],
+    "records": 356,
+    "groups": 164
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0028089887640449437,
+    "ci95": [
+      0.0,
+      0.009494424352019285
+    ],
+    "records": 356,
+    "groups": 164
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.019662921348314606,
+    "ci95": [
+      -0.0025254123513617187,
+      0.04180311304316584
+    ],
+    "records": 356,
+    "groups": 164
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 44,
+    "groups": 35
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.045454545454545456,
+    "ci95": [
+      -0.1,
+      0.0
+    ],
+    "records": 44,
+    "groups": 35
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 44,
+    "groups": 35
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.022727272727272728,
+    "ci95": [
+      -0.07020676691729323,
+      0.0
+    ],
+    "records": 44,
+    "groups": 35
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 142,
+    "groups": 140
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.11971830985915492,
+    "ci95": [
+      -0.1773049645390071,
+      -0.06993006993006994
+    ],
+    "records": 142,
+    "groups": 140
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.007042253521126761,
+    "ci95": [
+      -0.02142857142857143,
+      0.0
+    ],
+    "records": 142,
+    "groups": 140
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.33098591549295775,
+    "ci95": [
+      -0.4155223004694836,
+      -0.2535211267605634
+    ],
+    "records": 142,
+    "groups": 140
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 127,
+    "groups": 85
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.05511811023622047,
+    "ci95": [
+      -0.1,
+      -0.017241379310344827
+    ],
+    "records": 127,
+    "groups": 85
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      -0.022222222222222223,
+      0.023442113681102338
+    ],
+    "records": 127,
+    "groups": 85
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.023622047244094488,
+    "ci95": [
+      -0.07142857142857142,
+      0.022058823529411766
+    ],
+    "records": 127,
+    "groups": 85
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 25,
+    "groups": 25
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.08,
+    "ci95": [
+      -0.20017241379310344,
+      0.0
+    ],
+    "records": 25,
+    "groups": 25
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.04,
+    "ci95": [
+      0.0,
+      0.1305072463768112
+    ],
+    "records": 25,
+    "groups": 25
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      -0.16666666666666666,
+      0.16
+    ],
+    "records": 25,
+    "groups": 25
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 49,
+    "groups": 47
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.04081632653061224,
+    "ci95": [
+      -0.10416666666666667,
+      0.0
+    ],
+    "records": 49,
+    "groups": 47
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "records": 49,
+    "groups": 47
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": -0.42857142857142855,
+    "ci95": [
+      -0.5715045592705167,
+      -0.2908479020979024
+    ],
+    "records": 49,
+    "groups": 47
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "metric": "top1 positive-label hit rate delta vs FP32",
+    "delta": null,
+    "ci95": null,
+    "records": 0,
+    "groups": 0
+  }
+]

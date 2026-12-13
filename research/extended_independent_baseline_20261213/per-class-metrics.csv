@@ -1,0 +1,1051 @@
+split,stratum,subset,model,index,mid,name,records,groups,positive_groups,negative_groups,positive,negative,unknown,precision,recall,f1,ap,tp,fp,fn,eligible_precision_f1_ap,top1_positive_hit,top3_positive_hit,top5_positive_hit
+development,non_FMA,source,extended_fp32,0,/m/09x0r,Speech,50,18,18,0,50,0,356,,0.7,,,35,0,15,False,0.7,0.7,0.74
+development,non_FMA,source,extended_fp32,2,/m/01h8n0,Conversation,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,6,/m/07p6fty,Shout,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,10,/t/dd00135,Children shouting,12,1,1,1,3,9,394,,0.0,0.0,0.2777777777777778,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,13,/m/01j3sz,Laughter,5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_fp32,35,/m/01w250,Whistling,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,36,/m/0lyf6,Breathing,12,6,6,0,12,0,394,,0.0,,,0,0,12,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,source,extended_fp32,38,/m/01d3sd,Snoring,10,8,8,0,10,0,396,,0.6,,,6,0,4,False,0.0,1.0,1.0
+development,non_FMA,source,extended_fp32,42,/m/01b_21,Cough,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,44,/m/01hsr_,Sneeze,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,48,/m/07pbtc8,"Walk, footsteps",70,12,12,1,63,7,336,1.0,0.015873015873015872,0.03125,0.9482494008037354,1,0,62,True,0.015873015873015872,0.031746031746031744,0.031746031746031744
+development,non_FMA,source,extended_fp32,57,/m/025_jnm,Finger snapping,6,1,1,0,6,0,400,,0.0,,,0,0,6,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,58,/m/0l15bq,Clapping,5,3,3,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.4,0.6
+development,non_FMA,source,extended_fp32,69,/m/0bt9lr,Dog,3,3,3,0,3,0,403,,1.0,,,3,0,0,False,0.0,0.6666666666666666,1.0
+development,non_FMA,source,extended_fp32,70,/m/05tny_,Bark,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,source,extended_fp32,85,/m/01xq0k1,"Cattle, bovinae",5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_fp32,88,/m/068zj,Pig,3,1,1,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.3333333333333333,0.3333333333333333,0.6666666666666666
+development,non_FMA,source,extended_fp32,92,/m/07bgp,Sheep,4,4,4,0,4,0,402,,0.5,,,2,0,2,False,0.25,0.75,1.0
+development,non_FMA,source,extended_fp32,94,/m/09b5t,"Chicken, rooster",11,7,7,0,11,0,395,,0.45454545454545453,,,5,0,6,False,0.0,0.0,0.5454545454545454
+development,non_FMA,source,extended_fp32,107,/m/020bb7,"Bird vocalization, bird call, bird song",22,6,6,0,22,0,384,,0.22727272727272727,,,5,0,17,False,0.0,0.0,0.4090909090909091
+development,non_FMA,source,extended_fp32,112,/m/04s8yn,Crow,6,6,6,0,6,0,400,,0.8333333333333334,,,5,0,1,False,0.5,1.0,1.0
+development,non_FMA,source,extended_fp32,121,/m/03vt0,Insect,5,4,4,0,5,0,401,,0.6,,,3,0,2,False,0.0,0.6,0.6
+development,non_FMA,source,extended_fp32,122,/m/09xqv,Cricket,10,8,8,0,10,0,396,,0.1,,,1,0,9,False,0.0,0.1,0.3
+development,non_FMA,source,extended_fp32,127,/m/09ld4,Frog,7,6,6,0,7,0,399,,0.8571428571428571,,,6,0,1,False,0.2857142857142857,0.8571428571428571,1.0
+development,non_FMA,source,extended_fp32,130,/m/07qn4z3,Rattle,13,1,1,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,132,/m/04rlf,Music,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,196,/m/03w41f,Church bell,12,11,11,0,12,0,394,,0.5,,,6,0,6,False,0.0,0.5,0.9166666666666666
+development,non_FMA,source,extended_fp32,277,/m/03m9d0z,Wind,21,5,5,1,12,9,385,1.0,0.16666666666666666,0.2857142857142857,0.8610157203907204,2,0,10,True,0.0,0.25,0.4166666666666667
+development,non_FMA,source,extended_fp32,278,/m/09t49,Rustling leaves,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,280,/m/0jb2l,Thunderstorm,8,2,2,0,8,0,398,,0.25,,,2,0,6,False,0.25,1.0,1.0
+development,non_FMA,source,extended_fp32,282,/m/0838f,Water,14,8,8,0,14,0,392,,0.07142857142857142,,,1,0,13,False,0.0,0.2857142857142857,0.7142857142857143
+development,non_FMA,source,extended_fp32,283,/m/06mb1,Rain,13,12,12,0,13,0,393,,0.6923076923076923,,,9,0,4,False,0.0,0.6153846153846154,0.8461538461538461
+development,non_FMA,source,extended_fp32,289,/m/034srq,"Waves, surf",9,9,9,0,9,0,397,,0.3333333333333333,,,3,0,6,False,0.0,0.2222222222222222,0.4444444444444444
+development,non_FMA,source,extended_fp32,292,/m/02_41,Fire,7,5,5,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.14285714285714285,0.42857142857142855
+development,non_FMA,source,extended_fp32,301,/m/0k4j,Car,7,1,1,1,6,1,399,,0.0,0.0,1.0,0,0,6,True,0.0,0.0,0.5
+development,non_FMA,source,extended_fp32,302,/m/0912c9,"Vehicle horn, car horn, honking",5,3,3,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.4
+development,non_FMA,source,extended_fp32,308,/t/dd00134,Car passing by,12,1,1,1,10,2,394,,0.0,0.0,0.9999999999999999,0,0,10,True,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,310,/m/07r04,Truck,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,315,/m/01bjv,Bus,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,323,/m/07jdr,Train,10,8,8,0,10,0,396,,0.7,,,7,0,3,False,0.0,0.0,1.0
+development,non_FMA,source,extended_fp32,329,/m/0k5j,Aircraft,9,6,6,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.2222222222222222,0.2222222222222222
+development,non_FMA,source,extended_fp32,333,/m/09ct_,Helicopter,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.5
+development,non_FMA,source,extended_fp32,335,/m/0199g,Bicycle,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,337,/m/02mk9,Engine,11,5,5,0,11,0,395,,0.18181818181818182,,,2,0,9,False,0.09090909090909091,0.36363636363636365,0.45454545454545453
+development,non_FMA,source,extended_fp32,341,/m/01j4z9,Chainsaw,5,4,4,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.4,0.6
+development,non_FMA,source,extended_fp32,345,/t/dd00130,Engine starting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,348,/m/02dgv,Door,25,8,8,0,25,0,381,,0.0,,,0,0,25,False,0.0,0.04,0.28
+development,non_FMA,source,extended_fp32,349,/m/03wwcy,Doorbell,63,8,4,8,6,57,343,,0.0,0.0,0.4064247076542158,0,0,6,True,0.0,0.0,0.16666666666666666
+development,non_FMA,source,extended_fp32,353,/m/07r4wb8,Knock,10,2,2,0,10,0,396,,0.0,,,0,0,10,False,0.0,0.1,0.1
+development,non_FMA,source,extended_fp32,355,/m/07q6cd_,Squeak,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,358,/m/04brg2,"Dishes, pots, and pans",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_fp32,359,/m/023pjk,"Cutlery, silverware",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_fp32,364,/m/02jz0l,"Water tap, faucet",15,1,1,1,6,9,391,,0.0,0.0,0.6084656084656085,0,0,6,True,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,368,/m/01jt3m,Toilet flush,65,10,8,8,8,57,341,1.0,0.25,0.4,0.9472222222222222,2,0,6,True,0.25,0.25,0.625
+development,non_FMA,source,extended_fp32,369,/m/012xff,Toothbrush,5,5,5,0,5,0,401,,0.2,,,1,0,4,False,0.2,0.4,0.6
+development,non_FMA,source,extended_fp32,371,/m/0d31p,Vacuum cleaner,68,12,9,8,11,57,338,1.0,0.09090909090909091,0.16666666666666666,0.9435736677115989,1,0,10,True,0.0,0.18181818181818182,0.36363636363636365
+development,non_FMA,source,extended_fp32,373,/m/03v3yw,Keys jangling,11,7,7,0,11,0,395,,0.0,,,0,0,11,False,0.0,0.0,0.09090909090909091
+development,non_FMA,source,extended_fp32,378,/m/0316dw,Typing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,380,/m/01m2v,Computer keyboard,68,13,12,8,17,51,338,1.0,0.5882352941176471,0.7407407407407407,0.9785830999066294,10,0,7,True,0.0,0.6470588235294118,0.8823529411764706
+development,non_FMA,source,extended_fp32,381,/m/081rb,Writing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,389,/m/046dlr,Alarm clock,2,2,2,0,2,0,404,,1.0,,,2,0,0,False,0.0,0.5,1.0
+development,non_FMA,source,extended_fp32,390,/m/03kmc9,Siren,6,5,5,0,6,0,400,,0.6666666666666666,,,4,0,2,False,0.16666666666666666,0.6666666666666666,1.0
+development,non_FMA,source,extended_fp32,401,/m/07qjznt,Tick,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,402,/m/07qjznl,Tick-tock,5,5,5,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.6,0.8
+development,non_FMA,source,extended_fp32,415,/m/01b82r,Sawing,4,3,3,0,4,0,402,,0.5,,,2,0,2,False,0.25,0.5,0.5
+development,non_FMA,source,extended_fp32,426,/m/0g6b5,Fireworks,4,2,2,0,4,0,402,,1.0,,,4,0,0,False,0.0,1.0,1.0
+development,non_FMA,source,extended_fp32,439,/m/07rrlb6,"Splash, splatter",3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,442,/m/07r5v4s,Drip,5,4,4,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.2
+development,non_FMA,source,extended_fp32,443,/m/07prgkl,Pour,13,5,5,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,460,/m/07pws3f,Bang,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,469,/m/07qv4k0,Scrape,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,475,/m/02fs_r,"Beep, bleep",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,480,/m/07qh7jl,Creak,3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,481,/m/07qwyj0,Rustle,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp32,489,/m/07qfgpx,"Jingle, tinkle",7,1,1,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,0,/m/09x0r,Speech,50,18,18,0,50,0,356,,0.7,,,35,0,15,False,0.7,0.7,0.74
+development,non_FMA,source,extended_fp16,2,/m/01h8n0,Conversation,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,6,/m/07p6fty,Shout,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,10,/t/dd00135,Children shouting,12,1,1,1,3,9,394,,0.0,0.0,0.2777777777777778,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,13,/m/01j3sz,Laughter,5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_fp16,35,/m/01w250,Whistling,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,36,/m/0lyf6,Breathing,12,6,6,0,12,0,394,,0.0,,,0,0,12,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,source,extended_fp16,38,/m/01d3sd,Snoring,10,8,8,0,10,0,396,,0.6,,,6,0,4,False,0.0,1.0,1.0
+development,non_FMA,source,extended_fp16,42,/m/01b_21,Cough,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,44,/m/01hsr_,Sneeze,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,48,/m/07pbtc8,"Walk, footsteps",70,12,12,1,63,7,336,1.0,0.015873015873015872,0.03125,0.948553093709469,1,0,62,True,0.015873015873015872,0.031746031746031744,0.031746031746031744
+development,non_FMA,source,extended_fp16,57,/m/025_jnm,Finger snapping,6,1,1,0,6,0,400,,0.0,,,0,0,6,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,58,/m/0l15bq,Clapping,5,3,3,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.4,0.6
+development,non_FMA,source,extended_fp16,69,/m/0bt9lr,Dog,3,3,3,0,3,0,403,,1.0,,,3,0,0,False,0.0,0.6666666666666666,1.0
+development,non_FMA,source,extended_fp16,70,/m/05tny_,Bark,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,source,extended_fp16,85,/m/01xq0k1,"Cattle, bovinae",5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_fp16,88,/m/068zj,Pig,3,1,1,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.3333333333333333,0.3333333333333333,0.6666666666666666
+development,non_FMA,source,extended_fp16,92,/m/07bgp,Sheep,4,4,4,0,4,0,402,,0.5,,,2,0,2,False,0.25,0.75,1.0
+development,non_FMA,source,extended_fp16,94,/m/09b5t,"Chicken, rooster",11,7,7,0,11,0,395,,0.45454545454545453,,,5,0,6,False,0.0,0.0,0.5454545454545454
+development,non_FMA,source,extended_fp16,107,/m/020bb7,"Bird vocalization, bird call, bird song",22,6,6,0,22,0,384,,0.22727272727272727,,,5,0,17,False,0.0,0.0,0.4090909090909091
+development,non_FMA,source,extended_fp16,112,/m/04s8yn,Crow,6,6,6,0,6,0,400,,0.8333333333333334,,,5,0,1,False,0.5,1.0,1.0
+development,non_FMA,source,extended_fp16,121,/m/03vt0,Insect,5,4,4,0,5,0,401,,0.6,,,3,0,2,False,0.0,0.6,0.6
+development,non_FMA,source,extended_fp16,122,/m/09xqv,Cricket,10,8,8,0,10,0,396,,0.1,,,1,0,9,False,0.0,0.1,0.3
+development,non_FMA,source,extended_fp16,127,/m/09ld4,Frog,7,6,6,0,7,0,399,,0.8571428571428571,,,6,0,1,False,0.2857142857142857,0.8571428571428571,1.0
+development,non_FMA,source,extended_fp16,130,/m/07qn4z3,Rattle,13,1,1,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,132,/m/04rlf,Music,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,196,/m/03w41f,Church bell,12,11,11,0,12,0,394,,0.5,,,6,0,6,False,0.0,0.5,0.9166666666666666
+development,non_FMA,source,extended_fp16,277,/m/03m9d0z,Wind,21,5,5,1,12,9,385,1.0,0.16666666666666666,0.2857142857142857,0.8610157203907204,2,0,10,True,0.0,0.25,0.4166666666666667
+development,non_FMA,source,extended_fp16,278,/m/09t49,Rustling leaves,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,280,/m/0jb2l,Thunderstorm,8,2,2,0,8,0,398,,0.25,,,2,0,6,False,0.25,1.0,1.0
+development,non_FMA,source,extended_fp16,282,/m/0838f,Water,14,8,8,0,14,0,392,,0.07142857142857142,,,1,0,13,False,0.0,0.2857142857142857,0.7142857142857143
+development,non_FMA,source,extended_fp16,283,/m/06mb1,Rain,13,12,12,0,13,0,393,,0.6923076923076923,,,9,0,4,False,0.0,0.6153846153846154,0.8461538461538461
+development,non_FMA,source,extended_fp16,289,/m/034srq,"Waves, surf",9,9,9,0,9,0,397,,0.3333333333333333,,,3,0,6,False,0.0,0.2222222222222222,0.4444444444444444
+development,non_FMA,source,extended_fp16,292,/m/02_41,Fire,7,5,5,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.14285714285714285,0.42857142857142855
+development,non_FMA,source,extended_fp16,301,/m/0k4j,Car,7,1,1,1,6,1,399,,0.0,0.0,1.0,0,0,6,True,0.0,0.0,0.5
+development,non_FMA,source,extended_fp16,302,/m/0912c9,"Vehicle horn, car horn, honking",5,3,3,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.4
+development,non_FMA,source,extended_fp16,308,/t/dd00134,Car passing by,12,1,1,1,10,2,394,,0.0,0.0,0.9999999999999999,0,0,10,True,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,310,/m/07r04,Truck,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,315,/m/01bjv,Bus,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,323,/m/07jdr,Train,10,8,8,0,10,0,396,,0.7,,,7,0,3,False,0.0,0.0,1.0
+development,non_FMA,source,extended_fp16,329,/m/0k5j,Aircraft,9,6,6,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.2222222222222222,0.2222222222222222
+development,non_FMA,source,extended_fp16,333,/m/09ct_,Helicopter,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.5
+development,non_FMA,source,extended_fp16,335,/m/0199g,Bicycle,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,337,/m/02mk9,Engine,11,5,5,0,11,0,395,,0.18181818181818182,,,2,0,9,False,0.09090909090909091,0.36363636363636365,0.45454545454545453
+development,non_FMA,source,extended_fp16,341,/m/01j4z9,Chainsaw,5,4,4,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.4,0.6
+development,non_FMA,source,extended_fp16,345,/t/dd00130,Engine starting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,348,/m/02dgv,Door,25,8,8,0,25,0,381,,0.0,,,0,0,25,False,0.0,0.04,0.28
+development,non_FMA,source,extended_fp16,349,/m/03wwcy,Doorbell,63,8,4,8,6,57,343,,0.0,0.0,0.4064247076542158,0,0,6,True,0.0,0.0,0.16666666666666666
+development,non_FMA,source,extended_fp16,353,/m/07r4wb8,Knock,10,2,2,0,10,0,396,,0.0,,,0,0,10,False,0.0,0.1,0.1
+development,non_FMA,source,extended_fp16,355,/m/07q6cd_,Squeak,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,358,/m/04brg2,"Dishes, pots, and pans",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_fp16,359,/m/023pjk,"Cutlery, silverware",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_fp16,364,/m/02jz0l,"Water tap, faucet",15,1,1,1,6,9,391,,0.0,0.0,0.6084656084656085,0,0,6,True,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,368,/m/01jt3m,Toilet flush,65,10,8,8,8,57,341,1.0,0.25,0.4,0.9472222222222222,2,0,6,True,0.25,0.25,0.625
+development,non_FMA,source,extended_fp16,369,/m/012xff,Toothbrush,5,5,5,0,5,0,401,,0.2,,,1,0,4,False,0.2,0.4,0.6
+development,non_FMA,source,extended_fp16,371,/m/0d31p,Vacuum cleaner,68,12,9,8,11,57,338,1.0,0.09090909090909091,0.16666666666666666,0.9435736677115989,1,0,10,True,0.0,0.18181818181818182,0.36363636363636365
+development,non_FMA,source,extended_fp16,373,/m/03v3yw,Keys jangling,11,7,7,0,11,0,395,,0.0,,,0,0,11,False,0.0,0.0,0.09090909090909091
+development,non_FMA,source,extended_fp16,378,/m/0316dw,Typing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,380,/m/01m2v,Computer keyboard,68,13,12,8,17,51,338,1.0,0.5882352941176471,0.7407407407407407,0.9785830999066294,10,0,7,True,0.0,0.6470588235294118,0.8823529411764706
+development,non_FMA,source,extended_fp16,381,/m/081rb,Writing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,389,/m/046dlr,Alarm clock,2,2,2,0,2,0,404,,1.0,,,2,0,0,False,0.0,0.5,1.0
+development,non_FMA,source,extended_fp16,390,/m/03kmc9,Siren,6,5,5,0,6,0,400,,0.6666666666666666,,,4,0,2,False,0.16666666666666666,0.6666666666666666,1.0
+development,non_FMA,source,extended_fp16,401,/m/07qjznt,Tick,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,402,/m/07qjznl,Tick-tock,5,5,5,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.6,0.8
+development,non_FMA,source,extended_fp16,415,/m/01b82r,Sawing,4,3,3,0,4,0,402,,0.5,,,2,0,2,False,0.25,0.5,0.5
+development,non_FMA,source,extended_fp16,426,/m/0g6b5,Fireworks,4,2,2,0,4,0,402,,1.0,,,4,0,0,False,0.0,1.0,1.0
+development,non_FMA,source,extended_fp16,439,/m/07rrlb6,"Splash, splatter",3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,442,/m/07r5v4s,Drip,5,4,4,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.2
+development,non_FMA,source,extended_fp16,443,/m/07prgkl,Pour,13,5,5,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,460,/m/07pws3f,Bang,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,469,/m/07qv4k0,Scrape,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,475,/m/02fs_r,"Beep, bleep",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,480,/m/07qh7jl,Creak,3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,481,/m/07qwyj0,Rustle,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_fp16,489,/m/07qfgpx,"Jingle, tinkle",7,1,1,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,0,/m/09x0r,Speech,50,18,18,0,50,0,356,,0.7,,,35,0,15,False,0.7,0.72,0.72
+development,non_FMA,source,extended_int8,2,/m/01h8n0,Conversation,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,6,/m/07p6fty,Shout,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,10,/t/dd00135,Children shouting,12,1,1,1,3,9,394,,0.0,0.0,0.5,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,13,/m/01j3sz,Laughter,5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_int8,35,/m/01w250,Whistling,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,36,/m/0lyf6,Breathing,12,6,6,0,12,0,394,,0.08333333333333333,,,1,0,11,False,0.0,0.25,0.3333333333333333
+development,non_FMA,source,extended_int8,38,/m/01d3sd,Snoring,10,8,8,0,10,0,396,,0.2,,,2,0,8,False,0.0,0.8,0.9
+development,non_FMA,source,extended_int8,42,/m/01b_21,Cough,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,44,/m/01hsr_,Sneeze,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,48,/m/07pbtc8,"Walk, footsteps",70,12,12,1,63,7,336,,0.0,0.0,0.9438477503480334,0,0,63,True,0.0,0.0,0.015873015873015872
+development,non_FMA,source,extended_int8,57,/m/025_jnm,Finger snapping,6,1,1,0,6,0,400,,0.0,,,0,0,6,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,58,/m/0l15bq,Clapping,5,3,3,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.2,0.4
+development,non_FMA,source,extended_int8,69,/m/0bt9lr,Dog,3,3,3,0,3,0,403,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,1.0
+development,non_FMA,source,extended_int8,70,/m/05tny_,Bark,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,source,extended_int8,85,/m/01xq0k1,"Cattle, bovinae",5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_int8,88,/m/068zj,Pig,3,1,1,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.3333333333333333,0.6666666666666666,0.6666666666666666
+development,non_FMA,source,extended_int8,92,/m/07bgp,Sheep,4,4,4,0,4,0,402,,0.5,,,2,0,2,False,0.25,0.75,1.0
+development,non_FMA,source,extended_int8,94,/m/09b5t,"Chicken, rooster",11,7,7,0,11,0,395,,0.2727272727272727,,,3,0,8,False,0.0,0.0,0.45454545454545453
+development,non_FMA,source,extended_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",22,6,6,0,22,0,384,,0.045454545454545456,,,1,0,21,False,0.0,0.0,0.18181818181818182
+development,non_FMA,source,extended_int8,112,/m/04s8yn,Crow,6,6,6,0,6,0,400,,0.6666666666666666,,,4,0,2,False,0.6666666666666666,1.0,1.0
+development,non_FMA,source,extended_int8,121,/m/03vt0,Insect,5,4,4,0,5,0,401,,0.6,,,3,0,2,False,0.0,0.8,0.8
+development,non_FMA,source,extended_int8,122,/m/09xqv,Cricket,10,8,8,0,10,0,396,,0.0,,,0,0,10,False,0.0,0.0,0.2
+development,non_FMA,source,extended_int8,127,/m/09ld4,Frog,7,6,6,0,7,0,399,,0.5714285714285714,,,4,0,3,False,0.5714285714285714,0.8571428571428571,1.0
+development,non_FMA,source,extended_int8,130,/m/07qn4z3,Rattle,13,1,1,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,132,/m/04rlf,Music,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,196,/m/03w41f,Church bell,12,11,11,0,12,0,394,,0.25,,,3,0,9,False,0.0,0.5,0.9166666666666666
+development,non_FMA,source,extended_int8,277,/m/03m9d0z,Wind,21,5,5,1,12,9,385,,0.0,0.0,0.8722666222666223,0,0,12,True,0.0,0.3333333333333333,0.5
+development,non_FMA,source,extended_int8,278,/m/09t49,Rustling leaves,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,280,/m/0jb2l,Thunderstorm,8,2,2,0,8,0,398,,0.0,,,0,0,8,False,0.0,0.125,0.125
+development,non_FMA,source,extended_int8,282,/m/0838f,Water,14,8,8,0,14,0,392,,0.0,,,0,0,14,False,0.0,0.14285714285714285,0.2857142857142857
+development,non_FMA,source,extended_int8,283,/m/06mb1,Rain,13,12,12,0,13,0,393,,0.5384615384615384,,,7,0,6,False,0.0,0.6153846153846154,0.6923076923076923
+development,non_FMA,source,extended_int8,289,/m/034srq,"Waves, surf",9,9,9,0,9,0,397,,0.3333333333333333,,,3,0,6,False,0.0,0.0,0.3333333333333333
+development,non_FMA,source,extended_int8,292,/m/02_41,Fire,7,5,5,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.2857142857142857,0.7142857142857143
+development,non_FMA,source,extended_int8,301,/m/0k4j,Car,7,1,1,1,6,1,399,,0.0,0.0,1.0,0,0,6,True,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,302,/m/0912c9,"Vehicle horn, car horn, honking",5,3,3,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.4,0.8
+development,non_FMA,source,extended_int8,308,/t/dd00134,Car passing by,12,1,1,1,10,2,394,,0.0,0.0,0.9909090909090909,0,0,10,True,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,310,/m/07r04,Truck,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,315,/m/01bjv,Bus,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,323,/m/07jdr,Train,10,8,8,0,10,0,396,,0.2,,,2,0,8,False,0.0,0.1,0.8
+development,non_FMA,source,extended_int8,329,/m/0k5j,Aircraft,9,6,6,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.3333333333333333,0.5555555555555556
+development,non_FMA,source,extended_int8,333,/m/09ct_,Helicopter,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,1.0
+development,non_FMA,source,extended_int8,335,/m/0199g,Bicycle,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,337,/m/02mk9,Engine,11,5,5,0,11,0,395,,0.0,,,0,0,11,False,0.0,0.09090909090909091,0.36363636363636365
+development,non_FMA,source,extended_int8,341,/m/01j4z9,Chainsaw,5,4,4,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.2,0.2
+development,non_FMA,source,extended_int8,345,/t/dd00130,Engine starting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,348,/m/02dgv,Door,25,8,8,0,25,0,381,,0.0,,,0,0,25,False,0.0,0.12,0.36
+development,non_FMA,source,extended_int8,349,/m/03wwcy,Doorbell,63,8,4,8,6,57,343,,0.0,0.0,0.4351190476190476,0,0,6,True,0.0,0.16666666666666666,0.16666666666666666
+development,non_FMA,source,extended_int8,353,/m/07r4wb8,Knock,10,2,2,0,10,0,396,,0.0,,,0,0,10,False,0.0,0.1,0.1
+development,non_FMA,source,extended_int8,355,/m/07q6cd_,Squeak,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,358,/m/04brg2,"Dishes, pots, and pans",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_int8,359,/m/023pjk,"Cutlery, silverware",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_int8,364,/m/02jz0l,"Water tap, faucet",15,1,1,1,6,9,391,,0.0,0.0,0.6407758907758908,0,0,6,True,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,368,/m/01jt3m,Toilet flush,65,10,8,8,8,57,341,1.0,0.25,0.4,0.975,2,0,6,True,0.25,0.25,0.25
+development,non_FMA,source,extended_int8,369,/m/012xff,Toothbrush,5,5,5,0,5,0,401,,0.2,,,1,0,4,False,0.2,0.2,0.4
+development,non_FMA,source,extended_int8,371,/m/0d31p,Vacuum cleaner,68,12,9,8,11,57,338,,0.0,0.0,0.9507575757575757,0,0,11,True,0.0,0.18181818181818182,0.18181818181818182
+development,non_FMA,source,extended_int8,373,/m/03v3yw,Keys jangling,11,7,7,0,11,0,395,,0.0,,,0,0,11,False,0.0,0.0,0.18181818181818182
+development,non_FMA,source,extended_int8,378,/m/0316dw,Typing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,380,/m/01m2v,Computer keyboard,68,13,12,8,17,51,338,1.0,0.11764705882352941,0.21052631578947367,0.9468873446814624,2,0,15,True,0.0,0.29411764705882354,0.5882352941176471
+development,non_FMA,source,extended_int8,381,/m/081rb,Writing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,389,/m/046dlr,Alarm clock,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.5
+development,non_FMA,source,extended_int8,390,/m/03kmc9,Siren,6,5,5,0,6,0,400,,0.5,,,3,0,3,False,0.0,1.0,1.0
+development,non_FMA,source,extended_int8,401,/m/07qjznt,Tick,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,402,/m/07qjznl,Tick-tock,5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.6
+development,non_FMA,source,extended_int8,415,/m/01b82r,Sawing,4,3,3,0,4,0,402,,0.25,,,1,0,3,False,0.0,0.25,0.5
+development,non_FMA,source,extended_int8,426,/m/0g6b5,Fireworks,4,2,2,0,4,0,402,,0.25,,,1,0,3,False,0.0,0.5,0.5
+development,non_FMA,source,extended_int8,439,/m/07rrlb6,"Splash, splatter",3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,442,/m/07r5v4s,Drip,5,4,4,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,443,/m/07prgkl,Pour,13,5,5,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,460,/m/07pws3f,Bang,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,469,/m/07qv4k0,Scrape,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,475,/m/02fs_r,"Beep, bleep",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,480,/m/07qh7jl,Creak,3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,481,/m/07qwyj0,Rustle,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int8,489,/m/07qfgpx,"Jingle, tinkle",7,1,1,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,0,/m/09x0r,Speech,50,18,18,0,50,0,356,,0.7,,,35,0,15,False,0.7,0.7,0.74
+development,non_FMA,source,extended_int16x8,2,/m/01h8n0,Conversation,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,6,/m/07p6fty,Shout,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,10,/t/dd00135,Children shouting,12,1,1,1,3,9,394,,0.0,0.0,0.24523809523809526,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,13,/m/01j3sz,Laughter,5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_int16x8,35,/m/01w250,Whistling,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,36,/m/0lyf6,Breathing,12,6,6,0,12,0,394,,0.0,,,0,0,12,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,source,extended_int16x8,38,/m/01d3sd,Snoring,10,8,8,0,10,0,396,,0.6,,,6,0,4,False,0.0,1.0,1.0
+development,non_FMA,source,extended_int16x8,42,/m/01b_21,Cough,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,44,/m/01hsr_,Sneeze,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,48,/m/07pbtc8,"Walk, footsteps",70,12,12,1,63,7,336,1.0,0.015873015873015872,0.03125,0.9478575606219095,1,0,62,True,0.015873015873015872,0.031746031746031744,0.031746031746031744
+development,non_FMA,source,extended_int16x8,57,/m/025_jnm,Finger snapping,6,1,1,0,6,0,400,,0.0,,,0,0,6,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,58,/m/0l15bq,Clapping,5,3,3,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.4,0.6
+development,non_FMA,source,extended_int16x8,69,/m/0bt9lr,Dog,3,3,3,0,3,0,403,,1.0,,,3,0,0,False,0.0,0.6666666666666666,1.0
+development,non_FMA,source,extended_int16x8,70,/m/05tny_,Bark,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,source,extended_int16x8,85,/m/01xq0k1,"Cattle, bovinae",5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_int16x8,88,/m/068zj,Pig,3,1,1,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.3333333333333333,0.3333333333333333,0.6666666666666666
+development,non_FMA,source,extended_int16x8,92,/m/07bgp,Sheep,4,4,4,0,4,0,402,,0.5,,,2,0,2,False,0.25,0.5,1.0
+development,non_FMA,source,extended_int16x8,94,/m/09b5t,"Chicken, rooster",11,7,7,0,11,0,395,,0.45454545454545453,,,5,0,6,False,0.0,0.0,0.5454545454545454
+development,non_FMA,source,extended_int16x8,107,/m/020bb7,"Bird vocalization, bird call, bird song",22,6,6,0,22,0,384,,0.22727272727272727,,,5,0,17,False,0.0,0.0,0.4090909090909091
+development,non_FMA,source,extended_int16x8,112,/m/04s8yn,Crow,6,6,6,0,6,0,400,,0.8333333333333334,,,5,0,1,False,0.6666666666666666,1.0,1.0
+development,non_FMA,source,extended_int16x8,121,/m/03vt0,Insect,5,4,4,0,5,0,401,,0.6,,,3,0,2,False,0.0,0.6,0.6
+development,non_FMA,source,extended_int16x8,122,/m/09xqv,Cricket,10,8,8,0,10,0,396,,0.1,,,1,0,9,False,0.0,0.1,0.3
+development,non_FMA,source,extended_int16x8,127,/m/09ld4,Frog,7,6,6,0,7,0,399,,0.8571428571428571,,,6,0,1,False,0.2857142857142857,0.8571428571428571,1.0
+development,non_FMA,source,extended_int16x8,130,/m/07qn4z3,Rattle,13,1,1,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,132,/m/04rlf,Music,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,196,/m/03w41f,Church bell,12,11,11,0,12,0,394,,0.5,,,6,0,6,False,0.0,0.5,0.9166666666666666
+development,non_FMA,source,extended_int16x8,277,/m/03m9d0z,Wind,21,5,5,1,12,9,385,1.0,0.08333333333333333,0.15384615384615385,0.8610157203907204,1,0,11,True,0.0,0.25,0.4166666666666667
+development,non_FMA,source,extended_int16x8,278,/m/09t49,Rustling leaves,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,280,/m/0jb2l,Thunderstorm,8,2,2,0,8,0,398,,0.25,,,2,0,6,False,0.25,1.0,1.0
+development,non_FMA,source,extended_int16x8,282,/m/0838f,Water,14,8,8,0,14,0,392,,0.07142857142857142,,,1,0,13,False,0.0,0.35714285714285715,0.7142857142857143
+development,non_FMA,source,extended_int16x8,283,/m/06mb1,Rain,13,12,12,0,13,0,393,,0.6923076923076923,,,9,0,4,False,0.0,0.5384615384615384,0.8461538461538461
+development,non_FMA,source,extended_int16x8,289,/m/034srq,"Waves, surf",9,9,9,0,9,0,397,,0.3333333333333333,,,3,0,6,False,0.0,0.1111111111111111,0.4444444444444444
+development,non_FMA,source,extended_int16x8,292,/m/02_41,Fire,7,5,5,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.14285714285714285,0.42857142857142855
+development,non_FMA,source,extended_int16x8,301,/m/0k4j,Car,7,1,1,1,6,1,399,,0.0,0.0,1.0,0,0,6,True,0.0,0.0,0.5
+development,non_FMA,source,extended_int16x8,302,/m/0912c9,"Vehicle horn, car horn, honking",5,3,3,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.4
+development,non_FMA,source,extended_int16x8,308,/t/dd00134,Car passing by,12,1,1,1,10,2,394,,0.0,0.0,0.9999999999999999,0,0,10,True,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,310,/m/07r04,Truck,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,315,/m/01bjv,Bus,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,323,/m/07jdr,Train,10,8,8,0,10,0,396,,0.7,,,7,0,3,False,0.0,0.0,1.0
+development,non_FMA,source,extended_int16x8,329,/m/0k5j,Aircraft,9,6,6,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.2222222222222222,0.3333333333333333
+development,non_FMA,source,extended_int16x8,333,/m/09ct_,Helicopter,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.5
+development,non_FMA,source,extended_int16x8,335,/m/0199g,Bicycle,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,337,/m/02mk9,Engine,11,5,5,0,11,0,395,,0.18181818181818182,,,2,0,9,False,0.09090909090909091,0.36363636363636365,0.45454545454545453
+development,non_FMA,source,extended_int16x8,341,/m/01j4z9,Chainsaw,5,4,4,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.6,0.6
+development,non_FMA,source,extended_int16x8,345,/t/dd00130,Engine starting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,348,/m/02dgv,Door,25,8,8,0,25,0,381,,0.0,,,0,0,25,False,0.0,0.04,0.28
+development,non_FMA,source,extended_int16x8,349,/m/03wwcy,Doorbell,63,8,4,8,6,57,343,,0.0,0.0,0.37103174603174605,0,0,6,True,0.0,0.0,0.16666666666666666
+development,non_FMA,source,extended_int16x8,353,/m/07r4wb8,Knock,10,2,2,0,10,0,396,,0.0,,,0,0,10,False,0.0,0.1,0.1
+development,non_FMA,source,extended_int16x8,355,/m/07q6cd_,Squeak,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,358,/m/04brg2,"Dishes, pots, and pans",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_int16x8,359,/m/023pjk,"Cutlery, silverware",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_int16x8,364,/m/02jz0l,"Water tap, faucet",15,1,1,1,6,9,391,,0.0,0.0,0.5992063492063492,0,0,6,True,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,368,/m/01jt3m,Toilet flush,65,10,8,8,8,57,341,1.0,0.25,0.4,0.9472222222222222,2,0,6,True,0.25,0.25,0.625
+development,non_FMA,source,extended_int16x8,369,/m/012xff,Toothbrush,5,5,5,0,5,0,401,,0.2,,,1,0,4,False,0.2,0.4,0.6
+development,non_FMA,source,extended_int16x8,371,/m/0d31p,Vacuum cleaner,68,12,9,8,11,57,338,1.0,0.09090909090909091,0.16666666666666666,0.9435736677115989,1,0,10,True,0.0,0.09090909090909091,0.36363636363636365
+development,non_FMA,source,extended_int16x8,373,/m/03v3yw,Keys jangling,11,7,7,0,11,0,395,,0.0,,,0,0,11,False,0.0,0.0,0.09090909090909091
+development,non_FMA,source,extended_int16x8,378,/m/0316dw,Typing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,380,/m/01m2v,Computer keyboard,68,13,12,8,17,51,338,1.0,0.5882352941176471,0.7407407407407407,0.9746615312791784,10,0,7,True,0.0,0.5882352941176471,0.8235294117647058
+development,non_FMA,source,extended_int16x8,381,/m/081rb,Writing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,389,/m/046dlr,Alarm clock,2,2,2,0,2,0,404,,0.5,,,1,0,1,False,0.0,0.5,1.0
+development,non_FMA,source,extended_int16x8,390,/m/03kmc9,Siren,6,5,5,0,6,0,400,,0.5,,,3,0,3,False,0.16666666666666666,0.8333333333333334,1.0
+development,non_FMA,source,extended_int16x8,401,/m/07qjznt,Tick,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,402,/m/07qjznl,Tick-tock,5,5,5,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.6,0.8
+development,non_FMA,source,extended_int16x8,415,/m/01b82r,Sawing,4,3,3,0,4,0,402,,0.5,,,2,0,2,False,0.25,0.5,0.5
+development,non_FMA,source,extended_int16x8,426,/m/0g6b5,Fireworks,4,2,2,0,4,0,402,,1.0,,,4,0,0,False,0.0,1.0,1.0
+development,non_FMA,source,extended_int16x8,439,/m/07rrlb6,"Splash, splatter",3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,442,/m/07r5v4s,Drip,5,4,4,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,443,/m/07prgkl,Pour,13,5,5,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,460,/m/07pws3f,Bang,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,469,/m/07qv4k0,Scrape,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,475,/m/02fs_r,"Beep, bleep",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,480,/m/07qh7jl,Creak,3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,481,/m/07qwyj0,Rustle,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_int16x8,489,/m/07qfgpx,"Jingle, tinkle",7,1,1,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,0,/m/09x0r,Speech,50,18,18,0,50,0,356,,0.7,,,35,0,15,False,0.7,0.7,0.7
+development,non_FMA,source,extended_qat_int8,2,/m/01h8n0,Conversation,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,6,/m/07p6fty,Shout,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,10,/t/dd00135,Children shouting,12,1,1,1,3,9,394,,0.0,0.0,0.3611111111111111,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,13,/m/01j3sz,Laughter,5,5,5,0,5,0,401,,0.4,,,2,0,3,False,0.2,0.6,0.6
+development,non_FMA,source,extended_qat_int8,35,/m/01w250,Whistling,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,36,/m/0lyf6,Breathing,12,6,6,0,12,0,394,,0.3333333333333333,,,4,0,8,False,0.16666666666666666,0.3333333333333333,0.3333333333333333
+development,non_FMA,source,extended_qat_int8,38,/m/01d3sd,Snoring,10,8,8,0,10,0,396,,0.6,,,6,0,4,False,0.0,0.9,1.0
+development,non_FMA,source,extended_qat_int8,42,/m/01b_21,Cough,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,44,/m/01hsr_,Sneeze,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,48,/m/07pbtc8,"Walk, footsteps",70,12,12,1,63,7,336,1.0,0.015873015873015872,0.03125,0.9745717057304313,1,0,62,True,0.015873015873015872,0.015873015873015872,0.031746031746031744
+development,non_FMA,source,extended_qat_int8,57,/m/025_jnm,Finger snapping,6,1,1,0,6,0,400,,0.0,,,0,0,6,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,58,/m/0l15bq,Clapping,5,3,3,0,5,0,401,,0.4,,,2,0,3,False,0.2,0.6,0.6
+development,non_FMA,source,extended_qat_int8,69,/m/0bt9lr,Dog,3,3,3,0,3,0,403,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,1.0
+development,non_FMA,source,extended_qat_int8,70,/m/05tny_,Bark,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,source,extended_qat_int8,85,/m/01xq0k1,"Cattle, bovinae",5,5,5,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.6,0.6
+development,non_FMA,source,extended_qat_int8,88,/m/068zj,Pig,3,1,1,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.3333333333333333,0.3333333333333333,0.3333333333333333
+development,non_FMA,source,extended_qat_int8,92,/m/07bgp,Sheep,4,4,4,0,4,0,402,,0.75,,,3,0,1,False,0.0,0.5,1.0
+development,non_FMA,source,extended_qat_int8,94,/m/09b5t,"Chicken, rooster",11,7,7,0,11,0,395,,0.45454545454545453,,,5,0,6,False,0.0,0.0,0.6363636363636364
+development,non_FMA,source,extended_qat_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",22,6,6,0,22,0,384,,0.18181818181818182,,,4,0,18,False,0.0,0.0,0.36363636363636365
+development,non_FMA,source,extended_qat_int8,112,/m/04s8yn,Crow,6,6,6,0,6,0,400,,0.8333333333333334,,,5,0,1,False,0.6666666666666666,1.0,1.0
+development,non_FMA,source,extended_qat_int8,121,/m/03vt0,Insect,5,4,4,0,5,0,401,,0.6,,,3,0,2,False,0.0,0.6,0.8
+development,non_FMA,source,extended_qat_int8,122,/m/09xqv,Cricket,10,8,8,0,10,0,396,,0.0,,,0,0,10,False,0.0,0.1,0.2
+development,non_FMA,source,extended_qat_int8,127,/m/09ld4,Frog,7,6,6,0,7,0,399,,0.8571428571428571,,,6,0,1,False,0.42857142857142855,0.8571428571428571,1.0
+development,non_FMA,source,extended_qat_int8,130,/m/07qn4z3,Rattle,13,1,1,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,132,/m/04rlf,Music,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,196,/m/03w41f,Church bell,12,11,11,0,12,0,394,,0.5,,,6,0,6,False,0.0,0.5833333333333334,1.0
+development,non_FMA,source,extended_qat_int8,277,/m/03m9d0z,Wind,21,5,5,1,12,9,385,1.0,0.16666666666666666,0.2857142857142857,0.8698847720906545,2,0,10,True,0.08333333333333333,0.16666666666666666,0.5
+development,non_FMA,source,extended_qat_int8,278,/m/09t49,Rustling leaves,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,280,/m/0jb2l,Thunderstorm,8,2,2,0,8,0,398,,0.375,,,3,0,5,False,0.5,1.0,1.0
+development,non_FMA,source,extended_qat_int8,282,/m/0838f,Water,14,8,8,0,14,0,392,,0.07142857142857142,,,1,0,13,False,0.0,0.42857142857142855,0.7142857142857143
+development,non_FMA,source,extended_qat_int8,283,/m/06mb1,Rain,13,12,12,0,13,0,393,,0.3076923076923077,,,4,0,9,False,0.07692307692307693,0.38461538461538464,0.46153846153846156
+development,non_FMA,source,extended_qat_int8,289,/m/034srq,"Waves, surf",9,9,9,0,9,0,397,,0.3333333333333333,,,3,0,6,False,0.0,0.2222222222222222,0.5555555555555556
+development,non_FMA,source,extended_qat_int8,292,/m/02_41,Fire,7,5,5,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.0,0.2857142857142857
+development,non_FMA,source,extended_qat_int8,301,/m/0k4j,Car,7,1,1,1,6,1,399,,0.0,0.0,1.0,0,0,6,True,0.0,0.0,0.16666666666666666
+development,non_FMA,source,extended_qat_int8,302,/m/0912c9,"Vehicle horn, car horn, honking",5,3,3,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.4,0.4
+development,non_FMA,source,extended_qat_int8,308,/t/dd00134,Car passing by,12,1,1,1,10,2,394,,0.0,0.0,0.9909090909090909,0,0,10,True,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,310,/m/07r04,Truck,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,315,/m/01bjv,Bus,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,323,/m/07jdr,Train,10,8,8,0,10,0,396,,0.7,,,7,0,3,False,0.0,0.0,0.9
+development,non_FMA,source,extended_qat_int8,329,/m/0k5j,Aircraft,9,6,6,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.1111111111111111,0.1111111111111111
+development,non_FMA,source,extended_qat_int8,333,/m/09ct_,Helicopter,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.5
+development,non_FMA,source,extended_qat_int8,335,/m/0199g,Bicycle,5,1,1,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,337,/m/02mk9,Engine,11,5,5,0,11,0,395,,0.18181818181818182,,,2,0,9,False,0.0,0.2727272727272727,0.36363636363636365
+development,non_FMA,source,extended_qat_int8,341,/m/01j4z9,Chainsaw,5,4,4,0,5,0,401,,0.4,,,2,0,3,False,0.0,0.4,0.4
+development,non_FMA,source,extended_qat_int8,345,/t/dd00130,Engine starting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,348,/m/02dgv,Door,25,8,8,0,25,0,381,,0.0,,,0,0,25,False,0.0,0.24,0.4
+development,non_FMA,source,extended_qat_int8,349,/m/03wwcy,Doorbell,63,8,4,8,6,57,343,,0.0,0.0,0.29050925925925924,0,0,6,True,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,353,/m/07r4wb8,Knock,10,2,2,0,10,0,396,,0.0,,,0,0,10,False,0.0,0.1,0.1
+development,non_FMA,source,extended_qat_int8,355,/m/07q6cd_,Squeak,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,358,/m/04brg2,"Dishes, pots, and pans",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_qat_int8,359,/m/023pjk,"Cutlery, silverware",7,1,0,1,0,7,399,,,,,0,0,0,False,,,
+development,non_FMA,source,extended_qat_int8,364,/m/02jz0l,"Water tap, faucet",15,1,1,1,6,9,391,,0.0,0.0,0.5740740740740741,0,0,6,True,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,368,/m/01jt3m,Toilet flush,65,10,8,8,8,57,341,1.0,0.25,0.4,0.9206845238095238,2,0,6,True,0.25,0.5,0.75
+development,non_FMA,source,extended_qat_int8,369,/m/012xff,Toothbrush,5,5,5,0,5,0,401,,0.6,,,3,0,2,False,0.4,1.0,1.0
+development,non_FMA,source,extended_qat_int8,371,/m/0d31p,Vacuum cleaner,68,12,9,8,11,57,338,1.0,0.36363636363636365,0.5333333333333333,0.9128845270890726,4,0,7,True,0.0,0.5454545454545454,0.5454545454545454
+development,non_FMA,source,extended_qat_int8,373,/m/03v3yw,Keys jangling,11,7,7,0,11,0,395,,0.0,,,0,0,11,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,378,/m/0316dw,Typing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,380,/m/01m2v,Computer keyboard,68,13,12,8,17,51,338,1.0,0.5882352941176471,0.7407407407407407,0.9877162629757785,10,0,7,True,0.0,0.6470588235294118,0.7647058823529411
+development,non_FMA,source,extended_qat_int8,381,/m/081rb,Writing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,389,/m/046dlr,Alarm clock,2,2,2,0,2,0,404,,1.0,,,2,0,0,False,0.0,0.5,1.0
+development,non_FMA,source,extended_qat_int8,390,/m/03kmc9,Siren,6,5,5,0,6,0,400,,0.5,,,3,0,3,False,0.0,0.6666666666666666,0.8333333333333334
+development,non_FMA,source,extended_qat_int8,401,/m/07qjznt,Tick,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,402,/m/07qjznl,Tick-tock,5,5,5,0,5,0,401,,0.6,,,3,0,2,False,0.0,0.6,1.0
+development,non_FMA,source,extended_qat_int8,415,/m/01b82r,Sawing,4,3,3,0,4,0,402,,0.5,,,2,0,2,False,0.0,0.5,0.5
+development,non_FMA,source,extended_qat_int8,426,/m/0g6b5,Fireworks,4,2,2,0,4,0,402,,1.0,,,4,0,0,False,0.0,1.0,1.0
+development,non_FMA,source,extended_qat_int8,439,/m/07rrlb6,"Splash, splatter",3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,442,/m/07r5v4s,Drip,5,4,4,0,5,0,401,,0.0,,,0,0,5,False,0.0,0.0,0.2
+development,non_FMA,source,extended_qat_int8,443,/m/07prgkl,Pour,13,5,5,0,13,0,393,,0.0,,,0,0,13,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,460,/m/07pws3f,Bang,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,469,/m/07qv4k0,Scrape,2,1,1,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,475,/m/02fs_r,"Beep, bleep",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,480,/m/07qh7jl,Creak,3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,481,/m/07qwyj0,Rustle,9,1,1,0,9,0,397,,0.0,,,0,0,9,False,0.0,0.0,0.0
+development,non_FMA,source,extended_qat_int8,489,/m/07qfgpx,"Jingle, tinkle",7,1,1,0,7,0,399,,0.0,,,0,0,7,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,0,/m/09x0r,Speech,4,4,4,0,4,0,402,,0.75,,,3,0,1,False,0.75,0.75,0.75
+development,non_FMA,human,extended_fp32,2,/m/01h8n0,Conversation,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,6,/m/07p6fty,Shout,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,10,/t/dd00135,Children shouting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,13,/m/01j3sz,Laughter,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,36,/m/0lyf6,Breathing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,38,/m/01d3sd,Snoring,2,2,2,0,2,0,404,,0.5,,,1,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,42,/m/01b_21,Cough,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,48,/m/07pbtc8,"Walk, footsteps",4,2,2,1,3,1,402,,0.0,0.0,0.6388888888888888,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,57,/m/025_jnm,Finger snapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,58,/m/0l15bq,Clapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp32,69,/m/0bt9lr,Dog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp32,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,88,/m/068zj,Pig,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp32,92,/m/07bgp,Sheep,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp32,107,/m/020bb7,"Bird vocalization, bird call, bird song",3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.6666666666666666
+development,non_FMA,human,extended_fp32,112,/m/04s8yn,Crow,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp32,122,/m/09xqv,Cricket,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,127,/m/09ld4,Frog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,130,/m/07qn4z3,Rattle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,196,/m/03w41f,Church bell,2,2,2,0,2,0,404,,1.0,,,2,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,277,/m/03m9d0z,Wind,3,2,2,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,human,extended_fp32,280,/m/0jb2l,Thunderstorm,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.3333333333333333,1.0,1.0
+development,non_FMA,human,extended_fp32,282,/m/0838f,Water,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,283,/m/06mb1,Rain,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,289,/m/034srq,"Waves, surf",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,301,/m/0k4j,Car,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp32,308,/t/dd00134,Car passing by,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,335,/m/0199g,Bicycle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,348,/m/02dgv,Door,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,349,/m/03wwcy,Doorbell,2,1,1,1,1,1,404,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,353,/m/07r4wb8,Knock,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,368,/m/01jt3m,Toilet flush,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,1.0,1.0,1.0
+development,non_FMA,human,extended_fp32,369,/m/012xff,Toothbrush,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp32,371,/m/0d31p,Vacuum cleaner,3,2,1,1,1,2,403,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,373,/m/03v3yw,Keys jangling,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,380,/m/01m2v,Computer keyboard,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,0.0,1.0,1.0
+development,non_FMA,human,extended_fp32,389,/m/046dlr,Alarm clock,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp32,415,/m/01b82r,Sawing,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp32,442,/m/07r5v4s,Drip,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp32,443,/m/07prgkl,Pour,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,460,/m/07pws3f,Bang,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp32,480,/m/07qh7jl,Creak,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,0,/m/09x0r,Speech,4,4,4,0,4,0,402,,0.75,,,3,0,1,False,0.75,0.75,0.75
+development,non_FMA,human,extended_fp16,2,/m/01h8n0,Conversation,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,6,/m/07p6fty,Shout,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,10,/t/dd00135,Children shouting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,13,/m/01j3sz,Laughter,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,36,/m/0lyf6,Breathing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,38,/m/01d3sd,Snoring,2,2,2,0,2,0,404,,0.5,,,1,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,42,/m/01b_21,Cough,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,48,/m/07pbtc8,"Walk, footsteps",4,2,2,1,3,1,402,,0.0,0.0,0.6388888888888888,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,57,/m/025_jnm,Finger snapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,58,/m/0l15bq,Clapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp16,69,/m/0bt9lr,Dog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp16,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,88,/m/068zj,Pig,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp16,92,/m/07bgp,Sheep,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp16,107,/m/020bb7,"Bird vocalization, bird call, bird song",3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.6666666666666666
+development,non_FMA,human,extended_fp16,112,/m/04s8yn,Crow,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp16,122,/m/09xqv,Cricket,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,127,/m/09ld4,Frog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,130,/m/07qn4z3,Rattle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,196,/m/03w41f,Church bell,2,2,2,0,2,0,404,,1.0,,,2,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,277,/m/03m9d0z,Wind,3,2,2,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,human,extended_fp16,280,/m/0jb2l,Thunderstorm,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.3333333333333333,1.0,1.0
+development,non_FMA,human,extended_fp16,282,/m/0838f,Water,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,283,/m/06mb1,Rain,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,289,/m/034srq,"Waves, surf",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,301,/m/0k4j,Car,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp16,308,/t/dd00134,Car passing by,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,335,/m/0199g,Bicycle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,348,/m/02dgv,Door,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,349,/m/03wwcy,Doorbell,2,1,1,1,1,1,404,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,353,/m/07r4wb8,Knock,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,368,/m/01jt3m,Toilet flush,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,1.0,1.0,1.0
+development,non_FMA,human,extended_fp16,369,/m/012xff,Toothbrush,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp16,371,/m/0d31p,Vacuum cleaner,3,2,1,1,1,2,403,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,373,/m/03v3yw,Keys jangling,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,380,/m/01m2v,Computer keyboard,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,0.0,1.0,1.0
+development,non_FMA,human,extended_fp16,389,/m/046dlr,Alarm clock,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp16,415,/m/01b82r,Sawing,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_fp16,442,/m/07r5v4s,Drip,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_fp16,443,/m/07prgkl,Pour,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,460,/m/07pws3f,Bang,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_fp16,480,/m/07qh7jl,Creak,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,0,/m/09x0r,Speech,4,4,4,0,4,0,402,,0.75,,,3,0,1,False,0.75,0.75,0.75
+development,non_FMA,human,extended_int8,2,/m/01h8n0,Conversation,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,6,/m/07p6fty,Shout,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,10,/t/dd00135,Children shouting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,13,/m/01j3sz,Laughter,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,36,/m/0lyf6,Breathing,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,38,/m/01d3sd,Snoring,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.5,0.5
+development,non_FMA,human,extended_int8,42,/m/01b_21,Cough,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,48,/m/07pbtc8,"Walk, footsteps",4,2,2,1,3,1,402,,0.0,0.0,0.6388888888888888,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,57,/m/025_jnm,Finger snapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,58,/m/0l15bq,Clapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,69,/m/0bt9lr,Dog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,88,/m/068zj,Pig,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_int8,92,/m/07bgp,Sheep,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,112,/m/04s8yn,Crow,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_int8,122,/m/09xqv,Cricket,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,127,/m/09ld4,Frog,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,130,/m/07qn4z3,Rattle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,196,/m/03w41f,Church bell,2,2,2,0,2,0,404,,0.5,,,1,0,1,False,0.0,0.5,1.0
+development,non_FMA,human,extended_int8,277,/m/03m9d0z,Wind,3,2,2,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,human,extended_int8,280,/m/0jb2l,Thunderstorm,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,282,/m/0838f,Water,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,283,/m/06mb1,Rain,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,289,/m/034srq,"Waves, surf",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,301,/m/0k4j,Car,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,308,/t/dd00134,Car passing by,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,335,/m/0199g,Bicycle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,348,/m/02dgv,Door,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,349,/m/03wwcy,Doorbell,2,1,1,1,1,1,404,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,353,/m/07r4wb8,Knock,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,368,/m/01jt3m,Toilet flush,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,1.0,1.0,1.0
+development,non_FMA,human,extended_int8,369,/m/012xff,Toothbrush,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_int8,371,/m/0d31p,Vacuum cleaner,3,2,1,1,1,2,403,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,373,/m/03v3yw,Keys jangling,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,380,/m/01m2v,Computer keyboard,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,389,/m/046dlr,Alarm clock,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_int8,415,/m/01b82r,Sawing,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int8,442,/m/07r5v4s,Drip,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,443,/m/07prgkl,Pour,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,460,/m/07pws3f,Bang,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int8,480,/m/07qh7jl,Creak,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,0,/m/09x0r,Speech,4,4,4,0,4,0,402,,0.75,,,3,0,1,False,0.75,0.75,0.75
+development,non_FMA,human,extended_int16x8,2,/m/01h8n0,Conversation,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,6,/m/07p6fty,Shout,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,10,/t/dd00135,Children shouting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,13,/m/01j3sz,Laughter,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,36,/m/0lyf6,Breathing,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,38,/m/01d3sd,Snoring,2,2,2,0,2,0,404,,0.5,,,1,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,42,/m/01b_21,Cough,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,48,/m/07pbtc8,"Walk, footsteps",4,2,2,1,3,1,402,,0.0,0.0,0.6388888888888888,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,57,/m/025_jnm,Finger snapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,58,/m/0l15bq,Clapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_int16x8,69,/m/0bt9lr,Dog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_int16x8,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,88,/m/068zj,Pig,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,92,/m/07bgp,Sheep,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,0.0,1.0
+development,non_FMA,human,extended_int16x8,107,/m/020bb7,"Bird vocalization, bird call, bird song",3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.6666666666666666
+development,non_FMA,human,extended_int16x8,112,/m/04s8yn,Crow,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,122,/m/09xqv,Cricket,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,127,/m/09ld4,Frog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,130,/m/07qn4z3,Rattle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,196,/m/03w41f,Church bell,2,2,2,0,2,0,404,,1.0,,,2,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,277,/m/03m9d0z,Wind,3,2,2,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,human,extended_int16x8,280,/m/0jb2l,Thunderstorm,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.3333333333333333,1.0,1.0
+development,non_FMA,human,extended_int16x8,282,/m/0838f,Water,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,283,/m/06mb1,Rain,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,289,/m/034srq,"Waves, surf",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,301,/m/0k4j,Car,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_int16x8,308,/t/dd00134,Car passing by,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,335,/m/0199g,Bicycle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,348,/m/02dgv,Door,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,349,/m/03wwcy,Doorbell,2,1,1,1,1,1,404,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,353,/m/07r4wb8,Knock,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,368,/m/01jt3m,Toilet flush,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,1.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,369,/m/012xff,Toothbrush,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,371,/m/0d31p,Vacuum cleaner,3,2,1,1,1,2,403,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,373,/m/03v3yw,Keys jangling,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,380,/m/01m2v,Computer keyboard,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,0.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,389,/m/046dlr,Alarm clock,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_int16x8,415,/m/01b82r,Sawing,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_int16x8,442,/m/07r5v4s,Drip,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,443,/m/07prgkl,Pour,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,460,/m/07pws3f,Bang,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_int16x8,480,/m/07qh7jl,Creak,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,0,/m/09x0r,Speech,4,4,4,0,4,0,402,,0.75,,,3,0,1,False,0.75,0.75,0.75
+development,non_FMA,human,extended_qat_int8,2,/m/01h8n0,Conversation,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,6,/m/07p6fty,Shout,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,10,/t/dd00135,Children shouting,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,13,/m/01j3sz,Laughter,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,36,/m/0lyf6,Breathing,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,38,/m/01d3sd,Snoring,2,2,2,0,2,0,404,,0.5,,,1,0,1,False,0.0,0.5,1.0
+development,non_FMA,human,extended_qat_int8,42,/m/01b_21,Cough,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,48,/m/07pbtc8,"Walk, footsteps",4,2,2,1,3,1,402,,0.0,0.0,0.9166666666666665,0,0,3,True,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,57,/m/025_jnm,Finger snapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,58,/m/0l15bq,Clapping,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,69,/m/0bt9lr,Dog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,76,/m/01yrx,Cat,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_qat_int8,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,88,/m/068zj,Pig,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,92,/m/07bgp,Sheep,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,0.0,1.0
+development,non_FMA,human,extended_qat_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",3,3,3,0,3,0,403,,0.0,,,0,0,3,False,0.0,0.0,0.6666666666666666
+development,non_FMA,human,extended_qat_int8,112,/m/04s8yn,Crow,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,122,/m/09xqv,Cricket,2,2,2,0,2,0,404,,0.0,,,0,0,2,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,127,/m/09ld4,Frog,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,130,/m/07qn4z3,Rattle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,196,/m/03w41f,Church bell,2,2,2,0,2,0,404,,0.5,,,1,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,277,/m/03m9d0z,Wind,3,2,2,0,3,0,403,,0.3333333333333333,,,1,0,2,False,0.0,0.3333333333333333,0.3333333333333333
+development,non_FMA,human,extended_qat_int8,280,/m/0jb2l,Thunderstorm,3,1,1,0,3,0,403,,0.0,,,0,0,3,False,0.3333333333333333,1.0,1.0
+development,non_FMA,human,extended_qat_int8,282,/m/0838f,Water,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,283,/m/06mb1,Rain,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,289,/m/034srq,"Waves, surf",1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_qat_int8,301,/m/0k4j,Car,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,308,/t/dd00134,Car passing by,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,335,/m/0199g,Bicycle,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,348,/m/02dgv,Door,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,349,/m/03wwcy,Doorbell,2,1,1,1,1,1,404,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,353,/m/07r4wb8,Knock,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,368,/m/01jt3m,Toilet flush,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,1.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,369,/m/012xff,Toothbrush,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,1.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,371,/m/0d31p,Vacuum cleaner,3,2,1,1,1,2,403,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,373,/m/03v3yw,Keys jangling,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,380,/m/01m2v,Computer keyboard,3,2,1,1,1,2,403,1.0,1.0,1.0,1.0,1,0,0,True,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,389,/m/046dlr,Alarm clock,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,0.0,1.0
+development,non_FMA,human,extended_qat_int8,415,/m/01b82r,Sawing,1,1,1,0,1,0,405,,1.0,,,1,0,0,False,0.0,1.0,1.0
+development,non_FMA,human,extended_qat_int8,442,/m/07r5v4s,Drip,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,1.0
+development,non_FMA,human,extended_qat_int8,443,/m/07prgkl,Pour,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,460,/m/07pws3f,Bang,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,non_FMA,human,extended_qat_int8,480,/m/07qh7jl,Creak,1,1,1,0,1,0,405,,0.0,,,0,0,1,False,0.0,0.0,0.0
+development,FMA,source,extended_fp32,132,/m/04rlf,Music,142,140,140,0,142,0,0,,0.8943661971830986,,,127,0,15,False,0.795774647887324,0.9366197183098591,0.9436619718309859
+development,FMA,source,extended_fp32,211,/m/064t9,Pop music,17,16,16,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.0
+development,FMA,source,extended_fp32,212,/m/0glt670,Hip hop music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.6470588235294118
+development,FMA,source,extended_fp32,214,/m/06by7,Rock music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.11764705882352941,0.35294117647058826
+development,FMA,source,extended_fp32,228,/m/02w4v,Folk music,21,21,21,0,21,0,121,,0.0,,,0,0,21,False,0.0,0.0,0.0
+development,FMA,source,extended_fp32,234,/m/02lkt,Electronic music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.29411764705882354,0.5882352941176471
+development,FMA,source,extended_fp16,132,/m/04rlf,Music,142,140,140,0,142,0,0,,0.8943661971830986,,,127,0,15,False,0.795774647887324,0.9366197183098591,0.9436619718309859
+development,FMA,source,extended_fp16,211,/m/064t9,Pop music,17,16,16,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.0
+development,FMA,source,extended_fp16,212,/m/0glt670,Hip hop music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.6470588235294118
+development,FMA,source,extended_fp16,214,/m/06by7,Rock music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.11764705882352941,0.35294117647058826
+development,FMA,source,extended_fp16,228,/m/02w4v,Folk music,21,21,21,0,21,0,121,,0.0,,,0,0,21,False,0.0,0.0,0.0
+development,FMA,source,extended_fp16,234,/m/02lkt,Electronic music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.29411764705882354,0.5882352941176471
+development,FMA,source,extended_int8,132,/m/04rlf,Music,142,140,140,0,142,0,0,,0.852112676056338,,,121,0,21,False,0.676056338028169,0.9366197183098591,0.9436619718309859
+development,FMA,source,extended_int8,211,/m/064t9,Pop music,17,16,16,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.0
+development,FMA,source,extended_int8,212,/m/0glt670,Hip hop music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.17647058823529413
+development,FMA,source,extended_int8,214,/m/06by7,Rock music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.29411764705882354,0.5294117647058824
+development,FMA,source,extended_int8,228,/m/02w4v,Folk music,21,21,21,0,21,0,121,,0.0,,,0,0,21,False,0.0,0.0,0.0
+development,FMA,source,extended_int8,234,/m/02lkt,Electronic music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.17647058823529413,0.35294117647058826
+development,FMA,source,extended_int16x8,132,/m/04rlf,Music,142,140,140,0,142,0,0,,0.8943661971830986,,,127,0,15,False,0.7887323943661971,0.9366197183098591,0.9436619718309859
+development,FMA,source,extended_int16x8,211,/m/064t9,Pop music,17,16,16,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.0
+development,FMA,source,extended_int16x8,212,/m/0glt670,Hip hop music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.6470588235294118
+development,FMA,source,extended_int16x8,214,/m/06by7,Rock music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.23529411764705882,0.35294117647058826
+development,FMA,source,extended_int16x8,228,/m/02w4v,Folk music,21,21,21,0,21,0,121,,0.0,,,0,0,21,False,0.0,0.0,0.0
+development,FMA,source,extended_int16x8,234,/m/02lkt,Electronic music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.29411764705882354,0.5882352941176471
+development,FMA,source,extended_qat_int8,132,/m/04rlf,Music,142,140,140,0,142,0,0,,0.8309859154929577,,,118,0,24,False,0.4647887323943662,0.9084507042253521,0.9366197183098591
+development,FMA,source,extended_qat_int8,211,/m/064t9,Pop music,17,16,16,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.0,0.0
+development,FMA,source,extended_qat_int8,212,/m/0glt670,Hip hop music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.058823529411764705,0.11764705882352941
+development,FMA,source,extended_qat_int8,214,/m/06by7,Rock music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.11764705882352941,0.23529411764705882
+development,FMA,source,extended_qat_int8,228,/m/02w4v,Folk music,21,21,21,0,21,0,121,,0.0,,,0,0,21,False,0.0,0.0,0.0
+development,FMA,source,extended_qat_int8,234,/m/02lkt,Electronic music,17,17,17,0,17,0,125,,0.0,,,0,0,17,False,0.0,0.058823529411764705,0.17647058823529413
+validation,non_FMA,source,extended_fp32,0,/m/09x0r,Speech,12,9,9,0,12,0,134,,1.0,,,12,0,0,False,0.9166666666666666,1.0,1.0
+validation,non_FMA,source,extended_fp32,13,/m/01j3sz,Laughter,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,36,/m/0lyf6,Breathing,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,38,/m/01d3sd,Snoring,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.75,1.0
+validation,non_FMA,source,extended_fp32,48,/m/07pbtc8,"Walk, footsteps",16,6,6,0,16,0,130,,0.0625,,,1,0,15,False,0.0625,0.0625,0.125
+validation,non_FMA,source,extended_fp32,58,/m/0l15bq,Clapping,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp32,69,/m/0bt9lr,Dog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,76,/m/01yrx,Cat,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,85,/m/01xq0k1,"Cattle, bovinae",3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.3333333333333333
+validation,non_FMA,source,extended_fp32,88,/m/068zj,Pig,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,92,/m/07bgp,Sheep,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.5,1.0,1.0
+validation,non_FMA,source,extended_fp32,94,/m/09b5t,"Chicken, rooster",3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp32,107,/m/020bb7,"Bird vocalization, bird call, bird song",4,2,2,0,4,0,142,,0.5,,,2,0,2,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp32,112,/m/04s8yn,Crow,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,0.3333333333333333,1.0,1.0
+validation,non_FMA,source,extended_fp32,121,/m/03vt0,Insect,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_fp32,122,/m/09xqv,Cricket,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,127,/m/09ld4,Frog,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,196,/m/03w41f,Church bell,5,5,5,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.2,1.0
+validation,non_FMA,source,extended_fp32,277,/m/03m9d0z,Wind,3,2,2,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_fp32,280,/m/0jb2l,Thunderstorm,2,1,1,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.5,1.0
+validation,non_FMA,source,extended_fp32,282,/m/0838f,Water,7,4,4,0,7,0,139,,0.2857142857142857,,,2,0,5,False,0.0,0.2857142857142857,0.8571428571428571
+validation,non_FMA,source,extended_fp32,283,/m/06mb1,Rain,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.75,1.0
+validation,non_FMA,source,extended_fp32,289,/m/034srq,"Waves, surf",2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp32,292,/m/02_41,Fire,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.5
+validation,non_FMA,source,extended_fp32,302,/m/0912c9,"Vehicle horn, car horn, honking",2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,323,/m/07jdr,Train,5,4,4,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.2,1.0
+validation,non_FMA,source,extended_fp32,329,/m/0k5j,Aircraft,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,337,/m/02mk9,Engine,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.6666666666666666,1.0,1.0
+validation,non_FMA,source,extended_fp32,341,/m/01j4z9,Chainsaw,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_fp32,348,/m/02dgv,Door,7,4,4,0,7,0,139,,0.0,,,0,0,7,False,0.0,0.14285714285714285,0.5714285714285714
+validation,non_FMA,source,extended_fp32,349,/m/03wwcy,Doorbell,23,5,1,5,1,22,123,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp32,353,/m/07r4wb8,Knock,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,368,/m/01jt3m,Toilet flush,24,6,5,5,5,19,122,,0.0,0.0,0.9266666666666666,0,0,5,True,0.0,0.6,0.8
+validation,non_FMA,source,extended_fp32,369,/m/012xff,Toothbrush,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_fp32,371,/m/0d31p,Vacuum cleaner,25,7,4,5,4,21,121,1.0,0.25,0.4,1.0,1,0,3,True,0.0,0.25,0.5
+validation,non_FMA,source,extended_fp32,373,/m/03v3yw,Keys jangling,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,380,/m/01m2v,Computer keyboard,25,7,5,5,7,18,121,1.0,0.42857142857142855,0.6,1.0,3,0,4,True,0.0,0.5714285714285714,0.8571428571428571
+validation,non_FMA,source,extended_fp32,390,/m/03kmc9,Siren,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_fp32,402,/m/07qjznl,Tick-tock,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,415,/m/01b82r,Sawing,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_fp32,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,426,/m/0g6b5,Fireworks,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp32,442,/m/07r5v4s,Drip,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,443,/m/07prgkl,Pour,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,480,/m/07qh7jl,Creak,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp32,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,0,/m/09x0r,Speech,12,9,9,0,12,0,134,,1.0,,,12,0,0,False,0.9166666666666666,1.0,1.0
+validation,non_FMA,source,extended_fp16,13,/m/01j3sz,Laughter,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,36,/m/0lyf6,Breathing,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,38,/m/01d3sd,Snoring,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.75,1.0
+validation,non_FMA,source,extended_fp16,48,/m/07pbtc8,"Walk, footsteps",16,6,6,0,16,0,130,,0.0625,,,1,0,15,False,0.0625,0.0625,0.125
+validation,non_FMA,source,extended_fp16,58,/m/0l15bq,Clapping,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp16,69,/m/0bt9lr,Dog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,76,/m/01yrx,Cat,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,85,/m/01xq0k1,"Cattle, bovinae",3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.3333333333333333
+validation,non_FMA,source,extended_fp16,88,/m/068zj,Pig,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,92,/m/07bgp,Sheep,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.5,1.0,1.0
+validation,non_FMA,source,extended_fp16,94,/m/09b5t,"Chicken, rooster",3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp16,107,/m/020bb7,"Bird vocalization, bird call, bird song",4,2,2,0,4,0,142,,0.5,,,2,0,2,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp16,112,/m/04s8yn,Crow,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,0.3333333333333333,1.0,1.0
+validation,non_FMA,source,extended_fp16,121,/m/03vt0,Insect,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_fp16,122,/m/09xqv,Cricket,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,127,/m/09ld4,Frog,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,196,/m/03w41f,Church bell,5,5,5,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.2,1.0
+validation,non_FMA,source,extended_fp16,277,/m/03m9d0z,Wind,3,2,2,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_fp16,280,/m/0jb2l,Thunderstorm,2,1,1,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.5,1.0
+validation,non_FMA,source,extended_fp16,282,/m/0838f,Water,7,4,4,0,7,0,139,,0.2857142857142857,,,2,0,5,False,0.0,0.2857142857142857,0.8571428571428571
+validation,non_FMA,source,extended_fp16,283,/m/06mb1,Rain,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.75,1.0
+validation,non_FMA,source,extended_fp16,289,/m/034srq,"Waves, surf",2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp16,292,/m/02_41,Fire,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.5
+validation,non_FMA,source,extended_fp16,302,/m/0912c9,"Vehicle horn, car horn, honking",2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,323,/m/07jdr,Train,5,4,4,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.2,1.0
+validation,non_FMA,source,extended_fp16,329,/m/0k5j,Aircraft,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,337,/m/02mk9,Engine,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.6666666666666666,1.0,1.0
+validation,non_FMA,source,extended_fp16,341,/m/01j4z9,Chainsaw,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_fp16,348,/m/02dgv,Door,7,4,4,0,7,0,139,,0.0,,,0,0,7,False,0.0,0.14285714285714285,0.5714285714285714
+validation,non_FMA,source,extended_fp16,349,/m/03wwcy,Doorbell,23,5,1,5,1,22,123,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,1.0
+validation,non_FMA,source,extended_fp16,353,/m/07r4wb8,Knock,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,368,/m/01jt3m,Toilet flush,24,6,5,5,5,19,122,,0.0,0.0,0.9266666666666666,0,0,5,True,0.0,0.6,0.8
+validation,non_FMA,source,extended_fp16,369,/m/012xff,Toothbrush,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_fp16,371,/m/0d31p,Vacuum cleaner,25,7,4,5,4,21,121,1.0,0.25,0.4,1.0,1,0,3,True,0.0,0.25,0.5
+validation,non_FMA,source,extended_fp16,373,/m/03v3yw,Keys jangling,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,380,/m/01m2v,Computer keyboard,25,7,5,5,7,18,121,1.0,0.42857142857142855,0.6,1.0,3,0,4,True,0.0,0.5714285714285714,0.8571428571428571
+validation,non_FMA,source,extended_fp16,390,/m/03kmc9,Siren,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_fp16,402,/m/07qjznl,Tick-tock,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,415,/m/01b82r,Sawing,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_fp16,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,426,/m/0g6b5,Fireworks,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_fp16,442,/m/07r5v4s,Drip,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,443,/m/07prgkl,Pour,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,480,/m/07qh7jl,Creak,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_fp16,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,0,/m/09x0r,Speech,12,9,9,0,12,0,134,,0.9166666666666666,,,11,0,1,False,0.9166666666666666,1.0,1.0
+validation,non_FMA,source,extended_int8,13,/m/01j3sz,Laughter,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_int8,36,/m/0lyf6,Breathing,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int8,38,/m/01d3sd,Snoring,4,4,4,0,4,0,142,,0.0,,,0,0,4,False,0.0,0.5,0.75
+validation,non_FMA,source,extended_int8,48,/m/07pbtc8,"Walk, footsteps",16,6,6,0,16,0,130,,0.0,,,0,0,16,False,0.0,0.0625,0.0625
+validation,non_FMA,source,extended_int8,58,/m/0l15bq,Clapping,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,69,/m/0bt9lr,Dog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int8,76,/m/01yrx,Cat,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_int8,85,/m/01xq0k1,"Cattle, bovinae",3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.6666666666666666
+validation,non_FMA,source,extended_int8,88,/m/068zj,Pig,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int8,92,/m/07bgp,Sheep,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int8,94,/m/09b5t,"Chicken, rooster",3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",4,2,2,0,4,0,142,,0.0,,,0,0,4,False,0.0,0.0,0.5
+validation,non_FMA,source,extended_int8,112,/m/04s8yn,Crow,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,1.0
+validation,non_FMA,source,extended_int8,121,/m/03vt0,Insect,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_int8,122,/m/09xqv,Cricket,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.5
+validation,non_FMA,source,extended_int8,127,/m/09ld4,Frog,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_int8,196,/m/03w41f,Church bell,5,5,5,0,5,0,141,,0.0,,,0,0,5,False,0.0,0.2,0.8
+validation,non_FMA,source,extended_int8,277,/m/03m9d0z,Wind,3,2,2,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.6666666666666666
+validation,non_FMA,source,extended_int8,280,/m/0jb2l,Thunderstorm,2,1,1,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,282,/m/0838f,Water,7,4,4,0,7,0,139,,0.0,,,0,0,7,False,0.0,0.2857142857142857,0.5714285714285714
+validation,non_FMA,source,extended_int8,283,/m/06mb1,Rain,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.5,0.5
+validation,non_FMA,source,extended_int8,289,/m/034srq,"Waves, surf",2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_int8,292,/m/02_41,Fire,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.5
+validation,non_FMA,source,extended_int8,302,/m/0912c9,"Vehicle horn, car horn, honking",2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,323,/m/07jdr,Train,5,4,4,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.2,1.0
+validation,non_FMA,source,extended_int8,329,/m/0k5j,Aircraft,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,337,/m/02mk9,Engine,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.3333333333333333
+validation,non_FMA,source,extended_int8,341,/m/01j4z9,Chainsaw,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.6666666666666666
+validation,non_FMA,source,extended_int8,348,/m/02dgv,Door,7,4,4,0,7,0,139,,0.0,,,0,0,7,False,0.0,0.2857142857142857,0.5714285714285714
+validation,non_FMA,source,extended_int8,349,/m/03wwcy,Doorbell,23,5,1,5,1,22,123,,0.0,0.0,1.0,0,0,1,True,0.0,1.0,1.0
+validation,non_FMA,source,extended_int8,353,/m/07r4wb8,Knock,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_int8,368,/m/01jt3m,Toilet flush,24,6,5,5,5,19,122,,0.0,0.0,0.8583333333333333,0,0,5,True,0.0,0.2,0.4
+validation,non_FMA,source,extended_int8,369,/m/012xff,Toothbrush,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_int8,371,/m/0d31p,Vacuum cleaner,25,7,4,5,4,21,121,1.0,0.25,0.4,1.0,1,0,3,True,0.0,0.25,0.5
+validation,non_FMA,source,extended_int8,373,/m/03v3yw,Keys jangling,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,380,/m/01m2v,Computer keyboard,25,7,5,5,7,18,121,,0.0,0.0,1.0,0,0,7,True,0.0,0.14285714285714285,0.2857142857142857
+validation,non_FMA,source,extended_int8,390,/m/03kmc9,Siren,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,1.0
+validation,non_FMA,source,extended_int8,402,/m/07qjznl,Tick-tock,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,415,/m/01b82r,Sawing,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.0,0.5,0.5
+validation,non_FMA,source,extended_int8,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,426,/m/0g6b5,Fireworks,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.5
+validation,non_FMA,source,extended_int8,442,/m/07r5v4s,Drip,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,443,/m/07prgkl,Pour,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,480,/m/07qh7jl,Creak,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int8,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,0,/m/09x0r,Speech,12,9,9,0,12,0,134,,1.0,,,12,0,0,False,0.9166666666666666,1.0,1.0
+validation,non_FMA,source,extended_int16x8,13,/m/01j3sz,Laughter,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,36,/m/0lyf6,Breathing,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,38,/m/01d3sd,Snoring,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.75,1.0
+validation,non_FMA,source,extended_int16x8,48,/m/07pbtc8,"Walk, footsteps",16,6,6,0,16,0,130,,0.0625,,,1,0,15,False,0.0625,0.0625,0.0625
+validation,non_FMA,source,extended_int16x8,58,/m/0l15bq,Clapping,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_int16x8,69,/m/0bt9lr,Dog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,76,/m/01yrx,Cat,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,85,/m/01xq0k1,"Cattle, bovinae",3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.3333333333333333
+validation,non_FMA,source,extended_int16x8,88,/m/068zj,Pig,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,92,/m/07bgp,Sheep,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,94,/m/09b5t,"Chicken, rooster",3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_int16x8,107,/m/020bb7,"Bird vocalization, bird call, bird song",4,2,2,0,4,0,142,,0.5,,,2,0,2,False,0.0,0.0,0.75
+validation,non_FMA,source,extended_int16x8,112,/m/04s8yn,Crow,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,0.6666666666666666,1.0,1.0
+validation,non_FMA,source,extended_int16x8,121,/m/03vt0,Insect,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_int16x8,122,/m/09xqv,Cricket,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,127,/m/09ld4,Frog,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,196,/m/03w41f,Church bell,5,5,5,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.4,1.0
+validation,non_FMA,source,extended_int16x8,277,/m/03m9d0z,Wind,3,2,2,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_int16x8,280,/m/0jb2l,Thunderstorm,2,1,1,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.5,1.0
+validation,non_FMA,source,extended_int16x8,282,/m/0838f,Water,7,4,4,0,7,0,139,,0.2857142857142857,,,2,0,5,False,0.0,0.2857142857142857,0.8571428571428571
+validation,non_FMA,source,extended_int16x8,283,/m/06mb1,Rain,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.5,1.0
+validation,non_FMA,source,extended_int16x8,289,/m/034srq,"Waves, surf",2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,0.0,1.0
+validation,non_FMA,source,extended_int16x8,292,/m/02_41,Fire,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.5
+validation,non_FMA,source,extended_int16x8,302,/m/0912c9,"Vehicle horn, car horn, honking",2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,323,/m/07jdr,Train,5,4,4,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.4,1.0
+validation,non_FMA,source,extended_int16x8,329,/m/0k5j,Aircraft,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,337,/m/02mk9,Engine,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.6666666666666666,1.0,1.0
+validation,non_FMA,source,extended_int16x8,341,/m/01j4z9,Chainsaw,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_int16x8,348,/m/02dgv,Door,7,4,4,0,7,0,139,,0.0,,,0,0,7,False,0.0,0.14285714285714285,0.42857142857142855
+validation,non_FMA,source,extended_int16x8,349,/m/03wwcy,Doorbell,23,5,1,5,1,22,123,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,1.0
+validation,non_FMA,source,extended_int16x8,353,/m/07r4wb8,Knock,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,368,/m/01jt3m,Toilet flush,24,6,5,5,5,19,122,,0.0,0.0,0.9266666666666666,0,0,5,True,0.0,0.8,0.8
+validation,non_FMA,source,extended_int16x8,369,/m/012xff,Toothbrush,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_int16x8,371,/m/0d31p,Vacuum cleaner,25,7,4,5,4,21,121,1.0,0.25,0.4,1.0,1,0,3,True,0.0,0.25,0.5
+validation,non_FMA,source,extended_int16x8,373,/m/03v3yw,Keys jangling,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,380,/m/01m2v,Computer keyboard,25,7,5,5,7,18,121,1.0,0.42857142857142855,0.6,1.0,3,0,4,True,0.0,0.5714285714285714,0.8571428571428571
+validation,non_FMA,source,extended_int16x8,390,/m/03kmc9,Siren,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_int16x8,402,/m/07qjznl,Tick-tock,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,415,/m/01b82r,Sawing,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_int16x8,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,426,/m/0g6b5,Fireworks,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_int16x8,442,/m/07r5v4s,Drip,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,443,/m/07prgkl,Pour,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,480,/m/07qh7jl,Creak,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_int16x8,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,0,/m/09x0r,Speech,12,9,9,0,12,0,134,,0.9166666666666666,,,11,0,1,False,0.9166666666666666,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,13,/m/01j3sz,Laughter,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,36,/m/0lyf6,Breathing,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,38,/m/01d3sd,Snoring,4,4,4,0,4,0,142,,0.75,,,3,0,1,False,0.0,0.75,1.0
+validation,non_FMA,source,extended_qat_int8,48,/m/07pbtc8,"Walk, footsteps",16,6,6,0,16,0,130,,0.0625,,,1,0,15,False,0.0625,0.125,0.125
+validation,non_FMA,source,extended_qat_int8,58,/m/0l15bq,Clapping,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,69,/m/0bt9lr,Dog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,76,/m/01yrx,Cat,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,85,/m/01xq0k1,"Cattle, bovinae",3,3,3,0,3,0,143,,0.3333333333333333,,,1,0,2,False,0.0,0.3333333333333333,0.6666666666666666
+validation,non_FMA,source,extended_qat_int8,88,/m/068zj,Pig,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,92,/m/07bgp,Sheep,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,94,/m/09b5t,"Chicken, rooster",3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.0,0.6666666666666666
+validation,non_FMA,source,extended_qat_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",4,2,2,0,4,0,142,,0.5,,,2,0,2,False,0.0,0.0,0.75
+validation,non_FMA,source,extended_qat_int8,112,/m/04s8yn,Crow,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,0.3333333333333333,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,121,/m/03vt0,Insect,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,0.5
+validation,non_FMA,source,extended_qat_int8,122,/m/09xqv,Cricket,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,127,/m/09ld4,Frog,3,3,3,0,3,0,143,,1.0,,,3,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,196,/m/03w41f,Church bell,5,5,5,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.4,1.0
+validation,non_FMA,source,extended_qat_int8,277,/m/03m9d0z,Wind,3,2,2,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.3333333333333333,0.6666666666666666
+validation,non_FMA,source,extended_qat_int8,280,/m/0jb2l,Thunderstorm,2,1,1,0,2,0,144,,0.0,,,0,0,2,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,282,/m/0838f,Water,7,4,4,0,7,0,139,,0.2857142857142857,,,2,0,5,False,0.0,0.42857142857142855,0.8571428571428571
+validation,non_FMA,source,extended_qat_int8,283,/m/06mb1,Rain,4,4,4,0,4,0,142,,0.25,,,1,0,3,False,0.25,0.25,0.5
+validation,non_FMA,source,extended_qat_int8,289,/m/034srq,"Waves, surf",2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.0,0.5,1.0
+validation,non_FMA,source,extended_qat_int8,292,/m/02_41,Fire,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,302,/m/0912c9,"Vehicle horn, car horn, honking",2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,323,/m/07jdr,Train,5,4,4,0,5,0,141,,0.4,,,2,0,3,False,0.0,0.4,0.8
+validation,non_FMA,source,extended_qat_int8,329,/m/0k5j,Aircraft,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,337,/m/02mk9,Engine,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.3333333333333333,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,341,/m/01j4z9,Chainsaw,3,3,3,0,3,0,143,,0.3333333333333333,,,1,0,2,False,0.0,0.3333333333333333,0.6666666666666666
+validation,non_FMA,source,extended_qat_int8,348,/m/02dgv,Door,7,4,4,0,7,0,139,,0.14285714285714285,,,1,0,6,False,0.0,0.5714285714285714,0.5714285714285714
+validation,non_FMA,source,extended_qat_int8,349,/m/03wwcy,Doorbell,23,5,1,5,1,22,123,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,353,/m/07r4wb8,Knock,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,368,/m/01jt3m,Toilet flush,24,6,5,5,5,19,122,1.0,0.2,0.3333333333333333,0.8761904761904762,1,0,4,True,0.2,0.8,0.8
+validation,non_FMA,source,extended_qat_int8,369,/m/012xff,Toothbrush,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,1.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,371,/m/0d31p,Vacuum cleaner,25,7,4,5,4,21,121,1.0,0.5,0.6666666666666666,1.0,2,0,2,True,0.0,0.5,0.75
+validation,non_FMA,source,extended_qat_int8,373,/m/03v3yw,Keys jangling,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,380,/m/01m2v,Computer keyboard,25,7,5,5,7,18,121,1.0,0.5714285714285714,0.7272727272727273,1.0,4,0,3,True,0.0,0.7142857142857143,0.8571428571428571
+validation,non_FMA,source,extended_qat_int8,390,/m/03kmc9,Siren,3,3,3,0,3,0,143,,0.6666666666666666,,,2,0,1,False,0.0,0.6666666666666666,0.6666666666666666
+validation,non_FMA,source,extended_qat_int8,402,/m/07qjznl,Tick-tock,3,3,3,0,3,0,143,,0.0,,,0,0,3,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,415,/m/01b82r,Sawing,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.0,0.5,0.5
+validation,non_FMA,source,extended_qat_int8,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,426,/m/0g6b5,Fireworks,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.0,1.0,1.0
+validation,non_FMA,source,extended_qat_int8,442,/m/07r5v4s,Drip,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,443,/m/07prgkl,Pour,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,480,/m/07qh7jl,Creak,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.0,0.0
+validation,non_FMA,source,extended_qat_int8,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,0,/m/09x0r,Speech,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.5,1.0,1.0
+validation,non_FMA,human,extended_fp32,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,38,/m/01d3sd,Snoring,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,1.0
+validation,non_FMA,human,extended_fp32,48,/m/07pbtc8,"Walk, footsteps",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp32,107,/m/020bb7,"Bird vocalization, bird call, bird song",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp32,112,/m/04s8yn,Crow,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,121,/m/03vt0,Insect,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,127,/m/09ld4,Frog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,196,/m/03w41f,Church bell,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp32,280,/m/0jb2l,Thunderstorm,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp32,282,/m/0838f,Water,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp32,292,/m/02_41,Fire,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp32,302,/m/0912c9,"Vehicle horn, car horn, honking",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,323,/m/07jdr,Train,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp32,337,/m/02mk9,Engine,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,348,/m/02dgv,Door,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,349,/m/03wwcy,Doorbell,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_fp32,368,/m/01jt3m,Toilet flush,2,2,1,1,1,1,144,,0.0,0.0,1.0,0,0,1,True,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,369,/m/012xff,Toothbrush,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,371,/m/0d31p,Vacuum cleaner,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_fp32,380,/m/01m2v,Computer keyboard,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_fp32,390,/m/03kmc9,Siren,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,402,/m/07qjznl,Tick-tock,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp32,426,/m/0g6b5,Fireworks,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp32,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,0,/m/09x0r,Speech,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.5,1.0,1.0
+validation,non_FMA,human,extended_fp16,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,38,/m/01d3sd,Snoring,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,1.0
+validation,non_FMA,human,extended_fp16,48,/m/07pbtc8,"Walk, footsteps",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp16,107,/m/020bb7,"Bird vocalization, bird call, bird song",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp16,112,/m/04s8yn,Crow,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,121,/m/03vt0,Insect,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,127,/m/09ld4,Frog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,196,/m/03w41f,Church bell,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp16,280,/m/0jb2l,Thunderstorm,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp16,282,/m/0838f,Water,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp16,292,/m/02_41,Fire,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp16,302,/m/0912c9,"Vehicle horn, car horn, honking",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,323,/m/07jdr,Train,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_fp16,337,/m/02mk9,Engine,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,348,/m/02dgv,Door,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,349,/m/03wwcy,Doorbell,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_fp16,368,/m/01jt3m,Toilet flush,2,2,1,1,1,1,144,,0.0,0.0,1.0,0,0,1,True,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,369,/m/012xff,Toothbrush,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,371,/m/0d31p,Vacuum cleaner,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_fp16,380,/m/01m2v,Computer keyboard,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_fp16,390,/m/03kmc9,Siren,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,402,/m/07qjznl,Tick-tock,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_fp16,426,/m/0g6b5,Fireworks,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_fp16,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,0,/m/09x0r,Speech,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,1.0,1.0
+validation,non_FMA,human,extended_int8,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,38,/m/01d3sd,Snoring,2,2,2,0,2,0,144,,0.0,,,0,0,2,False,0.0,0.5,1.0
+validation,non_FMA,human,extended_int8,48,/m/07pbtc8,"Walk, footsteps",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,112,/m/04s8yn,Crow,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,121,/m/03vt0,Insect,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_int8,127,/m/09ld4,Frog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_int8,196,/m/03w41f,Church bell,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,280,/m/0jb2l,Thunderstorm,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,282,/m/0838f,Water,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,292,/m/02_41,Fire,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,302,/m/0912c9,"Vehicle horn, car horn, honking",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,323,/m/07jdr,Train,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,337,/m/02mk9,Engine,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_int8,348,/m/02dgv,Door,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,349,/m/03wwcy,Doorbell,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_int8,368,/m/01jt3m,Toilet flush,2,2,1,1,1,1,144,,0.0,0.0,1.0,0,0,1,True,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,369,/m/012xff,Toothbrush,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,371,/m/0d31p,Vacuum cleaner,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_int8,380,/m/01m2v,Computer keyboard,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_int8,390,/m/03kmc9,Siren,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_int8,402,/m/07qjznl,Tick-tock,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int8,426,/m/0g6b5,Fireworks,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int8,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,0,/m/09x0r,Speech,2,2,2,0,2,0,144,,1.0,,,2,0,0,False,0.5,1.0,1.0
+validation,non_FMA,human,extended_int16x8,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,38,/m/01d3sd,Snoring,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,0.5,1.0
+validation,non_FMA,human,extended_int16x8,48,/m/07pbtc8,"Walk, footsteps",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int16x8,107,/m/020bb7,"Bird vocalization, bird call, bird song",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int16x8,112,/m/04s8yn,Crow,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,121,/m/03vt0,Insect,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,127,/m/09ld4,Frog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,196,/m/03w41f,Church bell,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int16x8,280,/m/0jb2l,Thunderstorm,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int16x8,282,/m/0838f,Water,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int16x8,292,/m/02_41,Fire,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int16x8,302,/m/0912c9,"Vehicle horn, car horn, honking",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,323,/m/07jdr,Train,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_int16x8,337,/m/02mk9,Engine,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,348,/m/02dgv,Door,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,349,/m/03wwcy,Doorbell,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_int16x8,368,/m/01jt3m,Toilet flush,2,2,1,1,1,1,144,,0.0,0.0,1.0,0,0,1,True,0.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,369,/m/012xff,Toothbrush,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,371,/m/0d31p,Vacuum cleaner,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_int16x8,380,/m/01m2v,Computer keyboard,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_int16x8,390,/m/03kmc9,Siren,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,402,/m/07qjznl,Tick-tock,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_int16x8,426,/m/0g6b5,Fireworks,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_int16x8,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,0,/m/09x0r,Speech,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.5,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,20,/t/dd00002,"Baby cry, infant cry",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,38,/m/01d3sd,Snoring,2,2,2,0,2,0,144,,0.5,,,1,0,1,False,0.0,0.5,1.0
+validation,non_FMA,human,extended_qat_int8,48,/m/07pbtc8,"Walk, footsteps",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,85,/m/01xq0k1,"Cattle, bovinae",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_qat_int8,94,/m/09b5t,"Chicken, rooster",1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_qat_int8,107,/m/020bb7,"Bird vocalization, bird call, bird song",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,112,/m/04s8yn,Crow,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,121,/m/03vt0,Insect,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,127,/m/09ld4,Frog,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,196,/m/03w41f,Church bell,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,280,/m/0jb2l,Thunderstorm,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,282,/m/0838f,Water,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_qat_int8,292,/m/02_41,Fire,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,302,/m/0912c9,"Vehicle horn, car horn, honking",1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,323,/m/07jdr,Train,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,337,/m/02mk9,Engine,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,341,/m/01j4z9,Chainsaw,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,1.0
+validation,non_FMA,human,extended_qat_int8,348,/m/02dgv,Door,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,349,/m/03wwcy,Doorbell,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_qat_int8,368,/m/01jt3m,Toilet flush,2,2,1,1,1,1,144,,0.0,0.0,1.0,0,0,1,True,0.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,369,/m/012xff,Toothbrush,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,1.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,371,/m/0d31p,Vacuum cleaner,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_qat_int8,380,/m/01m2v,Computer keyboard,2,2,0,2,0,2,144,,,,,0,0,0,False,,,
+validation,non_FMA,human,extended_qat_int8,390,/m/03kmc9,Siren,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,402,/m/07qjznl,Tick-tock,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,419,/m/01d380,Drill,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,non_FMA,human,extended_qat_int8,426,/m/0g6b5,Fireworks,1,1,1,0,1,0,145,,1.0,,,1,0,0,False,0.0,1.0,1.0
+validation,non_FMA,human,extended_qat_int8,485,/m/07qc9xj,Clicking,1,1,1,0,1,0,145,,0.0,,,0,0,1,False,0.0,0.0,0.0
+validation,FMA,source,extended_fp32,132,/m/04rlf,Music,49,47,47,0,49,0,0,,0.8979591836734694,,,44,0,5,False,0.7959183673469388,0.9591836734693877,0.9591836734693877
+validation,FMA,source,extended_fp32,211,/m/064t9,Pop music,10,9,9,0,10,0,39,,0.0,,,0,0,10,False,0.0,0.1,0.1
+validation,FMA,source,extended_fp32,212,/m/0glt670,Hip hop music,4,4,4,0,4,0,45,,0.0,,,0,0,4,False,0.0,0.0,0.25
+validation,FMA,source,extended_fp32,214,/m/06by7,Rock music,7,6,6,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.5714285714285714,0.8571428571428571
+validation,FMA,source,extended_fp32,228,/m/02w4v,Folk music,7,7,7,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.0,0.0
+validation,FMA,source,extended_fp32,234,/m/02lkt,Electronic music,6,6,6,0,6,0,43,,0.0,,,0,0,6,False,0.0,0.16666666666666666,0.3333333333333333
+validation,FMA,source,extended_fp16,132,/m/04rlf,Music,49,47,47,0,49,0,0,,0.8979591836734694,,,44,0,5,False,0.7959183673469388,0.9591836734693877,0.9591836734693877
+validation,FMA,source,extended_fp16,211,/m/064t9,Pop music,10,9,9,0,10,0,39,,0.0,,,0,0,10,False,0.0,0.1,0.1
+validation,FMA,source,extended_fp16,212,/m/0glt670,Hip hop music,4,4,4,0,4,0,45,,0.0,,,0,0,4,False,0.0,0.0,0.25
+validation,FMA,source,extended_fp16,214,/m/06by7,Rock music,7,6,6,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.5714285714285714,0.8571428571428571
+validation,FMA,source,extended_fp16,228,/m/02w4v,Folk music,7,7,7,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.0,0.0
+validation,FMA,source,extended_fp16,234,/m/02lkt,Electronic music,6,6,6,0,6,0,43,,0.0,,,0,0,6,False,0.0,0.16666666666666666,0.3333333333333333
+validation,FMA,source,extended_int8,132,/m/04rlf,Music,49,47,47,0,49,0,0,,0.8775510204081632,,,43,0,6,False,0.7551020408163265,0.9591836734693877,0.9591836734693877
+validation,FMA,source,extended_int8,211,/m/064t9,Pop music,10,9,9,0,10,0,39,,0.0,,,0,0,10,False,0.0,0.0,0.0
+validation,FMA,source,extended_int8,212,/m/0glt670,Hip hop music,4,4,4,0,4,0,45,,0.0,,,0,0,4,False,0.0,0.0,0.25
+validation,FMA,source,extended_int8,214,/m/06by7,Rock music,7,6,6,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.8571428571428571,0.8571428571428571
+validation,FMA,source,extended_int8,228,/m/02w4v,Folk music,7,7,7,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.0,0.0
+validation,FMA,source,extended_int8,234,/m/02lkt,Electronic music,6,6,6,0,6,0,43,,0.0,,,0,0,6,False,0.0,0.16666666666666666,0.5
+validation,FMA,source,extended_int16x8,132,/m/04rlf,Music,49,47,47,0,49,0,0,,0.8979591836734694,,,44,0,5,False,0.7959183673469388,0.9591836734693877,0.9591836734693877
+validation,FMA,source,extended_int16x8,211,/m/064t9,Pop music,10,9,9,0,10,0,39,,0.0,,,0,0,10,False,0.0,0.1,0.1
+validation,FMA,source,extended_int16x8,212,/m/0glt670,Hip hop music,4,4,4,0,4,0,45,,0.0,,,0,0,4,False,0.0,0.0,0.25
+validation,FMA,source,extended_int16x8,214,/m/06by7,Rock music,7,6,6,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.5714285714285714,0.8571428571428571
+validation,FMA,source,extended_int16x8,228,/m/02w4v,Folk music,7,7,7,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.0,0.0
+validation,FMA,source,extended_int16x8,234,/m/02lkt,Electronic music,6,6,6,0,6,0,43,,0.0,,,0,0,6,False,0.0,0.16666666666666666,0.3333333333333333
+validation,FMA,source,extended_qat_int8,132,/m/04rlf,Music,49,47,47,0,49,0,0,,0.8571428571428571,,,42,0,7,False,0.3673469387755102,0.9591836734693877,0.9591836734693877
+validation,FMA,source,extended_qat_int8,211,/m/064t9,Pop music,10,9,9,0,10,0,39,,0.0,,,0,0,10,False,0.0,0.0,0.0
+validation,FMA,source,extended_qat_int8,212,/m/0glt670,Hip hop music,4,4,4,0,4,0,45,,0.0,,,0,0,4,False,0.0,0.0,0.25
+validation,FMA,source,extended_qat_int8,214,/m/06by7,Rock music,7,6,6,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.5714285714285714,0.8571428571428571
+validation,FMA,source,extended_qat_int8,228,/m/02w4v,Folk music,7,7,7,0,7,0,42,,0.0,,,0,0,7,False,0.0,0.0,0.0
+validation,FMA,source,extended_qat_int8,234,/m/02lkt,Electronic music,6,6,6,0,6,0,43,,0.0,,,0,0,6,False,0.0,0.0,0.16666666666666666

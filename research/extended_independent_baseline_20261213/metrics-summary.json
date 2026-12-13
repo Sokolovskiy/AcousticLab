@@ -1,0 +1,3422 @@
+[
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_fp32",
+    "records": 365,
+    "groups": 164,
+    "total_records": 406,
+    "positive": 590,
+    "negative": 273,
+    "unknown": 211069,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      35,
+      36,
+      38,
+      42,
+      44,
+      48,
+      57,
+      58,
+      69,
+      70,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      130,
+      132,
+      196,
+      277,
+      278,
+      280,
+      282,
+      283,
+      289,
+      292,
+      301,
+      302,
+      308,
+      310,
+      315,
+      323,
+      329,
+      333,
+      335,
+      337,
+      341,
+      345,
+      348,
+      349,
+      353,
+      355,
+      358,
+      359,
+      364,
+      368,
+      369,
+      371,
+      373,
+      378,
+      380,
+      381,
+      389,
+      390,
+      401,
+      402,
+      415,
+      426,
+      439,
+      442,
+      443,
+      460,
+      469,
+      475,
+      480,
+      481,
+      489
+    ],
+    "binary_eligible_classes": [
+      10,
+      48,
+      277,
+      301,
+      308,
+      349,
+      364,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 123,
+    "binary_positive": 142,
+    "binary_negative": 259,
+    "binary_groups": 27,
+    "binary_unknown": 3659,
+    "ranking": {
+      "top1": {
+        "value": 0.14325842696629212,
+        "ci95": [
+          0.08997147951144965,
+          0.2113595642684914
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top3": {
+        "value": 0.43258426966292135,
+        "ci95": [
+          0.3359441482858121,
+          0.5348837209302325
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top5": {
+        "value": 0.6713483146067416,
+        "ci95": [
+          0.5690444862155388,
+          0.765274132160903
+        ],
+        "records": 356,
+        "groups": 164
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.11267605633802817,
+      "f1": 0.20253164556962025,
+      "f1_ci95": [
+        0.08670363723628471,
+        0.4383561643835616
+      ]
+    },
+    "macro_f1": 0.16243716931216928,
+    "mAP": 0.7971312204932508,
+    "positive_only_recall": 0.23220338983050848
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "records": 365,
+    "groups": 164,
+    "total_records": 406,
+    "positive": 590,
+    "negative": 273,
+    "unknown": 211069,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      35,
+      36,
+      38,
+      42,
+      44,
+      48,
+      57,
+      58,
+      69,
+      70,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      130,
+      132,
+      196,
+      277,
+      278,
+      280,
+      282,
+      283,
+      289,
+      292,
+      301,
+      302,
+      308,
+      310,
+      315,
+      323,
+      329,
+      333,
+      335,
+      337,
+      341,
+      345,
+      348,
+      349,
+      353,
+      355,
+      358,
+      359,
+      364,
+      368,
+      369,
+      371,
+      373,
+      378,
+      380,
+      381,
+      389,
+      390,
+      401,
+      402,
+      415,
+      426,
+      439,
+      442,
+      443,
+      460,
+      469,
+      475,
+      480,
+      481,
+      489
+    ],
+    "binary_eligible_classes": [
+      10,
+      48,
+      277,
+      301,
+      308,
+      349,
+      364,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 123,
+    "binary_positive": 142,
+    "binary_negative": 259,
+    "binary_groups": 27,
+    "binary_unknown": 3659,
+    "ranking": {
+      "top1": {
+        "value": 0.14325842696629212,
+        "ci95": [
+          0.08997147951144965,
+          0.2113595642684914
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top3": {
+        "value": 0.43258426966292135,
+        "ci95": [
+          0.3359441482858121,
+          0.5348837209302325
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top5": {
+        "value": 0.6713483146067416,
+        "ci95": [
+          0.5690444862155388,
+          0.765274132160903
+        ],
+        "records": 356,
+        "groups": 164
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.11267605633802817,
+      "f1": 0.20253164556962025,
+      "f1_ci95": [
+        0.08670363723628471,
+        0.4383561643835616
+      ]
+    },
+    "macro_f1": 0.16243716931216928,
+    "mAP": 0.7971615897838241,
+    "positive_only_recall": 0.23220338983050848
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "records": 365,
+    "groups": 164,
+    "total_records": 406,
+    "positive": 590,
+    "negative": 273,
+    "unknown": 211069,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      35,
+      36,
+      38,
+      42,
+      44,
+      48,
+      57,
+      58,
+      69,
+      70,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      130,
+      132,
+      196,
+      277,
+      278,
+      280,
+      282,
+      283,
+      289,
+      292,
+      301,
+      302,
+      308,
+      310,
+      315,
+      323,
+      329,
+      333,
+      335,
+      337,
+      341,
+      345,
+      348,
+      349,
+      353,
+      355,
+      358,
+      359,
+      364,
+      368,
+      369,
+      371,
+      373,
+      378,
+      380,
+      381,
+      389,
+      390,
+      401,
+      402,
+      415,
+      426,
+      439,
+      442,
+      443,
+      460,
+      469,
+      475,
+      480,
+      481,
+      489
+    ],
+    "binary_eligible_classes": [
+      10,
+      48,
+      277,
+      301,
+      308,
+      349,
+      364,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 123,
+    "binary_positive": 142,
+    "binary_negative": 259,
+    "binary_groups": 27,
+    "binary_unknown": 3659,
+    "ranking": {
+      "top1": {
+        "value": 0.1348314606741573,
+        "ci95": [
+          0.0824993556701031,
+          0.19930235903337168
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top3": {
+        "value": 0.37359550561797755,
+        "ci95": [
+          0.2916488386308069,
+          0.46269757407652
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top5": {
+        "value": 0.5674157303370787,
+        "ci95": [
+          0.4557510473591465,
+          0.6752453745190027
+        ],
+        "records": 356,
+        "groups": 164
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.028169014084507043,
+      "f1": 0.0547945205479452,
+      "f1_ci95": [
+        0.00938641105894627,
+        0.16666666666666666
+      ]
+    },
+    "macro_f1": 0.06105263157894737,
+    "mAP": 0.8255563322357723,
+    "positive_only_recall": 0.14067796610169492
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "records": 365,
+    "groups": 164,
+    "total_records": 406,
+    "positive": 590,
+    "negative": 273,
+    "unknown": 211069,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      35,
+      36,
+      38,
+      42,
+      44,
+      48,
+      57,
+      58,
+      69,
+      70,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      130,
+      132,
+      196,
+      277,
+      278,
+      280,
+      282,
+      283,
+      289,
+      292,
+      301,
+      302,
+      308,
+      310,
+      315,
+      323,
+      329,
+      333,
+      335,
+      337,
+      341,
+      345,
+      348,
+      349,
+      353,
+      355,
+      358,
+      359,
+      364,
+      368,
+      369,
+      371,
+      373,
+      378,
+      380,
+      381,
+      389,
+      390,
+      401,
+      402,
+      415,
+      426,
+      439,
+      442,
+      443,
+      460,
+      469,
+      475,
+      480,
+      481,
+      489
+    ],
+    "binary_eligible_classes": [
+      10,
+      48,
+      277,
+      301,
+      308,
+      349,
+      364,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 123,
+    "binary_positive": 142,
+    "binary_negative": 259,
+    "binary_groups": 27,
+    "binary_unknown": 3659,
+    "ranking": {
+      "top1": {
+        "value": 0.14606741573033707,
+        "ci95": [
+          0.09006873679717173,
+          0.21450174883490425
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top3": {
+        "value": 0.42696629213483145,
+        "ci95": [
+          0.32900444115470023,
+          0.5269295608196178
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top5": {
+        "value": 0.6685393258426966,
+        "ci95": [
+          0.5668976272798785,
+          0.7628246753246752
+        ],
+        "records": 356,
+        "groups": 164
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.1056338028169014,
+      "f1": 0.1910828025477707,
+      "f1_ci95": [
+        0.07946364172841125,
+        0.41486111111111085
+      ]
+    },
+    "macro_f1": 0.14925035612535612,
+    "mAP": 0.7889806892701821,
+    "positive_only_recall": 0.2271186440677966
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "records": 365,
+    "groups": 164,
+    "total_records": 406,
+    "positive": 590,
+    "negative": 273,
+    "unknown": 211069,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      35,
+      36,
+      38,
+      42,
+      44,
+      48,
+      57,
+      58,
+      69,
+      70,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      130,
+      132,
+      196,
+      277,
+      278,
+      280,
+      282,
+      283,
+      289,
+      292,
+      301,
+      302,
+      308,
+      310,
+      315,
+      323,
+      329,
+      333,
+      335,
+      337,
+      341,
+      345,
+      348,
+      349,
+      353,
+      355,
+      358,
+      359,
+      364,
+      368,
+      369,
+      371,
+      373,
+      378,
+      380,
+      381,
+      389,
+      390,
+      401,
+      402,
+      415,
+      426,
+      439,
+      442,
+      443,
+      460,
+      469,
+      475,
+      480,
+      481,
+      489
+    ],
+    "binary_eligible_classes": [
+      10,
+      48,
+      277,
+      301,
+      308,
+      349,
+      364,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 123,
+    "binary_positive": 142,
+    "binary_negative": 259,
+    "binary_groups": 27,
+    "binary_unknown": 3659,
+    "ranking": {
+      "top1": {
+        "value": 0.16292134831460675,
+        "ci95": [
+          0.10572597686329287,
+          0.23333941605839414
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top3": {
+        "value": 0.4606741573033708,
+        "ci95": [
+          0.3614392881499042,
+          0.5601398111641418
+        ],
+        "records": 356,
+        "groups": 164
+      },
+      "top5": {
+        "value": 0.6432584269662921,
+        "ci95": [
+          0.5268739286270843,
+          0.7451585150315245
+        ],
+        "records": 356,
+        "groups": 164
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.13380281690140844,
+      "f1": 0.2360248447204969,
+      "f1_ci95": [
+        0.10783936651583712,
+        0.4737065120428188
+      ]
+    },
+    "macro_f1": 0.199103835978836,
+    "mAP": 0.7882345327048996,
+    "positive_only_recall": 0.2440677966101695
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_fp32",
+    "records": 44,
+    "groups": 35,
+    "total_records": 406,
+    "positive": 60,
+    "negative": 8,
+    "unknown": 211864,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      36,
+      38,
+      42,
+      48,
+      57,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      122,
+      127,
+      130,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      301,
+      308,
+      335,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      389,
+      415,
+      442,
+      443,
+      460,
+      480
+    ],
+    "binary_eligible_classes": [
+      48,
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 7,
+    "binary_positive": 7,
+    "binary_negative": 8,
+    "binary_groups": 5,
+    "binary_unknown": 2015,
+    "ranking": {
+      "top1": {
+        "value": 0.20454545454545456,
+        "ci95": [
+          0.09085858585858586,
+          0.32434121621621614
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top3": {
+        "value": 0.6363636363636364,
+        "ci95": [
+          0.4614864864864865,
+          0.7895042839657281
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top5": {
+        "value": 0.8181818181818182,
+        "ci95": [
+          0.6923076923076923,
+          0.9210655314757481
+        ],
+        "records": 44,
+        "groups": 35
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444444,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.4,
+    "mAP": 0.9277777777777778,
+    "positive_only_recall": 0.31666666666666665
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "records": 44,
+    "groups": 35,
+    "total_records": 406,
+    "positive": 60,
+    "negative": 8,
+    "unknown": 211864,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      36,
+      38,
+      42,
+      48,
+      57,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      122,
+      127,
+      130,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      301,
+      308,
+      335,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      389,
+      415,
+      442,
+      443,
+      460,
+      480
+    ],
+    "binary_eligible_classes": [
+      48,
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 7,
+    "binary_positive": 7,
+    "binary_negative": 8,
+    "binary_groups": 5,
+    "binary_unknown": 2015,
+    "ranking": {
+      "top1": {
+        "value": 0.20454545454545456,
+        "ci95": [
+          0.09085858585858586,
+          0.32434121621621614
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top3": {
+        "value": 0.6363636363636364,
+        "ci95": [
+          0.4614864864864865,
+          0.7895042839657281
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top5": {
+        "value": 0.8181818181818182,
+        "ci95": [
+          0.6923076923076923,
+          0.9210655314757481
+        ],
+        "records": 44,
+        "groups": 35
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444444,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.4,
+    "mAP": 0.9277777777777778,
+    "positive_only_recall": 0.31666666666666665
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "records": 44,
+    "groups": 35,
+    "total_records": 406,
+    "positive": 60,
+    "negative": 8,
+    "unknown": 211864,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      36,
+      38,
+      42,
+      48,
+      57,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      122,
+      127,
+      130,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      301,
+      308,
+      335,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      389,
+      415,
+      442,
+      443,
+      460,
+      480
+    ],
+    "binary_eligible_classes": [
+      48,
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 7,
+    "binary_positive": 7,
+    "binary_negative": 8,
+    "binary_groups": 5,
+    "binary_unknown": 2015,
+    "ranking": {
+      "top1": {
+        "value": 0.1590909090909091,
+        "ci95": [
+          0.06,
+          0.2769444444444443
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top3": {
+        "value": 0.5227272727272727,
+        "ci95": [
+          0.35290143084260733,
+          0.696969696969697
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top5": {
+        "value": 0.5909090909090909,
+        "ci95": [
+          0.4255186170212766,
+          0.7586206896551724
+        ],
+        "records": 44,
+        "groups": 35
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444444,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.4,
+    "mAP": 0.9277777777777778,
+    "positive_only_recall": 0.2
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "records": 44,
+    "groups": 35,
+    "total_records": 406,
+    "positive": 60,
+    "negative": 8,
+    "unknown": 211864,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      36,
+      38,
+      42,
+      48,
+      57,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      122,
+      127,
+      130,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      301,
+      308,
+      335,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      389,
+      415,
+      442,
+      443,
+      460,
+      480
+    ],
+    "binary_eligible_classes": [
+      48,
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 7,
+    "binary_positive": 7,
+    "binary_negative": 8,
+    "binary_groups": 5,
+    "binary_unknown": 2015,
+    "ranking": {
+      "top1": {
+        "value": 0.20454545454545456,
+        "ci95": [
+          0.09085858585858586,
+          0.32434121621621614
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top3": {
+        "value": 0.6363636363636364,
+        "ci95": [
+          0.4614864864864865,
+          0.7895042839657281
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top5": {
+        "value": 0.7954545454545454,
+        "ci95": [
+          0.6666666666666666,
+          0.9038690476190475
+        ],
+        "records": 44,
+        "groups": 35
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444444,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.4,
+    "mAP": 0.9277777777777778,
+    "positive_only_recall": 0.3
+  },
+  {
+    "split": "development",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "records": 44,
+    "groups": 35,
+    "total_records": 406,
+    "positive": 60,
+    "negative": 8,
+    "unknown": 211864,
+    "classes": [
+      0,
+      2,
+      6,
+      10,
+      13,
+      36,
+      38,
+      42,
+      48,
+      57,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      122,
+      127,
+      130,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      301,
+      308,
+      335,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      389,
+      415,
+      442,
+      443,
+      460,
+      480
+    ],
+    "binary_eligible_classes": [
+      48,
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 7,
+    "binary_positive": 7,
+    "binary_negative": 8,
+    "binary_groups": 5,
+    "binary_unknown": 2015,
+    "ranking": {
+      "top1": {
+        "value": 0.18181818181818182,
+        "ci95": [
+          0.07692307692307693,
+          0.2941510695187164
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top3": {
+        "value": 0.6363636363636364,
+        "ci95": [
+          0.45943130630630635,
+          0.7894949066213921
+        ],
+        "records": 44,
+        "groups": 35
+      },
+      "top5": {
+        "value": 0.8181818181818182,
+        "ci95": [
+          0.6874693627450981,
+          0.9333333333333333
+        ],
+        "records": 44,
+        "groups": 35
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1": 0.4444444444444444,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.4,
+    "mAP": 0.9833333333333332,
+    "positive_only_recall": 0.3333333333333333
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_fp32",
+    "records": 142,
+    "groups": 140,
+    "total_records": 142,
+    "positive": 231,
+    "negative": 0,
+    "unknown": 73893,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.795774647887324,
+        "ci95": [
+          0.7272727272727273,
+          0.8652482269503546
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top3": {
+        "value": 0.9366197183098591,
+        "ci95": [
+          0.8943661971830986,
+          0.9724137931034482
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top5": {
+        "value": 0.9436619718309859,
+        "ci95": [
+          0.9071428571428571,
+          0.9790209790209791
+        ],
+        "records": 142,
+        "groups": 140
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5497835497835498
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "records": 142,
+    "groups": 140,
+    "total_records": 142,
+    "positive": 231,
+    "negative": 0,
+    "unknown": 73893,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.795774647887324,
+        "ci95": [
+          0.7272727272727273,
+          0.8652482269503546
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top3": {
+        "value": 0.9366197183098591,
+        "ci95": [
+          0.8943661971830986,
+          0.9724137931034482
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top5": {
+        "value": 0.9436619718309859,
+        "ci95": [
+          0.9071428571428571,
+          0.9790209790209791
+        ],
+        "records": 142,
+        "groups": 140
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5497835497835498
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "records": 142,
+    "groups": 140,
+    "total_records": 142,
+    "positive": 231,
+    "negative": 0,
+    "unknown": 73893,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.676056338028169,
+        "ci95": [
+          0.5944055944055944,
+          0.7535211267605634
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top3": {
+        "value": 0.9366197183098591,
+        "ci95": [
+          0.8943661971830986,
+          0.9724137931034482
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top5": {
+        "value": 0.9436619718309859,
+        "ci95": [
+          0.9071428571428571,
+          0.9790209790209791
+        ],
+        "records": 142,
+        "groups": 140
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5238095238095238
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "records": 142,
+    "groups": 140,
+    "total_records": 142,
+    "positive": 231,
+    "negative": 0,
+    "unknown": 73893,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.7887323943661971,
+        "ci95": [
+          0.7214285714285714,
+          0.8581560283687943
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top3": {
+        "value": 0.9366197183098591,
+        "ci95": [
+          0.8943661971830986,
+          0.9724137931034482
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top5": {
+        "value": 0.9436619718309859,
+        "ci95": [
+          0.9071428571428571,
+          0.9790209790209791
+        ],
+        "records": 142,
+        "groups": 140
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5497835497835498
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "records": 142,
+    "groups": 140,
+    "total_records": 142,
+    "positive": 231,
+    "negative": 0,
+    "unknown": 73893,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.4647887323943662,
+        "ci95": [
+          0.3793103448275862,
+          0.5492957746478874
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top3": {
+        "value": 0.9084507042253521,
+        "ci95": [
+          0.8591549295774648,
+          0.9517241379310345
+        ],
+        "records": 142,
+        "groups": 140
+      },
+      "top5": {
+        "value": 0.9366197183098591,
+        "ci95": [
+          0.8943661971830986,
+          0.9722222222222222
+        ],
+        "records": 142,
+        "groups": 140
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5108225108225108
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_fp32",
+    "records": 0,
+    "groups": 0,
+    "total_records": 142,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 74124,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "records": 0,
+    "groups": 0,
+    "total_records": 142,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 74124,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "records": 0,
+    "groups": 0,
+    "total_records": 142,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 74124,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "records": 0,
+    "groups": 0,
+    "total_records": 142,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 74124,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "development",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "records": 0,
+    "groups": 0,
+    "total_records": 142,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 74124,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_fp32",
+    "records": 128,
+    "groups": 85,
+    "total_records": 146,
+    "positive": 148,
+    "negative": 80,
+    "unknown": 75984,
+    "classes": [
+      0,
+      13,
+      20,
+      36,
+      38,
+      48,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      292,
+      302,
+      323,
+      329,
+      337,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      390,
+      402,
+      415,
+      419,
+      426,
+      442,
+      443,
+      480,
+      485
+    ],
+    "binary_eligible_classes": [
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 28,
+    "binary_positive": 17,
+    "binary_negative": 80,
+    "binary_groups": 10,
+    "binary_unknown": 487,
+    "ranking": {
+      "top1": {
+        "value": 0.2047244094488189,
+        "ci95": [
+          0.13286576704545455,
+          0.29269343986543306
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top3": {
+        "value": 0.4881889763779528,
+        "ci95": [
+          0.4014772727272727,
+          0.5847457627118644
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top5": {
+        "value": 0.7401574803149606,
+        "ci95": [
+          0.6589001937984496,
+          0.8114876698893092
+        ],
+        "records": 127,
+        "groups": 85
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.23529411764705882,
+      "f1": 0.38095238095238093,
+      "f1_ci95": [
+        0.0,
+        0.6153846153846154
+      ]
+    },
+    "macro_f1": 0.25,
+    "mAP": 0.9816666666666667,
+    "positive_only_recall": 0.3783783783783784
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "records": 128,
+    "groups": 85,
+    "total_records": 146,
+    "positive": 148,
+    "negative": 80,
+    "unknown": 75984,
+    "classes": [
+      0,
+      13,
+      20,
+      36,
+      38,
+      48,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      292,
+      302,
+      323,
+      329,
+      337,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      390,
+      402,
+      415,
+      419,
+      426,
+      442,
+      443,
+      480,
+      485
+    ],
+    "binary_eligible_classes": [
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 28,
+    "binary_positive": 17,
+    "binary_negative": 80,
+    "binary_groups": 10,
+    "binary_unknown": 487,
+    "ranking": {
+      "top1": {
+        "value": 0.2047244094488189,
+        "ci95": [
+          0.13286576704545455,
+          0.29269343986543306
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top3": {
+        "value": 0.4881889763779528,
+        "ci95": [
+          0.4014772727272727,
+          0.5847457627118644
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top5": {
+        "value": 0.7401574803149606,
+        "ci95": [
+          0.6589001937984496,
+          0.8114876698893092
+        ],
+        "records": 127,
+        "groups": 85
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.23529411764705882,
+      "f1": 0.38095238095238093,
+      "f1_ci95": [
+        0.0,
+        0.6153846153846154
+      ]
+    },
+    "macro_f1": 0.25,
+    "mAP": 0.9816666666666667,
+    "positive_only_recall": 0.3783783783783784
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "records": 128,
+    "groups": 85,
+    "total_records": 146,
+    "positive": 148,
+    "negative": 80,
+    "unknown": 75984,
+    "classes": [
+      0,
+      13,
+      20,
+      36,
+      38,
+      48,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      292,
+      302,
+      323,
+      329,
+      337,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      390,
+      402,
+      415,
+      419,
+      426,
+      442,
+      443,
+      480,
+      485
+    ],
+    "binary_eligible_classes": [
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 28,
+    "binary_positive": 17,
+    "binary_negative": 80,
+    "binary_groups": 10,
+    "binary_unknown": 487,
+    "ranking": {
+      "top1": {
+        "value": 0.14960629921259844,
+        "ci95": [
+          0.08527131782945736,
+          0.22820356045956083
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top3": {
+        "value": 0.3779527559055118,
+        "ci95": [
+          0.2930675287356322,
+          0.4789990552433991
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top5": {
+        "value": 0.6141732283464567,
+        "ci95": [
+          0.5390070921985816,
+          0.6942206152433426
+        ],
+        "records": 127,
+        "groups": 85
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.058823529411764705,
+      "f1": 0.1111111111111111,
+      "f1_ci95": [
+        0.0,
+        0.4
+      ]
+    },
+    "macro_f1": 0.1,
+    "mAP": 0.9645833333333333,
+    "positive_only_recall": 0.21621621621621623
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "records": 128,
+    "groups": 85,
+    "total_records": 146,
+    "positive": 148,
+    "negative": 80,
+    "unknown": 75984,
+    "classes": [
+      0,
+      13,
+      20,
+      36,
+      38,
+      48,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      292,
+      302,
+      323,
+      329,
+      337,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      390,
+      402,
+      415,
+      419,
+      426,
+      442,
+      443,
+      480,
+      485
+    ],
+    "binary_eligible_classes": [
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 28,
+    "binary_positive": 17,
+    "binary_negative": 80,
+    "binary_groups": 10,
+    "binary_unknown": 487,
+    "ranking": {
+      "top1": {
+        "value": 0.2047244094488189,
+        "ci95": [
+          0.1324478963770939,
+          0.2982661091982291
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top3": {
+        "value": 0.5039370078740157,
+        "ci95": [
+          0.41175284629981024,
+          0.5966507466295871
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top5": {
+        "value": 0.7165354330708661,
+        "ci95": [
+          0.6363474025974026,
+          0.788328585840603
+        ],
+        "records": 127,
+        "groups": 85
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.23529411764705882,
+      "f1": 0.38095238095238093,
+      "f1_ci95": [
+        0.0,
+        0.6153846153846154
+      ]
+    },
+    "macro_f1": 0.25,
+    "mAP": 0.9816666666666667,
+    "positive_only_recall": 0.3716216216216216
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "records": 128,
+    "groups": 85,
+    "total_records": 146,
+    "positive": 148,
+    "negative": 80,
+    "unknown": 75984,
+    "classes": [
+      0,
+      13,
+      20,
+      36,
+      38,
+      48,
+      58,
+      69,
+      76,
+      85,
+      88,
+      92,
+      94,
+      107,
+      112,
+      121,
+      122,
+      127,
+      196,
+      277,
+      280,
+      282,
+      283,
+      289,
+      292,
+      302,
+      323,
+      329,
+      337,
+      341,
+      348,
+      349,
+      353,
+      368,
+      369,
+      371,
+      373,
+      380,
+      390,
+      402,
+      415,
+      419,
+      426,
+      442,
+      443,
+      480,
+      485
+    ],
+    "binary_eligible_classes": [
+      349,
+      368,
+      371,
+      380
+    ],
+    "binary_records": 28,
+    "binary_positive": 17,
+    "binary_negative": 80,
+    "binary_groups": 10,
+    "binary_unknown": 487,
+    "ranking": {
+      "top1": {
+        "value": 0.18110236220472442,
+        "ci95": [
+          0.11276240601503759,
+          0.2710352821850322
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top3": {
+        "value": 0.5590551181102362,
+        "ci95": [
+          0.4573643410852713,
+          0.6610269584945949
+        ],
+        "records": 127,
+        "groups": 85
+      },
+      "top5": {
+        "value": 0.7086614173228346,
+        "ci95": [
+          0.627906976744186,
+          0.7851523563182132
+        ],
+        "records": 127,
+        "groups": 85
+      }
+    },
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.4117647058823529,
+      "f1": 0.5833333333333334,
+      "f1_ci95": [
+        0.3333333333333333,
+        0.782608695652174
+      ]
+    },
+    "macro_f1": 0.4318181818181818,
+    "mAP": 0.969047619047619,
+    "positive_only_recall": 0.41216216216216217
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_fp32",
+    "records": 25,
+    "groups": 25,
+    "total_records": 146,
+    "positive": 28,
+    "negative": 7,
+    "unknown": 76177,
+    "classes": [
+      0,
+      20,
+      38,
+      48,
+      85,
+      94,
+      107,
+      112,
+      121,
+      127,
+      196,
+      280,
+      282,
+      292,
+      302,
+      323,
+      337,
+      341,
+      348,
+      349,
+      368,
+      369,
+      371,
+      380,
+      390,
+      402,
+      419,
+      426,
+      485
+    ],
+    "binary_eligible_classes": [
+      368
+    ],
+    "binary_records": 2,
+    "binary_positive": 1,
+    "binary_negative": 1,
+    "binary_groups": 2,
+    "binary_unknown": 144,
+    "ranking": {
+      "top1": {
+        "value": 0.2,
+        "ci95": [
+          0.05,
+          0.375
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top3": {
+        "value": 0.48,
+        "ci95": [
+          0.29020737327188945,
+          0.6875538793103445
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top5": {
+        "value": 0.72,
+        "ci95": [
+          0.5383928571428571,
+          0.8947368421052632
+        ],
+        "records": 25,
+        "groups": 25
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.0,
+    "mAP": 1.0,
+    "positive_only_recall": 0.42857142857142855
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "records": 25,
+    "groups": 25,
+    "total_records": 146,
+    "positive": 28,
+    "negative": 7,
+    "unknown": 76177,
+    "classes": [
+      0,
+      20,
+      38,
+      48,
+      85,
+      94,
+      107,
+      112,
+      121,
+      127,
+      196,
+      280,
+      282,
+      292,
+      302,
+      323,
+      337,
+      341,
+      348,
+      349,
+      368,
+      369,
+      371,
+      380,
+      390,
+      402,
+      419,
+      426,
+      485
+    ],
+    "binary_eligible_classes": [
+      368
+    ],
+    "binary_records": 2,
+    "binary_positive": 1,
+    "binary_negative": 1,
+    "binary_groups": 2,
+    "binary_unknown": 144,
+    "ranking": {
+      "top1": {
+        "value": 0.2,
+        "ci95": [
+          0.05,
+          0.375
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top3": {
+        "value": 0.48,
+        "ci95": [
+          0.29020737327188945,
+          0.6875538793103445
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top5": {
+        "value": 0.72,
+        "ci95": [
+          0.5383928571428571,
+          0.8947368421052632
+        ],
+        "records": 25,
+        "groups": 25
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.0,
+    "mAP": 1.0,
+    "positive_only_recall": 0.42857142857142855
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "records": 25,
+    "groups": 25,
+    "total_records": 146,
+    "positive": 28,
+    "negative": 7,
+    "unknown": 76177,
+    "classes": [
+      0,
+      20,
+      38,
+      48,
+      85,
+      94,
+      107,
+      112,
+      121,
+      127,
+      196,
+      280,
+      282,
+      292,
+      302,
+      323,
+      337,
+      341,
+      348,
+      349,
+      368,
+      369,
+      371,
+      380,
+      390,
+      402,
+      419,
+      426,
+      485
+    ],
+    "binary_eligible_classes": [
+      368
+    ],
+    "binary_records": 2,
+    "binary_positive": 1,
+    "binary_negative": 1,
+    "binary_groups": 2,
+    "binary_unknown": 144,
+    "ranking": {
+      "top1": {
+        "value": 0.12,
+        "ci95": [
+          0.0,
+          0.2727272727272727
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top3": {
+        "value": 0.28,
+        "ci95": [
+          0.10709586466165413,
+          0.47619047619047616
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top5": {
+        "value": 0.6,
+        "ci95": [
+          0.4,
+          0.7895285087719295
+        ],
+        "records": 25,
+        "groups": 25
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.0,
+    "mAP": 1.0,
+    "positive_only_recall": 0.21428571428571427
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "records": 25,
+    "groups": 25,
+    "total_records": 146,
+    "positive": 28,
+    "negative": 7,
+    "unknown": 76177,
+    "classes": [
+      0,
+      20,
+      38,
+      48,
+      85,
+      94,
+      107,
+      112,
+      121,
+      127,
+      196,
+      280,
+      282,
+      292,
+      302,
+      323,
+      337,
+      341,
+      348,
+      349,
+      368,
+      369,
+      371,
+      380,
+      390,
+      402,
+      419,
+      426,
+      485
+    ],
+    "binary_eligible_classes": [
+      368
+    ],
+    "binary_records": 2,
+    "binary_positive": 1,
+    "binary_negative": 1,
+    "binary_groups": 2,
+    "binary_unknown": 144,
+    "ranking": {
+      "top1": {
+        "value": 0.24,
+        "ci95": [
+          0.08333333333333333,
+          0.42857142857142855
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top3": {
+        "value": 0.48,
+        "ci95": [
+          0.29020737327188945,
+          0.6875538793103445
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top5": {
+        "value": 0.72,
+        "ci95": [
+          0.5383928571428571,
+          0.8947368421052632
+        ],
+        "records": 25,
+        "groups": 25
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.0,
+    "mAP": 1.0,
+    "positive_only_recall": 0.42857142857142855
+  },
+  {
+    "split": "validation",
+    "stratum": "non_FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "records": 25,
+    "groups": 25,
+    "total_records": 146,
+    "positive": 28,
+    "negative": 7,
+    "unknown": 76177,
+    "classes": [
+      0,
+      20,
+      38,
+      48,
+      85,
+      94,
+      107,
+      112,
+      121,
+      127,
+      196,
+      280,
+      282,
+      292,
+      302,
+      323,
+      337,
+      341,
+      348,
+      349,
+      368,
+      369,
+      371,
+      380,
+      390,
+      402,
+      419,
+      426,
+      485
+    ],
+    "binary_eligible_classes": [
+      368
+    ],
+    "binary_records": 2,
+    "binary_positive": 1,
+    "binary_negative": 1,
+    "binary_groups": 2,
+    "binary_unknown": 144,
+    "ranking": {
+      "top1": {
+        "value": 0.2,
+        "ci95": [
+          0.049940476190476195,
+          0.3637121212121208
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top3": {
+        "value": 0.56,
+        "ci95": [
+          0.35294117647058826,
+          0.75
+        ],
+        "records": 25,
+        "groups": 25
+      },
+      "top5": {
+        "value": 0.72,
+        "ci95": [
+          0.5293343653250774,
+          0.8888888888888888
+        ],
+        "records": 25,
+        "groups": 25
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f1_ci95": null
+    },
+    "macro_f1": 0.0,
+    "mAP": 1.0,
+    "positive_only_recall": 0.35714285714285715
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_fp32",
+    "records": 49,
+    "groups": 47,
+    "total_records": 49,
+    "positive": 83,
+    "negative": 0,
+    "unknown": 25495,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.7959183673469388,
+        "ci95": [
+          0.6862745098039216,
+          0.9019607843137255
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top3": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top5": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5301204819277109
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_fp16",
+    "records": 49,
+    "groups": 47,
+    "total_records": 49,
+    "positive": 83,
+    "negative": 0,
+    "unknown": 25495,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.7959183673469388,
+        "ci95": [
+          0.6862745098039216,
+          0.9019607843137255
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top3": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top5": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5301204819277109
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int8",
+    "records": 49,
+    "groups": 47,
+    "total_records": 49,
+    "positive": 83,
+    "negative": 0,
+    "unknown": 25495,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.7551020408163265,
+        "ci95": [
+          0.6399574468085106,
+          0.875
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top3": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top5": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5180722891566265
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_int16x8",
+    "records": 49,
+    "groups": 47,
+    "total_records": 49,
+    "positive": 83,
+    "negative": 0,
+    "unknown": 25495,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.7959183673469388,
+        "ci95": [
+          0.6862745098039216,
+          0.9019607843137255
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top3": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top5": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5301204819277109
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "source",
+    "model": "extended_qat_int8",
+    "records": 49,
+    "groups": 47,
+    "total_records": 49,
+    "positive": 83,
+    "negative": 0,
+    "unknown": 25495,
+    "classes": [
+      132,
+      211,
+      212,
+      214,
+      228,
+      234
+    ],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": 0.3673469387755102,
+        "ci95": [
+          0.22916666666666666,
+          0.5102040816326531
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top3": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      },
+      "top5": {
+        "value": 0.9591836734693877,
+        "ci95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "records": 49,
+        "groups": 47
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": 0.5060240963855421
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_fp32",
+    "records": 0,
+    "groups": 0,
+    "total_records": 49,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 25578,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_fp16",
+    "records": 0,
+    "groups": 0,
+    "total_records": 49,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 25578,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int8",
+    "records": 0,
+    "groups": 0,
+    "total_records": 49,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 25578,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_int16x8",
+    "records": 0,
+    "groups": 0,
+    "total_records": 49,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 25578,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  },
+  {
+    "split": "validation",
+    "stratum": "FMA",
+    "subset": "human",
+    "model": "extended_qat_int8",
+    "records": 0,
+    "groups": 0,
+    "total_records": 49,
+    "positive": 0,
+    "negative": 0,
+    "unknown": 25578,
+    "classes": [],
+    "binary_eligible_classes": [],
+    "binary_records": 0,
+    "binary_positive": 0,
+    "binary_negative": 0,
+    "binary_groups": 0,
+    "binary_unknown": 0,
+    "ranking": {
+      "top1": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top3": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      },
+      "top5": {
+        "value": null,
+        "ci95": null,
+        "records": 0,
+        "groups": 0
+      }
+    },
+    "micro": {
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "f1_ci95": null
+    },
+    "macro_f1": null,
+    "mAP": null,
+    "positive_only_recall": null
+  }
+]

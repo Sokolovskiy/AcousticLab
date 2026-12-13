@@ -1,0 +1,10 @@
+{
+  "reason": "User explicitly requested to finish using already processed recordings",
+  "complete_corpus_evaluation": false,
+  "planned_records": 820,
+  "evaluated_records": 743,
+  "not_evaluated_records": 77,
+  "selection": "Execution completion at user stop; convenience subset, not random; no quality-based selection",
+  "all_five_formats_on_same_records": true,
+  "final_holdout_accessed": false
+}

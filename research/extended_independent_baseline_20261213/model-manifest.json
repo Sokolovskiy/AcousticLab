@@ -1,0 +1,463 @@
+[
+  {
+    "model_id": "extended_fp32",
+    "version": "V1/V2",
+    "precision": "FP32",
+    "model_path": "research/yamnet_extended/models/yamnet_extended_fp32.tflite",
+    "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "creation_date": "2026-12-11T15:16:31.177416+00:00",
+    "creation_date_source": "filesystem creation timestamp; original export date unverified",
+    "number_of_classes": 522,
+    "status": "BASELINE",
+    "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+    "manifest_path": "research/yamnet_extended/models/model_metadata.json",
+    "bytes": 14938916,
+    "input": {
+      "name": "serving_default_mel_patch:0",
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "output": {
+      "name": "StatefulPartitionedCall:0",
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "metadata": {
+      "filename": "yamnet_extended_fp32.tflite",
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "bytes": 14938916,
+      "drone_threshold": 0.781,
+      "calibration_patches": 0,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.float32'>",
+      "output_dtype": "<class 'numpy.float32'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.0,
+        0
+      ],
+      "output_quantization": [
+        0.0,
+        0
+      ],
+      "float_tensors": 103,
+      "pc_patch_inference_ms": {
+        "mean": 8.95114000037817,
+        "p95": 23.852290000650097
+      },
+      "parameters": 3752394,
+      "precision": "FP32",
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "checkpoint": "Frozen Google YAMNet + trained Drone column",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "model_id": "extended_fp32",
+      "version": "V1/V2",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_fp32.tflite",
+      "creation_date": "2026-12-11T15:16:31.177416+00:00",
+      "creation_date_source": "filesystem creation timestamp; original export date unverified",
+      "number_of_classes": 522,
+      "status": "BASELINE",
+      "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+      "manifest_path": "research/yamnet_extended/models/model_metadata.json"
+    }
+  },
+  {
+    "model_id": "extended_fp16",
+    "version": "Formats 2026-12-12 / extended-04",
+    "precision": "FP16",
+    "model_path": "research/extended_formats_20261212/runs/extended-04/Extended-FP16.tflite",
+    "sha256": "2ec32e4a2c058c6a11a0643bbaf102ea926b0c832d6ce5b44f26acda6e202037",
+    "creation_date": "2026-12-12T15:06:24.139176+00:00",
+    "creation_date_source": "Preserved format-study artifact filesystem timestamp",
+    "number_of_classes": 522,
+    "status": "EXPERIMENTAL",
+    "desktop_manual_selection": true,
+    "research_report": "research/extended_formats_20261212/REPORT.uk.md",
+    "manifest_path": "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json",
+    "manifest_export": "Extended_FP16",
+    "manifest_sha256": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+    "bytes": 7488500,
+    "input": {
+      "name": "serving_default_mel_patch:0",
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "output": {
+      "name": "StatefulPartitionedCall:0",
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "float32",
+      "quantization": [
+        0.0,
+        0
+      ],
+      "scales": [],
+      "zero_points": []
+    },
+    "metadata": {
+      "model_id": "extended_fp16",
+      "version": "Formats 2026-12-12 / extended-04",
+      "precision": "FP16",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-FP16.tflite",
+      "sha256": "2ec32e4a2c058c6a11a0643bbaf102ea926b0c832d6ce5b44f26acda6e202037",
+      "creation_date": "2026-12-12T15:06:24.139176+00:00",
+      "creation_date_source": "Preserved format-study artifact filesystem timestamp",
+      "number_of_classes": 522,
+      "status": "EXPERIMENTAL",
+      "desktop_manual_selection": true,
+      "research_report": "research/extended_formats_20261212/REPORT.uk.md",
+      "manifest_path": "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json",
+      "manifest_export": "Extended_FP16",
+      "manifest_sha256": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+      "bytes": 7488500,
+      "parameters": 3752394,
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "input_dtype": "float32",
+      "output_dtype": "float32",
+      "checkpoint": "Extended FP32",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "manual_selection_only": true,
+      "hardware_validated": false,
+      "drone_threshold": 0.781,
+      "threshold_note": "Inherited existing thresholds; new-format live quality unvalidated",
+      "training_performed": false,
+      "selected_optimizer_steps": 0
+    }
+  },
+  {
+    "model_id": "extended_int8",
+    "version": "V1/V2",
+    "precision": "INT8",
+    "model_path": "research/yamnet_extended/models/yamnet_extended_int8.tflite",
+    "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+    "creation_date": "2026-12-11T15:18:32.292240+00:00",
+    "creation_date_source": "filesystem creation timestamp; original export date unverified",
+    "number_of_classes": 522,
+    "status": "BASELINE",
+    "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+    "manifest_path": "research/yamnet_extended/models/model_metadata.json",
+    "bytes": 4045200,
+    "input": {
+      "name": "serving_default_input_2:0",
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.04186844080686569,
+        37
+      ],
+      "scales": [
+        0.04186844080686569
+      ],
+      "zero_points": [
+        37
+      ]
+    },
+    "output": {
+      "name": "StatefulPartitionedCall:0",
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.00390625,
+        -128
+      ],
+      "scales": [
+        0.00390625
+      ],
+      "zero_points": [
+        -128
+      ]
+    },
+    "metadata": {
+      "filename": "yamnet_extended_int8.tflite",
+      "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+      "bytes": 4045200,
+      "drone_threshold": 0.768,
+      "calibration_patches": 1080,
+      "operators": [
+        "CONV_2D",
+        "DEPTHWISE_CONV_2D",
+        "FULLY_CONNECTED",
+        "LOGISTIC",
+        "MEAN",
+        "RESHAPE"
+      ],
+      "input_dtype": "<class 'numpy.int8'>",
+      "output_dtype": "<class 'numpy.int8'>",
+      "input_shape": [
+        1,
+        96,
+        64
+      ],
+      "output_shape": [
+        1,
+        522
+      ],
+      "input_quantization": [
+        0.04186844080686569,
+        37
+      ],
+      "output_quantization": [
+        0.00390625,
+        -128
+      ],
+      "float_tensors": 0,
+      "pc_patch_inference_ms": {
+        "mean": 10.57441333347621,
+        "p95": 15.800039996975073
+      },
+      "parameters": 3752394,
+      "precision": "INT8",
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "checkpoint": "Frozen Google YAMNet + trained Drone column",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "model_id": "extended_int8",
+      "version": "V1/V2",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\yamnet_extended\\models\\yamnet_extended_int8.tflite",
+      "creation_date": "2026-12-11T15:18:32.292240+00:00",
+      "creation_date_source": "filesystem creation timestamp; original export date unverified",
+      "number_of_classes": 522,
+      "status": "BASELINE",
+      "research_report": "reports/regression-audit-20261212-01/REPORT.uk.md",
+      "manifest_path": "research/yamnet_extended/models/model_metadata.json"
+    }
+  },
+  {
+    "model_id": "extended_int16x8",
+    "version": "Formats 2026-12-12 / extended-04",
+    "precision": "INT16x8",
+    "model_path": "research/extended_formats_20261212/runs/extended-04/Extended-INT16x8.tflite",
+    "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+    "creation_date": "2026-12-12T15:06:24.143181+00:00",
+    "creation_date_source": "Preserved format-study artifact filesystem timestamp",
+    "number_of_classes": 522,
+    "status": "EXPERIMENTAL",
+    "desktop_manual_selection": true,
+    "research_report": "research/extended_formats_20261212/REPORT.uk.md",
+    "manifest_path": "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json",
+    "manifest_export": "Extended_INT16x8",
+    "manifest_sha256": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+    "bytes": 4183152,
+    "input": {
+      "name": "serving_default_mel_patch:0",
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "int16",
+      "quantization": [
+        0.00021081439626868814,
+        0
+      ],
+      "scales": [
+        0.00021081439626868814
+      ],
+      "zero_points": [
+        0
+      ]
+    },
+    "output": {
+      "name": "StatefulPartitionedCall:0",
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "int16",
+      "quantization": [
+        3.0517578125e-05,
+        0
+      ],
+      "scales": [
+        3.0517578125e-05
+      ],
+      "zero_points": [
+        0
+      ]
+    },
+    "metadata": {
+      "model_id": "extended_int16x8",
+      "version": "Formats 2026-12-12 / extended-04",
+      "precision": "INT16×8",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-INT16x8.tflite",
+      "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+      "creation_date": "2026-12-12T15:06:24.143181+00:00",
+      "creation_date_source": "Preserved format-study artifact filesystem timestamp",
+      "number_of_classes": 522,
+      "status": "EXPERIMENTAL",
+      "desktop_manual_selection": true,
+      "research_report": "research/extended_formats_20261212/REPORT.uk.md",
+      "manifest_path": "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json",
+      "manifest_export": "Extended_INT16x8",
+      "manifest_sha256": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+      "bytes": 4183152,
+      "parameters": 3752394,
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "input_dtype": "int16",
+      "output_dtype": "int16",
+      "checkpoint": "Extended FP32",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "manual_selection_only": true,
+      "hardware_validated": false,
+      "drone_threshold": 0.781,
+      "threshold_note": "Inherited existing thresholds; new-format live quality unvalidated",
+      "training_performed": false,
+      "selected_optimizer_steps": 0
+    }
+  },
+  {
+    "model_id": "extended_qat_int8",
+    "version": "Formats 2026-12-12 / extended-04",
+    "precision": "QAT_INT8",
+    "model_path": "research/extended_formats_20261212/runs/extended-04/Extended-QAT-trained-INT8.tflite",
+    "sha256": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871",
+    "creation_date": "2026-12-12T15:06:24.149693+00:00",
+    "creation_date_source": "Preserved format-study artifact filesystem timestamp",
+    "number_of_classes": 522,
+    "status": "EXPERIMENTAL",
+    "desktop_manual_selection": true,
+    "research_report": "research/extended_formats_20261212/REPORT.uk.md",
+    "manifest_path": "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json",
+    "manifest_export": "Extended_QAT_INT8",
+    "manifest_sha256": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+    "bytes": 4050960,
+    "input": {
+      "name": "serving_default_mel_patch:0",
+      "shape": [
+        1,
+        96,
+        64
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.04731453210115433,
+        18
+      ],
+      "scales": [
+        0.04731453210115433
+      ],
+      "zero_points": [
+        18
+      ]
+    },
+    "output": {
+      "name": "StatefulPartitionedCall:0",
+      "shape": [
+        1,
+        522
+      ],
+      "dtype": "int8",
+      "quantization": [
+        0.00390625,
+        -128
+      ],
+      "scales": [
+        0.00390625
+      ],
+      "zero_points": [
+        -128
+      ]
+    },
+    "metadata": {
+      "model_id": "extended_qat_int8",
+      "version": "Formats 2026-12-12 / extended-04",
+      "precision": "QAT-trained INT8",
+      "model_path": "C:\\Projects\\AcousticLab\\research\\extended_formats_20261212\\runs\\extended-04\\Extended-QAT-trained-INT8.tflite",
+      "sha256": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871",
+      "creation_date": "2026-12-12T15:06:24.149693+00:00",
+      "creation_date_source": "Preserved format-study artifact filesystem timestamp",
+      "number_of_classes": 522,
+      "status": "EXPERIMENTAL",
+      "desktop_manual_selection": true,
+      "research_report": "research/extended_formats_20261212/REPORT.uk.md",
+      "manifest_path": "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json",
+      "manifest_export": "Extended_QAT_INT8",
+      "manifest_sha256": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+      "bytes": 4050960,
+      "parameters": 3752394,
+      "input": "[ 1 96 64]",
+      "output": "[  1 522]",
+      "input_dtype": "int8",
+      "output_dtype": "int8",
+      "checkpoint": "Extended FP32 + general QAT",
+      "sample_rate": 16000,
+      "backend": "TFLite builtin CPU",
+      "experimental": true,
+      "offline_only": false,
+      "manual_selection_only": true,
+      "hardware_validated": false,
+      "drone_threshold": 0.768,
+      "threshold_note": "Inherited existing thresholds; new-format live quality unvalidated",
+      "training_performed": true,
+      "selected_optimizer_steps": 60
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "blas_threads": 1,
+  "tflite_threads": 2,
+  "offline_workers": 6,
+  "algorithm_unchanged": true,
+  "reason": "Avoid 6 x 12 BLAS oversubscription; full uniform rerun; preliminary outputs preserved under diagnostics/initial-raw",
+  "preliminary_synthetic_mel_max_absolute_threading_difference": 2.980232238769531e-07
+}

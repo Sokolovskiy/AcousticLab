@@ -1,0 +1,2093 @@
+[
+  {
+    "record_id": "esc50:12654",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 442,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-12654-A-15.wav",
+    "audio_sha256": "d2dd3a33d3187b9b643a345e768c4286a12a36fc23a3a2c2aaa525d1ce6e8658",
+    "source_category": "water_drops",
+    "name": "Drip",
+    "truth": 1,
+    "scores": [
+      0.06471074372529984,
+      0.06467672437429428,
+      0.0444878488779068,
+      0.0566236712038517,
+      0.1276041716337204
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:17970",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 127,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-17970-A-4.wav",
+    "audio_sha256": "3ef1243cfebc5a6d45e8395c505349a1b3cfd5d97ad48ed4dcc68d3b0240e296",
+    "source_category": "frog",
+    "name": "Frog",
+    "truth": 1,
+    "scores": [
+      0.38319480419158936,
+      0.382842481136322,
+      0.2135416716337204,
+      0.3718210756778717,
+      0.4079861044883728
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:40967",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 38,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-40967-A-28.wav",
+    "audio_sha256": "7e6a1cf20a1718876d267682930de4478199ef5cf6e790a5eab4d2dbda8b8c0f",
+    "source_category": "snoring",
+    "name": "Snoring",
+    "truth": 1,
+    "scores": [
+      0.4897073209285736,
+      0.48976290225982666,
+      0.2858072817325592,
+      0.4837307333946228,
+      0.4631076455116272
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:48298",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 196,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-48298-A-46.wav",
+    "audio_sha256": "da6a7b9e762834c586b6e4e273754a3255f9910b781cd4c29997df7aa7ecc9a6",
+    "source_category": "church_bells",
+    "name": "Church bell",
+    "truth": 1,
+    "scores": [
+      0.30017200112342834,
+      0.3002432882785797,
+      0.1293402761220932,
+      0.3009830117225647,
+      0.2934027910232544
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8",
+      "extended_qat_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:51035",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 277,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-51035-A-16.wav",
+    "audio_sha256": "d8b851e1a4210e2a8ef92ce603b4dabe12743a51318a59d3b1d393e856de12b0",
+    "source_category": "wind",
+    "name": "Wind",
+    "truth": 1,
+    "scores": [
+      0.388879656791687,
+      0.3882687985897064,
+      0.248046875,
+      0.3796946108341217,
+      0.3561197817325592
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:7456",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 122,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-7456-A-13.wav",
+    "audio_sha256": "e0d183004905b786e6e5e48aa9b6e0aa7630b4b4dfbaeae5da900c041b5e7408",
+    "source_category": "crickets",
+    "name": "Cricket",
+    "truth": 1,
+    "scores": [
+      0.0038573837373405695,
+      0.0038812707643955946,
+      0.0184461809694767,
+      0.003665500320494175,
+      0.0275607630610466
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:91359",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 289,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-91359-A-11.wav",
+    "audio_sha256": "dc68614d5082a595bce514b13304d91451cc6d570dddfb84a9283e5d77fc3148",
+    "source_category": "sea_waves",
+    "name": "Waves, surf",
+    "truth": 1,
+    "scores": [
+      0.11589866131544113,
+      0.11527591198682785,
+      0.1182725727558136,
+      0.0970018208026886,
+      0.1974826455116272
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:108761",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 107,
+    "audio_path": "research/non_music_expansion_20261213/audio/2-108761-A-14.wav",
+    "audio_sha256": "e8ae4ed6faea0630e7c7f555a73c9dda5e67e37f108b26f8e15d4275dfd53d0c",
+    "source_category": "chirping_birds",
+    "name": "Bird vocalization, bird call, bird song",
+    "truth": 1,
+    "scores": [
+      0.19402413070201874,
+      0.1938251405954361,
+      0.1273871511220932,
+      0.1923743337392807,
+      0.1577690988779068
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:109374",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 277,
+    "audio_path": "research/non_music_expansion_20261213/audio/2-109374-A-16.wav",
+    "audio_sha256": "a4aaa0c3473b7db30a3738ad432299d2360d2236bb5816c9c5cf1f0fa855f52d",
+    "source_category": "wind",
+    "name": "Wind",
+    "truth": 1,
+    "scores": [
+      0.019884027540683746,
+      0.01986856386065483,
+      0.0412326380610466,
+      0.0196075439453125,
+      0.05078125
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:39443",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 280,
+    "audio_path": "research/non_music_expansion_20261213/audio/2-39443-A-19.wav",
+    "audio_sha256": "68d84d52cfdfe5ce0d9183074fbe068f27d46a1b817cf4b942fd43f1aa986444",
+    "source_category": "thunderstorm",
+    "name": "Thunderstorm",
+    "truth": 1,
+    "scores": [
+      0.20989196002483368,
+      0.20976324379444122,
+      0.1037326380610466,
+      0.2173360139131546,
+      0.2404513955116272
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:60794",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 13,
+    "audio_path": "research/non_music_expansion_20261213/audio/2-60794-A-26.wav",
+    "audio_sha256": "4e108347a69a7e5079b18a08626bbc7e5cd7f26896535e62f3c883b131b24d09",
+    "source_category": "laughing",
+    "name": "Laughter",
+    "truth": 1,
+    "scores": [
+      0.09057018905878067,
+      0.09064134955406189,
+      0.0666232630610466,
+      0.0948147252202034,
+      0.2415364533662796
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:103051",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 280,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-103051-A-19.wav",
+    "audio_sha256": "527de954dc9d28a742146db130fbb8143a446cf88a487c2d43cd0ef22bbd3a3b",
+    "source_category": "thunderstorm",
+    "name": "Thunderstorm",
+    "truth": 1,
+    "scores": [
+      0.29309403896331787,
+      0.2929350435733795,
+      0.0314670130610466,
+      0.2813619077205658,
+      0.2866753339767456
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:143929",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 283,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-143929-A-10.wav",
+    "audio_sha256": "5510934acbb493aee8e975d5b1c1b34b1a39ef0b870e6091778909995fef9004",
+    "source_category": "rain",
+    "name": "Rain",
+    "truth": 1,
+    "scores": [
+      0.32614943385124207,
+      0.32554733753204346,
+      0.2185329794883728,
+      0.3511301577091217,
+      0.3541666567325592
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:149465",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 58,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-149465-A-22.wav",
+    "audio_sha256": "ee4fb4e272d455fba80256516334d4842a3d3206f3653fd5e3f37c42e1372bf1",
+    "source_category": "clapping",
+    "name": "Clapping",
+    "truth": 1,
+    "scores": [
+      0.061143048107624054,
+      0.06122693791985512,
+      0.0225694440305233,
+      0.0572119802236557,
+      0.0965711772441864
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:155584",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 107,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-155584-A-14.wav",
+    "audio_sha256": "f806bf97ee343fdec1eb56fa9347e3ea9a48143282f4b2f8753beb2717ad69ae",
+    "source_category": "chirping_birds",
+    "name": "Bird vocalization, bird call, bird song",
+    "truth": 1,
+    "scores": [
+      0.22311213612556458,
+      0.22293853759765625,
+      0.0959201380610466,
+      0.2146030068397522,
+      0.2667100727558136
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:161500",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 443,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-161500-A-17.wav",
+    "audio_sha256": "784ac0b121a0e4cde47c7c146872b20d06744bcc28b85e5fc6ed97509f57f30c",
+    "source_category": "pouring_water",
+    "name": "Pour",
+    "truth": 1,
+    "scores": [
+      0.10049993544816971,
+      0.10017610341310501,
+      0.1052517369389534,
+      0.0967373326420784,
+      0.2337239533662796
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:182025",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 353,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-182025-A-30.wav",
+    "audio_sha256": "183c8545811df752f9c9a0a4c13ba03c9385dd87a645f5b84cff00b28b84eece",
+    "source_category": "door_wood_knock",
+    "name": "Knock",
+    "truth": 1,
+    "scores": [
+      0.08003846555948257,
+      0.07989367842674255,
+      0.1085069477558136,
+      0.0848642960190773,
+      0.1794704794883728
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:94355",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 480,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-94355-A-33.wav",
+    "audio_sha256": "085dadd17a2add607c3d86062a2e784fa8e5ff9f490d950130fcf526b6413e22",
+    "source_category": "door_wood_creaks",
+    "name": "Creak",
+    "truth": 1,
+    "scores": [
+      6.926487827740857e-08,
+      7.160193149502447e-08,
+      0.0,
+      3.0517578125e-05,
+      0.0
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:125072",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 280,
+    "audio_path": "research/non_music_expansion_20261213/audio/4-125072-A-19.wav",
+    "audio_sha256": "5dabae26cf309348043fd04d95c829ea0944397d04b8db66108df28d8b27676e",
+    "source_category": "thunderstorm",
+    "name": "Thunderstorm",
+    "truth": 1,
+    "scores": [
+      0.2276892066001892,
+      0.22805969417095184,
+      0.0284288190305233,
+      0.2306705117225647,
+      0.228515625
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:149940",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 76,
+    "audio_path": "research/non_music_expansion_20261213/audio/4-149940-A-5.wav",
+    "audio_sha256": "0973a174f1af1198b9325283bd0e045ff0632d2550c38c196d31f7078625a7c5",
+    "source_category": "cat",
+    "name": "Cat",
+    "truth": 1,
+    "scores": [
+      0.2633124887943268,
+      0.26349854469299316,
+      0.1616753488779068,
+      0.2536502480506897,
+      0.2365451455116272
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:169508",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 389,
+    "audio_path": "research/non_music_expansion_20261213/audio/4-169508-A-37.wav",
+    "audio_sha256": "1b78f0e61352c9d8d4c95987ba852cc3f9e84c3d6a4f3be7424e2704057570a2",
+    "source_category": "clock_alarm",
+    "name": "Alarm clock",
+    "truth": 1,
+    "scores": [
+      0.3065854609012604,
+      0.3072863817214966,
+      0.2838541567325592,
+      0.2795393168926239,
+      0.3003472089767456
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8",
+      "extended_int16x8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:183487",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 94,
+    "audio_path": "research/non_music_expansion_20261213/audio/4-183487-A-1.wav",
+    "audio_sha256": "0cb40e860a07d9ef3843375df34033fcc7a655ffd01f1d693ae58f9ecfa0e1a3",
+    "source_category": "rooster",
+    "name": "Chicken, rooster",
+    "truth": 1,
+    "scores": [
+      0.3443666100502014,
+      0.3443876802921295,
+      0.2641059160232544,
+      0.3423139750957489,
+      0.3734809160232544
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:195805",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 122,
+    "audio_path": "research/non_music_expansion_20261213/audio/4-195805-A-13.wav",
+    "audio_sha256": "e5d8b0efbdc1b7c828b6abae7376e7cc87c0212af4efde6378a8ab41fa420ef0",
+    "source_category": "crickets",
+    "name": "Cricket",
+    "truth": 1,
+    "scores": [
+      0.01692451722919941,
+      0.017016995698213577,
+      0.0368923619389534,
+      0.02061971090734005,
+      0.1640625
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:250864",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 92,
+    "audio_path": "research/non_music_expansion_20261213/audio/4-250864-A-8.wav",
+    "audio_sha256": "61588f6390e01538119eff6ca23c9c0c9ead0ea8dc77d07cfff1ab77ab078872",
+    "source_category": "sheep",
+    "name": "Sheep",
+    "truth": 1,
+    "scores": [
+      0.22893431782722473,
+      0.22909434139728546,
+      0.1729600727558136,
+      0.2212490439414978,
+      0.3702256977558136
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:171653",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 341,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-171653-A-41.wav",
+    "audio_sha256": "2fcbbc97d0ac376a8219ec709ee6d90ccfca3df7bcbd2abbbf9a60491cddbb5d",
+    "source_category": "chainsaw",
+    "name": "Chainsaw",
+    "truth": 1,
+    "scores": [
+      0.4143862724304199,
+      0.4144851267337799,
+      0.1944444477558136,
+      0.4088846743106842,
+      0.4361979067325592
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:188365",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 371,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-188365-A-36.wav",
+    "audio_sha256": "b18b10fd9ceb79b47445240e36b77651334a69fee351b9a47896f6cd0fd97ab8",
+    "source_category": "vacuum_cleaner",
+    "name": "Vacuum cleaner",
+    "truth": 1,
+    "scores": [
+      0.05179363861680031,
+      0.05273592472076416,
+      0.1525607705116272,
+      0.0462443046271801,
+      0.0473090261220932
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:235593",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 36,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-235593-A-23.wav",
+    "audio_sha256": "d85da2b010cdbc5c8e4502cabd8dfbdea5b5e3410ae2e18d17f151948e2dc484",
+    "source_category": "breathing",
+    "name": "Breathing",
+    "truth": 1,
+    "scores": [
+      0.2842206358909607,
+      0.2843676507472992,
+      0.349609375,
+      0.2722744345664978,
+      0.5555555820465088
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:244459",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 38,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-244459-A-28.wav",
+    "audio_sha256": "3bc844f479881e827c85b1b4de631a7888d80b495e2026c79757ef6d89321b2a",
+    "source_category": "snoring",
+    "name": "Snoring",
+    "truth": 1,
+    "scores": [
+      0.2610490024089813,
+      0.2609231770038605,
+      0.1067708358168602,
+      0.254302978515625,
+      0.2966579794883728
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:253085",
+    "split": "development",
+    "dataset": "ESC-50",
+    "index": 85,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-253085-A-3.wav",
+    "audio_sha256": "f6f750fa6890ef0e3228dcbb6dee37d4615e3357918affb5ce1a080e2207e998",
+    "source_category": "cow",
+    "name": "Cattle, bovinae",
+    "truth": 1,
+    "scores": [
+      0.19298024475574493,
+      0.19279684126377106,
+      0.1803385466337204,
+      0.1909942626953125,
+      0.2269965261220932
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2017:a005",
+    "split": "development",
+    "dataset": "TUT-SED2017",
+    "index": 301,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut-sed2017-a005.wav",
+    "audio_sha256": "a1a8462cad88005f9d5ceebdc0dcf4b22f3477c3ba20d520dd869dc180021c67",
+    "source_category": "street",
+    "name": "Car",
+    "truth": 1,
+    "scores": [
+      0.06986380368471146,
+      0.06988303363323212,
+      0.06319478899240494,
+      0.06863608211278915,
+      0.0651903748512268
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 0,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Speech",
+    "truth": 1,
+    "scores": [
+      0.005851543042808771,
+      0.005859804805368185,
+      0.015605517663061619,
+      0.005854504182934761,
+      0.007846594788134098
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 6,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Shout",
+    "truth": 1,
+    "scores": [
+      0.00032124744029715657,
+      0.00032121464028023183,
+      0.0015878273406997323,
+      0.0003173904260620475,
+      0.0002873675257433206
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 10,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Children shouting",
+    "truth": 1,
+    "scores": [
+      1.3731499848290696e-06,
+      1.370872269035317e-06,
+      0.0,
+      3.063173426198773e-05,
+      4.8706360757933e-06
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 42,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Cough",
+    "truth": 1,
+    "scores": [
+      0.00029030258883722126,
+      0.0002935575903393328,
+      0.0010715399403125048,
+      0.00025555616593919694,
+      0.0003555564326234162
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 48,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Walk, footsteps",
+    "truth": 1,
+    "scores": [
+      0.003702305257320404,
+      0.0037052512634545565,
+      0.01006273366510868,
+      0.003336651949211955,
+      0.002259975066408515
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 57,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Finger snapping",
+    "truth": 1,
+    "scores": [
+      7.679830741835758e-05,
+      7.640197145519778e-05,
+      0.00011689525854308158,
+      9.246597619494423e-05,
+      0.00025327305775135756
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 107,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Bird vocalization, bird call, bird song",
+    "truth": 1,
+    "scores": [
+      0.007644528988748789,
+      0.007645295467227697,
+      0.008601542562246323,
+      0.0072511592879891396,
+      0.005630454979836941
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 130,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Rattle",
+    "truth": 1,
+    "scores": [
+      0.005135959479957819,
+      0.005142625886946917,
+      0.018669147044420242,
+      0.00462649529799819,
+      0.011738232336938381
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 277,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Wind",
+    "truth": 1,
+    "scores": [
+      0.020202184095978737,
+      0.020203376188874245,
+      0.02959398366510868,
+      0.020548148080706596,
+      0.028624726459383965
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 308,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Car passing by",
+    "truth": 1,
+    "scores": [
+      0.004875772632658482,
+      0.00486366031691432,
+      0.00798784289509058,
+      0.004474934656172991,
+      0.0029954409692436457
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 335,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Bicycle",
+    "truth": 1,
+    "scores": [
+      0.007549683563411236,
+      0.007554186973720789,
+      0.014738543890416622,
+      0.00712239183485508,
+      0.004227711819112301
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "index": 460,
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "name": "Bang",
+    "truth": 1,
+    "scores": [
+      0.0004582572728395462,
+      0.0004566734714899212,
+      0.0020554084330797195,
+      0.0004473374574445188,
+      0.0004968048888258636
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:004184",
+    "split": "development",
+    "dataset": "RealDESED",
+    "index": 48,
+    "audio_path": "research/non_music_expansion_20261213/audio/004184.wav",
+    "audio_sha256": "3998581959993048afddacccdd2755bf7a82533b27a4258874026b4b8fe8d366",
+    "source_category": "domestic",
+    "name": "Walk, footsteps",
+    "truth": 1,
+    "scores": [
+      0.0008977995021268725,
+      0.0008979159756563604,
+      0.004918981343507767,
+      0.0008002386894077063,
+      0.015480323694646358
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:004184",
+    "split": "development",
+    "dataset": "RealDESED",
+    "index": 348,
+    "audio_path": "research/non_music_expansion_20261213/audio/004184.wav",
+    "audio_sha256": "3998581959993048afddacccdd2755bf7a82533b27a4258874026b4b8fe8d366",
+    "source_category": "domestic",
+    "name": "Door",
+    "truth": 1,
+    "scores": [
+      0.10098911821842194,
+      0.1008545532822609,
+      0.15740740299224854,
+      0.10116011649370193,
+      0.20891202986240387
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:004184",
+    "split": "development",
+    "dataset": "RealDESED",
+    "index": 373,
+    "audio_path": "research/non_music_expansion_20261213/audio/004184.wav",
+    "audio_sha256": "3998581959993048afddacccdd2755bf7a82533b27a4258874026b4b8fe8d366",
+    "source_category": "domestic",
+    "name": "Keys jangling",
+    "truth": 1,
+    "scores": [
+      0.031432464718818665,
+      0.031543903052806854,
+      0.0924479141831398,
+      0.03180722892284393,
+      0.0455729179084301
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:004187",
+    "split": "development",
+    "dataset": "RealDESED",
+    "index": 48,
+    "audio_path": "research/non_music_expansion_20261213/audio/004187.wav",
+    "audio_sha256": "ad060610b84fe8852f6db34cd56fbcd45526c2df10b6b308f95998cf8b414eca",
+    "source_category": "domestic",
+    "name": "Walk, footsteps",
+    "truth": 1,
+    "scores": [
+      0.0034787398763000965,
+      0.003486826317384839,
+      0.006300403270870447,
+      0.003101964248344302,
+      0.01827116869390011
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:004187",
+    "split": "development",
+    "dataset": "RealDESED",
+    "index": 282,
+    "audio_path": "research/non_music_expansion_20261213/audio/004187.wav",
+    "audio_sha256": "ad060610b84fe8852f6db34cd56fbcd45526c2df10b6b308f95998cf8b414eca",
+    "source_category": "domestic",
+    "name": "Water",
+    "truth": 1,
+    "scores": [
+      0.2775524854660034,
+      0.2776053249835968,
+      0.12033770233392715,
+      0.2719608545303345,
+      0.27368950843811035
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:004187",
+    "split": "development",
+    "dataset": "RealDESED",
+    "index": 349,
+    "audio_path": "research/non_music_expansion_20261213/audio/004187.wav",
+    "audio_sha256": "ad060610b84fe8852f6db34cd56fbcd45526c2df10b6b308f95998cf8b414eca",
+    "source_category": "domestic",
+    "name": "Doorbell",
+    "truth": 1,
+    "scores": [
+      3.80797209800221e-05,
+      3.800751073868014e-05,
+      0.002142137149348855,
+      6.300403038039804e-05,
+      0.0005040322430431843
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "ami:meeting:IN1009",
+    "split": "development",
+    "dataset": "AMI",
+    "index": 2,
+    "audio_path": "research/non_music_expansion_20261213/audio/ami-IN1009.wav",
+    "audio_sha256": "7ee90aac9105734ab40d3085dcb4d0ad4ba06adc1c24facb2ad843529b489506",
+    "source_category": "natural conversation",
+    "name": "Conversation",
+    "truth": 1,
+    "scores": [
+      0.0006279709632508457,
+      0.000626498949714005,
+      0.001778113772161305,
+      0.000620937324129045,
+      0.002411265391856432
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:19898",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 341,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-19898-A-41.wav",
+    "audio_sha256": "02afa3102978b5fb16f9c6237d90231abb74318873309600f01caf4776746944",
+    "source_category": "chainsaw",
+    "name": "Chainsaw",
+    "truth": 1,
+    "scores": [
+      0.3520667850971222,
+      0.3522317111492157,
+      0.2482638955116272,
+      0.3417222797870636,
+      0.27734375
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8",
+      "extended_qat_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:24524",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 280,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-24524-A-19.wav",
+    "audio_sha256": "a0a8af38dc93186bdaef63b0eff44853604d4c2ba8a2f329109c784a8fab3f67",
+    "source_category": "thunderstorm",
+    "name": "Thunderstorm",
+    "truth": 1,
+    "scores": [
+      0.2306705117225647,
+      0.23129312694072723,
+      0.0397135429084301,
+      0.2291649729013443,
+      0.2417534738779068
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:32373",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 419,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-32373-A-35.wav",
+    "audio_sha256": "b80e92b0c3b019a593601686fb2475e51294dfd9b1a36a1f34ce4e5edd9d5b0a",
+    "source_category": "washing_machine",
+    "name": "Drill",
+    "truth": 1,
+    "scores": [
+      0.0013401630567386746,
+      0.0013403435004875064,
+      0.01888020895421505,
+      0.0014546712627634406,
+      0.0067274305038154125
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:34497",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 107,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-34497-A-14.wav",
+    "audio_sha256": "fcb9f579a65a189a2b0e35a38c6711eaad931aa208c8c43de0bf3ba15cf8380f",
+    "source_category": "chirping_birds",
+    "name": "Bird vocalization, bird call, bird song",
+    "truth": 1,
+    "scores": [
+      0.24132221937179565,
+      0.2412029653787613,
+      0.138671875,
+      0.2377743124961853,
+      0.2471788227558136
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:88409",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 0,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-88409-A-45.wav",
+    "audio_sha256": "84f8eda5915ab4587440decf8069b4b5413de7d9ffe9a92305ee31d32834b267",
+    "source_category": "train",
+    "name": "Speech",
+    "truth": 1,
+    "scores": [
+      0.3375529646873474,
+      0.33761563897132874,
+      0.2760416567325592,
+      0.3506706953048706,
+      0.1532118022441864
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8",
+      "extended_qat_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:88409",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 323,
+    "audio_path": "research/non_music_expansion_20261213/audio/1-88409-A-45.wav",
+    "audio_sha256": "84f8eda5915ab4587440decf8069b4b5413de7d9ffe9a92305ee31d32834b267",
+    "source_category": "train",
+    "name": "Train",
+    "truth": 1,
+    "scores": [
+      0.058693066239356995,
+      0.05857304856181145,
+      0.0577256940305233,
+      0.0549401193857193,
+      0.05078125
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:128465",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 302,
+    "audio_path": "research/non_music_expansion_20261213/audio/2-128465-A-43.wav",
+    "audio_sha256": "3ea14ee5f81618b2f7575597fd5ea84b81e9f6cad8be31925c8146e593c4223c",
+    "source_category": "car_horn",
+    "name": "Vehicle horn, car horn, honking",
+    "truth": 1,
+    "scores": [
+      0.04839840158820152,
+      0.04838769882917404,
+      0.0531684011220932,
+      0.0482737235724926,
+      0.1026475727558136
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:66637",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 20,
+    "audio_path": "research/non_music_expansion_20261213/audio/2-66637-A-20.wav",
+    "audio_sha256": "7956582f54756ada936b22c5d2e810d7237ddc95897a1557a59417e3b1be0f99",
+    "source_category": "crying_baby",
+    "name": "Baby cry, infant cry",
+    "truth": 1,
+    "scores": [
+      0.3271869719028473,
+      0.32700544595718384,
+      0.1666666716337204,
+      0.3197021484375,
+      0.4921875
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:78381",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 196,
+    "audio_path": "research/non_music_expansion_20261213/audio/2-78381-A-46.wav",
+    "audio_sha256": "8b402796ab92ed28495b1f9f93c22db4c916cc40fa1459e1376078acf8f1bd43",
+    "source_category": "church_bells",
+    "name": "Church bell",
+    "truth": 1,
+    "scores": [
+      0.09430018067359924,
+      0.09432598948478699,
+      0.0579427070915699,
+      0.0822279155254364,
+      0.224609375
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:154758",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 337,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-154758-A-44.wav",
+    "audio_sha256": "ac4c00e6505ba0b7ce87bdc32580881e11d401d97d3d0a995a74933fa71983ba",
+    "source_category": "engine",
+    "name": "Engine",
+    "truth": 1,
+    "scores": [
+      0.45955678820610046,
+      0.45934730768203735,
+      0.0874565988779068,
+      0.4537302553653717,
+      0.3891059160232544
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:158056",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 485,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-158056-A-31.wav",
+    "audio_sha256": "7e304e8eb910c86f54b749b0421072070eefef7b9b53ccd191b8cbba081ea3a4",
+    "source_category": "mouse_click",
+    "name": "Clicking",
+    "truth": 1,
+    "scores": [
+      0.04442067816853523,
+      0.044219180941581726,
+      0.0184461809694767,
+      0.0449557825922966,
+      0.0225694440305233
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:172881",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 426,
+    "audio_path": "research/non_music_expansion_20261213/audio/3-172881-A-48.wav",
+    "audio_sha256": "28df9b3d7cf31985dbabae39d09e84e6f427ab7f4c3b012d185e5336effe786e",
+    "source_category": "fireworks",
+    "name": "Fireworks",
+    "truth": 1,
+    "scores": [
+      0.594970703125,
+      0.5946935415267944,
+      0.2265625,
+      0.5994754433631897,
+      0.5609809160232544
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:191297",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 38,
+    "audio_path": "research/non_music_expansion_20261213/audio/4-191297-A-28.wav",
+    "audio_sha256": "7d7605c2337f8f5221fbc9e57850593178ff0de483ccf74c9d69613c997a8ae4",
+    "source_category": "snoring",
+    "name": "Snoring",
+    "truth": 1,
+    "scores": [
+      0.6242193579673767,
+      0.6241661310195923,
+      0.2061631977558136,
+      0.6273210048675537,
+      0.828125
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": false,
+    "additional_formats": [
+      "extended_int8"
+    ],
+    "wrong": [
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:189212",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 292,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-189212-A-12.wav",
+    "audio_sha256": "bd9983a6e739ea7df03c9363b17834a71ba0b74cbb59d8766d48ccb0fedd2138",
+    "source_category": "crackling_fire",
+    "name": "Fire",
+    "truth": 1,
+    "scores": [
+      0.11874529719352722,
+      0.11886898428201675,
+      0.1577690988779068,
+      0.1183234304189682,
+      0.1655815988779068
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:194899",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 85,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-194899-A-3.wav",
+    "audio_sha256": "5250b8ec60b7dec29eac9d8ea2edddf111405741bceb6a0efd43d85096421164",
+    "source_category": "cow",
+    "name": "Cattle, bovinae",
+    "truth": 1,
+    "scores": [
+      0.18318858742713928,
+      0.18358439207077026,
+      0.1640625,
+      0.1938323974609375,
+      0.2799479067325592
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:219342",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 402,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-219342-A-38.wav",
+    "audio_sha256": "08c0a65319a5bf24b1fe37bb3ed9dcbf3f384f6185f292d8fc8a532c37b6336b",
+    "source_category": "clock_tick",
+    "name": "Tick-tock",
+    "truth": 1,
+    "scores": [
+      0.02088751085102558,
+      0.02078140527009964,
+      0.01128472201526165,
+      0.0206875279545784,
+      0.1566840261220932
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:238938",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 369,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-238938-A-27.wav",
+    "audio_sha256": "8b76e759d70cf8be8a438902179f14eb929aed85d12138c8fc378f243289c227",
+    "source_category": "brushing_teeth",
+    "name": "Toothbrush",
+    "truth": 1,
+    "scores": [
+      0.032528106123209,
+      0.03202749416232109,
+      0.068359375,
+      0.0334540456533432,
+      0.2764756977558136
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "esc50:249748",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "index": 38,
+    "audio_path": "research/non_music_expansion_20261213/audio/5-249748-A-28.wav",
+    "audio_sha256": "36db66093d7563321eb509659e09d60d99f7711111dd7491421e21b07775a906",
+    "source_category": "snoring",
+    "name": "Snoring",
+    "truth": 1,
+    "scores": [
+      0.22328469157218933,
+      0.22359974682331085,
+      0.2092013955116272,
+      0.2223680317401886,
+      0.1881510466337204
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:000087",
+    "split": "validation",
+    "dataset": "RealDESED",
+    "index": 48,
+    "audio_path": "research/non_music_expansion_20261213/audio/000087.wav",
+    "audio_sha256": "35998631aeb786212285e2f8f3e3395504b5698a7475923465bc1ba528671fc9",
+    "source_category": "domestic",
+    "name": "Walk, footsteps",
+    "truth": 1,
+    "scores": [
+      0.008212468586862087,
+      0.008246531710028648,
+      0.010664062574505806,
+      0.007883911021053791,
+      0.051249999552965164
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:001747",
+    "split": "validation",
+    "dataset": "RealDESED",
+    "index": 282,
+    "audio_path": "research/non_music_expansion_20261213/audio/001747.wav",
+    "audio_sha256": "ce6129702317c5fc131489f50f581b7277e286479848249d07698266d7973e1e",
+    "source_category": "domestic",
+    "name": "Water",
+    "truth": 1,
+    "scores": [
+      0.08236871659755707,
+      0.08240208774805069,
+      0.05418113246560097,
+      0.08030418306589127,
+      0.0972222238779068
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:001747",
+    "split": "validation",
+    "dataset": "RealDESED",
+    "index": 348,
+    "audio_path": "research/non_music_expansion_20261213/audio/001747.wav",
+    "audio_sha256": "ce6129702317c5fc131489f50f581b7277e286479848249d07698266d7973e1e",
+    "source_category": "domestic",
+    "name": "Door",
+    "truth": 1,
+    "scores": [
+      0.03179793804883957,
+      0.031737107783555984,
+      0.047164350748062134,
+      0.030541880056262016,
+      0.054108794778585434
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  },
+  {
+    "record_id": "realdesed:001747",
+    "split": "validation",
+    "dataset": "RealDESED",
+    "index": 368,
+    "audio_path": "research/non_music_expansion_20261213/audio/001747.wav",
+    "audio_sha256": "ce6129702317c5fc131489f50f581b7277e286479848249d07698266d7973e1e",
+    "source_category": "domestic",
+    "name": "Toilet flush",
+    "truth": 1,
+    "scores": [
+      0.09923339635133743,
+      0.0993160605430603,
+      0.015986690297722816,
+      0.09706511348485947,
+      0.11378761380910873
+    ],
+    "error_type": "Confirmed Positive below fixed threshold",
+    "fp32_existing": true,
+    "additional_formats": [],
+    "wrong": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "annotation_scope": "Explicit human-reviewed pair"
+  }
+]

@@ -1,0 +1,255 @@
+{
+  "version": "extended-independent-baseline/v1",
+  "initial_head": "1481f9e6d1d1ba5a5ec5e1351a07ab31ecc7a0c6",
+  "models": [
+    "extended_fp32",
+    "extended_fp16",
+    "extended_int8",
+    "extended_int16x8",
+    "extended_qat_int8"
+  ],
+  "splits": [
+    "development",
+    "validation"
+  ],
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "sample_rate": 16000,
+  "mel_shape": [
+    96,
+    64
+  ],
+  "internal_patch_hop": 48,
+  "preprocessing": "Call production patches separately on each native-rate .975s window; identical features for five models; no mel cache",
+  "window_policy": "Complete native-rate windows at .5s; short clips zero padded by production patches; trailing incomplete tail omitted",
+  "clip_aggregation": "Arithmetic mean of production window scores; each window uses adapter patch mean",
+  "threshold": 0.3,
+  "threshold_origin": "Existing Extended LiveThresholdPolicy general-class default; no threshold fitting",
+  "unknown": 0,
+  "positive": 1,
+  "negative": -1,
+  "source": "Audit eligible pairs, with human decisions overlaid only in review_scope",
+  "human": "Only 118 explicit reviewed pairs; 5 Unknown excluded; inherited labels outside scope excluded",
+  "fma": "Separate FMA and non-FMA strata; no pooled headline",
+  "ranking": "All 522 outputs; exact positive index, no hierarchy expansion; stable index tie break",
+  "binary": "Precision/F1/AP only per class with both Positive and Negative; pooled micro over those eligible classes only",
+  "bootstrap": {
+    "seed": 20261213,
+    "replicates": 2000,
+    "unit": "Connected groups of all group_keys, related_group, parent_recording_id",
+    "minimum_groups": 10,
+    "interval": "percentile 95%; paired record weights across formats"
+  },
+  "event": "Positive interval localization: fraction overlapping production windows with class score >= .3; no invented negatives; no onset/offset F1",
+  "event_exclusions": [
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 301,
+      "start": 9.955146,
+      "end": 16.031747,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "car"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 15.181917,
+      "end": 31.520369,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 33.852608,
+      "end": 43.616064,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 48,
+      "start": 48.670313,
+      "end": 66.995961,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people walking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 55.264479,
+      "end": 56.050412,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 64.91931,
+      "end": 68.542267,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 78.292943,
+      "end": 79.737014,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 48,
+      "start": 95.966842,
+      "end": 100.394901,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people walking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 301,
+      "start": 99.596189,
+      "end": 115.020914,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "car"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 109.481048,
+      "end": 110.720649,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 112.771742,
+      "end": 113.64074,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 301,
+      "start": 115.985759,
+      "end": 121.512845,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "car"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 120.35631,
+      "end": 136.011065,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 301,
+      "start": 134.394472,
+      "end": 137.001468,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "car"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 301,
+      "start": 135.28264,
+      "end": 151.991695,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "car"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 142.745805,
+      "end": 152.522039,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 301,
+      "start": 144.055692,
+      "end": 156.215283,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "car"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "start": 154.547573,
+      "end": 156.215283,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 48,
+      "start": 155.44213,
+      "end": 156.036372,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people walking"
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "index": 0,
+      "start": 58.005821,
+      "end": 59.501673,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "index": 0,
+      "start": 106.434034,
+      "end": 110.173664,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "index": 0,
+      "start": 227.598055,
+      "end": 232.418023,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "index": 0,
+      "start": 242.972091,
+      "end": 245.485954,
+      "state": "Positive",
+      "provenance": "TUT published human strong annotation",
+      "source_label": "people speaking"
+    }
+  ],
+  "latency": "Two threads; builtin CPU without default delegates; 3 warmups; per-window wall clock infer includes quantization; preprocessing shared; decode excluded",
+  "final_holdout_accessed": false
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "model_id": "models:candidate-live-activation_bounded:yamnet-google-verified-int8",
+    "path": "models/candidate-live-activation_bounded/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-live-cle_bounded:yamnet-google-verified-int8",
+    "path": "models/candidate-live-cle_bounded/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-live-convhead_activation_bounded:yamnet-google-verified-int8",
+    "path": "models/candidate-live-convhead_activation_bounded/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-live-convhead_real_bounded:yamnet-google-verified-int8",
+    "path": "models/candidate-live-convhead_real_bounded/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-live-real_bounded:yamnet-google-verified-int8",
+    "path": "models/candidate-live-real_bounded/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-live-real_raw:yamnet-google-verified-int8",
+    "path": "models/candidate-live-real_raw/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-bias:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-bias/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-caps:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-caps/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-cle:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-cle/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-legacy:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-legacy/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-smooth:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-smooth/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-smooth-stable:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-smooth-stable/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-smoothwide:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-smoothwide/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:candidate-real-ptq-v3:yamnet-google-verified-int8",
+    "path": "models/candidate-real-ptq-v3/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "efficientat",
+    "path": "models/mn04_as_mAP_432.pt",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:yamnet-google-verified-int8",
+    "path": "models/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "improved",
+    "path": "models/yamnet-live-improved-int8/yamnet-google-verified-int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "fp32",
+    "path": "models/yamnet-reference.h5",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "models:yamnet",
+    "path": "models/yamnet.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "research:drone_only_v3:runs:public-20261212:candidates:C-0.01:yamnet_extended_fp32",
+    "path": "research/drone_only_v3/runs/public-20261212/candidates/C-0.01/yamnet_extended_fp32.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "research:drone_only_v3:runs:public-20261212:candidates:C-0.01:yamnet_extended_int8",
+    "path": "research/drone_only_v3/runs/public-20261212/candidates/C-0.01/yamnet_extended_int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "research:drone_only_v3:runs:public-20261212:candidates:C-0.1:yamnet_extended_fp32",
+    "path": "research/drone_only_v3/runs/public-20261212/candidates/C-0.1/yamnet_extended_fp32.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "research:drone_only_v3:runs:public-20261212:candidates:C-0.1:yamnet_extended_int8",
+    "path": "research/drone_only_v3/runs/public-20261212/candidates/C-0.1/yamnet_extended_int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "research:drone_only_v3:runs:public-20261212:candidates:C-1:yamnet_extended_fp32",
+    "path": "research/drone_only_v3/runs/public-20261212/candidates/C-1/yamnet_extended_fp32.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "research:drone_only_v3:runs:public-20261212:candidates:C-1:yamnet_extended_int8",
+    "path": "research/drone_only_v3/runs/public-20261212/candidates/C-1/yamnet_extended_int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "extended_fp32",
+    "path": "research/yamnet_extended/models/yamnet_extended_fp32.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "extended_int8",
+    "path": "research/yamnet_extended/models/yamnet_extended_int8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "extended_fp16",
+    "path": "research/extended_formats_20261212/runs/extended-04/Extended-FP16.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "extended_int16x8",
+    "path": "research/extended_formats_20261212/runs/extended-04/Extended-INT16x8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  },
+  {
+    "model_id": "extended_qat_int8",
+    "path": "research/extended_formats_20261212/runs/extended-04/Extended-QAT-trained-INT8.tflite",
+    "exists": true,
+    "sha256_valid": true
+  }
+]

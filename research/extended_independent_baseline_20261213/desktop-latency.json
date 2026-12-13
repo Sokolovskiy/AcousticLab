@@ -1,0 +1,192 @@
+[
+  {
+    "split": "development",
+    "model": "extended_fp32",
+    "preprocessing": {
+      "n": 36828,
+      "median_ms": 4.979999997885898,
+      "p95_ms": 7.286464991921093
+    },
+    "inference": {
+      "n": 36828,
+      "median_ms": 31.74695000052452,
+      "p95_ms": 62.32565000245815
+    },
+    "end_to_end": {
+      "n": 36828,
+      "median_ms": 37.126800016267225,
+      "p95_ms": 68.14652500906959
+    }
+  },
+  {
+    "split": "development",
+    "model": "extended_fp16",
+    "preprocessing": {
+      "n": 36828,
+      "median_ms": 4.979999997885898,
+      "p95_ms": 7.286464991921093
+    },
+    "inference": {
+      "n": 36828,
+      "median_ms": 30.842499996651895,
+      "p95_ms": 60.405800002627075
+    },
+    "end_to_end": {
+      "n": 36828,
+      "median_ms": 36.15754998463672,
+      "p95_ms": 66.19106001016917
+    }
+  },
+  {
+    "split": "development",
+    "model": "extended_int8",
+    "preprocessing": {
+      "n": 36828,
+      "median_ms": 4.979999997885898,
+      "p95_ms": 7.286464991921093
+    },
+    "inference": {
+      "n": 36828,
+      "median_ms": 40.30659999989439,
+      "p95_ms": 78.94122501602396
+    },
+    "end_to_end": {
+      "n": 36828,
+      "median_ms": 45.63619999680668,
+      "p95_ms": 84.70249998790678
+    }
+  },
+  {
+    "split": "development",
+    "model": "extended_int16x8",
+    "preprocessing": {
+      "n": 36828,
+      "median_ms": 4.979999997885898,
+      "p95_ms": 7.286464991921093
+    },
+    "inference": {
+      "n": 36828,
+      "median_ms": 189.42360000801273,
+      "p95_ms": 226.15704999916488
+    },
+    "end_to_end": {
+      "n": 36828,
+      "median_ms": 194.99459999497049,
+      "p95_ms": 231.98050500650427
+    }
+  },
+  {
+    "split": "development",
+    "model": "extended_qat_int8",
+    "preprocessing": {
+      "n": 36828,
+      "median_ms": 4.979999997885898,
+      "p95_ms": 7.286464991921093
+    },
+    "inference": {
+      "n": 36828,
+      "median_ms": 38.897849997738376,
+      "p95_ms": 76.95430500170914
+    },
+    "end_to_end": {
+      "n": 36828,
+      "median_ms": 44.35949996695854,
+      "p95_ms": 82.66583498188993
+    }
+  },
+  {
+    "split": "validation",
+    "model": "extended_fp32",
+    "preprocessing": {
+      "n": 5222,
+      "median_ms": 5.107450007926673,
+      "p95_ms": 7.353344996226951
+    },
+    "inference": {
+      "n": 5222,
+      "median_ms": 31.20104999106843,
+      "p95_ms": 63.56766999087994
+    },
+    "end_to_end": {
+      "n": 5222,
+      "median_ms": 36.598000006051734,
+      "p95_ms": 69.48680498608154
+    }
+  },
+  {
+    "split": "validation",
+    "model": "extended_fp16",
+    "preprocessing": {
+      "n": 5222,
+      "median_ms": 5.107450007926673,
+      "p95_ms": 7.353344996226951
+    },
+    "inference": {
+      "n": 5222,
+      "median_ms": 30.926799998269416,
+      "p95_ms": 61.84078998921905
+    },
+    "end_to_end": {
+      "n": 5222,
+      "median_ms": 36.32920001109596,
+      "p95_ms": 67.45692497788696
+    }
+  },
+  {
+    "split": "validation",
+    "model": "extended_int8",
+    "preprocessing": {
+      "n": 5222,
+      "median_ms": 5.107450007926673,
+      "p95_ms": 7.353344996226951
+    },
+    "inference": {
+      "n": 5222,
+      "median_ms": 43.39875001460314,
+      "p95_ms": 90.33220999845071
+    },
+    "end_to_end": {
+      "n": 5222,
+      "median_ms": 48.62370000046212,
+      "p95_ms": 96.19501999113707
+    }
+  },
+  {
+    "split": "validation",
+    "model": "extended_int16x8",
+    "preprocessing": {
+      "n": 5222,
+      "median_ms": 5.107450007926673,
+      "p95_ms": 7.353344996226951
+    },
+    "inference": {
+      "n": 5222,
+      "median_ms": 196.0605000058422,
+      "p95_ms": 248.61830502341036
+    },
+    "end_to_end": {
+      "n": 5222,
+      "median_ms": 201.51859997713473,
+      "p95_ms": 254.59351998288184
+    }
+  },
+  {
+    "split": "validation",
+    "model": "extended_qat_int8",
+    "preprocessing": {
+      "n": 5222,
+      "median_ms": 5.107450007926673,
+      "p95_ms": 7.353344996226951
+    },
+    "inference": {
+      "n": 5222,
+      "median_ms": 38.37705000478309,
+      "p95_ms": 75.7948699843837
+    },
+    "end_to_end": {
+      "n": 5222,
+      "median_ms": 44.047300005331635,
+      "p95_ms": 81.75089999422198
+    }
+  }
+]

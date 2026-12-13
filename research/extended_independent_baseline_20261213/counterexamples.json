@@ -1,0 +1,4358 @@
+[
+  {
+    "record_id": "esc50:12654",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-12654-A-15.wav",
+    "audio_sha256": "d2dd3a33d3187b9b643a345e768c4286a12a36fc23a3a2c2aaa525d1ce6e8658",
+    "source_category": "water_drops",
+    "human_positive": [
+      442
+    ],
+    "human_negative": [],
+    "top1": [
+      494,
+      494,
+      494,
+      494,
+      494
+    ],
+    "top5": [
+      [
+        494,
+        521,
+        401,
+        488,
+        442
+      ],
+      [
+        494,
+        521,
+        401,
+        488,
+        442
+      ],
+      [
+        494,
+        521,
+        436,
+        401,
+        435
+      ],
+      [
+        494,
+        521,
+        401,
+        488,
+        400
+      ],
+      [
+        494,
+        521,
+        401,
+        442,
+        400
+      ]
+    ],
+    "top1_scores": [
+      0.5610760450363159,
+      0.5611584186553955,
+      0.4618055522441864,
+      0.5593024492263794,
+      0.5499131679534912
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:17970",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-17970-A-4.wav",
+    "audio_sha256": "3ef1243cfebc5a6d45e8395c505349a1b3cfd5d97ad48ed4dcc68d3b0240e296",
+    "source_category": "frog",
+    "human_positive": [
+      127
+    ],
+    "human_negative": [],
+    "top1": [
+      67,
+      67,
+      521,
+      67,
+      67
+    ],
+    "top5": [
+      [
+        67,
+        127,
+        103,
+        521,
+        128
+      ],
+      [
+        67,
+        127,
+        103,
+        521,
+        128
+      ],
+      [
+        521,
+        67,
+        127,
+        103,
+        81
+      ],
+      [
+        67,
+        127,
+        103,
+        521,
+        128
+      ],
+      [
+        67,
+        127,
+        103,
+        521,
+        128
+      ]
+    ],
+    "top1_scores": [
+      0.47519609332084656,
+      0.47475969791412354,
+      0.2758246660232544,
+      0.4746941328048706,
+      0.6516926884651184
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:40967",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-40967-A-28.wav",
+    "audio_sha256": "7e6a1cf20a1718876d267682930de4478199ef5cf6e790a5eab4d2dbda8b8c0f",
+    "source_category": "snoring",
+    "human_positive": [
+      38
+    ],
+    "human_negative": [],
+    "top1": [
+      36,
+      36,
+      36,
+      36,
+      36
+    ],
+    "top5": [
+      [
+        36,
+        38,
+        521,
+        41,
+        494
+      ],
+      [
+        36,
+        38,
+        521,
+        41,
+        494
+      ],
+      [
+        36,
+        41,
+        38,
+        521,
+        39
+      ],
+      [
+        36,
+        38,
+        521,
+        41,
+        494
+      ],
+      [
+        36,
+        38,
+        521,
+        494,
+        41
+      ]
+    ],
+    "top1_scores": [
+      0.5823730826377869,
+      0.5823952555656433,
+      0.5208333134651184,
+      0.5736846923828125,
+      0.6336805820465088
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:48298",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-48298-A-46.wav",
+    "audio_sha256": "da6a7b9e762834c586b6e4e273754a3255f9910b781cd4c29997df7aa7ecc9a6",
+    "source_category": "church_bells",
+    "human_positive": [
+      196
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        195,
+        196,
+        132,
+        202
+      ],
+      [
+        521,
+        195,
+        196,
+        132,
+        202
+      ],
+      [
+        521,
+        132,
+        195,
+        196,
+        173
+      ],
+      [
+        521,
+        195,
+        196,
+        132,
+        202
+      ],
+      [
+        521,
+        195,
+        196,
+        202,
+        132
+      ]
+    ],
+    "top1_scores": [
+      0.6175715923309326,
+      0.6174128651618958,
+      0.6723090410232544,
+      0.6153140664100647,
+      0.5870225429534912
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:51035",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-51035-A-16.wav",
+    "audio_sha256": "d8b851e1a4210e2a8ef92ce603b4dabe12743a51318a59d3b1d393e856de12b0",
+    "source_category": "wind",
+    "human_positive": [
+      277
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        277,
+        288,
+        279,
+        289
+      ],
+      [
+        521,
+        277,
+        288,
+        279,
+        289
+      ],
+      [
+        521,
+        277,
+        279,
+        278,
+        288
+      ],
+      [
+        521,
+        277,
+        288,
+        279,
+        289
+      ],
+      [
+        521,
+        277,
+        288,
+        289,
+        279
+      ]
+    ],
+    "top1_scores": [
+      0.6000792384147644,
+      0.6001304984092712,
+      0.6243489384651184,
+      0.5957573652267456,
+      0.6011284589767456
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:7456",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-7456-A-13.wav",
+    "audio_sha256": "e0d183004905b786e6e5e48aa9b6e0aa7630b4b4dfbaeae5da900c041b5e7408",
+    "source_category": "crickets",
+    "human_positive": [
+      122
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        294,
+        277,
+        79,
+        282
+      ],
+      [
+        521,
+        294,
+        277,
+        79,
+        282
+      ],
+      [
+        521,
+        406,
+        398,
+        277,
+        481
+      ],
+      [
+        521,
+        294,
+        277,
+        79,
+        282
+      ],
+      [
+        521,
+        438,
+        447,
+        79,
+        282
+      ]
+    ],
+    "top1_scores": [
+      0.8187426328659058,
+      0.8190771341323853,
+      0.7374131679534912,
+      0.8182101845741272,
+      0.8606770634651184
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:91359",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-91359-A-11.wav",
+    "audio_sha256": "dc68614d5082a595bce514b13304d91451cc6d570dddfb84a9283e5d77fc3148",
+    "source_category": "sea_waves",
+    "human_positive": [
+      289
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        294,
+        282,
+        321,
+        291
+      ],
+      [
+        521,
+        294,
+        282,
+        321,
+        291
+      ],
+      [
+        521,
+        294,
+        282,
+        291,
+        288
+      ],
+      [
+        521,
+        294,
+        282,
+        321,
+        300
+      ],
+      [
+        521,
+        294,
+        282,
+        289,
+        288
+      ]
+    ],
+    "top1_scores": [
+      0.5142858028411865,
+      0.514354944229126,
+      0.6315104365348816,
+      0.5115593671798706,
+      0.5748698115348816
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:108761",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-108761-A-14.wav",
+    "audio_sha256": "e8ae4ed6faea0630e7c7f555a73c9dda5e67e37f108b26f8e15d4275dfd53d0c",
+    "source_category": "chirping_birds",
+    "human_positive": [
+      107
+    ],
+    "human_negative": [],
+    "top1": [
+      67,
+      67,
+      521,
+      67,
+      521
+    ],
+    "top5": [
+      [
+        67,
+        521,
+        103,
+        106,
+        107
+      ],
+      [
+        67,
+        521,
+        103,
+        106,
+        107
+      ],
+      [
+        521,
+        67,
+        103,
+        106,
+        504
+      ],
+      [
+        67,
+        521,
+        103,
+        106,
+        107
+      ],
+      [
+        521,
+        67,
+        103,
+        106,
+        107
+      ]
+    ],
+    "top1_scores": [
+      0.37606003880500793,
+      0.37603428959846497,
+      0.4437934160232544,
+      0.3812815248966217,
+      0.3411458432674408
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:109374",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-109374-A-16.wav",
+    "audio_sha256": "a4aaa0c3473b7db30a3738ad432299d2360d2236bb5816c9c5cf1f0fa855f52d",
+    "source_category": "wind",
+    "human_positive": [
+      277
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        294,
+        301,
+        300,
+        308
+      ],
+      [
+        521,
+        294,
+        301,
+        300,
+        308
+      ],
+      [
+        521,
+        294,
+        301,
+        300,
+        67
+      ],
+      [
+        521,
+        294,
+        301,
+        300,
+        308
+      ],
+      [
+        521,
+        67,
+        294,
+        103,
+        300
+      ]
+    ],
+    "top1_scores": [
+      0.46162843704223633,
+      0.4616229832172394,
+      0.47265625,
+      0.4720357358455658,
+      0.556640625
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:39443",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-39443-A-19.wav",
+    "audio_sha256": "68d84d52cfdfe5ce0d9183074fbe068f27d46a1b817cf4b942fd43f1aa986444",
+    "source_category": "thunderstorm",
+    "human_positive": [
+      280
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        280,
+        277,
+        281,
+        429
+      ],
+      [
+        521,
+        280,
+        277,
+        281,
+        429
+      ],
+      [
+        521,
+        429,
+        420,
+        277,
+        428
+      ],
+      [
+        521,
+        280,
+        281,
+        277,
+        279
+      ],
+      [
+        521,
+        280,
+        281,
+        494,
+        277
+      ]
+    ],
+    "top1_scores": [
+      0.3374304175376892,
+      0.3377278447151184,
+      0.4576822817325592,
+      0.3491142988204956,
+      0.353515625
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:59565",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-59565-A-46.wav",
+    "audio_sha256": "c592d9af027fb1e53d98bcb330f013854a498ab6953b0528d3606718a3a27a8e",
+    "source_category": "church_bells",
+    "human_positive": [
+      196
+    ],
+    "human_negative": [],
+    "top1": [
+      195,
+      195,
+      195,
+      195,
+      195
+    ],
+    "top5": [
+      [
+        195,
+        521,
+        196,
+        133,
+        132
+      ],
+      [
+        195,
+        521,
+        196,
+        133,
+        132
+      ],
+      [
+        195,
+        521,
+        196,
+        349,
+        133
+      ],
+      [
+        195,
+        521,
+        196,
+        133,
+        132
+      ],
+      [
+        195,
+        521,
+        196,
+        133,
+        132
+      ]
+    ],
+    "top1_scores": [
+      0.931672215461731,
+      0.9319130778312683,
+      0.7808159589767456,
+      0.9351704716682434,
+      0.8680555820465088
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:60794",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-60794-A-26.wav",
+    "audio_sha256": "4e108347a69a7e5079b18a08626bbc7e5cd7f26896535e62f3c883b131b24d09",
+    "source_category": "laughing",
+    "human_positive": [
+      13
+    ],
+    "human_negative": [],
+    "top1": [
+      0,
+      0,
+      521,
+      0,
+      521
+    ],
+    "top5": [
+      [
+        0,
+        521,
+        13,
+        16,
+        18
+      ],
+      [
+        0,
+        521,
+        13,
+        16,
+        18
+      ],
+      [
+        521,
+        0,
+        13,
+        16,
+        18
+      ],
+      [
+        0,
+        521,
+        13,
+        16,
+        18
+      ],
+      [
+        521,
+        13,
+        0,
+        16,
+        18
+      ]
+    ],
+    "top1_scores": [
+      0.7210366725921631,
+      0.7208930850028992,
+      0.5340712070465088,
+      0.7002597451210022,
+      0.4348958432674408
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:103051",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-103051-A-19.wav",
+    "audio_sha256": "527de954dc9d28a742146db130fbb8143a446cf88a487c2d43cd0ef22bbd3a3b",
+    "source_category": "thunderstorm",
+    "human_positive": [
+      280
+    ],
+    "human_negative": [],
+    "top1": [
+      280,
+      280,
+      521,
+      280,
+      280
+    ],
+    "top5": [
+      [
+        280,
+        281,
+        521,
+        494,
+        429
+      ],
+      [
+        280,
+        281,
+        521,
+        494,
+        429
+      ],
+      [
+        521,
+        494,
+        420,
+        429,
+        453
+      ],
+      [
+        280,
+        281,
+        521,
+        494,
+        429
+      ],
+      [
+        280,
+        494,
+        281,
+        521,
+        429
+      ]
+    ],
+    "top1_scores": [
+      0.29309403896331787,
+      0.2929350435733795,
+      0.4663628339767456,
+      0.2813619077205658,
+      0.2866753339767456
+    ],
+    "top1_positive_hit": [
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "fp32_existing_miss": false,
+    "additional_format_misses": [
+      "extended_int8"
+    ],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:143929",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-143929-A-10.wav",
+    "audio_sha256": "5510934acbb493aee8e975d5b1c1b34b1a39ef0b870e6091778909995fef9004",
+    "source_category": "rain",
+    "human_positive": [
+      283
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        283,
+        285,
+        282,
+        294
+      ],
+      [
+        521,
+        283,
+        285,
+        282,
+        294
+      ],
+      [
+        521,
+        283,
+        282,
+        285,
+        294
+      ],
+      [
+        521,
+        283,
+        285,
+        282,
+        294
+      ],
+      [
+        521,
+        283,
+        282,
+        285,
+        280
+      ]
+    ],
+    "top1_scores": [
+      0.45359113812446594,
+      0.4535435140132904,
+      0.6662326455116272,
+      0.4441291093826294,
+      0.4333767294883728
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:149465",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-149465-A-22.wav",
+    "audio_sha256": "ee4fb4e272d455fba80256516334d4842a3d3206f3653fd5e3f37c42e1372bf1",
+    "source_category": "clapping",
+    "human_positive": [
+      58
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        0,
+        62,
+        58,
+        56
+      ],
+      [
+        521,
+        0,
+        62,
+        58,
+        56
+      ],
+      [
+        521,
+        348,
+        0,
+        462,
+        56
+      ],
+      [
+        521,
+        0,
+        62,
+        58,
+        56
+      ],
+      [
+        521,
+        58,
+        62,
+        56,
+        501
+      ]
+    ],
+    "top1_scores": [
+      0.3823172450065613,
+      0.38259297609329224,
+      0.3958333432674408,
+      0.3949364423751831,
+      0.4542100727558136
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:155584",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-155584-A-14.wav",
+    "audio_sha256": "f806bf97ee343fdec1eb56fa9347e3ea9a48143282f4b2f8753beb2717ad69ae",
+    "source_category": "chirping_birds",
+    "human_positive": [
+      107
+    ],
+    "human_negative": [],
+    "top1": [
+      67,
+      67,
+      67,
+      67,
+      67
+    ],
+    "top5": [
+      [
+        67,
+        106,
+        103,
+        521,
+        107
+      ],
+      [
+        67,
+        106,
+        103,
+        521,
+        107
+      ],
+      [
+        67,
+        521,
+        504,
+        103,
+        106
+      ],
+      [
+        67,
+        106,
+        103,
+        521,
+        107
+      ],
+      [
+        67,
+        103,
+        106,
+        508,
+        107
+      ]
+    ],
+    "top1_scores": [
+      0.5944302082061768,
+      0.5942189693450928,
+      0.3595920205116272,
+      0.5959709882736206,
+      0.5123698115348816
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:161500",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-161500-A-17.wav",
+    "audio_sha256": "784ac0b121a0e4cde47c7c146872b20d06744bcc28b85e5fc6ed97509f57f30c",
+    "source_category": "pouring_water",
+    "human_positive": [
+      443
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        282,
+        438,
+        446,
+        291
+      ],
+      [
+        521,
+        282,
+        438,
+        446,
+        291
+      ],
+      [
+        521,
+        282,
+        438,
+        291,
+        446
+      ],
+      [
+        521,
+        282,
+        438,
+        291,
+        446
+      ],
+      [
+        521,
+        282,
+        438,
+        291,
+        446
+      ]
+    ],
+    "top1_scores": [
+      0.4760468900203705,
+      0.47613826394081116,
+      0.5245225429534912,
+      0.4941728413105011,
+      0.6647135615348816
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:182025",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-182025-A-30.wav",
+    "audio_sha256": "183c8545811df752f9c9a0a4c13ba03c9385dd87a645f5b84cff00b28b84eece",
+    "source_category": "door_wood_knock",
+    "human_positive": [
+      353
+    ],
+    "human_negative": [],
+    "top1": [
+      494,
+      494,
+      494,
+      494,
+      494
+    ],
+    "top5": [
+      [
+        494,
+        521,
+        353,
+        348,
+        360
+      ],
+      [
+        494,
+        521,
+        353,
+        348,
+        360
+      ],
+      [
+        494,
+        521,
+        353,
+        348,
+        462
+      ],
+      [
+        494,
+        521,
+        353,
+        348,
+        431
+      ],
+      [
+        494,
+        353,
+        521,
+        348,
+        465
+      ]
+    ],
+    "top1_scores": [
+      0.5405210256576538,
+      0.5400412678718567,
+      0.4670138955116272,
+      0.5430976152420044,
+      0.6065537929534912
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:94355",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-94355-A-33.wav",
+    "audio_sha256": "085dadd17a2add607c3d86062a2e784fa8e5ff9f490d950130fcf526b6413e22",
+    "source_category": "door_wood_creaks",
+    "human_positive": [
+      480
+    ],
+    "human_negative": [],
+    "top1": [
+      494,
+      494,
+      521,
+      494,
+      521
+    ],
+    "top5": [
+      [
+        494,
+        521,
+        376,
+        92,
+        392
+      ],
+      [
+        494,
+        521,
+        376,
+        92,
+        392
+      ],
+      [
+        521,
+        494,
+        376,
+        92,
+        125
+      ],
+      [
+        494,
+        521,
+        376,
+        392,
+        92
+      ],
+      [
+        521,
+        494,
+        392,
+        376,
+        382
+      ]
+    ],
+    "top1_scores": [
+      0.38948360085487366,
+      0.38945886492729187,
+      0.4038628339767456,
+      0.3892398476600647,
+      0.4103732705116272
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:125072",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-125072-A-19.wav",
+    "audio_sha256": "5dabae26cf309348043fd04d95c829ea0944397d04b8db66108df28d8b27676e",
+    "source_category": "thunderstorm",
+    "human_positive": [
+      280
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        280,
+        420,
+        281,
+        424
+      ],
+      [
+        521,
+        280,
+        420,
+        281,
+        424
+      ],
+      [
+        521,
+        420,
+        428,
+        426,
+        429
+      ],
+      [
+        521,
+        280,
+        420,
+        281,
+        424
+      ],
+      [
+        521,
+        280,
+        281,
+        420,
+        452
+      ]
+    ],
+    "top1_scores": [
+      0.2659228444099426,
+      0.2663609981536865,
+      0.4470486044883728,
+      0.2618391215801239,
+      0.3441840410232544
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:149940",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-149940-A-5.wav",
+    "audio_sha256": "0973a174f1af1198b9325283bd0e045ff0632d2550c38c196d31f7078625a7c5",
+    "source_category": "cat",
+    "human_positive": [
+      76
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        67,
+        68,
+        76,
+        21
+      ],
+      [
+        521,
+        67,
+        68,
+        76,
+        21
+      ],
+      [
+        521,
+        67,
+        76,
+        68,
+        22
+      ],
+      [
+        521,
+        67,
+        68,
+        76,
+        21
+      ],
+      [
+        521,
+        67,
+        68,
+        76,
+        19
+      ]
+    ],
+    "top1_scores": [
+      0.44872698187828064,
+      0.44864898920059204,
+      0.4079861044883728,
+      0.4722069501876831,
+      0.3830295205116272
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:169508",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-169508-A-37.wav",
+    "audio_sha256": "1b78f0e61352c9d8d4c95987ba852cc3f9e84c3d6a4f3be7424e2704057570a2",
+    "source_category": "clock_alarm",
+    "human_positive": [
+      389
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        384,
+        383,
+        382,
+        389
+      ],
+      [
+        521,
+        384,
+        383,
+        382,
+        389
+      ],
+      [
+        521,
+        382,
+        383,
+        384,
+        389
+      ],
+      [
+        521,
+        384,
+        383,
+        382,
+        389
+      ],
+      [
+        521,
+        384,
+        383,
+        382,
+        389
+      ]
+    ],
+    "top1_scores": [
+      0.9480578303337097,
+      0.9482001066207886,
+      0.8604600429534912,
+      0.9479556679725647,
+      0.9576823115348816
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:183487",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-183487-A-1.wav",
+    "audio_sha256": "0cb40e860a07d9ef3843375df34033fcc7a655ffd01f1d693ae58f9ecfa0e1a3",
+    "source_category": "rooster",
+    "human_positive": [
+      94
+    ],
+    "human_negative": [],
+    "top1": [
+      494,
+      494,
+      494,
+      494,
+      494
+    ],
+    "top5": [
+      [
+        494,
+        67,
+        81,
+        93,
+        94
+      ],
+      [
+        494,
+        67,
+        81,
+        93,
+        94
+      ],
+      [
+        494,
+        67,
+        81,
+        93,
+        94
+      ],
+      [
+        494,
+        67,
+        81,
+        93,
+        94
+      ],
+      [
+        494,
+        67,
+        81,
+        93,
+        94
+      ]
+    ],
+    "top1_scores": [
+      0.5002385377883911,
+      0.5002396106719971,
+      0.4984809160232544,
+      0.5001932978630066,
+      0.498046875
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:184575",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-184575-A-0.wav",
+    "audio_sha256": "417a923837951edc374447528f1387b6bfb961a9605b165cfcb3d9d63735d179",
+    "source_category": "dog",
+    "human_positive": [
+      69
+    ],
+    "human_negative": [],
+    "top1": [
+      67,
+      67,
+      67,
+      67,
+      67
+    ],
+    "top5": [
+      [
+        67,
+        68,
+        69,
+        70,
+        73
+      ],
+      [
+        67,
+        68,
+        69,
+        70,
+        73
+      ],
+      [
+        67,
+        68,
+        69,
+        521,
+        70
+      ],
+      [
+        67,
+        68,
+        69,
+        70,
+        73
+      ],
+      [
+        67,
+        68,
+        69,
+        70,
+        73
+      ]
+    ],
+    "top1_scores": [
+      0.7349768877029419,
+      0.7349591851234436,
+      0.5269097089767456,
+      0.7388560175895691,
+      0.86328125
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:195805",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-195805-A-13.wav",
+    "audio_sha256": "e5d8b0efbdc1b7c828b6abae7376e7cc87c0212af4efde6378a8ab41fa420ef0",
+    "source_category": "crickets",
+    "human_positive": [
+      122
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        294,
+        130,
+        335,
+        129
+      ],
+      [
+        521,
+        294,
+        130,
+        335,
+        129
+      ],
+      [
+        521,
+        130,
+        399,
+        435,
+        398
+      ],
+      [
+        521,
+        294,
+        130,
+        335,
+        129
+      ],
+      [
+        521,
+        121,
+        398,
+        399,
+        103
+      ]
+    ],
+    "top1_scores": [
+      0.6189758777618408,
+      0.6192257404327393,
+      0.6655815839767456,
+      0.6288011074066162,
+      0.7146267294883728
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:250864",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-250864-A-8.wav",
+    "audio_sha256": "61588f6390e01538119eff6ca23c9c0c9ead0ea8dc77d07cfff1ab77ab078872",
+    "source_category": "sheep",
+    "human_positive": [
+      92
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        92,
+        91,
+        81,
+        67
+      ],
+      [
+        521,
+        92,
+        91,
+        81,
+        67
+      ],
+      [
+        521,
+        81,
+        92,
+        67,
+        91
+      ],
+      [
+        521,
+        92,
+        91,
+        81,
+        67
+      ],
+      [
+        521,
+        92,
+        91,
+        81,
+        67
+      ]
+    ],
+    "top1_scores": [
+      0.6188016533851624,
+      0.6189703345298767,
+      0.5640190839767456,
+      0.6250355839729309,
+      0.5032551884651184
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:171653",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-171653-A-41.wav",
+    "audio_sha256": "2fcbbc97d0ac376a8219ec709ee6d90ccfca3df7bcbd2abbbf9a60491cddbb5d",
+    "source_category": "chainsaw",
+    "human_positive": [
+      341
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        341,
+        338,
+        337,
+        412
+      ],
+      [
+        521,
+        341,
+        338,
+        337,
+        412
+      ],
+      [
+        521,
+        341,
+        338,
+        337,
+        412
+      ],
+      [
+        521,
+        341,
+        338,
+        337,
+        412
+      ],
+      [
+        521,
+        341,
+        338,
+        337,
+        418
+      ]
+    ],
+    "top1_scores": [
+      0.4877871870994568,
+      0.4878561198711395,
+      0.5106337070465088,
+      0.4844886064529419,
+      0.5700954794883728
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:188365",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-188365-A-36.wav",
+    "audio_sha256": "b18b10fd9ceb79b47445240e36b77651334a69fee351b9a47896f6cd0fd97ab8",
+    "source_category": "vacuum_cleaner",
+    "human_positive": [
+      371
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        290,
+        397,
+        396,
+        79
+      ],
+      [
+        521,
+        290,
+        397,
+        396,
+        79
+      ],
+      [
+        521,
+        290,
+        79,
+        397,
+        282
+      ],
+      [
+        521,
+        290,
+        397,
+        396,
+        79
+      ],
+      [
+        521,
+        397,
+        396,
+        290,
+        79
+      ]
+    ],
+    "top1_scores": [
+      0.9442517757415771,
+      0.9443438053131104,
+      0.8858506679534912,
+      0.9483456015586853,
+      0.9633246660232544
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:234923",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-234923-A-32.wav",
+    "audio_sha256": "074d29a97388008bb7ca266b786f1b22552fc7bcac5d901625640b925aa8a101",
+    "source_category": "keyboard_typing",
+    "human_positive": [
+      380
+    ],
+    "human_negative": [],
+    "top1": [
+      378,
+      378,
+      378,
+      378,
+      378
+    ],
+    "top5": [
+      [
+        378,
+        380,
+        379,
+        521,
+        373
+      ],
+      [
+        378,
+        380,
+        379,
+        521,
+        373
+      ],
+      [
+        378,
+        380,
+        521,
+        373,
+        130
+      ],
+      [
+        378,
+        380,
+        379,
+        521,
+        373
+      ],
+      [
+        378,
+        380,
+        379,
+        521,
+        498
+      ]
+    ],
+    "top1_scores": [
+      0.9269721508026123,
+      0.9268540143966675,
+      0.5243055820465088,
+      0.9243605136871338,
+      0.9884982705116272
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:235593",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-235593-A-23.wav",
+    "audio_sha256": "d85da2b010cdbc5c8e4502cabd8dfbdea5b5e3410ae2e18d17f151948e2dc484",
+    "source_category": "breathing",
+    "human_positive": [
+      36
+    ],
+    "human_negative": [],
+    "top1": [
+      39,
+      39,
+      39,
+      39,
+      39
+    ],
+    "top5": [
+      [
+        39,
+        521,
+        36,
+        23,
+        22
+      ],
+      [
+        39,
+        521,
+        36,
+        23,
+        22
+      ],
+      [
+        39,
+        521,
+        36,
+        41,
+        22
+      ],
+      [
+        39,
+        521,
+        36,
+        23,
+        22
+      ],
+      [
+        39,
+        36,
+        41,
+        521,
+        23
+      ]
+    ],
+    "top1_scores": [
+      0.33786603808403015,
+      0.33815914392471313,
+      0.5,
+      0.3415239155292511,
+      0.58203125
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:244459",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-244459-A-28.wav",
+    "audio_sha256": "3bc844f479881e827c85b1b4de631a7888d80b495e2026c79757ef6d89321b2a",
+    "source_category": "snoring",
+    "human_positive": [
+      38
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        36,
+        38,
+        494,
+        67
+      ],
+      [
+        521,
+        36,
+        38,
+        494,
+        67
+      ],
+      [
+        521,
+        36,
+        104,
+        67,
+        103
+      ],
+      [
+        521,
+        36,
+        38,
+        494,
+        67
+      ],
+      [
+        521,
+        494,
+        36,
+        38,
+        67
+      ]
+    ],
+    "top1_scores": [
+      0.33800598978996277,
+      0.33798348903656006,
+      0.3875868022441864,
+      0.3537156879901886,
+      0.3287760317325592
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:253085",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-253085-A-3.wav",
+    "audio_sha256": "f6f750fa6890ef0e3228dcbb6dee37d4615e3357918affb5ce1a080e2207e998",
+    "source_category": "cow",
+    "human_positive": [
+      85
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        67,
+        85,
+        86,
+        81
+      ],
+      [
+        521,
+        67,
+        85,
+        86,
+        81
+      ],
+      [
+        521,
+        67,
+        85,
+        81,
+        86
+      ],
+      [
+        521,
+        67,
+        85,
+        86,
+        81
+      ],
+      [
+        521,
+        67,
+        85,
+        86,
+        81
+      ]
+    ],
+    "top1_scores": [
+      0.4886907935142517,
+      0.4885561168193817,
+      0.51171875,
+      0.4925401508808136,
+      0.4700520932674408
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:253094",
+    "split": "development",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-253094-A-49.wav",
+    "audio_sha256": "adef71efcffdbc20d1889b60ad57b15b7b3df8fc10628ca1ccd9fe62f6be98ea",
+    "source_category": "hand_saw",
+    "human_positive": [
+      415
+    ],
+    "human_negative": [],
+    "top1": [
+      415,
+      415,
+      470,
+      415,
+      431
+    ],
+    "top5": [
+      [
+        415,
+        470,
+        431,
+        521,
+        412
+      ],
+      [
+        415,
+        470,
+        431,
+        521,
+        412
+      ],
+      [
+        470,
+        415,
+        431,
+        416,
+        412
+      ],
+      [
+        415,
+        431,
+        521,
+        470,
+        412
+      ],
+      [
+        431,
+        470,
+        415,
+        521,
+        412
+      ]
+    ],
+    "top1_scores": [
+      0.5326231122016907,
+      0.5325264930725098,
+      0.5088975429534912,
+      0.5521918535232544,
+      0.5716145634651184
+    ],
+    "top1_positive_hit": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "fp32_existing_miss": false,
+    "additional_format_misses": [
+      "extended_int8",
+      "extended_qat_int8"
+    ],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "tut-sed2017:a005",
+    "split": "development",
+    "dataset": "TUT-SED2017",
+    "audio_path": "research/non_music_expansion_20261213/audio/tut-sed2017-a005.wav",
+    "audio_sha256": "a1a8462cad88005f9d5ceebdc0dcf4b22f3477c3ba20d520dd869dc180021c67",
+    "source_category": "street",
+    "human_positive": [
+      301
+    ],
+    "human_negative": [
+      48
+    ],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        294,
+        300,
+        301,
+        277
+      ],
+      [
+        521,
+        294,
+        300,
+        301,
+        277
+      ],
+      [
+        521,
+        294,
+        300,
+        277,
+        67
+      ],
+      [
+        521,
+        294,
+        300,
+        301,
+        277
+      ],
+      [
+        521,
+        294,
+        398,
+        277,
+        481
+      ]
+    ],
+    "top1_scores": [
+      0.6315739154815674,
+      0.6316461563110352,
+      0.6334764361381531,
+      0.6372928023338318,
+      0.6691614389419556
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "tut-sed2016:b005",
+    "split": "development",
+    "dataset": "TUT-SED2016",
+    "audio_path": "research/non_music_expansion_20261213/audio/tut2016-b005.wav",
+    "audio_sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277",
+    "source_category": "residential_area",
+    "human_positive": [
+      0,
+      6,
+      10,
+      42,
+      48,
+      57,
+      107,
+      130,
+      277,
+      308,
+      335,
+      460
+    ],
+    "human_negative": [],
+    "top1": [
+      494,
+      494,
+      521,
+      494,
+      494
+    ],
+    "top5": [
+      [
+        494,
+        521,
+        67,
+        481,
+        500
+      ],
+      [
+        494,
+        521,
+        67,
+        481,
+        500
+      ],
+      [
+        521,
+        494,
+        67,
+        504,
+        452
+      ],
+      [
+        494,
+        521,
+        67,
+        481,
+        500
+      ],
+      [
+        494,
+        521,
+        398,
+        481,
+        514
+      ]
+    ],
+    "top1_scores": [
+      0.602789044380188,
+      0.6026720404624939,
+      0.46028971672058105,
+      0.6122277975082397,
+      0.6668582558631897
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "realdesed:004184",
+    "split": "development",
+    "dataset": "RealDESED",
+    "audio_path": "research/non_music_expansion_20261213/audio/004184.wav",
+    "audio_sha256": "3998581959993048afddacccdd2755bf7a82533b27a4258874026b4b8fe8d366",
+    "source_category": "domestic",
+    "human_positive": [
+      48,
+      348,
+      373
+    ],
+    "human_negative": [
+      349,
+      368,
+      371,
+      380
+    ],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        500,
+        348,
+        374,
+        379
+      ],
+      [
+        521,
+        500,
+        348,
+        374,
+        379
+      ],
+      [
+        521,
+        374,
+        348,
+        500,
+        431
+      ],
+      [
+        521,
+        500,
+        348,
+        374,
+        358
+      ],
+      [
+        521,
+        348,
+        500,
+        351,
+        435
+      ]
+    ],
+    "top1_scores": [
+      0.5648120045661926,
+      0.5650702714920044,
+      0.6607349514961243,
+      0.5782809853553772,
+      0.6241319179534912
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "realdesed:004187",
+    "split": "development",
+    "dataset": "RealDESED",
+    "audio_path": "research/non_music_expansion_20261213/audio/004187.wav",
+    "audio_sha256": "ad060610b84fe8852f6db34cd56fbcd45526c2df10b6b308f95998cf8b414eca",
+    "source_category": "domestic",
+    "human_positive": [
+      48,
+      282,
+      349
+    ],
+    "human_negative": [
+      368,
+      371,
+      380
+    ],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        364,
+        282,
+        365,
+        446
+      ],
+      [
+        521,
+        364,
+        282,
+        365,
+        446
+      ],
+      [
+        521,
+        403,
+        399,
+        446,
+        398
+      ],
+      [
+        521,
+        364,
+        282,
+        365,
+        446
+      ],
+      [
+        521,
+        282,
+        364,
+        365,
+        368
+      ]
+    ],
+    "top1_scores": [
+      0.7094414830207825,
+      0.7093465328216553,
+      0.6781753897666931,
+      0.7147482633590698,
+      0.70703125
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:19898",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-19898-A-41.wav",
+    "audio_sha256": "02afa3102978b5fb16f9c6237d90231abb74318873309600f01caf4776746944",
+    "source_category": "chainsaw",
+    "human_positive": [
+      341
+    ],
+    "human_negative": [],
+    "top1": [
+      337,
+      337,
+      521,
+      337,
+      521
+    ],
+    "top5": [
+      [
+        337,
+        521,
+        341,
+        338,
+        294
+      ],
+      [
+        337,
+        521,
+        341,
+        338,
+        294
+      ],
+      [
+        521,
+        341,
+        338,
+        337,
+        412
+      ],
+      [
+        337,
+        521,
+        341,
+        338,
+        294
+      ],
+      [
+        521,
+        337,
+        338,
+        341,
+        398
+      ]
+    ],
+    "top1_scores": [
+      0.4756268262863159,
+      0.4758289158344269,
+      0.4982638955116272,
+      0.4668426513671875,
+      0.6030815839767456
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:24524",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-24524-A-19.wav",
+    "audio_sha256": "a0a8af38dc93186bdaef63b0eff44853604d4c2ba8a2f329109c784a8fab3f67",
+    "source_category": "thunderstorm",
+    "human_positive": [
+      280
+    ],
+    "human_negative": [],
+    "top1": [
+      420,
+      420,
+      521,
+      420,
+      521
+    ],
+    "top5": [
+      [
+        420,
+        429,
+        521,
+        428,
+        280
+      ],
+      [
+        420,
+        429,
+        521,
+        428,
+        280
+      ],
+      [
+        521,
+        420,
+        428,
+        429,
+        424
+      ],
+      [
+        420,
+        521,
+        429,
+        280,
+        428
+      ],
+      [
+        521,
+        420,
+        280,
+        429,
+        281
+      ]
+    ],
+    "top1_scores": [
+      0.32845157384872437,
+      0.32735928893089294,
+      0.4947916567325592,
+      0.3213874101638794,
+      0.3938802182674408
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:32373",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-32373-A-35.wav",
+    "audio_sha256": "b80e92b0c3b019a593601686fb2475e51294dfd9b1a36a1f34ce4e5edd9d5b0a",
+    "source_category": "washing_machine",
+    "human_positive": [
+      419
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        337,
+        346,
+        342,
+        294
+      ],
+      [
+        521,
+        337,
+        346,
+        342,
+        294
+      ],
+      [
+        521,
+        510,
+        507,
+        490,
+        509
+      ],
+      [
+        521,
+        337,
+        346,
+        342,
+        294
+      ],
+      [
+        521,
+        337,
+        507,
+        517,
+        346
+      ]
+    ],
+    "top1_scores": [
+      0.49221453070640564,
+      0.4923151731491089,
+      0.5659722089767456,
+      0.4881015419960022,
+      0.6458333134651184
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:34497",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-34497-A-14.wav",
+    "audio_sha256": "fcb9f579a65a189a2b0e35a38c6711eaad931aa208c8c43de0bf3ba15cf8380f",
+    "source_category": "chirping_birds",
+    "human_positive": [
+      107
+    ],
+    "human_negative": [],
+    "top1": [
+      67,
+      67,
+      521,
+      67,
+      103
+    ],
+    "top5": [
+      [
+        67,
+        103,
+        521,
+        106,
+        107
+      ],
+      [
+        67,
+        103,
+        521,
+        106,
+        107
+      ],
+      [
+        521,
+        67,
+        103,
+        106,
+        504
+      ],
+      [
+        67,
+        103,
+        521,
+        106,
+        107
+      ],
+      [
+        103,
+        67,
+        521,
+        106,
+        121
+      ]
+    ],
+    "top1_scores": [
+      0.43599748611450195,
+      0.43589434027671814,
+      0.4884982705116272,
+      0.4461958110332489,
+      0.4583333432674408
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:56233",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-56233-A-9.wav",
+    "audio_sha256": "9cb4e70950714136aac1809bd1eb73faff0359343b68969743420a771d2c33aa",
+    "source_category": "crow",
+    "human_positive": [
+      112
+    ],
+    "human_negative": [],
+    "top1": [
+      67,
+      67,
+      67,
+      112,
+      112
+    ],
+    "top5": [
+      [
+        67,
+        112,
+        103,
+        106,
+        521
+      ],
+      [
+        67,
+        112,
+        103,
+        106,
+        521
+      ],
+      [
+        67,
+        521,
+        103,
+        112,
+        106
+      ],
+      [
+        112,
+        67,
+        106,
+        103,
+        521
+      ],
+      [
+        112,
+        67,
+        106,
+        103,
+        521
+      ]
+    ],
+    "top1_scores": [
+      0.7073286771774292,
+      0.7070741653442383,
+      0.5457899570465088,
+      0.7150539755821228,
+      0.7502170205116272
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      true,
+      true
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:88409",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/1-88409-A-45.wav",
+    "audio_sha256": "84f8eda5915ab4587440decf8069b4b5413de7d9ffe9a92305ee31d32834b267",
+    "source_category": "train",
+    "human_positive": [
+      0,
+      323
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        0,
+        294,
+        322,
+        323
+      ],
+      [
+        521,
+        0,
+        294,
+        322,
+        323
+      ],
+      [
+        521,
+        0,
+        294,
+        322,
+        323
+      ],
+      [
+        521,
+        0,
+        294,
+        322,
+        323
+      ],
+      [
+        521,
+        0,
+        348,
+        322,
+        294
+      ]
+    ],
+    "top1_scores": [
+      0.4638279676437378,
+      0.46373796463012695,
+      0.5230034589767456,
+      0.4673393964767456,
+      0.4819878339767456
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:128465",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-128465-A-43.wav",
+    "audio_sha256": "3ea14ee5f81618b2f7575597fd5ea84b81e9f6cad8be31925c8146e593c4223c",
+    "source_category": "car_horn",
+    "human_positive": [
+      302
+    ],
+    "human_negative": [],
+    "top1": [
+      294,
+      294,
+      521,
+      294,
+      521
+    ],
+    "top5": [
+      [
+        294,
+        521,
+        321,
+        300,
+        315
+      ],
+      [
+        294,
+        521,
+        321,
+        300,
+        315
+      ],
+      [
+        521,
+        294,
+        304,
+        321,
+        300
+      ],
+      [
+        294,
+        521,
+        321,
+        300,
+        315
+      ],
+      [
+        521,
+        294,
+        321,
+        300,
+        392
+      ]
+    ],
+    "top1_scores": [
+      0.4770876467227936,
+      0.47717776894569397,
+      0.701171875,
+      0.4733954668045044,
+      0.5789930820465088
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:66637",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-66637-A-20.wav",
+    "audio_sha256": "7956582f54756ada936b22c5d2e810d7237ddc95897a1557a59417e3b1be0f99",
+    "source_category": "crying_baby",
+    "human_positive": [
+      20
+    ],
+    "human_negative": [],
+    "top1": [
+      19,
+      19,
+      42,
+      19,
+      19
+    ],
+    "top5": [
+      [
+        19,
+        20,
+        13,
+        521,
+        14
+      ],
+      [
+        19,
+        20,
+        13,
+        521,
+        14
+      ],
+      [
+        42,
+        521,
+        19,
+        14,
+        20
+      ],
+      [
+        19,
+        20,
+        13,
+        521,
+        14
+      ],
+      [
+        19,
+        20,
+        13,
+        14,
+        521
+      ]
+    ],
+    "top1_scores": [
+      0.40906083583831787,
+      0.4089195728302002,
+      0.2421875,
+      0.4000837504863739,
+      0.5666232705116272
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:72688",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-72688-A-42.wav",
+    "audio_sha256": "406225783170623a673c8104c9eef1871d8a693f5f93372965e1041543530f30",
+    "source_category": "siren",
+    "human_positive": [
+      390
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        382,
+        390,
+        391,
+        302
+      ],
+      [
+        521,
+        382,
+        390,
+        391,
+        302
+      ],
+      [
+        521,
+        390,
+        382,
+        391,
+        302
+      ],
+      [
+        521,
+        382,
+        390,
+        391,
+        302
+      ],
+      [
+        521,
+        382,
+        390,
+        391,
+        302
+      ]
+    ],
+    "top1_scores": [
+      0.7569255232810974,
+      0.75705885887146,
+      0.7215712070465088,
+      0.7633819580078125,
+      0.740234375
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:78381",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/2-78381-A-46.wav",
+    "audio_sha256": "8b402796ab92ed28495b1f9f93c22db4c916cc40fa1459e1376078acf8f1bd43",
+    "source_category": "church_bells",
+    "human_positive": [
+      196
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        195,
+        133,
+        132,
+        196
+      ],
+      [
+        521,
+        195,
+        133,
+        132,
+        196
+      ],
+      [
+        521,
+        195,
+        132,
+        133,
+        349
+      ],
+      [
+        521,
+        195,
+        133,
+        132,
+        196
+      ],
+      [
+        521,
+        195,
+        196,
+        133,
+        132
+      ]
+    ],
+    "top1_scores": [
+      0.8446733951568604,
+      0.8446528911590576,
+      0.8268229365348816,
+      0.8449198603630066,
+      0.7996962070465088
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:154758",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-154758-A-44.wav",
+    "audio_sha256": "ac4c00e6505ba0b7ce87bdc32580881e11d401d97d3d0a995a74933fa71983ba",
+    "source_category": "engine",
+    "human_positive": [
+      337
+    ],
+    "human_negative": [],
+    "top1": [
+      337,
+      337,
+      521,
+      337,
+      521
+    ],
+    "top5": [
+      [
+        337,
+        521,
+        346,
+        342,
+        294
+      ],
+      [
+        337,
+        521,
+        346,
+        342,
+        294
+      ],
+      [
+        521,
+        294,
+        448,
+        438,
+        398
+      ],
+      [
+        337,
+        521,
+        346,
+        294,
+        342
+      ],
+      [
+        521,
+        337,
+        517,
+        346,
+        342
+      ]
+    ],
+    "top1_scores": [
+      0.45955678820610046,
+      0.45934730768203735,
+      0.71484375,
+      0.4537302553653717,
+      0.5279948115348816
+    ],
+    "top1_positive_hit": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "fp32_existing_miss": false,
+    "additional_format_misses": [
+      "extended_int8",
+      "extended_qat_int8"
+    ],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:158056",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-158056-A-31.wav",
+    "audio_sha256": "7e304e8eb910c86f54b749b0421072070eefef7b9b53ccd191b8cbba081ea3a4",
+    "source_category": "mouse_click",
+    "human_positive": [
+      485
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      494
+    ],
+    "top5": [
+      [
+        521,
+        494,
+        378,
+        380,
+        401
+      ],
+      [
+        521,
+        494,
+        378,
+        380,
+        401
+      ],
+      [
+        521,
+        494,
+        401,
+        500,
+        435
+      ],
+      [
+        521,
+        494,
+        378,
+        380,
+        401
+      ],
+      [
+        494,
+        521,
+        378,
+        380,
+        401
+      ]
+    ],
+    "top1_scores": [
+      0.3622622489929199,
+      0.36229461431503296,
+      0.4548611044883728,
+      0.3798896074295044,
+      0.384765625
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:172881",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/3-172881-A-48.wav",
+    "audio_sha256": "28df9b3d7cf31985dbabae39d09e84e6f427ab7f4c3b012d185e5336effe786e",
+    "source_category": "fireworks",
+    "human_positive": [
+      426
+    ],
+    "human_negative": [],
+    "top1": [
+      420,
+      420,
+      521,
+      420,
+      420
+    ],
+    "top5": [
+      [
+        420,
+        426,
+        521,
+        427,
+        348
+      ],
+      [
+        420,
+        426,
+        521,
+        427,
+        348
+      ],
+      [
+        521,
+        432,
+        420,
+        431,
+        426
+      ],
+      [
+        420,
+        426,
+        521,
+        427,
+        348
+      ],
+      [
+        420,
+        426,
+        521,
+        427,
+        348
+      ]
+    ],
+    "top1_scores": [
+      0.6109662055969238,
+      0.610658586025238,
+      0.5160590410232544,
+      0.6153513789176941,
+      0.5679253339767456
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:191297",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/4-191297-A-28.wav",
+    "audio_sha256": "7d7605c2337f8f5221fbc9e57850593178ff0de483ccf74c9d69613c997a8ae4",
+    "source_category": "snoring",
+    "human_positive": [
+      38
+    ],
+    "human_negative": [],
+    "top1": [
+      38,
+      38,
+      521,
+      38,
+      36
+    ],
+    "top5": [
+      [
+        38,
+        36,
+        521,
+        0,
+        494
+      ],
+      [
+        38,
+        36,
+        521,
+        0,
+        494
+      ],
+      [
+        521,
+        36,
+        38,
+        39,
+        0
+      ],
+      [
+        38,
+        36,
+        521,
+        0,
+        494
+      ],
+      [
+        36,
+        38,
+        521,
+        494,
+        0
+      ]
+    ],
+    "top1_scores": [
+      0.6242193579673767,
+      0.6241661310195923,
+      0.3088107705116272,
+      0.6273210048675537,
+      0.8524305820465088
+    ],
+    "top1_positive_hit": [
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "fp32_existing_miss": false,
+    "additional_format_misses": [
+      "extended_int8",
+      "extended_qat_int8"
+    ],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:189212",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-189212-A-12.wav",
+    "audio_sha256": "bd9983a6e739ea7df03c9363b17834a71ba0b74cbb59d8766d48ccb0fedd2138",
+    "source_category": "crackling_fire",
+    "human_positive": [
+      292
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        373,
+        120,
+        293,
+        292
+      ],
+      [
+        521,
+        373,
+        120,
+        293,
+        292
+      ],
+      [
+        521,
+        373,
+        293,
+        292,
+        469
+      ],
+      [
+        521,
+        373,
+        120,
+        292,
+        294
+      ],
+      [
+        521,
+        373,
+        118,
+        120,
+        441
+      ]
+    ],
+    "top1_scores": [
+      0.5034862160682678,
+      0.5029969811439514,
+      0.544921875,
+      0.5141838788986206,
+      0.6482204794883728
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:194899",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-194899-A-3.wav",
+    "audio_sha256": "5250b8ec60b7dec29eac9d8ea2edddf111405741bceb6a0efd43d85096421164",
+    "source_category": "cow",
+    "human_positive": [
+      85
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      67
+    ],
+    "top5": [
+      [
+        521,
+        494,
+        0,
+        81,
+        67
+      ],
+      [
+        521,
+        494,
+        0,
+        81,
+        67
+      ],
+      [
+        521,
+        0,
+        81,
+        85,
+        67
+      ],
+      [
+        521,
+        494,
+        0,
+        81,
+        67
+      ],
+      [
+        67,
+        521,
+        81,
+        494,
+        85
+      ]
+    ],
+    "top1_scores": [
+      0.3249424397945404,
+      0.3249500095844269,
+      0.3919270932674408,
+      0.3501417338848114,
+      0.3237847089767456
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:219342",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-219342-A-38.wav",
+    "audio_sha256": "08c0a65319a5bf24b1fe37bb3ed9dcbf3f384f6185f292d8fc8a532c37b6336b",
+    "source_category": "clock_tick",
+    "human_positive": [
+      402
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        494,
+        67,
+        68,
+        69
+      ],
+      [
+        521,
+        494,
+        67,
+        68,
+        69
+      ],
+      [
+        521,
+        494,
+        372,
+        469,
+        498
+      ],
+      [
+        521,
+        494,
+        67,
+        68,
+        69
+      ],
+      [
+        521,
+        494,
+        67,
+        400,
+        398
+      ]
+    ],
+    "top1_scores": [
+      0.268625944852829,
+      0.2685210406780243,
+      0.3483072817325592,
+      0.2905849814414978,
+      0.2710503339767456
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:238938",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-238938-A-27.wav",
+    "audio_sha256": "8b76e759d70cf8be8a438902179f14eb929aed85d12138c8fc378f243289c227",
+    "source_category": "brushing_teeth",
+    "human_positive": [
+      369
+    ],
+    "human_negative": [],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      369
+    ],
+    "top5": [
+      [
+        521,
+        67,
+        36,
+        40,
+        68
+      ],
+      [
+        521,
+        67,
+        36,
+        40,
+        68
+      ],
+      [
+        521,
+        36,
+        40,
+        67,
+        41
+      ],
+      [
+        521,
+        67,
+        36,
+        40,
+        68
+      ],
+      [
+        369,
+        521,
+        67,
+        36,
+        381
+      ]
+    ],
+    "top1_scores": [
+      0.2976292073726654,
+      0.2977962791919708,
+      0.2868923544883728,
+      0.311920166015625,
+      0.2764756977558136
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:249748",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-249748-A-28.wav",
+    "audio_sha256": "36db66093d7563321eb509659e09d60d99f7711111dd7491421e21b07775a906",
+    "source_category": "snoring",
+    "human_positive": [
+      38
+    ],
+    "human_negative": [],
+    "top1": [
+      494,
+      494,
+      494,
+      494,
+      494
+    ],
+    "top5": [
+      [
+        494,
+        521,
+        36,
+        38,
+        500
+      ],
+      [
+        494,
+        521,
+        36,
+        38,
+        500
+      ],
+      [
+        494,
+        521,
+        36,
+        38,
+        500
+      ],
+      [
+        494,
+        521,
+        36,
+        38,
+        500
+      ],
+      [
+        494,
+        36,
+        521,
+        38,
+        41
+      ]
+    ],
+    "top1_scores": [
+      0.40651220083236694,
+      0.40655717253685,
+      0.3721788227558136,
+      0.4081709086894989,
+      0.4663628339767456
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "esc50:263831",
+    "split": "validation",
+    "dataset": "ESC-50",
+    "audio_path": "research/non_music_expansion_20261213/audio/5-263831-A-6.wav",
+    "audio_sha256": "17b93306476581caf2d04306ab96ebc3bf70b6fd26010224d2adb9605356a1b1",
+    "source_category": "hen",
+    "human_positive": [
+      94
+    ],
+    "human_negative": [],
+    "top1": [
+      81,
+      81,
+      521,
+      67,
+      67
+    ],
+    "top5": [
+      [
+        81,
+        67,
+        93,
+        94,
+        521
+      ],
+      [
+        81,
+        67,
+        93,
+        94,
+        521
+      ],
+      [
+        521,
+        81,
+        67,
+        93,
+        94
+      ],
+      [
+        67,
+        81,
+        93,
+        94,
+        521
+      ],
+      [
+        67,
+        81,
+        93,
+        94,
+        521
+      ]
+    ],
+    "top1_scores": [
+      0.5120349526405334,
+      0.5122085809707642,
+      0.4055989682674408,
+      0.5232425332069397,
+      0.5883246660232544
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "realdesed:000087",
+    "split": "validation",
+    "dataset": "RealDESED",
+    "audio_path": "research/non_music_expansion_20261213/audio/000087.wav",
+    "audio_sha256": "35998631aeb786212285e2f8f3e3395504b5698a7475923465bc1ba528671fc9",
+    "source_category": "domestic",
+    "human_positive": [
+      48
+    ],
+    "human_negative": [
+      349,
+      368,
+      371,
+      380
+    ],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        500,
+        132,
+        436,
+        435
+      ],
+      [
+        521,
+        500,
+        132,
+        436,
+        435
+      ],
+      [
+        521,
+        500,
+        431,
+        435,
+        436
+      ],
+      [
+        521,
+        500,
+        132,
+        436,
+        435
+      ],
+      [
+        521,
+        435,
+        436,
+        348,
+        500
+      ]
+    ],
+    "top1_scores": [
+      0.5417540073394775,
+      0.5418952107429504,
+      0.5303906202316284,
+      0.5472268462181091,
+      0.5585547089576721
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  },
+  {
+    "record_id": "realdesed:001747",
+    "split": "validation",
+    "dataset": "RealDESED",
+    "audio_path": "research/non_music_expansion_20261213/audio/001747.wav",
+    "audio_sha256": "ce6129702317c5fc131489f50f581b7277e286479848249d07698266d7973e1e",
+    "source_category": "domestic",
+    "human_positive": [
+      282,
+      348,
+      368
+    ],
+    "human_negative": [
+      349,
+      371,
+      380
+    ],
+    "top1": [
+      521,
+      521,
+      521,
+      521,
+      521
+    ],
+    "top5": [
+      [
+        521,
+        494,
+        368,
+        500,
+        282
+      ],
+      [
+        521,
+        494,
+        368,
+        500,
+        282
+      ],
+      [
+        521,
+        494,
+        500,
+        438,
+        282
+      ],
+      [
+        521,
+        494,
+        368,
+        500,
+        282
+      ],
+      [
+        521,
+        494,
+        368,
+        282,
+        364
+      ]
+    ],
+    "top1_scores": [
+      0.5147286653518677,
+      0.5147007703781128,
+      0.486328125,
+      0.5199692249298096,
+      0.47468170523643494
+    ],
+    "top1_positive_hit": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fp32_existing_miss": true,
+    "additional_format_misses": [],
+    "interpretation": "Confirmed Positive absent from top-1; predicted Unknown is not a proven false positive"
+  }
+]

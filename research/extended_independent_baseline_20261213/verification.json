@@ -1,0 +1,30 @@
+{
+  "allowed_records": 820,
+  "evaluated_records": 743,
+  "raw_files": 744,
+  "models": 5,
+  "planned_records": 820,
+  "complete_corpus_evaluation": false,
+  "allowed_audio_sha256_verified": 743,
+  "registered_model_sha256_verified": 30,
+  "preserved_preliminary_files": 361,
+  "protected_files": 1481,
+  "locks_valid": true,
+  "models_unchanged": true,
+  "previous_tracked_artifacts_unchanged": true,
+  "final_holdout_accessed": false,
+  "tests": {
+    "tests-regression.xml": {
+      "tests": 161,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "tests-research.xml": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  }
+}
