@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YAMNet Extended blind reviewed annotation",
+  "type": "object",
+  "required": [
+    "record_id",
+    "clip_states",
+    "events",
+    "status",
+    "reviewer",
+    "comments"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "clip_states": {
+      "type": "array",
+      "minItems": 522,
+      "maxItems": 522,
+      "items": {
+        "enum": ["Positive","Negative","Unknown"]
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "index",
+          "start",
+          "end",
+          "state"
+        ],
+        "properties": {
+          "index": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 521
+          },
+          "start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "state": {
+            "enum": ["Positive","Negative","Unknown"]
+          }
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "reviewed",
+        "flagged"
+      ]
+    },
+    "reviewer": {
+      "type": "string"
+    },
+    "comments": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "reviewed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reviewer": {
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  ],
+  "$comment": "Runtime additionally enforces record identity, finite start < end <= duration and canonical class-map/manifest SHA locks. Array position is canonical output index. Clip states never propagate to event windows."
+}

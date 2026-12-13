@@ -1,0 +1,330 @@
+{
+  "acoustic_matches_quarantined": [
+    {
+      "source_id": "18655",
+      "filename": "1-18655-A-31.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/352962.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "54958",
+      "filename": "1-54958-A-10.wav",
+      "matches": [
+        {
+          "path": "models/validation/audioset-strong-live/test/G05qd2dU9ug.flac",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "60676",
+      "filename": "1-60676-A-34.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/41348.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "68628",
+      "filename": "1-68628-A-27.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/211247.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "69165",
+      "filename": "1-69165-A-34.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/429208.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "79146",
+      "filename": "1-79146-A-29.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/21233.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "118625",
+      "filename": "2-118625-A-30.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/22007.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "126756",
+      "filename": "2-126756-A-29.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/150139.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        },
+        {
+          "path": "models/validation/fsd50k/val_audio/417296.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        },
+        {
+          "path": "models/validation/fsd50k/val_audio/93569.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        },
+        {
+          "path": "models/validation/fsd50k/val_audio/431773.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "134915",
+      "filename": "2-134915-A-30.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/21584.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "140841",
+      "filename": "2-140841-A-30.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/324523.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        },
+        {
+          "path": "models/validation/fsd50k/val_audio/240138.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "152895",
+      "filename": "2-152895-A-31.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/35632.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "153388",
+      "filename": "2-153388-A-31.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/388490.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "87780",
+      "filename": "2-87780-A-33.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/129685.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "165823",
+      "filename": "4-165823-A-41.wav",
+      "matches": [
+        {
+          "path": "models/validation/audioset-strong-live/test/G05qd2dU9ug.flac",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "172742",
+      "filename": "4-172742-A-32.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/364116.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "181865",
+      "filename": "4-181865-A-38.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/352962.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "201300",
+      "filename": "4-201300-A-31.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/77292.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "212728",
+      "filename": "4-212728-A-34.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/429208.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "215635",
+      "filename": "4-215635-A-34.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/155660.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        },
+        {
+          "path": "models/validation/fsd50k/val_audio/183451.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "216349",
+      "filename": "4-216349-A-34.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/22760.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "209719",
+      "filename": "5-209719-A-24.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/189488.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "215658",
+      "filename": "5-215658-A-12.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/427300.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "231762",
+      "filename": "5-231762-A-0.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/157950.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "236299",
+      "filename": "5-236299-A-34.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/103193.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "243036",
+      "filename": "5-243036-A-29.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/21233.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    },
+    {
+      "source_id": "259640",
+      "filename": "5-259640-A-29.wav",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/268076.wav",
+          "correlation": 1.0,
+          "scope": "history"
+        }
+      ]
+    }
+  ],
+  "exclusions": {
+    "historical_identity_or_conservative_inventory": 1038,
+    "same_parent_source": 258,
+    "missing_attribution": 1,
+    "acoustic_match_quarantined": 26
+  },
+  "method": "File SHA256; decoded native-rate interleaved little-endian float32 PCM SHA256 with rate/shape header; 8kHz mono polyphase derivative; 32-band mean log-spectrum cosine top10 >=.95 retrieval; full-shorter shifted absolute normalized waveform correlation >=.985",
+  "limitations": [
+    "Candidate retrieval is approximate, top10 only",
+    "Shorter full waveform matching can miss partially overlapping crops, heavy codecs, speed changes, background overlays and same-session recordings",
+    "Uploader grouping avoids known uploader leakage within new splits; historical uploader coincidence is not automatically an acoustic duplicate"
+  ],
+  "cross_split_exact_duplicates": 0,
+  "known_duplicate_policy": "Quarantine; retain downloaded originals locally",
+  "related_group_policy": "All records from the same uploader belong to one split"
+}

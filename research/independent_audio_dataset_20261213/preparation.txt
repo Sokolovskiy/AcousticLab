@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Projects\AcousticLab\research\independent_audio_dataset_20261213\prepare.py", line 279, in <module>
+    main()
+  File "C:\Projects\AcousticLab\research\independent_audio_dataset_20261213\prepare.py", line 143, in main
+    raise ValueError(unknown_mappings)
+ValueError: {'rooster': 'Rooster', 'drinking_sipping': 'Sip', 'washing_machine': 'Washing machine'}

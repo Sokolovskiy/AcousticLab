@@ -1,0 +1,14 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "soundfile": "0.13.1",
+    "PySide6": "6.8.3",
+    "pyqtgraph": "0.13.7",
+    "pytest": "8.3.5"
+  },
+  "initial_head": "1a8d6d07190c39763c36734be2001f90434996c8",
+  "revision": "33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6"
+}

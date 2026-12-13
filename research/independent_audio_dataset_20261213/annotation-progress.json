@@ -1,0 +1,21 @@
+{
+  "total": 677,
+  "pending": 677,
+  "manually_reviewed": 0,
+  "flagged": 0,
+  "by_split": {
+    "development": {
+      "total": 273,
+      "manually_reviewed": 0
+    },
+    "validation": {
+      "total": 134,
+      "manually_reviewed": 0
+    },
+    "holdout": {
+      "total": 270,
+      "manually_reviewed": 0
+    }
+  },
+  "note": "Metadata processing and GUI smoke tests are not manual listening; immutable initial snapshot, live progress in separate local review stores"
+}
