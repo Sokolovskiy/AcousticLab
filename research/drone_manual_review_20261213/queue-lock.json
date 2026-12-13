@@ -1,0 +1,16 @@
+{
+  "protocol": "electric-multicopter-human-review-v1",
+  "parents": {
+    "research/drone_multicopter_20261213/negative-review-queue.json": "edbef60e414f5adde11bb592a4dfa612175f44d7ba79e51a5968528d40ae15a5",
+    "research/drone_multicopter_20261213/fpv-review-queue.json": "b23f000b64afedd2ac6585e4502187f125fd9a7ece85a3666e5f416e03f801da",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287"
+  },
+  "files": {
+    "class-mapping.json": "e35d3dcb8f723b80de363fdc1d11af73f1fce91afd5f745b5a90a286d218a4c7",
+    "development-manifest.json": "1b9c5add7d6ab4aaaf0416265c4cf8416b233f85b6da8c9aff2295f0193b1740",
+    "validation-manifest.json": "bdc3916734eb325a82ea24a8bb104ceeb1fe1ae7e2b29e1ee9bf55c3fcd46387"
+  },
+  "records": 20,
+  "negatives": 9,
+  "fpv": 11
+}
