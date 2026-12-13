@@ -1,0 +1,38 @@
+{
+  "tests_passed": 12,
+  "tests_failed": 0,
+  "python": "3.11.9",
+  "pytest": "8.3.5",
+  "local_review_unchanged": {
+    "research/annotation_quality_audit_20261213/local-review/default/development-reviews.json": true,
+    "research/annotation_quality_audit_20261213/local-review/default/validation-reviews.json": true,
+    "research/annotation_quality_audit_20261213/local-review/default/annotation-progress.json": true,
+    "research/annotation_quality_audit_20261213/local-review/default/cursor.json": true
+  },
+  "locked_inputs_match": {
+    "research/annotation_quality_audit_20261213/review-queue.json": true,
+    "research/annotation_quality_audit_20261213/input-locks.json": true,
+    "research/annotation_quality_audit_20261213/review-protocol.json": true,
+    "research/annotation_quality_audit_20261213/audit.py": true,
+    "research/annotation_quality_audit_20261213/reviews.py": true,
+    "research/non_music_expansion_20261213/class-mapping.json": true,
+    "research/non_music_expansion_20261213/development-manifest.json": true,
+    "research/non_music_expansion_20261213/validation-manifest.json": true,
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": true,
+    "research/human_annotation_review_20261213/analyze.py": true
+  },
+  "snapshot_exact_bytes_verified": true,
+  "overlay_replay_byte_identical": true,
+  "report_and_tables_replay_byte_identical": true,
+  "holdout_audio_models_opened": false,
+  "initial_worktree_clean": true,
+  "initial_head": "174a68ce6b572cebcc71be1bb749ba7a1a8e6bf0",
+  "checks": [
+    "12 pytest tests passed; tests.xml",
+    "git diff --check",
+    "git diff --cached --check",
+    "Exact replay of analysis, overlay, report and CSV tables",
+    "SHA-256 validation of inputs, snapshots and outputs"
+  ],
+  "test_command": ".venv/Scripts/python.exe -m pytest research/human_annotation_review_20261213/test_analysis.py research/annotation_quality_audit_20261213/test_audit.py::test_scope_and_identity_requirements research/annotation_quality_audit_20261213/test_audit.py::test_interval_validation research/annotation_quality_audit_20261213/test_audit.py::test_history_resume_locks_and_export research/annotation_quality_audit_20261213/test_audit.py::test_agreement_requires_independent_reviewers -q"
+}

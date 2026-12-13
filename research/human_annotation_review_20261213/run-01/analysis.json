@@ -1,0 +1,4058 @@
+{
+  "reviewed": 76,
+  "counts": {
+    "confirmed": 110,
+    "corrected": 8,
+    "rejected": 5,
+    "ambiguous": 5,
+    "checked": 118
+  },
+  "changes": [
+    {
+      "record_id": "esc50:68630",
+      "index": 333,
+      "original": "Positive",
+      "reviewed": "Unknown"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 0,
+      "original": "Positive",
+      "reviewed": "Unknown"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 48,
+      "original": "Positive",
+      "reviewed": "Unknown"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "index": 301,
+      "original": "Positive",
+      "reviewed": "Unknown"
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "index": 0,
+      "original": "Positive",
+      "reviewed": "Unknown"
+    },
+    {
+      "record_id": "esc50:32373",
+      "index": 419,
+      "original": "Unknown",
+      "reviewed": "Positive"
+    },
+    {
+      "record_id": "esc50:88409",
+      "index": 0,
+      "original": "Unknown",
+      "reviewed": "Positive"
+    },
+    {
+      "record_id": "esc50:158056",
+      "index": 485,
+      "original": "Unknown",
+      "reviewed": "Positive"
+    }
+  ],
+  "confirmation_rate": 0.9322033898305084,
+  "correction_rate": 0.06779661016949153,
+  "rejection_rate": 0.0423728813559322,
+  "ambiguous_rate": 0.0423728813559322,
+  "status": {
+    "reviewed": 76,
+    "flagged": 6,
+    "pending": 6
+  },
+  "completed_changed_records": 6,
+  "transitions": {
+    "Positive": {
+      "Positive": 91,
+      "Negative": 0,
+      "Unknown": 5
+    },
+    "Negative": {
+      "Positive": 0,
+      "Negative": 19,
+      "Unknown": 0
+    },
+    "Unknown": {
+      "Positive": 3,
+      "Negative": 0,
+      "Unknown": 0
+    }
+  },
+  "queued": 100,
+  "saved": 88,
+  "unsaved": 12,
+  "unfinished": 24,
+  "history_entries": 235,
+  "history_event_changes": 0,
+  "by_dataset": {
+    "AMI": {
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 1,
+      "unsaved": 0
+    },
+    "ESC-50": {
+      "reviewed": 63,
+      "counts": {
+        "confirmed": 60,
+        "corrected": 4,
+        "rejected": 1,
+        "ambiguous": 1,
+        "checked": 64
+      },
+      "changes": [
+        {
+          "record_id": "esc50:68630",
+          "index": 333,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "esc50:32373",
+          "index": 419,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        },
+        {
+          "record_id": "esc50:88409",
+          "index": 0,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        },
+        {
+          "record_id": "esc50:158056",
+          "index": 485,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "confirmation_rate": 0.9375,
+      "correction_rate": 0.0625,
+      "rejection_rate": 0.015625,
+      "ambiguous_rate": 0.015625,
+      "status": {
+        "reviewed": 63,
+        "flagged": 6
+      },
+      "completed_changed_records": 4,
+      "transitions": {
+        "Positive": {
+          "Positive": 60,
+          "Negative": 0,
+          "Unknown": 1
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 3,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 69,
+      "unsaved": 0
+    },
+    "LibriSpeech": {
+      "reviewed": 4,
+      "counts": {
+        "confirmed": 4,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 4
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 4
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 4,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 4,
+      "unsaved": 0
+    },
+    "RealDESED": {
+      "reviewed": 5,
+      "counts": {
+        "confirmed": 30,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 30
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 5,
+        "pending": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 12,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 18,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 10,
+      "unsaved": 4
+    },
+    "TUT-SED2016": {
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 12,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 12
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "pending": 4,
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 12,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 13,
+      "unsaved": 8
+    },
+    "TUT-SED2017": {
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 4,
+        "rejected": 4,
+        "ambiguous": 4,
+        "checked": 6
+      },
+      "changes": [
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 0,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 48,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 301,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:a005",
+          "index": 0,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "confirmation_rate": 0.3333333333333333,
+      "correction_rate": 0.6666666666666666,
+      "rejection_rate": 0.6666666666666666,
+      "ambiguous_rate": 0.6666666666666666,
+      "status": {
+        "reviewed": 2,
+        "pending": 1
+      },
+      "completed_changed_records": 2,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 4
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 1,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 3,
+      "unsaved": 0
+    }
+  },
+  "by_split": {
+    "development": {
+      "reviewed": 46,
+      "counts": {
+        "confirmed": 68,
+        "corrected": 5,
+        "rejected": 5,
+        "ambiguous": 5,
+        "checked": 73
+      },
+      "changes": [
+        {
+          "record_id": "esc50:68630",
+          "index": 333,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 0,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 48,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 301,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:a005",
+          "index": 0,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "confirmation_rate": 0.9315068493150684,
+      "correction_rate": 0.0684931506849315,
+      "rejection_rate": 0.0684931506849315,
+      "ambiguous_rate": 0.0684931506849315,
+      "status": {
+        "reviewed": 46,
+        "flagged": 3,
+        "pending": 5
+      },
+      "completed_changed_records": 3,
+      "transitions": {
+        "Positive": {
+          "Positive": 60,
+          "Negative": 0,
+          "Unknown": 5
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 8,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 66,
+      "unsaved": 12
+    },
+    "validation": {
+      "reviewed": 30,
+      "counts": {
+        "confirmed": 42,
+        "corrected": 3,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 45
+      },
+      "changes": [
+        {
+          "record_id": "esc50:32373",
+          "index": 419,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        },
+        {
+          "record_id": "esc50:88409",
+          "index": 0,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        },
+        {
+          "record_id": "esc50:158056",
+          "index": 485,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "confirmation_rate": 0.9333333333333333,
+      "correction_rate": 0.06666666666666667,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 30,
+        "flagged": 3,
+        "pending": 1
+      },
+      "completed_changed_records": 3,
+      "transitions": {
+        "Positive": {
+          "Positive": 31,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 11,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 3,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      },
+      "queued": 34,
+      "unsaved": 0
+    }
+  },
+  "by_class": [
+    {
+      "index": 0,
+      "mid": "/m/09x0r",
+      "name": "Speech",
+      "reviewed": 9,
+      "counts": {
+        "confirmed": 6,
+        "corrected": 3,
+        "rejected": 2,
+        "ambiguous": 2,
+        "checked": 9
+      },
+      "changes": [
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 0,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "tut-sed2017:a005",
+          "index": 0,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "record_id": "esc50:88409",
+          "index": 0,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "confirmation_rate": 0.6666666666666666,
+      "correction_rate": 0.3333333333333333,
+      "rejection_rate": 0.2222222222222222,
+      "ambiguous_rate": 0.2222222222222222,
+      "status": {
+        "reviewed": 9
+      },
+      "completed_changed_records": 3,
+      "transitions": {
+        "Positive": {
+          "Positive": 6,
+          "Negative": 0,
+          "Unknown": 2
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "mid": "/m/01h8n0",
+      "name": "Conversation",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 6,
+      "mid": "/m/07p6fty",
+      "name": "Shout",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 10,
+      "mid": "/t/dd00135",
+      "name": "Children shouting",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 13,
+      "mid": "/m/01j3sz",
+      "name": "Laughter",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 20,
+      "mid": "/t/dd00002",
+      "name": "Baby cry, infant cry",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 36,
+      "mid": "/m/0lyf6",
+      "name": "Breathing",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 38,
+      "mid": "/m/01d3sd",
+      "name": "Snoring",
+      "reviewed": 4,
+      "counts": {
+        "confirmed": 4,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 4
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 4
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 4,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 42,
+      "mid": "/m/01b_21",
+      "name": "Cough",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 48,
+      "mid": "/m/07pbtc8",
+      "name": "Walk, footsteps",
+      "reviewed": 8,
+      "counts": {
+        "confirmed": 7,
+        "corrected": 1,
+        "rejected": 1,
+        "ambiguous": 1,
+        "checked": 8
+      },
+      "changes": [
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 48,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "confirmation_rate": 0.875,
+      "correction_rate": 0.125,
+      "rejection_rate": 0.125,
+      "ambiguous_rate": 0.125,
+      "status": {
+        "reviewed": 8
+      },
+      "completed_changed_records": 1,
+      "transitions": {
+        "Positive": {
+          "Positive": 6,
+          "Negative": 0,
+          "Unknown": 1
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 1,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 57,
+      "mid": "/m/025_jnm",
+      "name": "Finger snapping",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 58,
+      "mid": "/m/0l15bq",
+      "name": "Clapping",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 69,
+      "mid": "/m/0bt9lr",
+      "name": "Dog",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 76,
+      "mid": "/m/01yrx",
+      "name": "Cat",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 85,
+      "mid": "/m/01xq0k1",
+      "name": "Cattle, bovinae",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 88,
+      "mid": "/m/068zj",
+      "name": "Pig",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 92,
+      "mid": "/m/07bgp",
+      "name": "Sheep",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 94,
+      "mid": "/m/09b5t",
+      "name": "Chicken, rooster",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 107,
+      "mid": "/m/020bb7",
+      "name": "Bird vocalization, bird call, bird song",
+      "reviewed": 4,
+      "counts": {
+        "confirmed": 4,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 4
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 4
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 4,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 112,
+      "mid": "/m/04s8yn",
+      "name": "Crow",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 121,
+      "mid": "/m/03vt0",
+      "name": "Insect",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 122,
+      "mid": "/m/09xqv",
+      "name": "Cricket",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 127,
+      "mid": "/m/09ld4",
+      "name": "Frog",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 130,
+      "mid": "/m/07qn4z3",
+      "name": "Rattle",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 196,
+      "mid": "/m/03w41f",
+      "name": "Church bell",
+      "reviewed": 4,
+      "counts": {
+        "confirmed": 4,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 4
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 4
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 4,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 277,
+      "mid": "/m/03m9d0z",
+      "name": "Wind",
+      "reviewed": 3,
+      "counts": {
+        "confirmed": 3,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 3
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 3
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 3,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 280,
+      "mid": "/m/0jb2l",
+      "name": "Thunderstorm",
+      "reviewed": 4,
+      "counts": {
+        "confirmed": 4,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 4
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 4
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 4,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 282,
+      "mid": "/m/0838f",
+      "name": "Water",
+      "reviewed": 3,
+      "counts": {
+        "confirmed": 3,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 3
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 3
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 3,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 283,
+      "mid": "/m/06mb1",
+      "name": "Rain",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 289,
+      "mid": "/m/034srq",
+      "name": "Waves, surf",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 292,
+      "mid": "/m/02_41",
+      "name": "Fire",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 301,
+      "mid": "/m/0k4j",
+      "name": "Car",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 1,
+        "rejected": 1,
+        "ambiguous": 1,
+        "checked": 2
+      },
+      "changes": [
+        {
+          "record_id": "tut-sed2017:b004",
+          "index": 301,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "confirmation_rate": 0.5,
+      "correction_rate": 0.5,
+      "rejection_rate": 0.5,
+      "ambiguous_rate": 0.5,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 1,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 1
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 302,
+      "mid": "/m/0912c9",
+      "name": "Vehicle horn, car horn, honking",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 308,
+      "mid": "/t/dd00134",
+      "name": "Car passing by",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 323,
+      "mid": "/m/07jdr",
+      "name": "Train",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 329,
+      "mid": "/m/0k5j",
+      "name": "Aircraft",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 333,
+      "mid": "/m/09ct_",
+      "name": "Helicopter",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 0,
+        "corrected": 1,
+        "rejected": 1,
+        "ambiguous": 1,
+        "checked": 1
+      },
+      "changes": [
+        {
+          "record_id": "esc50:68630",
+          "index": 333,
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "confirmation_rate": 0.0,
+      "correction_rate": 1.0,
+      "rejection_rate": 1.0,
+      "ambiguous_rate": 1.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 1,
+      "transitions": {
+        "Positive": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 1
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 335,
+      "mid": "/m/0199g",
+      "name": "Bicycle",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 337,
+      "mid": "/m/02mk9",
+      "name": "Engine",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 341,
+      "mid": "/m/01j4z9",
+      "name": "Chainsaw",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 348,
+      "mid": "/m/02dgv",
+      "name": "Door",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 349,
+      "mid": "/m/03wwcy",
+      "name": "Doorbell",
+      "reviewed": 5,
+      "counts": {
+        "confirmed": 5,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 5
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 5
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 4,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 353,
+      "mid": "/m/07r4wb8",
+      "name": "Knock",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 368,
+      "mid": "/m/01jt3m",
+      "name": "Toilet flush",
+      "reviewed": 6,
+      "counts": {
+        "confirmed": 6,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 6
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 6
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 4,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 369,
+      "mid": "/m/012xff",
+      "name": "Toothbrush",
+      "reviewed": 2,
+      "counts": {
+        "confirmed": 2,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 2
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 2
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 2,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 371,
+      "mid": "/m/0d31p",
+      "name": "Vacuum cleaner",
+      "reviewed": 6,
+      "counts": {
+        "confirmed": 6,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 6
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 6
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 5,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 373,
+      "mid": "/m/03v3yw",
+      "name": "Keys jangling",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 380,
+      "mid": "/m/01m2v",
+      "name": "Computer keyboard",
+      "reviewed": 6,
+      "counts": {
+        "confirmed": 6,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 6
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 6
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 5,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 389,
+      "mid": "/m/046dlr",
+      "name": "Alarm clock",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 390,
+      "mid": "/m/03kmc9",
+      "name": "Siren",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 402,
+      "mid": "/m/07qjznl",
+      "name": "Tick-tock",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 415,
+      "mid": "/m/01b82r",
+      "name": "Sawing",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 419,
+      "mid": "/m/01d380",
+      "name": "Drill",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 0,
+        "corrected": 1,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [
+        {
+          "record_id": "esc50:32373",
+          "index": 419,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "confirmation_rate": 0.0,
+      "correction_rate": 1.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 1,
+      "transitions": {
+        "Positive": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 426,
+      "mid": "/m/0g6b5",
+      "name": "Fireworks",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 442,
+      "mid": "/m/07r5v4s",
+      "name": "Drip",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 443,
+      "mid": "/m/07prgkl",
+      "name": "Pour",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 460,
+      "mid": "/m/07pws3f",
+      "name": "Bang",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 480,
+      "mid": "/m/07qh7jl",
+      "name": "Creak",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 1,
+        "corrected": 0,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [],
+      "confirmation_rate": 1.0,
+      "correction_rate": 0.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 0,
+      "transitions": {
+        "Positive": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    },
+    {
+      "index": 485,
+      "mid": "/m/07qc9xj",
+      "name": "Clicking",
+      "reviewed": 1,
+      "counts": {
+        "confirmed": 0,
+        "corrected": 1,
+        "rejected": 0,
+        "ambiguous": 0,
+        "checked": 1
+      },
+      "changes": [
+        {
+          "record_id": "esc50:158056",
+          "index": 485,
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "confirmation_rate": 0.0,
+      "correction_rate": 1.0,
+      "rejection_rate": 0.0,
+      "ambiguous_rate": 0.0,
+      "status": {
+        "reviewed": 1
+      },
+      "completed_changed_records": 1,
+      "transitions": {
+        "Positive": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Negative": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 0
+        },
+        "Unknown": {
+          "Positive": 1,
+          "Negative": 0,
+          "Unknown": 0
+        }
+      }
+    }
+  ],
+  "intervals": {
+    "records_with_original_events": 9,
+    "original_events": 402,
+    "reviewed_events": 402,
+    "changed_records": 0,
+    "removed_events": 0,
+    "added_events": 0,
+    "retained_positive_events_with_unknown_clip": 23,
+    "records_with_positive_events_unknown_clip": [
+      "tut-sed2017:a005",
+      "tut-sed2017:b004"
+    ]
+  },
+  "record_comparison": [
+    {
+      "record_id": "ami:meeting:IN1009",
+      "dataset": "AMI",
+      "split": "development",
+      "source_category": "natural conversation",
+      "scope": [
+        0,
+        2
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 274,
+      "reviewed_events": 274
+    },
+    {
+      "record_id": "esc50:103051",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "thunderstorm",
+      "scope": [
+        280
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:108761",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "chirping_birds",
+      "scope": [
+        107
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:109374",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "wind",
+      "scope": [
+        277
+      ],
+      "changes": [],
+      "comments": "winter wind",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:112522",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "brushing_teeth",
+      "scope": [
+        369
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:125072",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "thunderstorm",
+      "scope": [
+        280
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:12654",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "water_drops",
+      "scope": [
+        442
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:128465",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "car_horn",
+      "scope": [
+        302
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:143929",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "rain",
+      "scope": [
+        283
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:149465",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "clapping",
+      "scope": [
+        58
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:149940",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "cat",
+      "scope": [
+        76
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:154758",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "engine",
+      "scope": [
+        337
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:155584",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "chirping_birds",
+      "scope": [
+        107
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:158056",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "mouse_click",
+      "scope": [
+        485
+      ],
+      "changes": [
+        {
+          "index": 485,
+          "mid": "/m/07qc9xj",
+          "category": "Clicking",
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:161500",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "pouring_water",
+      "scope": [
+        443
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:169508",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "clock_alarm",
+      "scope": [
+        389
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:171653",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "chainsaw",
+      "scope": [
+        341
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:172881",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "fireworks",
+      "scope": [
+        426
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:17970",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "frog",
+      "scope": [
+        127
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:182025",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "door_wood_knock",
+      "scope": [
+        353
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:183487",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "rooster",
+      "scope": [
+        94
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:184575",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "dog",
+      "scope": [
+        69
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:188287",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "crow",
+      "scope": [
+        112
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:188365",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "vacuum_cleaner",
+      "scope": [
+        371
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:189212",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "crackling_fire",
+      "scope": [
+        292
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:191297",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "snoring",
+      "scope": [
+        38
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:194899",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "cow",
+      "scope": [
+        85
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:194979",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "footsteps",
+      "scope": [
+        48
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:195805",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "crickets",
+      "scope": [
+        122
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:19898",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "chainsaw",
+      "scope": [
+        341
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:202540",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "toilet_flush",
+      "scope": [
+        368
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:215445",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "airplane",
+      "scope": [
+        329
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:219342",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "clock_tick",
+      "scope": [
+        402
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:234923",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "keyboard_typing",
+      "scope": [
+        380
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:235593",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "breathing",
+      "scope": [
+        36
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:238938",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "brushing_teeth",
+      "scope": [
+        369
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:244459",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "snoring",
+      "scope": [
+        38
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:24524",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "thunderstorm",
+      "scope": [
+        280
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:249748",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "snoring",
+      "scope": [
+        38
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:250864",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "sheep",
+      "scope": [
+        92
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:253084",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "pig",
+      "scope": [
+        88
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:253085",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "cow",
+      "scope": [
+        85
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:253094",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "hand_saw",
+      "scope": [
+        415
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:263831",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "hen",
+      "scope": [
+        94
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:32373",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "washing_machine",
+      "scope": [
+        419
+      ],
+      "changes": [
+        {
+          "index": 419,
+          "mid": "/m/01d380",
+          "category": "Drill",
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:34497",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "chirping_birds",
+      "scope": [
+        107
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:39443",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "thunderstorm",
+      "scope": [
+        280
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:40967",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "snoring",
+      "scope": [
+        38
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:46938",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "insects",
+      "scope": [
+        121
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:48298",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "church_bells",
+      "scope": [
+        196
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:51035",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "wind",
+      "scope": [
+        277
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:52085",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "frog",
+      "scope": [
+        127
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:56233",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "crow",
+      "scope": [
+        112
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:59565",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "church_bells",
+      "scope": [
+        196
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:60794",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "laughing",
+      "scope": [
+        13
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:66637",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "crying_baby",
+      "scope": [
+        20
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:68630",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "helicopter",
+      "scope": [
+        333
+      ],
+      "changes": [
+        {
+          "index": 333,
+          "mid": "/m/09ct_",
+          "category": "Helicopter",
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:72688",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "siren",
+      "scope": [
+        390
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:7456",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "crickets",
+      "scope": [
+        122
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:77347",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "church_bells",
+      "scope": [
+        196
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:78381",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "church_bells",
+      "scope": [
+        196
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:88409",
+      "dataset": "ESC-50",
+      "split": "validation",
+      "source_category": "train",
+      "scope": [
+        323,
+        0
+      ],
+      "changes": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "category": "Speech",
+          "original": "Unknown",
+          "reviewed": "Positive"
+        }
+      ],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:91359",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "sea_waves",
+      "scope": [
+        289
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "esc50:94355",
+      "dataset": "ESC-50",
+      "split": "development",
+      "source_category": "door_wood_creaks",
+      "scope": [
+        480
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "librispeech:2961-960-0012",
+      "dataset": "LibriSpeech",
+      "split": "development",
+      "source_category": "Speech",
+      "scope": [
+        0
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "librispeech:4446-2273-0020",
+      "dataset": "LibriSpeech",
+      "split": "validation",
+      "source_category": "Speech",
+      "scope": [
+        0
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "librispeech:7729-102255-0045",
+      "dataset": "LibriSpeech",
+      "split": "development",
+      "source_category": "Speech",
+      "scope": [
+        0
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "librispeech:8555-284447-0011",
+      "dataset": "LibriSpeech",
+      "split": "validation",
+      "source_category": "Speech",
+      "scope": [
+        0
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 0,
+      "reviewed_events": 0
+    },
+    {
+      "record_id": "realdesed:000087",
+      "dataset": "RealDESED",
+      "split": "validation",
+      "source_category": "domestic",
+      "scope": [
+        48,
+        349,
+        368,
+        371,
+        380
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 1,
+      "reviewed_events": 1
+    },
+    {
+      "record_id": "realdesed:000091",
+      "dataset": "RealDESED",
+      "split": "validation",
+      "source_category": "domestic",
+      "scope": [
+        48,
+        282,
+        349,
+        368,
+        371,
+        380
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 2,
+      "reviewed_events": 2
+    },
+    {
+      "record_id": "realdesed:001747",
+      "dataset": "RealDESED",
+      "split": "validation",
+      "source_category": "domestic",
+      "scope": [
+        282,
+        348,
+        349,
+        368,
+        371,
+        380
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 3,
+      "reviewed_events": 3
+    },
+    {
+      "record_id": "realdesed:004184",
+      "dataset": "RealDESED",
+      "split": "development",
+      "source_category": "domestic",
+      "scope": [
+        48,
+        348,
+        349,
+        368,
+        371,
+        373,
+        380
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 7,
+      "reviewed_events": 7
+    },
+    {
+      "record_id": "realdesed:004187",
+      "dataset": "RealDESED",
+      "split": "development",
+      "source_category": "domestic",
+      "scope": [
+        48,
+        282,
+        349,
+        368,
+        371,
+        380
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 3,
+      "reviewed_events": 3
+    },
+    {
+      "record_id": "tut-sed2016:b005",
+      "dataset": "TUT-SED2016",
+      "split": "development",
+      "source_category": "residential_area",
+      "scope": [
+        0,
+        6,
+        10,
+        42,
+        48,
+        57,
+        107,
+        130,
+        277,
+        308,
+        335,
+        460
+      ],
+      "changes": [],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 67,
+      "reviewed_events": 67
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "dataset": "TUT-SED2017",
+      "split": "development",
+      "source_category": "street",
+      "scope": [
+        0,
+        48,
+        301
+      ],
+      "changes": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "category": "Speech",
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 26,
+      "reviewed_events": 26
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "dataset": "TUT-SED2017",
+      "split": "development",
+      "source_category": "street",
+      "scope": [
+        0,
+        48,
+        301
+      ],
+      "changes": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "category": "Speech",
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "index": 48,
+          "mid": "/m/07pbtc8",
+          "category": "Walk, footsteps",
+          "original": "Positive",
+          "reviewed": "Unknown"
+        },
+        {
+          "index": 301,
+          "mid": "/m/0k4j",
+          "category": "Car",
+          "original": "Positive",
+          "reviewed": "Unknown"
+        }
+      ],
+      "comments": "",
+      "events_changed": false,
+      "original_events": 19,
+      "reviewed_events": 19
+    }
+  ],
+  "completion_evidence": {
+    "reviewer_identifiers": {
+      "Sokol": 2,
+      "sokol": 74
+    },
+    "earliest": "2026-12-13T11:51:57.322792+00:00",
+    "latest": "2026-12-13T12:28:15.257738+00:00",
+    "independent_agreement_available": false
+  }
+}

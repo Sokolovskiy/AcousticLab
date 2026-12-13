@@ -1,0 +1,28 @@
+{
+  "schema": "human-annotation-review-analysis/v1",
+  "captured_at_utc": "2026-12-13T13:48:47.252809+00:00",
+  "python": "3.11.9",
+  "dependencies": "Python standard library; audit.py and reviews.py identified by SHA-256",
+  "initial_head": "174a68ce6b572cebcc71be1bb749ba7a1a8e6bf0",
+  "replay_of": null,
+  "local_review_sha256": {
+    "research/annotation_quality_audit_20261213/local-review/default/development-reviews.json": "de83cec4cbd88aef45fa0d58bcc330cc6c2d9f10d488a00c76820d22e9f87504",
+    "research/annotation_quality_audit_20261213/local-review/default/validation-reviews.json": "b590bf037e45bb7446a4ad60560306c88fa43037f2aac686e1725161730566dd",
+    "research/annotation_quality_audit_20261213/local-review/default/annotation-progress.json": "e522768c5b101b5fd12722d5c34c57361905ac6634e1ea14ae799a89164ffc91",
+    "research/annotation_quality_audit_20261213/local-review/default/cursor.json": "f4eb14f7b94204d7544fa93a4341c16c70593ba564a3dde3972a73edb455a8bc"
+  },
+  "input_sha256": {
+    "research/annotation_quality_audit_20261213/review-queue.json": "9ea84e788e78c54c5e6797e20641b6261abff0b07c7cb17a7f2c133518191f6a",
+    "research/annotation_quality_audit_20261213/input-locks.json": "6a9c810ed5db4df260dcbe342e123e631cde8f454c8d8d71d51d929014a1fc74",
+    "research/annotation_quality_audit_20261213/review-protocol.json": "6ccce6f7e6e5e260aac50b770a8f7a6984b35c00b3328616fe13d200f9959164",
+    "research/annotation_quality_audit_20261213/audit.py": "548a87a095c5a7bd8a9020a1aa491276439c306d226d0d3987b43e5f549315d5",
+    "research/annotation_quality_audit_20261213/reviews.py": "3c23adda85dd041eb73fae9bfe17ccd4568297cf74e6f9903aac9847fc17d92d",
+    "research/non_music_expansion_20261213/class-mapping.json": "0311277a8bf9aaca046bccbaabe0522240e17cbf72f55fe319ef5ba1614f3509",
+    "research/non_music_expansion_20261213/development-manifest.json": "3d8b24213a49013abca8e5f0a856e4d0baa73b960f1a860fd4f76c5981c64e40",
+    "research/non_music_expansion_20261213/validation-manifest.json": "6b2862aaed515e5a08d76c1ebc5b6c323e570d2c6d45a3ee91de1bb104f8ca5f",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "research/human_annotation_review_20261213/analyze.py": "fb3c72f9c298100eb04438220f458b8de4f7ffdbcd6a75d427871208129cb601"
+  },
+  "overlay_sha256": "f7599ef2245556296c7ecd917e8e21c95cbb28460a64e5a4828d56404e476275",
+  "external_backup_confirmed": false
+}
