@@ -1,0 +1,86 @@
+{
+  "before": {
+    "records": 677,
+    "known_parent_ids": 677,
+    "independent_known_groups": 434,
+    "corpora": {
+      "ESC-50": 677
+    },
+    "duration_seconds": 3385.0,
+    "duration_distribution": {
+      "min": 5.0,
+      "p05": 5.0,
+      "median": 5.0,
+      "p95": 5.0,
+      "max": 5.0
+    },
+    "sample_rates": {
+      "44100": 677
+    },
+    "channels": {
+      "1": 677
+    },
+    "splits": {
+      "holdout": 270,
+      "development": 273,
+      "validation": 134
+    },
+    "states": {
+      "Unknown": 352816,
+      "Positive": 578
+    },
+    "supported_classes": 43,
+    "multilabel_records": 0,
+    "timed_records": 0,
+    "mapped_events": 0,
+    "original_events": 0,
+    "overlapping_event_pairs": 0,
+    "manually_reviewed": 0
+  },
+  "after": {
+    "records": 1129,
+    "known_parent_ids": 1129,
+    "independent_known_groups": 824,
+    "corpora": {
+      "ESC-50": 677,
+      "FMA": 360,
+      "LibriSpeech": 84,
+      "TUT-SED2017": 8
+    },
+    "duration_seconds": 16572.0260127551,
+    "duration_distribution": {
+      "min": 1.695,
+      "p05": 5.0,
+      "median": 5.0,
+      "p95": 30.00269841269841,
+      "max": 301.4704761904762
+    },
+    "sample_rates": {
+      "44100": 1026,
+      "48000": 18,
+      "22050": 1,
+      "16000": 84
+    },
+    "channels": {
+      "1": 763,
+      "2": 366
+    },
+    "splits": {
+      "holdout": 449,
+      "development": 456,
+      "validation": 224
+    },
+    "states": {
+      "Unknown": 588069,
+      "Positive": 1267,
+      "Negative": 2
+    },
+    "supported_classes": 51,
+    "multilabel_records": 232,
+    "timed_records": 8,
+    "mapped_events": 185,
+    "original_events": 247,
+    "overlapping_event_pairs": 91,
+    "manually_reviewed": 0
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "invalid_raw_intervals": [
+    {
+      "record_id": "tut-sed2016:a013",
+      "start": 0.0,
+      "end": 224.798186,
+      "duration_seconds": 224.79818594104307,
+      "source_label": "traffic",
+      "overrun_seconds": 5.895691401747172e-08
+    },
+    {
+      "record_id": "tut-sed2016:a013",
+      "start": 145.831938,
+      "end": 224.798186,
+      "duration_seconds": 224.79818594104307,
+      "source_label": "bird singing",
+      "overrun_seconds": 5.895691401747172e-08
+    },
+    {
+      "record_id": "tut-sed2016:a010",
+      "start": 0.0,
+      "end": 210.959093,
+      "duration_seconds": 210.95909297052154,
+      "source_label": "traffic",
+      "overrun_seconds": 2.947845700873586e-08
+    },
+    {
+      "record_id": "tut-sed2016:a010",
+      "start": 169.833805,
+      "end": 210.959093,
+      "duration_seconds": 210.95909297052154,
+      "source_label": "engine running",
+      "overrun_seconds": 2.947845700873586e-08
+    },
+    {
+      "record_id": "tut-sed2016:b002",
+      "start": 191.463424,
+      "end": 197.24771,
+      "duration_seconds": 197.24770975056688,
+      "source_label": "bird singing",
+      "overrun_seconds": 2.4943312837422127e-07
+    },
+    {
+      "record_id": "tut-sed2016:b002",
+      "start": 191.757202,
+      "end": 197.24771,
+      "duration_seconds": 197.24770975056688,
+      "source_label": "wind blowing",
+      "overrun_seconds": 2.4943312837422127e-07
+    },
+    {
+      "record_id": "tut-sed2016:b002",
+      "start": 195.037842,
+      "end": 197.24771,
+      "duration_seconds": 197.24770975056688,
+      "source_label": "bird singing",
+      "overrun_seconds": 2.4943312837422127e-07
+    },
+    {
+      "record_id": "tut-sed2016:a003",
+      "start": 0.0,
+      "end": 247.954286,
+      "duration_seconds": 247.9542857142857,
+      "source_label": "traffic",
+      "overrun_seconds": 2.857142931134149e-07
+    },
+    {
+      "record_id": "tut-sed2016:a003",
+      "start": 0.0,
+      "end": 247.954286,
+      "duration_seconds": 247.9542857142857,
+      "source_label": "bird singing",
+      "overrun_seconds": 2.857142931134149e-07
+    },
+    {
+      "record_id": "tut-sed2016:a012",
+      "start": 0.0,
+      "end": 215.092245,
+      "duration_seconds": 215.09224489795918,
+      "source_label": "traffic",
+      "overrun_seconds": 1.0204081490883254e-07
+    },
+    {
+      "record_id": "tut-sed2016:a012",
+      "start": 211.769191,
+      "end": 215.092245,
+      "duration_seconds": 215.09224489795918,
+      "source_label": "bird singing",
+      "overrun_seconds": 1.0204081490883254e-07
+    },
+    {
+      "record_id": "tut-sed2016:b030",
+      "start": 296.217189,
+      "end": 301.075737,
+      "duration_seconds": 301.07573696145124,
+      "source_label": "washing dishes",
+      "overrun_seconds": 3.854876240438898e-08
+    },
+    {
+      "record_id": "tut-sed2016:a034",
+      "start": 0.0,
+      "end": 181.272381,
+      "duration_seconds": 181.27238095238096,
+      "source_label": "music playing",
+      "overrun_seconds": 4.761903937833267e-08
+    },
+    {
+      "record_id": "tut-sed2016:a034",
+      "start": 99.133333,
+      "end": 181.272381,
+      "duration_seconds": 181.27238095238096,
+      "source_label": "coffee maker",
+      "overrun_seconds": 4.761903937833267e-08
+    },
+    {
+      "record_id": "tut-sed2016:a009",
+      "start": 0.0,
+      "end": 229.407347,
+      "duration_seconds": 229.4073469387755,
+      "source_label": "traffic",
+      "overrun_seconds": 6.122448326095764e-08
+    },
+    {
+      "record_id": "tut-sed2016:a009",
+      "start": 142.356792,
+      "end": 229.407347,
+      "duration_seconds": 229.4073469387755,
+      "source_label": "bird singing",
+      "overrun_seconds": 6.122448326095764e-08
+    },
+    {
+      "record_id": "tut-sed2016:a029",
+      "start": 52.048908,
+      "end": 180.854422,
+      "duration_seconds": 180.85442176870748,
+      "source_label": "music playing",
+      "overrun_seconds": 2.3129251758291502e-07
+    }
+  ],
+  "total": 17,
+  "policy": "All original six-decimal intervals retained; canonical intervals strictly bounded without clamping"
+}

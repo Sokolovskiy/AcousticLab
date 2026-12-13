@@ -1,0 +1,151 @@
+{
+  "acquired": 487,
+  "accepted": 479,
+  "quarantine": [
+    {
+      "record_id": "librispeech:7127-75947-0011",
+      "reason": "duplicate",
+      "matches": [
+        {
+          "path": "models/validation/audioset-strong-live/validation/-2CFBsjxxzw.flac",
+          "correlation": 1.0
+        }
+      ]
+    },
+    {
+      "record_id": "librispeech:7127-75946-0019",
+      "reason": "duplicate",
+      "matches": [
+        {
+          "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-187979-A-21.wav",
+          "correlation": 1.0
+        }
+      ]
+    },
+    {
+      "record_id": "librispeech:5142-36377-0003",
+      "reason": "duplicate",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/37812.wav",
+          "correlation": 1.0
+        }
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a002",
+      "reason": "confirmed_duplicate",
+      "matches": [
+        {
+          "reason": "exact_hash"
+        },
+        {
+          "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-a002.wav",
+          "correlation": 0.9999999999998963
+        }
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b002",
+      "reason": "confirmed_duplicate",
+      "matches": [
+        {
+          "reason": "exact_hash"
+        },
+        {
+          "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-b002.wav",
+          "correlation": 0.9999999999998996
+        }
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a011",
+      "reason": "confirmed_duplicate",
+      "matches": [
+        {
+          "reason": "exact_hash"
+        },
+        {
+          "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-a011.wav",
+          "correlation": 0.9999999999999017
+        }
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:b004",
+      "reason": "confirmed_duplicate",
+      "matches": [
+        {
+          "reason": "exact_hash"
+        },
+        {
+          "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-b004.wav",
+          "correlation": 0.999999999999875
+        }
+      ]
+    },
+    {
+      "record_id": "tut-sed2016:a009",
+      "reason": "confirmed_duplicate",
+      "matches": [
+        {
+          "reason": "exact_hash"
+        },
+        {
+          "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-a009.wav",
+          "correlation": 0.9999999999998394
+        }
+      ]
+    }
+  ],
+  "historical_references": 7213,
+  "historical_decode_errors": [],
+  "correlation_comparisons": 7655,
+  "method": "File SHA256; decoded native-rate interleaved little-endian float32 PCM SHA256 with rate/shape header; 8kHz mono polyphase derivative; 32-band mean log-spectrum cosine top10 >=.95 retrieval; full-shorter shifted absolute normalized waveform correlation >=.985",
+  "limitations": [
+    "Candidate retrieval is approximate, top10 only",
+    "Shorter full waveform matching can miss partially overlapping crops, heavy codecs, speed changes, background overlays and same-session recordings",
+    "Uploader grouping avoids known uploader leakage within new splits; historical uploader coincidence is not automatically an acoustic duplicate"
+  ],
+  "baseline_cache_reused": true,
+  "no_absolute_independence_claim": true,
+  "supplement_flags": [
+    {
+      "record_id": "tut-sed2016:a002",
+      "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-a002.wav",
+      "legacy_score": 0.9999999999996149,
+      "nondegenerate_score": 0.9999999999998963,
+      "confirmed": true
+    },
+    {
+      "record_id": "tut-sed2016:b002",
+      "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-b002.wav",
+      "legacy_score": 0.9999999999998596,
+      "nondegenerate_score": 0.9999999999998996,
+      "confirmed": true
+    },
+    {
+      "record_id": "tut-sed2016:a011",
+      "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-a011.wav",
+      "legacy_score": 0.9999999999999202,
+      "nondegenerate_score": 0.9999999999999017,
+      "confirmed": true
+    },
+    {
+      "record_id": "tut-sed2016:b004",
+      "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-b004.wav",
+      "legacy_score": 0.9999999999998249,
+      "nondegenerate_score": 0.999999999999875,
+      "confirmed": true
+    },
+    {
+      "record_id": "tut-sed2016:a009",
+      "path": "research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-a009.wav",
+      "legacy_score": 0.9999999999998144,
+      "nondegenerate_score": 0.9999999999998394,
+      "confirmed": true
+    }
+  ],
+  "supplement_method": "Legacy retrieval/correlation plus nondegenerate-window validation; v1 conservative flags retained",
+  "v1_confirmed_duplicates": 0
+}

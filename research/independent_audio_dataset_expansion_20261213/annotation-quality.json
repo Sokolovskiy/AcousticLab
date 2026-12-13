@@ -1,0 +1,62 @@
+{
+  "imported_review_status": "pending",
+  "human_reviewed": 0,
+  "confidence_not_supplied": true,
+  "raw_events": 247,
+  "mapped_events": 185,
+  "unmapped_events": 62,
+  "all_mapped_intervals_checked": true,
+  "overlap_pairs": 91,
+  "negatives_scope": "Only TUT Car and Walk, footsteps; published all-audible-event protocol within target vocabulary",
+  "speech_negatives_prohibited": "children class mixes talking and yelling; absence of people speaking is not absence of Speech",
+  "source_timing_limitation": "TUT additional listeners verified presence, not onset/offset",
+  "metric_eligible": [
+    {
+      "index": "48",
+      "name": "Walk, footsteps",
+      "positive": 21,
+      "negative": 1,
+      "by_split": {
+        "development": {
+          "Positive": 13,
+          "Negative": 1,
+          "Unknown": 442
+        },
+        "validation": {
+          "Positive": 3,
+          "Negative": 0,
+          "Unknown": 221
+        },
+        "holdout": {
+          "Positive": 5,
+          "Negative": 0,
+          "Unknown": 444
+        }
+      }
+    },
+    {
+      "index": "301",
+      "name": "Car",
+      "positive": 7,
+      "negative": 1,
+      "by_split": {
+        "development": {
+          "Positive": 7,
+          "Negative": 1,
+          "Unknown": 448
+        },
+        "validation": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 224
+        },
+        "holdout": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 449
+        }
+      }
+    }
+  ],
+  "unrestricted_522_class_metrics_eligible": false
+}

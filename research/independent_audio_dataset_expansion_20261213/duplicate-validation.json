@@ -1,0 +1,33 @@
+{
+  "matches": [
+    {
+      "record_id": "librispeech:7127-75947-0011",
+      "historical_path": "models\\validation\\audioset-strong-live\\validation\\-2CFBsjxxzw.flac",
+      "legacy_correlation": 1.0,
+      "nondegenerate_correlation": 0.05346567882579666,
+      "legacy_peak_variance": -2.7788170759545496e-13,
+      "legacy_peak_denominator": 0.0,
+      "confirmed_duplicate": false
+    },
+    {
+      "record_id": "librispeech:7127-75946-0019",
+      "historical_path": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-187979-A-21.wav",
+      "legacy_correlation": 1.0,
+      "nondegenerate_correlation": 0.06680705341908422,
+      "legacy_peak_variance": -1.5768582457419088e-19,
+      "legacy_peak_denominator": 0.0,
+      "confirmed_duplicate": false
+    },
+    {
+      "record_id": "librispeech:5142-36377-0003",
+      "historical_path": "models\\validation\\fsd50k\\val_audio\\37812.wav",
+      "legacy_correlation": 1.0,
+      "nondegenerate_correlation": 0.04809980908344446,
+      "legacy_peak_variance": -6.590494984780735e-17,
+      "legacy_peak_denominator": 0.0,
+      "confirmed_duplicate": false
+    }
+  ],
+  "policy": "Conservative quarantine retained; numeric diagnostics do not promote rejected records or alter frozen manifests",
+  "confirmed_duplicates": 0
+}

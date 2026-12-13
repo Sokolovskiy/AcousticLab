@@ -1,0 +1,53 @@
+{
+  "events": [
+    {
+      "record_id": "tut-sed2016:a013",
+      "start": 145.831938,
+      "end": 224.798186,
+      "source_label": "bird singing",
+      "duration_seconds": 224.79818594104307,
+      "reason": "Publisher interval outside measured audio; no clamping; clip presence retained"
+    },
+    {
+      "record_id": "tut-sed2016:a010",
+      "start": 169.833805,
+      "end": 210.959093,
+      "source_label": "engine running",
+      "duration_seconds": 210.95909297052154,
+      "reason": "Publisher interval outside measured audio; no clamping; clip presence retained"
+    },
+    {
+      "record_id": "tut-sed2016:a003",
+      "start": 0.0,
+      "end": 247.954286,
+      "source_label": "bird singing",
+      "duration_seconds": 247.9542857142857,
+      "reason": "Publisher interval outside measured audio; no clamping; clip presence retained"
+    },
+    {
+      "record_id": "tut-sed2016:a012",
+      "start": 211.769191,
+      "end": 215.092245,
+      "source_label": "bird singing",
+      "duration_seconds": 215.09224489795918,
+      "reason": "Publisher interval outside measured audio; no clamping; clip presence retained"
+    },
+    {
+      "record_id": "tut-sed2016:a034",
+      "start": 0.0,
+      "end": 181.272381,
+      "source_label": "music playing",
+      "duration_seconds": 181.27238095238096,
+      "reason": "Publisher interval outside measured audio; no clamping; clip presence retained"
+    },
+    {
+      "record_id": "tut-sed2016:a029",
+      "start": 52.048908,
+      "end": 180.854422,
+      "source_label": "music playing",
+      "duration_seconds": 180.85442176870748,
+      "reason": "Publisher interval outside measured audio; no clamping; clip presence retained"
+    }
+  ],
+  "policy": "Original source intervals unchanged; invalid mapped intervals omitted, no invented timing"
+}

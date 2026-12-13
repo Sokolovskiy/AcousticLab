@@ -1,0 +1,25 @@
+{
+  "parent": {
+    "historical_inventory_sha256": "45705e4122149e063ad952a6eaedae7f3d2897377288591d5d1ce1e9c8c3ff6d",
+    "existing_sources": 677,
+    "existing_assignments_unchanged": true,
+    "new_parent_ids": 452,
+    "namespaces": [
+      "fma:track",
+      "librispeech:chapter",
+      "tut:sed2017"
+    ],
+    "source_identity_audit": "No prior corpus references in historical inventory or repository text scan; numeric Freesound IDs not conflated with other namespaces",
+    "limitations": [
+      "Unknown AudioSet pretraining overlap",
+      "Unknown reuploads and recording sessions",
+      "Archived historical audio only checked via available IDs/hashes; loose audio cache reused",
+      "Mean spectrum top10 retrieval is approximate; does not prove absence of all acoustic copies"
+    ]
+  },
+  "added_sources": 27,
+  "all_v1_records_and_assignments_preserved": true,
+  "tut_all_years_same_locked_group": true,
+  "group_conflicts": [],
+  "no_absolute_independence_claim": true
+}

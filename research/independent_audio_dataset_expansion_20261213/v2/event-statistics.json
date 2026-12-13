@@ -1,0 +1,14 @@
+{
+  "events": 1363,
+  "duration_seconds": {
+    "min": 0.014432000000000222,
+    "p05": 0.25765850000000157,
+    "median": 1.4868999999999915,
+    "p95": 15.645403399999996,
+    "max": 205.125079
+  },
+  "under_250ms": 68,
+  "under_1s": 538,
+  "over_10s": 114,
+  "note": "Measured annotation durations, not inferred acoustic temporality"
+}

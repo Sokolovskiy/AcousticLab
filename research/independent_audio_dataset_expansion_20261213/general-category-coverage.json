@@ -1,0 +1,199 @@
+{
+  "policy": "Explicit selected canonical classes; no inferred ancestors; not complete family coverage",
+  "families": [
+    {
+      "family": "Speech",
+      "canonical_names": [
+        "Speech"
+      ],
+      "indices": [
+        0
+      ],
+      "before": 0,
+      "after": 90
+    },
+    {
+      "family": "Conversation",
+      "canonical_names": [
+        "Conversation"
+      ],
+      "indices": [
+        2
+      ],
+      "before": 0,
+      "after": 0
+    },
+    {
+      "family": "Music",
+      "canonical_names": [
+        "Music"
+      ],
+      "indices": [
+        132
+      ],
+      "before": 0,
+      "after": 360
+    },
+    {
+      "family": "Musical instruments",
+      "canonical_names": [
+        "Musical instrument"
+      ],
+      "indices": [
+        133
+      ],
+      "before": 0,
+      "after": 0
+    },
+    {
+      "family": "Household appliances",
+      "canonical_names": [
+        "Vacuum cleaner",
+        "Toothbrush"
+      ],
+      "indices": [
+        369,
+        371
+      ],
+      "before": 21,
+      "after": 21
+    },
+    {
+      "family": "Electronic sounds",
+      "canonical_names": [
+        "Alarm clock",
+        "Telephone",
+        "Beep, bleep",
+        "Buzzer"
+      ],
+      "indices": [
+        383,
+        389,
+        392,
+        475
+      ],
+      "before": 4,
+      "after": 4
+    },
+    {
+      "family": "Human vocalizations",
+      "canonical_names": [
+        "Laughter",
+        "Sneeze",
+        "Cough",
+        "Snoring",
+        "Baby cry, infant cry",
+        "Breathing"
+      ],
+      "indices": [
+        13,
+        20,
+        36,
+        38,
+        42,
+        44
+      ],
+      "before": 46,
+      "after": 46
+    },
+    {
+      "family": "Office sounds",
+      "canonical_names": [
+        "Computer keyboard",
+        "Knock",
+        "Creak"
+      ],
+      "indices": [
+        353,
+        380,
+        480
+      ],
+      "before": 24,
+      "after": 24
+    },
+    {
+      "family": "Transport sounds",
+      "canonical_names": [
+        "Car",
+        "Vehicle horn, car horn, honking",
+        "Train",
+        "Helicopter",
+        "Aircraft"
+      ],
+      "indices": [
+        301,
+        302,
+        323,
+        329,
+        333
+      ],
+      "before": 64,
+      "after": 71
+    },
+    {
+      "family": "Mechanical sounds",
+      "canonical_names": [
+        "Engine",
+        "Chainsaw",
+        "Sawing"
+      ],
+      "indices": [
+        337,
+        341,
+        415
+      ],
+      "before": 38,
+      "after": 38
+    },
+    {
+      "family": "Animal sounds",
+      "canonical_names": [
+        "Dog",
+        "Cat",
+        "Pig",
+        "Cattle, bovinae",
+        "Chicken, rooster",
+        "Sheep",
+        "Frog",
+        "Crow",
+        "Insect",
+        "Cricket",
+        "Bird vocalization, bird call, bird song"
+      ],
+      "indices": [
+        69,
+        76,
+        85,
+        88,
+        92,
+        94,
+        107,
+        112,
+        121,
+        122,
+        127
+      ],
+      "before": 160,
+      "after": 160
+    },
+    {
+      "family": "Environmental sounds",
+      "canonical_names": [
+        "Rain",
+        "Wind",
+        "Thunderstorm",
+        "Waves, surf",
+        "Fire"
+      ],
+      "indices": [
+        277,
+        280,
+        283,
+        289,
+        292
+      ],
+      "before": 108,
+      "after": 108
+    }
+  ]
+}

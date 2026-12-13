@@ -1,0 +1,52 @@
+{
+  "canonical_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+  "mappings": {
+    "FMA": {
+      "Music": {
+        "index": 132,
+        "display_name": "Music"
+      },
+      "Pop": {
+        "index": 211,
+        "display_name": "Pop music"
+      },
+      "Hip-Hop": {
+        "index": 212,
+        "display_name": "Hip hop music"
+      },
+      "Rock": {
+        "index": 214,
+        "display_name": "Rock music"
+      },
+      "Folk": {
+        "index": 228,
+        "display_name": "Folk music"
+      },
+      "Electronic": {
+        "index": 234,
+        "display_name": "Electronic music"
+      }
+    },
+    "LibriSpeech": {
+      "read human speech": {
+        "index": 0,
+        "display_name": "Speech"
+      }
+    },
+    "TUT-SED2017": {
+      "car": {
+        "index": 301,
+        "display_name": "Car"
+      },
+      "people walking": {
+        "index": 48,
+        "display_name": "Walk, footsteps"
+      },
+      "people speaking": {
+        "index": 0,
+        "display_name": "Speech"
+      }
+    }
+  },
+  "unmapped_policy": "Unknown; preserve original source annotations; no inferred instrumental/vocal labels"
+}

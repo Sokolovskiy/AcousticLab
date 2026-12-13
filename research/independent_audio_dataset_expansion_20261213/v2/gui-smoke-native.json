@@ -1,0 +1,82 @@
+{
+  "records": [
+    {
+      "dataset": "ESC-50",
+      "record_id": "esc50:115920",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 5.0,
+      "playback_advanced": true,
+      "imported_events_displayed": true,
+      "pause_state": true,
+      "seek_position_ms": 1000,
+      "backend_error": "",
+      "saved_pending": true,
+      "pass": true
+    },
+    {
+      "dataset": "FMA",
+      "record_id": "fma:97545",
+      "sample_rate": 44100,
+      "channels": 2,
+      "duration_seconds": 30.00269841269841,
+      "playback_advanced": true,
+      "imported_events_displayed": true,
+      "pause_state": true,
+      "seek_position_ms": 1000,
+      "backend_error": "",
+      "saved_pending": true,
+      "pass": true
+    },
+    {
+      "dataset": "LibriSpeech",
+      "record_id": "librispeech:6930-75918-0000",
+      "sample_rate": 16000,
+      "channels": 1,
+      "duration_seconds": 3.505,
+      "playback_advanced": true,
+      "imported_events_displayed": true,
+      "pause_state": true,
+      "seek_position_ms": 1000,
+      "backend_error": "",
+      "saved_pending": true,
+      "pass": true
+    },
+    {
+      "dataset": "TUT-SED2016",
+      "record_id": "tut-sed2016:b009",
+      "sample_rate": 44100,
+      "channels": 2,
+      "duration_seconds": 232.39691609977325,
+      "playback_advanced": true,
+      "imported_events_displayed": true,
+      "pause_state": true,
+      "seek_position_ms": 1000,
+      "backend_error": "",
+      "saved_pending": true,
+      "pass": true
+    },
+    {
+      "dataset": "TUT-SED2017",
+      "record_id": "tut-sed2017:b004",
+      "sample_rate": 44100,
+      "channels": 2,
+      "duration_seconds": 156.21528344671202,
+      "playback_advanced": true,
+      "imported_events_displayed": true,
+      "pause_state": true,
+      "seek_position_ms": 1000,
+      "backend_error": "",
+      "saved_pending": true,
+      "pass": true
+    }
+  ],
+  "holdout_locked": true,
+  "human_reviewed": 0,
+  "manual_listening": false,
+  "application_audio_muted": true,
+  "system_volume_changed": false,
+  "offscreen_widget_rendered": false,
+  "native_windows_rendered": true,
+  "pass": true
+}

@@ -1,0 +1,4319 @@
+{
+  "parent_inventory_path": "../historical-sources.json",
+  "parent_inventory_sha256": "45705e4122149e063ad952a6eaedae7f3d2897377288591d5d1ce1e9c8c3ff6d",
+  "manifest_sha256": "7c8d49cab0abadb182a2fd63caff4361843a14b54262b7aa7655b3482f637e43",
+  "role": "Independent evaluation corpus preparation; no model inference/training/calibration",
+  "sources": [
+    {
+      "record_id": "fma:143059",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:143059",
+      "parent_recording_id": "fma:track:143059",
+      "related_group": "fma:artist:22774",
+      "split": "validation",
+      "sha256": "8b654f4338342a603d4d62159e95a879f986bd2c54b71e1c3bfdda991f1d6055"
+    },
+    {
+      "record_id": "fma:99041",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:99041",
+      "parent_recording_id": "fma:track:99041",
+      "related_group": "fma:artist:17999",
+      "split": "holdout",
+      "sha256": "cd649414839c558da05f27496a0663ea3c50c234a23b2bfba905c2919e01c4b4"
+    },
+    {
+      "record_id": "fma:99703",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:99703",
+      "parent_recording_id": "fma:track:99703",
+      "related_group": "fma:artist:18063",
+      "split": "holdout",
+      "sha256": "9f8f833ac8e6653ce09cde7340cd43437d8e4a52aaaa6cec150c5030f152f7d6"
+    },
+    {
+      "record_id": "fma:73365",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:73365",
+      "parent_recording_id": "fma:track:73365",
+      "related_group": "fma:artist:8538",
+      "split": "holdout",
+      "sha256": "6a682517e57219c98f3c27b4afcf41b15591aeb987be8443087b0140867d5e24"
+    },
+    {
+      "record_id": "fma:108526",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108526",
+      "parent_recording_id": "fma:track:108526",
+      "related_group": "fma:artist:18885",
+      "split": "holdout",
+      "sha256": "78f53c46b7b7d3296169097f666c6d4a40518642afdf65d6c29e1e3df9ca4e08"
+    },
+    {
+      "record_id": "fma:97545",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:97545",
+      "parent_recording_id": "fma:track:97545",
+      "related_group": "fma:artist:11569",
+      "split": "development",
+      "sha256": "a79933dcd535f3576b97056190dffdf3b407dde34776970ca5c06f337419f2da"
+    },
+    {
+      "record_id": "fma:75762",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:75762",
+      "parent_recording_id": "fma:track:75762",
+      "related_group": "fma:artist:15307",
+      "split": "holdout",
+      "sha256": "82a0c1b9ff83b1a31954d560e6cf3e1f8f0dc0159db734410a1c1e7b9f6c13ba"
+    },
+    {
+      "record_id": "fma:127263",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:127263",
+      "parent_recording_id": "fma:track:127263",
+      "related_group": "fma:artist:19696",
+      "split": "holdout",
+      "sha256": "de4fecca4bd8f65bd77e96484acddbe52a6bc31a5a3cadd7664e288a57f79250"
+    },
+    {
+      "record_id": "fma:67637",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:67637",
+      "parent_recording_id": "fma:track:67637",
+      "related_group": "fma:artist:14044",
+      "split": "validation",
+      "sha256": "01c8cd2d6a648c085ec51ce7d140dcc99a419795093270e792cfbe5476689d4f"
+    },
+    {
+      "record_id": "fma:97959",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:97959",
+      "parent_recording_id": "fma:track:97959",
+      "related_group": "fma:artist:17892",
+      "split": "development",
+      "sha256": "ee9237f2b0cd93b08b3e4a6e641f5faf19106cf6352ad7b2b739d9ff319cb1f1"
+    },
+    {
+      "record_id": "fma:85317",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:85317",
+      "parent_recording_id": "fma:track:85317",
+      "related_group": "fma:artist:5789",
+      "split": "holdout",
+      "sha256": "a4c09d6d3c54f02962fb78295b49840e7df0282ddd6ebdd93cfae102b53e7643"
+    },
+    {
+      "record_id": "fma:134359",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:134359",
+      "parent_recording_id": "fma:track:134359",
+      "related_group": "fma:artist:17198",
+      "split": "development",
+      "sha256": "6f688091c1f01fbabdb953e1c4ec16b7048a4e9e04a75443f9aee08ad3c5945c"
+    },
+    {
+      "record_id": "fma:28553",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:28553",
+      "parent_recording_id": "fma:track:28553",
+      "related_group": "fma:artist:5553",
+      "split": "development",
+      "sha256": "81fcfc35542a6144fb6e929a1aaa06b3167f82834bae82d3a40a3b2945bcfd4c"
+    },
+    {
+      "record_id": "fma:70299",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:70299",
+      "parent_recording_id": "fma:track:70299",
+      "related_group": "fma:artist:14373",
+      "split": "validation",
+      "sha256": "066578024d55f9716976b7b075aaade82e71dbdfc570773e5f44a1874930f921"
+    },
+    {
+      "record_id": "fma:72071",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:72071",
+      "parent_recording_id": "fma:track:72071",
+      "related_group": "fma:artist:14670",
+      "split": "validation",
+      "sha256": "80398deb46705f8674fa3f17e499b9508e6e6a766331c5c7c00f572420b77d85"
+    },
+    {
+      "record_id": "fma:112767",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:112767",
+      "parent_recording_id": "fma:track:112767",
+      "related_group": "fma:artist:9680",
+      "split": "development",
+      "sha256": "6861cd17cd81723a9bccf46588f23357bbb19d8d83bcd6a2dae2395e1e4f71d6"
+    },
+    {
+      "record_id": "fma:36145",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:36145",
+      "parent_recording_id": "fma:track:36145",
+      "related_group": "fma:artist:8667",
+      "split": "validation",
+      "sha256": "42b7254b425f9d7a457ca791b541888036d0e5ed2eea799c866d9555af085f04"
+    },
+    {
+      "record_id": "fma:139226",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:139226",
+      "parent_recording_id": "fma:track:139226",
+      "related_group": "fma:artist:21394",
+      "split": "holdout",
+      "sha256": "3f601d2e8db7642b3f7f839a807cabbaad97e38c9cf4a47ec4340becb3ec4ef9"
+    },
+    {
+      "record_id": "fma:30895",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:30895",
+      "parent_recording_id": "fma:track:30895",
+      "related_group": "fma:artist:7270",
+      "split": "holdout",
+      "sha256": "afe29ac9d559696a5000e1804824163398f39e29d5ac1825cb1bb3fa207749bd"
+    },
+    {
+      "record_id": "fma:123000",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:123000",
+      "parent_recording_id": "fma:track:123000",
+      "related_group": "fma:artist:19102",
+      "split": "validation",
+      "sha256": "b8885f6b86070d721a3f9bfc0ea3aa5d0d7e4f7b0300124f02c187964e1f4415"
+    },
+    {
+      "record_id": "fma:66390",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:66390",
+      "parent_recording_id": "fma:track:66390",
+      "related_group": "fma:artist:13830",
+      "split": "validation",
+      "sha256": "d81e1561e54059c460f306f58ab6970fc3de886310bc44b03ce8448389754b11"
+    },
+    {
+      "record_id": "fma:52630",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:52630",
+      "parent_recording_id": "fma:track:52630",
+      "related_group": "fma:artist:11679",
+      "split": "development",
+      "sha256": "54ebe17bd72115867e699a2e5a318c2c4a31ddec5fad4156072e64f4fa8c4b14"
+    },
+    {
+      "record_id": "fma:134052",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:134052",
+      "parent_recording_id": "fma:track:134052",
+      "related_group": "fma:artist:13262",
+      "split": "holdout",
+      "sha256": "b6e175e0d66ef8fd7cff6007a28a0940f942806b2fdd790440054be3246a65f6"
+    },
+    {
+      "record_id": "fma:36998",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:36998",
+      "parent_recording_id": "fma:track:36998",
+      "related_group": "fma:artist:5978",
+      "split": "holdout",
+      "sha256": "1872968c84d1361e35cd6e95c744fab1938695898ebd0ce5620af7d67643ee1a"
+    },
+    {
+      "record_id": "fma:114559",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:114559",
+      "parent_recording_id": "fma:track:114559",
+      "related_group": "fma:artist:6550",
+      "split": "holdout",
+      "sha256": "1a9e6fcbb290731b475b9ae9af4529a19df10009d137f17f8de4d3f6cc42764b"
+    },
+    {
+      "record_id": "fma:68895",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:68895",
+      "parent_recording_id": "fma:track:68895",
+      "related_group": "fma:artist:9067",
+      "split": "development",
+      "sha256": "0037527b497b0c1a2ce827caf64878166e6c13667f33b2ca56e367cf6c7edb4b"
+    },
+    {
+      "record_id": "fma:98770",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:98770",
+      "parent_recording_id": "fma:track:98770",
+      "related_group": "fma:artist:10484",
+      "split": "development",
+      "sha256": "dc9dfc5027eb3cdb8b947366edada84b401aeb479d5bde7405988c966d71586c"
+    },
+    {
+      "record_id": "fma:98838",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:98838",
+      "parent_recording_id": "fma:track:98838",
+      "related_group": "fma:artist:8741",
+      "split": "holdout",
+      "sha256": "e7350c74dad82553804f4e9a24bfb850d5c95229deee1c211c7af881518d59b7"
+    },
+    {
+      "record_id": "fma:97548",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:97548",
+      "parent_recording_id": "fma:track:97548",
+      "related_group": "fma:artist:17179",
+      "split": "holdout",
+      "sha256": "473da6ea4d4b1e86c4b9b83f5fa01c06c052cdcfc408c22bf5e44afff6f1e5b6"
+    },
+    {
+      "record_id": "fma:84195",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:84195",
+      "parent_recording_id": "fma:track:84195",
+      "related_group": "fma:artist:2008",
+      "split": "development",
+      "sha256": "7540c56ec223419bcfd03292b52a421db910fdffff84166ea27f6be6772de6c2"
+    },
+    {
+      "record_id": "fma:54874",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:54874",
+      "parent_recording_id": "fma:track:54874",
+      "related_group": "fma:artist:12053",
+      "split": "development",
+      "sha256": "61e8ece97ca7593c9a23e91394b23cd5779d73dede0182afde41870d7fa254f2"
+    },
+    {
+      "record_id": "fma:65488",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:65488",
+      "parent_recording_id": "fma:track:65488",
+      "related_group": "fma:artist:13637",
+      "split": "holdout",
+      "sha256": "8cc2545e92888628effc95fa6b09fc37c030b6f9959bc29b8f16f2c3e1f28b58"
+    },
+    {
+      "record_id": "fma:125298",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:125298",
+      "parent_recording_id": "fma:track:125298",
+      "related_group": "fma:artist:13826",
+      "split": "development",
+      "sha256": "0a1607a3a54748298f53075a9b91960ad7c8d4d0470e4bd8b9cf41ff03fa82c4"
+    },
+    {
+      "record_id": "fma:124755",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:124755",
+      "parent_recording_id": "fma:track:124755",
+      "related_group": "fma:artist:20810",
+      "split": "development",
+      "sha256": "257e73b2eaa16be49e57923969d87791b052369901e95c2a72a73d22befdd30e"
+    },
+    {
+      "record_id": "fma:26652",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:26652",
+      "parent_recording_id": "fma:track:26652",
+      "related_group": "fma:artist:6747",
+      "split": "development",
+      "sha256": "fa86e59ba7b25c3529bd8fc8b000c312a7467d0ac2b3cba1e5117b6d0e74f173"
+    },
+    {
+      "record_id": "fma:144423",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:144423",
+      "parent_recording_id": "fma:track:144423",
+      "related_group": "fma:artist:22990",
+      "split": "development",
+      "sha256": "473536f07ad397cf09011b400fcd3b381555ddb3501748846351feaeae6d0ba3"
+    },
+    {
+      "record_id": "fma:23862",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:23862",
+      "parent_recording_id": "fma:track:23862",
+      "related_group": "fma:artist:3766",
+      "split": "holdout",
+      "sha256": "c05f831a415b2144dcd56a052970ff886176c9450c32786557acd92dd2a993f4"
+    },
+    {
+      "record_id": "fma:64537",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:64537",
+      "parent_recording_id": "fma:track:64537",
+      "related_group": "fma:artist:13477",
+      "split": "development",
+      "sha256": "2f42ef3c7e66f4916d846a86fb78d93038459a9a383c8245eb223ab86c1a6b01"
+    },
+    {
+      "record_id": "fma:67553",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:67553",
+      "parent_recording_id": "fma:track:67553",
+      "related_group": "fma:artist:12253",
+      "split": "validation",
+      "sha256": "69e6c345d7239087acb602bce84aefd970720d6526b07df1755e436f7f2e886d"
+    },
+    {
+      "record_id": "fma:15770",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:15770",
+      "parent_recording_id": "fma:track:15770",
+      "related_group": "fma:artist:4365",
+      "split": "development",
+      "sha256": "ea04527da0a76d32a6d33d97da31bec0e5ec3f7d1d5a8bd74cb4b6d78476459b"
+    },
+    {
+      "record_id": "fma:137151",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:137151",
+      "parent_recording_id": "fma:track:137151",
+      "related_group": "fma:artist:19056",
+      "split": "holdout",
+      "sha256": "e43bf7d6c2b4379aa8db1b02727ab88b4e3fe9028473d973f8ae3d422dc67fcd"
+    },
+    {
+      "record_id": "fma:45099",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:45099",
+      "parent_recording_id": "fma:track:45099",
+      "related_group": "fma:artist:10397",
+      "split": "development",
+      "sha256": "ca039a16af5c13db576811bc7d0a4cdad8e4bbb278523b0a98d713011950d5b6"
+    },
+    {
+      "record_id": "fma:91085",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:91085",
+      "parent_recording_id": "fma:track:91085",
+      "related_group": "fma:artist:17022",
+      "split": "holdout",
+      "sha256": "439928e8d05a058dbdaccdcfa844e0e86aef755e3614883a49817a65e95cb926"
+    },
+    {
+      "record_id": "fma:33203",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:33203",
+      "parent_recording_id": "fma:track:33203",
+      "related_group": "fma:artist:8166",
+      "split": "holdout",
+      "sha256": "4ccd3439b3bf595fd4180de47782d7f940895f9004c34248b0279c274d487f9b"
+    },
+    {
+      "record_id": "fma:132773",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:132773",
+      "parent_recording_id": "fma:track:132773",
+      "related_group": "fma:artist:16727",
+      "split": "holdout",
+      "sha256": "ac616e3f7d52fb6daad92b595e899eb1b8987ff803a5a4340f018e8877bec8de"
+    },
+    {
+      "record_id": "fma:84057",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:84057",
+      "parent_recording_id": "fma:track:84057",
+      "related_group": "fma:artist:16248",
+      "split": "development",
+      "sha256": "067c91254a3ed68458dc13e060d21e0bc9204833014009415f9655168b87e6a9"
+    },
+    {
+      "record_id": "fma:47192",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:47192",
+      "parent_recording_id": "fma:track:47192",
+      "related_group": "fma:artist:7050",
+      "split": "development",
+      "sha256": "2c2ff61c51e0a6b25ba91218268203d339707fee3011a8dac961fa830bbff61f"
+    },
+    {
+      "record_id": "fma:71884",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:71884",
+      "parent_recording_id": "fma:track:71884",
+      "related_group": "fma:artist:14642",
+      "split": "development",
+      "sha256": "aecabd93972fa00d7506ef3bdf6a29cca8f50a25c5fb74f62ff62f22104310a7"
+    },
+    {
+      "record_id": "fma:48043",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:48043",
+      "parent_recording_id": "fma:track:48043",
+      "related_group": "fma:artist:668",
+      "split": "validation",
+      "sha256": "4cb1bdcf9b3ddd278792eeb92cd60488c353a53735d2358bdbbb8ae6dc905b32"
+    },
+    {
+      "record_id": "fma:37121",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:37121",
+      "parent_recording_id": "fma:track:37121",
+      "related_group": "fma:artist:3246",
+      "split": "development",
+      "sha256": "a5886e07eee6e30fd57d5199d2ba1d08e294afce78ecdbf460b6b33127cbfe61"
+    },
+    {
+      "record_id": "fma:124891",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:124891",
+      "parent_recording_id": "fma:track:124891",
+      "related_group": "fma:artist:20823",
+      "split": "development",
+      "sha256": "091747bb8972beeb30148814a7dc0205c0d8a03d0b4be2fbc239d28248c55a09"
+    },
+    {
+      "record_id": "fma:104434",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:104434",
+      "parent_recording_id": "fma:track:104434",
+      "related_group": "fma:artist:15508",
+      "split": "holdout",
+      "sha256": "1ed576c94cba2929b180c82edb7763303c1449eabd7cd17c69d118e1067e1bab"
+    },
+    {
+      "record_id": "fma:73100",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:73100",
+      "parent_recording_id": "fma:track:73100",
+      "related_group": "fma:artist:14814",
+      "split": "holdout",
+      "sha256": "169ae0ed1e6e8785bfaf0c13b080124e8677762a9516daa84740b7e9e6964a28"
+    },
+    {
+      "record_id": "fma:120782",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:120782",
+      "parent_recording_id": "fma:track:120782",
+      "related_group": "fma:artist:19948",
+      "split": "holdout",
+      "sha256": "366157bc3df835c98cd32cbc3a4f830799d16494d7d2731bc97624621e74464b"
+    },
+    {
+      "record_id": "fma:48863",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:48863",
+      "parent_recording_id": "fma:track:48863",
+      "related_group": "fma:artist:10154",
+      "split": "holdout",
+      "sha256": "0b2b6db6a04247a7694b47917f128433730f4b686c8c95a9c0f06909b4d991c7"
+    },
+    {
+      "record_id": "fma:119027",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:119027",
+      "parent_recording_id": "fma:track:119027",
+      "related_group": "fma:artist:1818",
+      "split": "development",
+      "sha256": "425bab06642872ca2359243b6f904f9758f42f127efabdce12a060c992163734"
+    },
+    {
+      "record_id": "fma:60074",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:60074",
+      "parent_recording_id": "fma:track:60074",
+      "related_group": "fma:artist:12904",
+      "split": "holdout",
+      "sha256": "1e3ed872fce85b5e43c7138a7ca583899e0a29b42d6224cc293a96e14591908b"
+    },
+    {
+      "record_id": "fma:27454",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:27454",
+      "parent_recording_id": "fma:track:27454",
+      "related_group": "fma:artist:281",
+      "split": "validation",
+      "sha256": "40a1f63ecb4c0dad87c16028f878aa8c4b276032a66f65a79a31b03b6045e889"
+    },
+    {
+      "record_id": "fma:69792",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:69792",
+      "parent_recording_id": "fma:track:69792",
+      "related_group": "fma:artist:14307",
+      "split": "development",
+      "sha256": "0ebff5b82b6dea7f1454b517929c1965f4da2039804fd17719fec2e458d2cb27"
+    },
+    {
+      "record_id": "fma:28571",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:28571",
+      "parent_recording_id": "fma:track:28571",
+      "related_group": "fma:artist:3171",
+      "split": "holdout",
+      "sha256": "19c365724b9799aa6868c0c7e4a9d726ede6e91fd1d76ac1421b35d1599bfaa5"
+    },
+    {
+      "record_id": "fma:57272",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:57272",
+      "parent_recording_id": "fma:track:57272",
+      "related_group": "fma:artist:12158",
+      "split": "holdout",
+      "sha256": "48be297feb96edd196960ff6ebb1fe4b1aa1396642ae647f932e4943c56ab960"
+    },
+    {
+      "record_id": "fma:7548",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:7548",
+      "parent_recording_id": "fma:track:7548",
+      "related_group": "fma:artist:1433",
+      "split": "holdout",
+      "sha256": "589d9f6a762b48d77da41f8f8ab4354ecb2cb86fc3e62c796fab6f4d164efdd4"
+    },
+    {
+      "record_id": "fma:127155",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:127155",
+      "parent_recording_id": "fma:track:127155",
+      "related_group": "fma:artist:13517",
+      "split": "validation",
+      "sha256": "9853cb3c7c4e378c6fdecdedb0b695d601d048e0af5f3a90f9d570f5c68bc0b3"
+    },
+    {
+      "record_id": "fma:101873",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:101873",
+      "parent_recording_id": "fma:track:101873",
+      "related_group": "fma:artist:17238",
+      "split": "development",
+      "sha256": "d547a3f48720a2a30d4ce37cdd457f9b92b9ed0059a4ec3c414788bf820ebeae"
+    },
+    {
+      "record_id": "fma:126557",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:126557",
+      "parent_recording_id": "fma:track:126557",
+      "related_group": "fma:artist:21016",
+      "split": "holdout",
+      "sha256": "8c2ffda689216c11876fe76493063df9972ddf457f566400b5e6d72b92f67ceb"
+    },
+    {
+      "record_id": "fma:104625",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:104625",
+      "parent_recording_id": "fma:track:104625",
+      "related_group": "fma:artist:18433",
+      "split": "validation",
+      "sha256": "f719b6e4f53c02d3447637f20473901ebd3acc5b19b32cb9ebfccc6b3b72ccbd"
+    },
+    {
+      "record_id": "fma:67707",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:67707",
+      "parent_recording_id": "fma:track:67707",
+      "related_group": "fma:artist:8008",
+      "split": "holdout",
+      "sha256": "4db879861780d37c16acf4e035b9f9e4cfcf947f9fcd1764279a9635047a77a6"
+    },
+    {
+      "record_id": "fma:49394",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:49394",
+      "parent_recording_id": "fma:track:49394",
+      "related_group": "fma:artist:2268",
+      "split": "holdout",
+      "sha256": "abc0dd6f47e7e9ff713f26f3539b57f9423ee3aca1843a9ffc987b6d88d5007e"
+    },
+    {
+      "record_id": "fma:149776",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:149776",
+      "parent_recording_id": "fma:track:149776",
+      "related_group": "fma:artist:23714",
+      "split": "holdout",
+      "sha256": "0aebe5d5213407258ee43ff76fe7eef70648e04972265202d09677db0c3f5138"
+    },
+    {
+      "record_id": "fma:15475",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:15475",
+      "parent_recording_id": "fma:track:15475",
+      "related_group": "fma:artist:4271",
+      "split": "holdout",
+      "sha256": "4f979becea8b313b66fb4e03c648dff3eeeb9d4a34a2434294ea74916e5a9b77"
+    },
+    {
+      "record_id": "fma:49061",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:49061",
+      "parent_recording_id": "fma:track:49061",
+      "related_group": "fma:artist:2240",
+      "split": "holdout",
+      "sha256": "9e48511a133ed65fd731150b9869ddb6efb8096a9df8fbc3ea67bb7a304a57ff"
+    },
+    {
+      "record_id": "fma:82881",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:82881",
+      "parent_recording_id": "fma:track:82881",
+      "related_group": "fma:artist:16066",
+      "split": "development",
+      "sha256": "90811e1f7f5061026a71a26f1ccdc9247e44c727c73624f9c1f2c1a13a4b8667"
+    },
+    {
+      "record_id": "fma:64253",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:64253",
+      "parent_recording_id": "fma:track:64253",
+      "related_group": "fma:artist:13445",
+      "split": "development",
+      "sha256": "daeff2c7c6637c101869e6106d5703755526e6bea6bd661ae9292ba63f791910"
+    },
+    {
+      "record_id": "fma:126512",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:126512",
+      "parent_recording_id": "fma:track:126512",
+      "related_group": "fma:artist:21009",
+      "split": "holdout",
+      "sha256": "e5062543e337a8afa9f44a0d2c9d87fa3befaaebd6b7ca329c8b51f953ed9e1b"
+    },
+    {
+      "record_id": "fma:115849",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:115849",
+      "parent_recording_id": "fma:track:115849",
+      "related_group": "fma:artist:19259",
+      "split": "development",
+      "sha256": "a163255cef3a67ba13b79d0233cda675a73b209a76419d27b2cdee51b44f3408"
+    },
+    {
+      "record_id": "fma:144810",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:144810",
+      "parent_recording_id": "fma:track:144810",
+      "related_group": "fma:artist:15891",
+      "split": "development",
+      "sha256": "ef090dfc21d52efabb3a675d21b5d24d36e00f90e2bfc7d474d240e5879db345"
+    },
+    {
+      "record_id": "fma:54019",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:54019",
+      "parent_recording_id": "fma:track:54019",
+      "related_group": "fma:artist:11930",
+      "split": "development",
+      "sha256": "0cb6c4e67be1da99dce0144c370bd811b2db414035788b7d1ff304c3913808f7"
+    },
+    {
+      "record_id": "fma:122106",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:122106",
+      "parent_recording_id": "fma:track:122106",
+      "related_group": "fma:artist:20418",
+      "split": "development",
+      "sha256": "6693eeea8989f9add2b7c6d69f2a85a45574f51650ecfd11ee6ce6cc236fc9c6"
+    },
+    {
+      "record_id": "fma:117846",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:117846",
+      "parent_recording_id": "fma:track:117846",
+      "related_group": "fma:artist:19908",
+      "split": "validation",
+      "sha256": "20c363bdb3b8f9320c4ce6006b77cc3675bb2940870f7ba3c971ddd9b9318225"
+    },
+    {
+      "record_id": "fma:119727",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:119727",
+      "parent_recording_id": "fma:track:119727",
+      "related_group": "fma:artist:20130",
+      "split": "holdout",
+      "sha256": "ea2cb09bb0f56cb9f4f21f6550352c18a0c61af10b0114d9d4761702cb10427a"
+    },
+    {
+      "record_id": "fma:121987",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:121987",
+      "parent_recording_id": "fma:track:121987",
+      "related_group": "fma:artist:20379",
+      "split": "holdout",
+      "sha256": "56b9c3888cab36ed773c3a84c180f8dca824cbf71c7f758c9dd6f9b67e124eab"
+    },
+    {
+      "record_id": "fma:84139",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:84139",
+      "parent_recording_id": "fma:track:84139",
+      "related_group": "fma:artist:16270",
+      "split": "holdout",
+      "sha256": "e1086872db70cf3226f16d3197b440b88889a506ad51d496af2883620e1ce512"
+    },
+    {
+      "record_id": "fma:57943",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:57943",
+      "parent_recording_id": "fma:track:57943",
+      "related_group": "fma:artist:6554",
+      "split": "holdout",
+      "sha256": "887045aa0bd11253a6eb600f63ec2cbf8a6034a128adc17cf9f2199ab6237a5f"
+    },
+    {
+      "record_id": "fma:74378",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:74378",
+      "parent_recording_id": "fma:track:74378",
+      "related_group": "fma:artist:15129",
+      "split": "validation",
+      "sha256": "f8f84c5b10af6dccb7b9a768fc34ac5d8720365ce6f458c2564bfdd0953e8f16"
+    },
+    {
+      "record_id": "fma:69682",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:69682",
+      "parent_recording_id": "fma:track:69682",
+      "related_group": "fma:artist:14294",
+      "split": "holdout",
+      "sha256": "3323e500ceb48c30d2155cd28f68ab657bf239be63cc6b1bfd6732af72a04310"
+    },
+    {
+      "record_id": "fma:27945",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:27945",
+      "parent_recording_id": "fma:track:27945",
+      "related_group": "fma:artist:4373",
+      "split": "development",
+      "sha256": "5bf11aee43638ae5aa3f272e4693a2536db14e447a50ab26f201d2560becd7c3"
+    },
+    {
+      "record_id": "fma:38847",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:38847",
+      "parent_recording_id": "fma:track:38847",
+      "related_group": "fma:artist:7587",
+      "split": "development",
+      "sha256": "e4efebd6a826bd0471ad116dd92807fd6bba8fb5fefc514631ca7e97a2071743"
+    },
+    {
+      "record_id": "fma:85400",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:85400",
+      "parent_recording_id": "fma:track:85400",
+      "related_group": "fma:artist:83",
+      "split": "holdout",
+      "sha256": "d2e303cd81ddd80632e50da76cb6134a0e8a4f2db0054c7032ab427f61328ade"
+    },
+    {
+      "record_id": "fma:41605",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:41605",
+      "parent_recording_id": "fma:track:41605",
+      "related_group": "fma:artist:9809",
+      "split": "holdout",
+      "sha256": "7794a52c255a30d905696fbcacb5afb004f1c4be1b29fdb7e30d1b4dee8a3f94"
+    },
+    {
+      "record_id": "fma:74392",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:74392",
+      "parent_recording_id": "fma:track:74392",
+      "related_group": "fma:artist:15129",
+      "split": "validation",
+      "sha256": "02c244114e7f378f27ea8ad69fc01ffc6f6728e7a05d6238a52c05e799e1c423"
+    },
+    {
+      "record_id": "fma:41570",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:41570",
+      "parent_recording_id": "fma:track:41570",
+      "related_group": "fma:artist:9785",
+      "split": "holdout",
+      "sha256": "f04acdfa9dae7faf18bc1cc63401f7ed2468085dc3b4717b462051bc535a150d"
+    },
+    {
+      "record_id": "fma:96731",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:96731",
+      "parent_recording_id": "fma:track:96731",
+      "related_group": "fma:artist:17701",
+      "split": "development",
+      "sha256": "786c3ed894840d208075dc19cfba565aa3908ababc58d6b993b3bade5d144861"
+    },
+    {
+      "record_id": "fma:144544",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:144544",
+      "parent_recording_id": "fma:track:144544",
+      "related_group": "fma:artist:17780",
+      "split": "holdout",
+      "sha256": "035a45eaa926ad78656ae92ff88a5239dd540151f4518144146d465d9bf0f022"
+    },
+    {
+      "record_id": "fma:88864",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:88864",
+      "parent_recording_id": "fma:track:88864",
+      "related_group": "fma:artist:3228",
+      "split": "holdout",
+      "sha256": "b5948f9826e95af3d92c68a66735a1ab94d6ca0fcd2c90e33c7f40065247dba6"
+    },
+    {
+      "record_id": "fma:138017",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:138017",
+      "parent_recording_id": "fma:track:138017",
+      "related_group": "fma:artist:22216",
+      "split": "development",
+      "sha256": "ecd35136423826f56308ea372c7a563313310334244343ebbce5ce69f267b5f7"
+    },
+    {
+      "record_id": "fma:74445",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:74445",
+      "parent_recording_id": "fma:track:74445",
+      "related_group": "fma:artist:15135",
+      "split": "development",
+      "sha256": "20f8a3e745aa2ac3c57034715d6f3aa6b16f868bc8f5d5425085371fcc5134a8"
+    },
+    {
+      "record_id": "fma:150063",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:150063",
+      "parent_recording_id": "fma:track:150063",
+      "related_group": "fma:artist:23106",
+      "split": "validation",
+      "sha256": "fed05ae563c40f5700967391b84b32aa8264f7275645b8ab66021944e373bf41"
+    },
+    {
+      "record_id": "fma:12348",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:12348",
+      "parent_recording_id": "fma:track:12348",
+      "related_group": "fma:artist:3308",
+      "split": "development",
+      "sha256": "c00d5472a0cc1917feabaab42a1b54dec6db22e6927714c074888e169d0805bb"
+    },
+    {
+      "record_id": "fma:146639",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:146639",
+      "parent_recording_id": "fma:track:146639",
+      "related_group": "fma:artist:22010",
+      "split": "holdout",
+      "sha256": "a88a101accc52734bf823edba91744c0fc0c3f69815d7c9d9af06bc500bbf0c5"
+    },
+    {
+      "record_id": "fma:45521",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:45521",
+      "parent_recording_id": "fma:track:45521",
+      "related_group": "fma:artist:10469",
+      "split": "development",
+      "sha256": "df193db22d26a19e9470098fd45c9da3f2e57f1f2240853fc55993d3c0570c8c"
+    },
+    {
+      "record_id": "fma:10383",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:10383",
+      "parent_recording_id": "fma:track:10383",
+      "related_group": "fma:artist:77",
+      "split": "holdout",
+      "sha256": "a5247d66566c241cd753120f79dfb4f4e853b2dddd2b276c5bda51ecf265f0e6"
+    },
+    {
+      "record_id": "fma:43962",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:43962",
+      "parent_recording_id": "fma:track:43962",
+      "related_group": "fma:artist:7501",
+      "split": "validation",
+      "sha256": "779179e9ed63785fc185c4ee1cbfcc98e59c2efdf79ea0023f60469b6dd6c160"
+    },
+    {
+      "record_id": "fma:107590",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:107590",
+      "parent_recording_id": "fma:track:107590",
+      "related_group": "fma:artist:18755",
+      "split": "holdout",
+      "sha256": "be16159581140afe6d2d6c935ac670f1150884aa76f62ef354be033473b1241e"
+    },
+    {
+      "record_id": "fma:34147",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:34147",
+      "parent_recording_id": "fma:track:34147",
+      "related_group": "fma:artist:5300",
+      "split": "development",
+      "sha256": "9a3752b3a2b22095f8291dc39622ff7d20b772ad1a40b1c5a31d93f3aac1410c"
+    },
+    {
+      "record_id": "fma:6779",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:6779",
+      "parent_recording_id": "fma:track:6779",
+      "related_group": "fma:artist:1346",
+      "split": "development",
+      "sha256": "0d83ead237a96a0dd8c3b16ca719a8f0c4fa28e297e4d2f5aa4d25d9b2e94c35"
+    },
+    {
+      "record_id": "fma:89350",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:89350",
+      "parent_recording_id": "fma:track:89350",
+      "related_group": "fma:artist:425",
+      "split": "holdout",
+      "sha256": "d9a6dd7f0084b3a59b2e7a5c8477ec08a62c0e89df428ccffa7f6acb5d3b457b"
+    },
+    {
+      "record_id": "fma:3908",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:3908",
+      "parent_recording_id": "fma:track:3908",
+      "related_group": "fma:artist:559",
+      "split": "development",
+      "sha256": "3f353772010d12fc0f324800b8b739462ebea368d984f15ec31d7342123be660"
+    },
+    {
+      "record_id": "fma:68843",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:68843",
+      "parent_recording_id": "fma:track:68843",
+      "related_group": "fma:artist:14026",
+      "split": "development",
+      "sha256": "6f6ddc65814b0e81fcce5609cea794f906685d67aeac6250741c3f6d7b00f346"
+    },
+    {
+      "record_id": "fma:69567",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:69567",
+      "parent_recording_id": "fma:track:69567",
+      "related_group": "fma:artist:14278",
+      "split": "holdout",
+      "sha256": "03106cdd71a4ce9b1362eb7b6d707a7bab934ea6bbda134e6984419f84694353"
+    },
+    {
+      "record_id": "fma:43621",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:43621",
+      "parent_recording_id": "fma:track:43621",
+      "related_group": "fma:artist:10180",
+      "split": "development",
+      "sha256": "7aaa2e2f1e7ba706df8733e1c8cdd2979a8233677d5901ee914b0cb427338d9f"
+    },
+    {
+      "record_id": "fma:79593",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:79593",
+      "parent_recording_id": "fma:track:79593",
+      "related_group": "fma:artist:15697",
+      "split": "validation",
+      "sha256": "940a2ae6b89e4301cafd5df86aba3f1173435f77e98b9ca9129acbef48740344"
+    },
+    {
+      "record_id": "fma:8261",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:8261",
+      "parent_recording_id": "fma:track:8261",
+      "related_group": "fma:artist:698",
+      "split": "development",
+      "sha256": "5c88a8bed9473e430bf3993273fd88d15b3c04a61c06528b828543a72f4c3359"
+    },
+    {
+      "record_id": "fma:146961",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:146961",
+      "parent_recording_id": "fma:track:146961",
+      "related_group": "fma:artist:9765",
+      "split": "holdout",
+      "sha256": "296bca03805e4b943321f429f2ac13df4f1afa42d5add1a1f9ac4d2b0299e29a"
+    },
+    {
+      "record_id": "fma:91238",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:91238",
+      "parent_recording_id": "fma:track:91238",
+      "related_group": "fma:artist:17044",
+      "split": "holdout",
+      "sha256": "366a2514855d37d2766543fd2dc80431d4c17f38c853cbb0dcc3a4140718f9c3"
+    },
+    {
+      "record_id": "fma:93075",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:93075",
+      "parent_recording_id": "fma:track:93075",
+      "related_group": "fma:artist:17285",
+      "split": "development",
+      "sha256": "5535ea55112996de2156556199d4cc3640f4aab4af202356f49a6baa05945dc8"
+    },
+    {
+      "record_id": "fma:42659",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:42659",
+      "parent_recording_id": "fma:track:42659",
+      "related_group": "fma:artist:9985",
+      "split": "holdout",
+      "sha256": "061eda0f4c1a67359b8b08918be6434090044fe8967f2422f24835a86d5b4db1"
+    },
+    {
+      "record_id": "fma:144468",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:144468",
+      "parent_recording_id": "fma:track:144468",
+      "related_group": "fma:artist:3475",
+      "split": "development",
+      "sha256": "fb43cd9a3df7ad51c48d3508dcce0d3d259f3e555027ef479bf2941b65e14348"
+    },
+    {
+      "record_id": "fma:211",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:211",
+      "parent_recording_id": "fma:track:211",
+      "related_group": "fma:artist:127",
+      "split": "development",
+      "sha256": "5928697928b00c234ac0661ab6533775984088d4993d2514db595333d37dfb34"
+    },
+    {
+      "record_id": "fma:49844",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:49844",
+      "parent_recording_id": "fma:track:49844",
+      "related_group": "fma:artist:11299",
+      "split": "holdout",
+      "sha256": "158342d2175604c06350eaae8c8c016cf08236094da702f88cb9367f27ab3430"
+    },
+    {
+      "record_id": "fma:26464",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:26464",
+      "parent_recording_id": "fma:track:26464",
+      "related_group": "fma:artist:6641",
+      "split": "development",
+      "sha256": "189bb0e38a2f54f6691f4fe315ed650138f3d754816248576e7c065c46c01e49"
+    },
+    {
+      "record_id": "fma:79990",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:79990",
+      "parent_recording_id": "fma:track:79990",
+      "related_group": "fma:artist:15024",
+      "split": "validation",
+      "sha256": "9167caea5a4fe50c2717cd2c05f6528861f943efd279746b74bf634d5ba129f4"
+    },
+    {
+      "record_id": "fma:52508",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:52508",
+      "parent_recording_id": "fma:track:52508",
+      "related_group": "fma:artist:11668",
+      "split": "validation",
+      "sha256": "def2f1bf01ac388c8de2b7cbe9675c9e34367cf3cdd7a2d3415b73010585dd4a"
+    },
+    {
+      "record_id": "fma:13929",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:13929",
+      "parent_recording_id": "fma:track:13929",
+      "related_group": "fma:artist:3846",
+      "split": "development",
+      "sha256": "7dcbc09f8c94bbe019c1133a51140f45cb026f3317bbb1ccacd0e535c9dfe909"
+    },
+    {
+      "record_id": "fma:73175",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:73175",
+      "parent_recording_id": "fma:track:73175",
+      "related_group": "fma:artist:14834",
+      "split": "validation",
+      "sha256": "8314aa688420a8e015ee70fb2efffd7a2651c145bfbb6188d1ee261568e62764"
+    },
+    {
+      "record_id": "fma:122357",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:122357",
+      "parent_recording_id": "fma:track:122357",
+      "related_group": "fma:artist:20475",
+      "split": "holdout",
+      "sha256": "299ab585d03ca0e7756b83471cb23dcca2ecaa228879cf93207e33cac05a3ac5"
+    },
+    {
+      "record_id": "fma:87966",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:87966",
+      "parent_recording_id": "fma:track:87966",
+      "related_group": "fma:artist:16823",
+      "split": "development",
+      "sha256": "0422de05ee875983f4ad2864e22e1167344215295695bcc18b1d9c94522ffc35"
+    },
+    {
+      "record_id": "fma:50276",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:50276",
+      "parent_recording_id": "fma:track:50276",
+      "related_group": "fma:artist:11346",
+      "split": "validation",
+      "sha256": "dbaf7f7bacb959291c2aefc17864f4ae7ecabccc79a473d148f16fbad8e074d0"
+    },
+    {
+      "record_id": "fma:6463",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:6463",
+      "parent_recording_id": "fma:track:6463",
+      "related_group": "fma:artist:458",
+      "split": "validation",
+      "sha256": "de4b67acd6ea02256804c6f06d4d17d644bf38ee6128e7dcf0aeb4263470b104"
+    },
+    {
+      "record_id": "fma:105915",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:105915",
+      "parent_recording_id": "fma:track:105915",
+      "related_group": "fma:artist:18592",
+      "split": "development",
+      "sha256": "e16998687b1045a173b447c529fd9fa163af31501c1f545dddb6183eab2b7ce6"
+    },
+    {
+      "record_id": "fma:72605",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:72605",
+      "parent_recording_id": "fma:track:72605",
+      "related_group": "fma:artist:14740",
+      "split": "development",
+      "sha256": "83ae37024c20724e7b4f775813f8cc36baa137ce7e5eeada5182ffbe1d9ae253"
+    },
+    {
+      "record_id": "fma:131901",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:131901",
+      "parent_recording_id": "fma:track:131901",
+      "related_group": "fma:artist:21616",
+      "split": "holdout",
+      "sha256": "df8b8d5678ecbe95317b2a4acb7c1ba658fc9a704ea6dbd5538ccb568752cc20"
+    },
+    {
+      "record_id": "fma:67764",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:67764",
+      "parent_recording_id": "fma:track:67764",
+      "related_group": "fma:artist:2312",
+      "split": "development",
+      "sha256": "10a22b71307646561f9e48317d8d689cf2df3f58bb556a17bd3376b43a723262"
+    },
+    {
+      "record_id": "fma:133781",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:133781",
+      "parent_recording_id": "fma:track:133781",
+      "related_group": "fma:artist:19822",
+      "split": "validation",
+      "sha256": "8abc79f68b9260a97ab2490406c6d3b8ff4a63e0bd6fba808c8b59c04bd04f9c"
+    },
+    {
+      "record_id": "fma:116453",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:116453",
+      "parent_recording_id": "fma:track:116453",
+      "related_group": "fma:artist:19810",
+      "split": "development",
+      "sha256": "afdf5bab9ac8c244a297414546aa934d7c57be8439fb9f22815e9b076827d535"
+    },
+    {
+      "record_id": "fma:97590",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:97590",
+      "parent_recording_id": "fma:track:97590",
+      "related_group": "fma:artist:17860",
+      "split": "validation",
+      "sha256": "308723b3ae42ca63320260ccdf76e71fd9ce4673e90699ed2fda9f36ea7221c8"
+    },
+    {
+      "record_id": "fma:30050",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:30050",
+      "parent_recording_id": "fma:track:30050",
+      "related_group": "fma:artist:7473",
+      "split": "development",
+      "sha256": "e58127012cf9fb19d545bbdd403a14194cc0e12f68a39d8ca0bb091c4ab5111e"
+    },
+    {
+      "record_id": "fma:32695",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:32695",
+      "parent_recording_id": "fma:track:32695",
+      "related_group": "fma:artist:3717",
+      "split": "holdout",
+      "sha256": "4106fe3735155ece676f96a95d4d9f06cb8c19fc08790058a51c8deb39bb3114"
+    },
+    {
+      "record_id": "fma:26014",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:26014",
+      "parent_recording_id": "fma:track:26014",
+      "related_group": "fma:artist:4454",
+      "split": "holdout",
+      "sha256": "b07e131a404f5b78a0a0249ee19353b23cde9f9a9411cc62e8ffe9215415b6b3"
+    },
+    {
+      "record_id": "fma:68531",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:68531",
+      "parent_recording_id": "fma:track:68531",
+      "related_group": "fma:artist:3593",
+      "split": "validation",
+      "sha256": "2cf0f3ddb4e44d86a54e3cda587658cf23cef9964687d2da9652af012b55bf12"
+    },
+    {
+      "record_id": "fma:113030",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:113030",
+      "parent_recording_id": "fma:track:113030",
+      "related_group": "fma:artist:19302",
+      "split": "validation",
+      "sha256": "69dd253a5bf74ba77745a9ef3e735e52095f0274e72380b0aaaa063a8c18032a"
+    },
+    {
+      "record_id": "fma:69563",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:69563",
+      "parent_recording_id": "fma:track:69563",
+      "related_group": "fma:artist:14261",
+      "split": "holdout",
+      "sha256": "75c8528a907cf534dde825d7a6e650533124ebfd8cee2453d9e57dc60fc30288"
+    },
+    {
+      "record_id": "fma:109681",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:109681",
+      "parent_recording_id": "fma:track:109681",
+      "related_group": "fma:artist:19024",
+      "split": "development",
+      "sha256": "f1261f28f5473f2913f7a0be9a8254c4457aa82ecb1e87349bb3376b71f71bba"
+    },
+    {
+      "record_id": "fma:69830",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:69830",
+      "parent_recording_id": "fma:track:69830",
+      "related_group": "fma:artist:11677",
+      "split": "validation",
+      "sha256": "b19d12a6c03f756dd9450ad368d4cd56aaa2ce775ef67018efdb250522472a3c"
+    },
+    {
+      "record_id": "fma:98618",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:98618",
+      "parent_recording_id": "fma:track:98618",
+      "related_group": "fma:artist:17784",
+      "split": "development",
+      "sha256": "daa795dcaadc61fff103aa1b1e2c0f3149675db4a4bea81220b2e5ed3fce4bde"
+    },
+    {
+      "record_id": "fma:108490",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108490",
+      "parent_recording_id": "fma:track:108490",
+      "related_group": "fma:artist:18878",
+      "split": "holdout",
+      "sha256": "6d0ce8d8e9fb36c1b5bc392c322d0c3b101bb926e8fb504b69f143b2f47f3ad8"
+    },
+    {
+      "record_id": "fma:91309",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:91309",
+      "parent_recording_id": "fma:track:91309",
+      "related_group": "fma:artist:17014",
+      "split": "development",
+      "sha256": "2c565121c8103819e2a7a6fe0a692d42e90d92cbc0f3f8734b055aec58ada3e7"
+    },
+    {
+      "record_id": "fma:119939",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:119939",
+      "parent_recording_id": "fma:track:119939",
+      "related_group": "fma:artist:20153",
+      "split": "development",
+      "sha256": "a719664e6d60b6587d25e9b3b80f3a7bbd4e616a52a76c4ff91c4d5cfafbcf75"
+    },
+    {
+      "record_id": "fma:72134",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:72134",
+      "parent_recording_id": "fma:track:72134",
+      "related_group": "fma:artist:14456",
+      "split": "holdout",
+      "sha256": "fde70d654091355a8d289935f8c147ed71e06ac8891fd29acc5ee91fd8a35db1"
+    },
+    {
+      "record_id": "fma:128494",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:128494",
+      "parent_recording_id": "fma:track:128494",
+      "related_group": "fma:artist:17125",
+      "split": "validation",
+      "sha256": "89c89f7745452ca374d619f32424d1e37af62302a51ff8dd84cf1ce955685ca4"
+    },
+    {
+      "record_id": "fma:145745",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:145745",
+      "parent_recording_id": "fma:track:145745",
+      "related_group": "fma:artist:18872",
+      "split": "holdout",
+      "sha256": "3ec6867bf1c59154c2f4ee75a1685613235669c823301c3b96df7269d26549f3"
+    },
+    {
+      "record_id": "fma:114041",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:114041",
+      "parent_recording_id": "fma:track:114041",
+      "related_group": "fma:artist:19459",
+      "split": "holdout",
+      "sha256": "dc531245aefdd641db3fa4c392a6652616e1f0fe74bbc2dff86910065a7f77c8"
+    },
+    {
+      "record_id": "fma:142358",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:142358",
+      "parent_recording_id": "fma:track:142358",
+      "related_group": "fma:artist:16031",
+      "split": "development",
+      "sha256": "3978615b04d905d0e897364330fd521ec7c91c2c47021c16febd33ab678651a8"
+    },
+    {
+      "record_id": "fma:146150",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:146150",
+      "parent_recording_id": "fma:track:146150",
+      "related_group": "fma:artist:23260",
+      "split": "development",
+      "sha256": "35506da59488a97f3216dc49c43f2f1495e4f700a8d1c527dea311d50818b838"
+    },
+    {
+      "record_id": "fma:21228",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:21228",
+      "parent_recording_id": "fma:track:21228",
+      "related_group": "fma:artist:5553",
+      "split": "development",
+      "sha256": "7e46f377ed4895a1bcd4bc40468a8a36af00b0839836a19996e39a913fae9202"
+    },
+    {
+      "record_id": "fma:13749",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:13749",
+      "parent_recording_id": "fma:track:13749",
+      "related_group": "fma:artist:3771",
+      "split": "development",
+      "sha256": "c92d94fe54d4a63b7e77d9cfbef55022f199783d1462c399d368be256a92cb67"
+    },
+    {
+      "record_id": "fma:130218",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:130218",
+      "parent_recording_id": "fma:track:130218",
+      "related_group": "fma:artist:21484",
+      "split": "holdout",
+      "sha256": "18b3efef50c65a0c1a3e00af4aa5324593aac3f7bb3e4b9fc1f044b9cf003304"
+    },
+    {
+      "record_id": "fma:142666",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:142666",
+      "parent_recording_id": "fma:track:142666",
+      "related_group": "fma:artist:22688",
+      "split": "holdout",
+      "sha256": "717ad2dc88301d5df8350613acb7db5427e2737af7468be32e08eace7f790afc"
+    },
+    {
+      "record_id": "fma:78852",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:78852",
+      "parent_recording_id": "fma:track:78852",
+      "related_group": "fma:artist:15601",
+      "split": "development",
+      "sha256": "bf9584c6f300a7faac14e413ea164acff6f9cf0b984f8f6c1d330394dceaed37"
+    },
+    {
+      "record_id": "fma:43868",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:43868",
+      "parent_recording_id": "fma:track:43868",
+      "related_group": "fma:artist:10230",
+      "split": "holdout",
+      "sha256": "2a38df46e2fd99c340610f71ba0e64a76142dbeace57c10ceeac8d9669591698"
+    },
+    {
+      "record_id": "fma:12173",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:12173",
+      "parent_recording_id": "fma:track:12173",
+      "related_group": "fma:artist:3216",
+      "split": "holdout",
+      "sha256": "7491f8db6380f6e51849da563565ab97ea2775c0d3c4df32214aff41deefdb40"
+    },
+    {
+      "record_id": "fma:71216",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:71216",
+      "parent_recording_id": "fma:track:71216",
+      "related_group": "fma:artist:14543",
+      "split": "holdout",
+      "sha256": "b4863a544e692b747536d647a160f48ad881b65ab5842d39f8c6ddebfd9f816a"
+    },
+    {
+      "record_id": "fma:148032",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:148032",
+      "parent_recording_id": "fma:track:148032",
+      "related_group": "fma:artist:23527",
+      "split": "development",
+      "sha256": "6daf5cc91837edb8d01dd8159a85e96472142a9c4f4defefd234173e2749db7a"
+    },
+    {
+      "record_id": "fma:55124",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:55124",
+      "parent_recording_id": "fma:track:55124",
+      "related_group": "fma:artist:12085",
+      "split": "development",
+      "sha256": "1696a0904c70cfe49871e86f773b8c8ac69aee4c62c9018d0d98c5279683de95"
+    },
+    {
+      "record_id": "fma:86679",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:86679",
+      "parent_recording_id": "fma:track:86679",
+      "related_group": "fma:artist:8665",
+      "split": "holdout",
+      "sha256": "19b3a25e47b0b3f3e59b32f551ce4fd8c3a6702cc8e72cf9d59657aa2e48df66"
+    },
+    {
+      "record_id": "fma:108498",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108498",
+      "parent_recording_id": "fma:track:108498",
+      "related_group": "fma:artist:18878",
+      "split": "holdout",
+      "sha256": "16f9b0e39920202315f111b4adadaa1129db6b631e13a0dfcf7699d99a2a3eb4"
+    },
+    {
+      "record_id": "fma:60472",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:60472",
+      "parent_recording_id": "fma:track:60472",
+      "related_group": "fma:artist:12967",
+      "split": "holdout",
+      "sha256": "934263b3012bf42d8cef7cbfaf76fa10a5d0e5d8d400a385ca4112d048871c6c"
+    },
+    {
+      "record_id": "fma:29961",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:29961",
+      "parent_recording_id": "fma:track:29961",
+      "related_group": "fma:artist:6549",
+      "split": "holdout",
+      "sha256": "8d636a86f906cced6924a62e8b9cf025abd847cbc129c95f3410f163e5c57b17"
+    },
+    {
+      "record_id": "fma:60476",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:60476",
+      "parent_recording_id": "fma:track:60476",
+      "related_group": "fma:artist:12967",
+      "split": "holdout",
+      "sha256": "4971a38f7e065445918c9f852f1712f9db08d1ce4cf4cb165e4f73f9c518fdd8"
+    },
+    {
+      "record_id": "fma:695",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:695",
+      "parent_recording_id": "fma:track:695",
+      "related_group": "fma:artist:138",
+      "split": "validation",
+      "sha256": "d839c49f62c34796f70a08896ea1d00453f3ecdb51e29fdf8a0567da7cbb9971"
+    },
+    {
+      "record_id": "fma:105824",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:105824",
+      "parent_recording_id": "fma:track:105824",
+      "related_group": "fma:artist:18584",
+      "split": "development",
+      "sha256": "5100e16a5dd277d9629827104afba04e2bf3b19e53fde3d4394ac77a3bfca4e2"
+    },
+    {
+      "record_id": "fma:141167",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:141167",
+      "parent_recording_id": "fma:track:141167",
+      "related_group": "fma:artist:8691",
+      "split": "holdout",
+      "sha256": "15bfa2f9880d236dd95b27e138b202fb9f30b339a98d576484bf6d9e7ddf2715"
+    },
+    {
+      "record_id": "fma:129910",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:129910",
+      "parent_recording_id": "fma:track:129910",
+      "related_group": "fma:artist:21421",
+      "split": "development",
+      "sha256": "8aef151bc0277471d198e3d892df1bf981d7ccad992c5ec99cec56e04ca0eee7"
+    },
+    {
+      "record_id": "fma:11781",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:11781",
+      "parent_recording_id": "fma:track:11781",
+      "related_group": "fma:artist:3089",
+      "split": "development",
+      "sha256": "1f655cb7a9cb2ad36b793ea67031ad8939a0020176cc7b17b2e85550125d0f82"
+    },
+    {
+      "record_id": "fma:36990",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:36990",
+      "parent_recording_id": "fma:track:36990",
+      "related_group": "fma:artist:6274",
+      "split": "development",
+      "sha256": "74b196b91415724f07e7425af14c45faa7ce45a20ad9010e898cb94f90936da0"
+    },
+    {
+      "record_id": "fma:142092",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:142092",
+      "parent_recording_id": "fma:track:142092",
+      "related_group": "fma:artist:19803",
+      "split": "holdout",
+      "sha256": "a0f36e1eda761807ed8b2beb2b556281b72141f9c0d8feca0db54479fcc472f4"
+    },
+    {
+      "record_id": "fma:13591",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:13591",
+      "parent_recording_id": "fma:track:13591",
+      "related_group": "fma:artist:3594",
+      "split": "validation",
+      "sha256": "f015b00f0263b8bf226577cb8a2381feb841ce01253bd302957bb872ca55b758"
+    },
+    {
+      "record_id": "fma:132963",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:132963",
+      "parent_recording_id": "fma:track:132963",
+      "related_group": "fma:artist:21462",
+      "split": "holdout",
+      "sha256": "a31db2880e3a178531a4f6633ffd72e5e6554205070504cf20ff13c32e85311a"
+    },
+    {
+      "record_id": "fma:56495",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:56495",
+      "parent_recording_id": "fma:track:56495",
+      "related_group": "fma:artist:4035",
+      "split": "holdout",
+      "sha256": "e50ac36d581d9cc1be914da6bf393af5a25de2f91b6f65dbe119e2b6c6993b3c"
+    },
+    {
+      "record_id": "fma:14386",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:14386",
+      "parent_recording_id": "fma:track:14386",
+      "related_group": "fma:artist:3981",
+      "split": "holdout",
+      "sha256": "62f5239c117bb2404f319ba806a3abd658fb4f3e133ded9134ba46008d1af1f7"
+    },
+    {
+      "record_id": "fma:154305",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:154305",
+      "parent_recording_id": "fma:track:154305",
+      "related_group": "fma:artist:23208",
+      "split": "development",
+      "sha256": "68aa4a72c5ce23c8ca20e05ec73029fac0e134122295f6c8b18d26c773e6fa7c"
+    },
+    {
+      "record_id": "fma:120321",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:120321",
+      "parent_recording_id": "fma:track:120321",
+      "related_group": "fma:artist:20205",
+      "split": "development",
+      "sha256": "ca1c2cf3140e8c1db5b0b7ffb5497cbe4a2a04c3158e7072962adfb8a218d93a"
+    },
+    {
+      "record_id": "fma:129186",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:129186",
+      "parent_recording_id": "fma:track:129186",
+      "related_group": "fma:artist:19461",
+      "split": "validation",
+      "sha256": "768b994c7d97aeef1b5f5fcada0800c6ab1c3cf5828b93c45a09b467ce6f1107"
+    },
+    {
+      "record_id": "fma:51776",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:51776",
+      "parent_recording_id": "fma:track:51776",
+      "related_group": "fma:artist:11572",
+      "split": "validation",
+      "sha256": "e7f515acfc45cf3f58d41edbfb5cbcd1630a0541036bcd6a827aa3e8f014dde5"
+    },
+    {
+      "record_id": "fma:122622",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:122622",
+      "parent_recording_id": "fma:track:122622",
+      "related_group": "fma:artist:20519",
+      "split": "validation",
+      "sha256": "ea7247ccfa8663f0b03fd73ce55e9fc3e4cdbc05f45c6fcb114576057cff78f0"
+    },
+    {
+      "record_id": "fma:87107",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:87107",
+      "parent_recording_id": "fma:track:87107",
+      "related_group": "fma:artist:16682",
+      "split": "holdout",
+      "sha256": "8a909b549855da216db5774197ea489bf72202b36326409e6292f83969a2b9ec"
+    },
+    {
+      "record_id": "fma:111153",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:111153",
+      "parent_recording_id": "fma:track:111153",
+      "related_group": "fma:artist:16986",
+      "split": "development",
+      "sha256": "13e2834096f00cd78a6e3e243ab3b217bf7d9890578345ba58a5c74b217c8d24"
+    },
+    {
+      "record_id": "fma:150266",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:150266",
+      "parent_recording_id": "fma:track:150266",
+      "related_group": "fma:artist:23212",
+      "split": "holdout",
+      "sha256": "3c8ea98f5c53333dcef09c0c788752e38bfad9efa39d52db7aecdbbd5c43d05f"
+    },
+    {
+      "record_id": "fma:121475",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:121475",
+      "parent_recording_id": "fma:track:121475",
+      "related_group": "fma:artist:20315",
+      "split": "holdout",
+      "sha256": "0ddec991dc889a2456b8596745bbb59c1a9a44daae0062f49ae4b4e313474e2f"
+    },
+    {
+      "record_id": "fma:83612",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:83612",
+      "parent_recording_id": "fma:track:83612",
+      "related_group": "fma:artist:2631",
+      "split": "development",
+      "sha256": "5ebfb6fee680bc7bc2e38cb381b388ff12bc74a21ea4a5d82600fb16f5f8f871"
+    },
+    {
+      "record_id": "fma:114222",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:114222",
+      "parent_recording_id": "fma:track:114222",
+      "related_group": "fma:artist:19472",
+      "split": "development",
+      "sha256": "2fbe8a75dc70d52b08ecf11380b2dbbd63019a2b2f0b2c69bd0795a180899bd5"
+    },
+    {
+      "record_id": "fma:122630",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:122630",
+      "parent_recording_id": "fma:track:122630",
+      "related_group": "fma:artist:20521",
+      "split": "holdout",
+      "sha256": "7d3d8aa51921d5f9843e0444fc79feb28cee51db31239f2e783d68d886f1e8fc"
+    },
+    {
+      "record_id": "fma:121651",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:121651",
+      "parent_recording_id": "fma:track:121651",
+      "related_group": "fma:artist:11939",
+      "split": "validation",
+      "sha256": "3929a0044ae696d485bb4be98218360aeae2a93d0118beb001c762124ba91e81"
+    },
+    {
+      "record_id": "fma:45390",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:45390",
+      "parent_recording_id": "fma:track:45390",
+      "related_group": "fma:artist:10458",
+      "split": "development",
+      "sha256": "4cc233581e691ce53ca3f207e3af659cd04e20efa632ca7d376238aac7ae843a"
+    },
+    {
+      "record_id": "fma:95724",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:95724",
+      "parent_recording_id": "fma:track:95724",
+      "related_group": "fma:artist:6074",
+      "split": "development",
+      "sha256": "f840bdf0903cef042f061ae3a9c6a1ecd4f63f7db0b4c8f4a6bb0f9fa0d9ad0d"
+    },
+    {
+      "record_id": "fma:20373",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:20373",
+      "parent_recording_id": "fma:track:20373",
+      "related_group": "fma:artist:129",
+      "split": "development",
+      "sha256": "ddbe47c46709932aa5ae31802279a8ecf9c89a64d21776f638d45397e0481d55"
+    },
+    {
+      "record_id": "fma:98238",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:98238",
+      "parent_recording_id": "fma:track:98238",
+      "related_group": "fma:artist:17910",
+      "split": "validation",
+      "sha256": "cc69f3aadd08d11fcefc9da5a7de14f2ef43eb7668f1a24831f3faa7a685360d"
+    },
+    {
+      "record_id": "fma:112001",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:112001",
+      "parent_recording_id": "fma:track:112001",
+      "related_group": "fma:artist:19213",
+      "split": "holdout",
+      "sha256": "d6ad87ce254621c8e10d75ac01c52de92d0c7af82d61394c0a4b73d5eb56050f"
+    },
+    {
+      "record_id": "fma:143304",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:143304",
+      "parent_recording_id": "fma:track:143304",
+      "related_group": "fma:artist:22795",
+      "split": "holdout",
+      "sha256": "f2173f715f96e25f11c741a7e201d7f2eb55a4a589d5e5f20bf745509facd95b"
+    },
+    {
+      "record_id": "fma:141289",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:141289",
+      "parent_recording_id": "fma:track:141289",
+      "related_group": "fma:artist:22551",
+      "split": "development",
+      "sha256": "5292abf55012895df73884b933c88e1009b9d1e048b3e34b2118b2157b58237b"
+    },
+    {
+      "record_id": "fma:126589",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:126589",
+      "parent_recording_id": "fma:track:126589",
+      "related_group": "fma:artist:21020",
+      "split": "holdout",
+      "sha256": "079f2eee3775f1fb4f04adbdf43512f738654b6561ee897a432f3b2957f924eb"
+    },
+    {
+      "record_id": "fma:54150",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:54150",
+      "parent_recording_id": "fma:track:54150",
+      "related_group": "fma:artist:11944",
+      "split": "validation",
+      "sha256": "35d6d0731bb9d64e6fa93fccac476e53938f45dfd8a21c2650292c13d1991e5d"
+    },
+    {
+      "record_id": "fma:122675",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:122675",
+      "parent_recording_id": "fma:track:122675",
+      "related_group": "fma:artist:19189",
+      "split": "development",
+      "sha256": "a29e5865992a96a81f2a845d458709970ec39b424d09f59ede18851bea690bf7"
+    },
+    {
+      "record_id": "fma:116757",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:116757",
+      "parent_recording_id": "fma:track:116757",
+      "related_group": "fma:artist:18876",
+      "split": "validation",
+      "sha256": "9022d8d36d1fce55dbf986fdb067e7be27e3109335468f2f297dbb562581edc6"
+    },
+    {
+      "record_id": "fma:111873",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:111873",
+      "parent_recording_id": "fma:track:111873",
+      "related_group": "fma:artist:19192",
+      "split": "development",
+      "sha256": "066105c9a69f1ae4881c24f065f63a36a868edb7b40675129da406be5b9a72e5"
+    },
+    {
+      "record_id": "fma:120772",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:120772",
+      "parent_recording_id": "fma:track:120772",
+      "related_group": "fma:artist:20273",
+      "split": "development",
+      "sha256": "23854fc91da3c6322ce5d220d5d89f9238e38c4284b9c5968f65e34e67af503f"
+    },
+    {
+      "record_id": "fma:131986",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:131986",
+      "parent_recording_id": "fma:track:131986",
+      "related_group": "fma:artist:21628",
+      "split": "validation",
+      "sha256": "afde08fc433b8dc4805db6988ea497c4668c82fad043ac8ce56664d97eb3d389"
+    },
+    {
+      "record_id": "fma:123760",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:123760",
+      "parent_recording_id": "fma:track:123760",
+      "related_group": "fma:artist:20678",
+      "split": "holdout",
+      "sha256": "f94ee081ac4c7144e90dcdd02ae84d2a33988433b12d008915e440ac5fadb6fd"
+    },
+    {
+      "record_id": "fma:118618",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:118618",
+      "parent_recording_id": "fma:track:118618",
+      "related_group": "fma:artist:18673",
+      "split": "development",
+      "sha256": "da49ff35171fb64e377ba149a1ec555f9ed642e047e3e324eac74aca45d6ba5b"
+    },
+    {
+      "record_id": "fma:148114",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:148114",
+      "parent_recording_id": "fma:track:148114",
+      "related_group": "fma:artist:23539",
+      "split": "validation",
+      "sha256": "12c6bcb75c08b1dd6403b13957bad5f4b2f7f01af261307e024e4e7352e97c18"
+    },
+    {
+      "record_id": "fma:118952",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:118952",
+      "parent_recording_id": "fma:track:118952",
+      "related_group": "fma:artist:20112",
+      "split": "holdout",
+      "sha256": "12fc954d82e6a6394315e417b4a329a0aac4231d764064503997509a07b9b639"
+    },
+    {
+      "record_id": "fma:139776",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:139776",
+      "parent_recording_id": "fma:track:139776",
+      "related_group": "fma:artist:22389",
+      "split": "holdout",
+      "sha256": "004394353c4b5d2031581b28681df0680d2d69d52bf2db98757548ae921bb15f"
+    },
+    {
+      "record_id": "fma:86485",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:86485",
+      "parent_recording_id": "fma:track:86485",
+      "related_group": "fma:artist:16611",
+      "split": "holdout",
+      "sha256": "dc1c816879ff802be47b109db8f9e4acbff58e1311b08eb10998b897f034307f"
+    },
+    {
+      "record_id": "fma:62007",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:62007",
+      "parent_recording_id": "fma:track:62007",
+      "related_group": "fma:artist:13198",
+      "split": "development",
+      "sha256": "043f67a86fbd5a5dfbfc4b346a19342df6802480dabe2bd694b1dc05ede201bc"
+    },
+    {
+      "record_id": "fma:111221",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:111221",
+      "parent_recording_id": "fma:track:111221",
+      "related_group": "fma:artist:15547",
+      "split": "validation",
+      "sha256": "213d35dc6a0269b8d9d1659f37dcc717dab6aa5a9292bda60978f40b31045834"
+    },
+    {
+      "record_id": "fma:94035",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:94035",
+      "parent_recording_id": "fma:track:94035",
+      "related_group": "fma:artist:17361",
+      "split": "development",
+      "sha256": "8b11c43ab20dc8739b530852c1479f514891d6244714df4fb1a89f710c11ba65"
+    },
+    {
+      "record_id": "fma:103523",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:103523",
+      "parent_recording_id": "fma:track:103523",
+      "related_group": "fma:artist:18286",
+      "split": "holdout",
+      "sha256": "b5fa192b31d2e622622f2a7bcad6b336efad123b8570ce9b63e108808f6b3f75"
+    },
+    {
+      "record_id": "fma:107535",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:107535",
+      "parent_recording_id": "fma:track:107535",
+      "related_group": "fma:artist:18775",
+      "split": "holdout",
+      "sha256": "d8403481274b2d319ca00cb40569f4a09fc03711d0a427dfd1d2df6c3d384deb"
+    },
+    {
+      "record_id": "fma:127036",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:127036",
+      "parent_recording_id": "fma:track:127036",
+      "related_group": "fma:artist:21060",
+      "split": "holdout",
+      "sha256": "1ff8609cc9af9302aa08875c670bd33c54a6b6bac0cba39551f5b7804bf2493f"
+    },
+    {
+      "record_id": "fma:137170",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:137170",
+      "parent_recording_id": "fma:track:137170",
+      "related_group": "fma:artist:17524",
+      "split": "validation",
+      "sha256": "5fd41f34267ede500a31720d9b161a8a6129194540de177c4800dd3bc796b1e8"
+    },
+    {
+      "record_id": "fma:123484",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:123484",
+      "parent_recording_id": "fma:track:123484",
+      "related_group": "fma:artist:20655",
+      "split": "holdout",
+      "sha256": "2f5ad3358e8f6a5670b5723a45c37e6a983eb0a10d3da9457dd833b529e58e00"
+    },
+    {
+      "record_id": "fma:149727",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:149727",
+      "parent_recording_id": "fma:track:149727",
+      "related_group": "fma:artist:22014",
+      "split": "validation",
+      "sha256": "4217308169d09f6ad280f57fd08ab3e0685fb1560d0087c89057f703a264df40"
+    },
+    {
+      "record_id": "fma:92955",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:92955",
+      "parent_recording_id": "fma:track:92955",
+      "related_group": "fma:artist:17278",
+      "split": "holdout",
+      "sha256": "ecc5dcc0854e7025ccc064978c825aaf8aea9483070e1261fb345b6c2bf0c809"
+    },
+    {
+      "record_id": "fma:75440",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:75440",
+      "parent_recording_id": "fma:track:75440",
+      "related_group": "fma:artist:3951",
+      "split": "development",
+      "sha256": "83ec5d462f685b0b7e9e89e78b6d3f0c619b85acce971baafc06a5ad1b87cfef"
+    },
+    {
+      "record_id": "fma:40659",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:40659",
+      "parent_recording_id": "fma:track:40659",
+      "related_group": "fma:artist:9568",
+      "split": "development",
+      "sha256": "79d44c5878ff10dd24c49a857a08f3d94821a019f41bb4e7f6a1e60c3a4e55c6"
+    },
+    {
+      "record_id": "fma:63291",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:63291",
+      "parent_recording_id": "fma:track:63291",
+      "related_group": "fma:artist:13346",
+      "split": "holdout",
+      "sha256": "32e20a59e6dea9f3849d1e1395dcb92e4173d2ac5cb94c12c926dd0798e524e1"
+    },
+    {
+      "record_id": "fma:17611",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:17611",
+      "parent_recording_id": "fma:track:17611",
+      "related_group": "fma:artist:4799",
+      "split": "holdout",
+      "sha256": "3c48c6b0881d1a56c4b90da640d30d36d228fe9951a549f9c6a7021727f37230"
+    },
+    {
+      "record_id": "fma:4091",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:4091",
+      "parent_recording_id": "fma:track:4091",
+      "related_group": "fma:artist:1140",
+      "split": "validation",
+      "sha256": "ebd396ff2bd7f8f5a3be003a19e230f194c096d6533547ba9cd2ead0f0db09ab"
+    },
+    {
+      "record_id": "fma:4076",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:4076",
+      "parent_recording_id": "fma:track:4076",
+      "related_group": "fma:artist:1134",
+      "split": "development",
+      "sha256": "2776b800c0e84040c5ecdc4737e6483723f75857dd99aa415f50d534e973b4f4"
+    },
+    {
+      "record_id": "fma:65076",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:65076",
+      "parent_recording_id": "fma:track:65076",
+      "related_group": "fma:artist:9939",
+      "split": "development",
+      "sha256": "73f9a87628b002b7b94546824d6f5f5f272761ac53d4af41b862394e42efcfc2"
+    },
+    {
+      "record_id": "fma:18031",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:18031",
+      "parent_recording_id": "fma:track:18031",
+      "related_group": "fma:artist:4965",
+      "split": "holdout",
+      "sha256": "1e347a36cd5395928f96dda6faa5c6a35c829c71c92e9ff0f2143994b64cc955"
+    },
+    {
+      "record_id": "fma:62183",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:62183",
+      "parent_recording_id": "fma:track:62183",
+      "related_group": "fma:artist:13220",
+      "split": "holdout",
+      "sha256": "57a326cd6132be1b2930fad573980df73ce14a125f094a697b2e18c5fa2d2040"
+    },
+    {
+      "record_id": "fma:107181",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:107181",
+      "parent_recording_id": "fma:track:107181",
+      "related_group": "fma:artist:18736",
+      "split": "development",
+      "sha256": "0fecc591e957d53de41b836fd681dc4aa37eb7b718438a2d2d7b61640df787dd"
+    },
+    {
+      "record_id": "fma:134962",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:134962",
+      "parent_recording_id": "fma:track:134962",
+      "related_group": "fma:artist:19607",
+      "split": "development",
+      "sha256": "09e8152e2ea691c901e607df2988e343ad9624b6637fdeafaaa9f5fca801faff"
+    },
+    {
+      "record_id": "fma:142536",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:142536",
+      "parent_recording_id": "fma:track:142536",
+      "related_group": "fma:artist:22680",
+      "split": "holdout",
+      "sha256": "8625bf5ec253b76f412bcba8e16d5fea68ec8db6a52b5701728c6f11d4905398"
+    },
+    {
+      "record_id": "fma:60535",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:60535",
+      "parent_recording_id": "fma:track:60535",
+      "related_group": "fma:artist:12974",
+      "split": "holdout",
+      "sha256": "6e0f55e1bb6c1af81314a9bcc21a869484116c5a1753064d760ecf5b63ebc297"
+    },
+    {
+      "record_id": "fma:54437",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:54437",
+      "parent_recording_id": "fma:track:54437",
+      "related_group": "fma:artist:11986",
+      "split": "development",
+      "sha256": "f10df31b55288a538e40c442f66bc1c713f6399bd9bdf87d30d0d313e9661ab9"
+    },
+    {
+      "record_id": "fma:44820",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:44820",
+      "parent_recording_id": "fma:track:44820",
+      "related_group": "fma:artist:10360",
+      "split": "validation",
+      "sha256": "84442014c9181331da2acf54b73c8190c5b16ff2f09ddc100be42c47dea5a93a"
+    },
+    {
+      "record_id": "fma:107256",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:107256",
+      "parent_recording_id": "fma:track:107256",
+      "related_group": "fma:artist:18747",
+      "split": "holdout",
+      "sha256": "a2b033bad0f3d905d8156dfc0e10aeb60e4f887b57d81944e5c1dadc4bc2683d"
+    },
+    {
+      "record_id": "fma:64592",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:64592",
+      "parent_recording_id": "fma:track:64592",
+      "related_group": "fma:artist:13489",
+      "split": "development",
+      "sha256": "0188ecde5698d4b7f854dc30512e9cd79f3bf90e653400bfd9c904f8f4bc23b9"
+    },
+    {
+      "record_id": "fma:42235",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:42235",
+      "parent_recording_id": "fma:track:42235",
+      "related_group": "fma:artist:1838",
+      "split": "development",
+      "sha256": "58348f5dbc4bc5e291b4cbe61f17d386f82c673ecdc5ac6f87727ffa043aa3e9"
+    },
+    {
+      "record_id": "fma:38354",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:38354",
+      "parent_recording_id": "fma:track:38354",
+      "related_group": "fma:artist:9169",
+      "split": "validation",
+      "sha256": "99cdf67502c3e74b9a74e6accc136bc7f8e9d2514f2b13b75333fc73ae86857a"
+    },
+    {
+      "record_id": "fma:24746",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:24746",
+      "parent_recording_id": "fma:track:24746",
+      "related_group": "fma:artist:6564",
+      "split": "holdout",
+      "sha256": "ea62aa7aa636aea7ac0991e352d5c443135cf69186e4c56e90d0651ee6e8d0f4"
+    },
+    {
+      "record_id": "fma:43600",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:43600",
+      "parent_recording_id": "fma:track:43600",
+      "related_group": "fma:artist:10188",
+      "split": "validation",
+      "sha256": "ad37f55b231064feed046d49abe0269e4a41bf06f87e496a9885e9cd100cb23c"
+    },
+    {
+      "record_id": "fma:14319",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:14319",
+      "parent_recording_id": "fma:track:14319",
+      "related_group": "fma:artist:3936",
+      "split": "development",
+      "sha256": "ca95dcbac1f7d671141b6b067999b305343aec34f0b8b3f73ba089e89831f340"
+    },
+    {
+      "record_id": "fma:29355",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:29355",
+      "parent_recording_id": "fma:track:29355",
+      "related_group": "fma:artist:7330",
+      "split": "development",
+      "sha256": "45f7fbd25d4b0645e6517687fbb71cc404db205780d021628b878ded5d0e23c1"
+    },
+    {
+      "record_id": "fma:99368",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:99368",
+      "parent_recording_id": "fma:track:99368",
+      "related_group": "fma:artist:18023",
+      "split": "development",
+      "sha256": "74a6bb7d73330ce898c432518d9287917b24e0b76bd625850838c73b333a452e"
+    },
+    {
+      "record_id": "fma:24699",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:24699",
+      "parent_recording_id": "fma:track:24699",
+      "related_group": "fma:artist:6343",
+      "split": "development",
+      "sha256": "95166b561b52bc80be19f7a91ebe8a8a44a9f8a3dceff014d4dc0fe885a6be1f"
+    },
+    {
+      "record_id": "fma:31887",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:31887",
+      "parent_recording_id": "fma:track:31887",
+      "related_group": "fma:artist:7875",
+      "split": "development",
+      "sha256": "20307892ad33dd63875ef0a071056061d0cb2acb747233e5a05178bbeb6f17d1"
+    },
+    {
+      "record_id": "fma:48488",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:48488",
+      "parent_recording_id": "fma:track:48488",
+      "related_group": "fma:artist:11103",
+      "split": "development",
+      "sha256": "4f0cc78f6c48f1faae1f27dd6b024514d28a7ae7aa5016cb56fd27912dba5c6e"
+    },
+    {
+      "record_id": "fma:25603",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:25603",
+      "parent_recording_id": "fma:track:25603",
+      "related_group": "fma:artist:6543",
+      "split": "holdout",
+      "sha256": "761b221650e1d010fda3d9c8414a9ffc390a91c85f4717000c9ab4c8cf92a251"
+    },
+    {
+      "record_id": "fma:52121",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:52121",
+      "parent_recording_id": "fma:track:52121",
+      "related_group": "fma:artist:11630",
+      "split": "holdout",
+      "sha256": "d8175dcbb2bdb81736517be470a32ec034e494c172cd39752f15d9a6645cc98d"
+    },
+    {
+      "record_id": "fma:117946",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:117946",
+      "parent_recording_id": "fma:track:117946",
+      "related_group": "fma:artist:7198",
+      "split": "development",
+      "sha256": "1ced9436448ee4da8d23e2a06a09b71e8b45ca9a6588ed6909aa3f5557db2792"
+    },
+    {
+      "record_id": "fma:10186",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:10186",
+      "parent_recording_id": "fma:track:10186",
+      "related_group": "fma:artist:2419",
+      "split": "development",
+      "sha256": "8ea3f629085346a855dc85f64a09af31611ac7abef2324387b680fe0504541f8"
+    },
+    {
+      "record_id": "fma:62189",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:62189",
+      "parent_recording_id": "fma:track:62189",
+      "related_group": "fma:artist:13220",
+      "split": "holdout",
+      "sha256": "983aed48760d57d2008c33115a9d67e3b9d73785a6eb18f7030114dbd8f27645"
+    },
+    {
+      "record_id": "fma:91183",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:91183",
+      "parent_recording_id": "fma:track:91183",
+      "related_group": "fma:artist:17040",
+      "split": "development",
+      "sha256": "2a5c22a445f368613c66ac0a006a450670d6199c3575fd90198e99b17e74160b"
+    },
+    {
+      "record_id": "fma:76079",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:76079",
+      "parent_recording_id": "fma:track:76079",
+      "related_group": "fma:artist:15393",
+      "split": "holdout",
+      "sha256": "b1b2ac4ed8acf68cd4147a224d14f77f59348f846c7a202dc9d510a2c8f90c1d"
+    },
+    {
+      "record_id": "fma:110449",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:110449",
+      "parent_recording_id": "fma:track:110449",
+      "related_group": "fma:artist:19071",
+      "split": "development",
+      "sha256": "c1cedc6ac34cc894f3d526cdc459ff51e41af4a96f3f8e251e1c2739408ea0b5"
+    },
+    {
+      "record_id": "fma:24365",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:24365",
+      "parent_recording_id": "fma:track:24365",
+      "related_group": "fma:artist:6251",
+      "split": "validation",
+      "sha256": "5c4e954a4403fbe83fe4203e4e272eb3a6f2799e706c01b79b726c341f33c81f"
+    },
+    {
+      "record_id": "fma:14603",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:14603",
+      "parent_recording_id": "fma:track:14603",
+      "related_group": "fma:artist:4053",
+      "split": "holdout",
+      "sha256": "554b7d159e924db71f3a6638ce6fd32d0c587ff7d866a0f45883ad9bd3707a38"
+    },
+    {
+      "record_id": "fma:113284",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:113284",
+      "parent_recording_id": "fma:track:113284",
+      "related_group": "fma:artist:19363",
+      "split": "holdout",
+      "sha256": "199cc6a3fc9d0e948e1f7e6a6e66b6dde05e2fe3624532d104c0beb925e365ff"
+    },
+    {
+      "record_id": "fma:93981",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:93981",
+      "parent_recording_id": "fma:track:93981",
+      "related_group": "fma:artist:17351",
+      "split": "holdout",
+      "sha256": "9534827c8a918cd775ddd34c752cdf5830e6cd8b44fc3f3c9b1438e50bf0c4e1"
+    },
+    {
+      "record_id": "fma:62591",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:62591",
+      "parent_recording_id": "fma:track:62591",
+      "related_group": "fma:artist:9165",
+      "split": "holdout",
+      "sha256": "937b5e98555e65339043a72f4b242942909661bacffc7cee4635fd972ec40243"
+    },
+    {
+      "record_id": "fma:27195",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:27195",
+      "parent_recording_id": "fma:track:27195",
+      "related_group": "fma:artist:6891",
+      "split": "development",
+      "sha256": "9bd89d1f5fcbf61322c87b84c0c8fcbcd38314d33f2c1156ce3a07f7fdb75360"
+    },
+    {
+      "record_id": "fma:18039",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:18039",
+      "parent_recording_id": "fma:track:18039",
+      "related_group": "fma:artist:4967",
+      "split": "development",
+      "sha256": "cfdf966cb795c590d0555069110891dbbf5a3120ad658565fb7c1f85a84cad93"
+    },
+    {
+      "record_id": "fma:42017",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:42017",
+      "parent_recording_id": "fma:track:42017",
+      "related_group": "fma:artist:9953",
+      "split": "holdout",
+      "sha256": "0c455d4648f41980c6a962d3b6f8beb685c55000bbb2d958b6c55411476a75d9"
+    },
+    {
+      "record_id": "fma:113265",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:113265",
+      "parent_recording_id": "fma:track:113265",
+      "related_group": "fma:artist:19363",
+      "split": "holdout",
+      "sha256": "8b005d637676afc0b890d56c4421f38fe54ea083e2a276f560583e8e3d8b88eb"
+    },
+    {
+      "record_id": "fma:51998",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:51998",
+      "parent_recording_id": "fma:track:51998",
+      "related_group": "fma:artist:11607",
+      "split": "development",
+      "sha256": "7e442489fd0f8d4f32e0f767be49bb3e3c04b4cf23fba5b4947ba0ff7369ba1c"
+    },
+    {
+      "record_id": "fma:24741",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:24741",
+      "parent_recording_id": "fma:track:24741",
+      "related_group": "fma:artist:6350",
+      "split": "development",
+      "sha256": "4743a6c12a237ded7824f5f239b069c00fae85ed62ac82267b6a92e379533960"
+    },
+    {
+      "record_id": "fma:1680",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:1680",
+      "parent_recording_id": "fma:track:1680",
+      "related_group": "fma:artist:1259",
+      "split": "holdout",
+      "sha256": "0da99feab09e57602e06e008dfd9b4748ba9613205e9fd884acac41166bd1821"
+    },
+    {
+      "record_id": "fma:43766",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:43766",
+      "parent_recording_id": "fma:track:43766",
+      "related_group": "fma:artist:411",
+      "split": "holdout",
+      "sha256": "7feba90851f2d5f4452b53a7512f7e858f6c1340ad4cba5ecc00abb62eaa9094"
+    },
+    {
+      "record_id": "fma:113935",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:113935",
+      "parent_recording_id": "fma:track:113935",
+      "related_group": "fma:artist:19448",
+      "split": "validation",
+      "sha256": "1aa66ea2b2786c50f233bdf0e0436f95a360984632714475c51cb889804f4fd6"
+    },
+    {
+      "record_id": "fma:109977",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:109977",
+      "parent_recording_id": "fma:track:109977",
+      "related_group": "fma:artist:9454",
+      "split": "holdout",
+      "sha256": "8855359b231c5c7ab76de3b95822b011ac23473bad59345b234c65bed89c934e"
+    },
+    {
+      "record_id": "fma:35184",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:35184",
+      "parent_recording_id": "fma:track:35184",
+      "related_group": "fma:artist:3222",
+      "split": "development",
+      "sha256": "75222dc627cc17a29bf47ff08b36d9e80848c90dd660e50253fc0d6124b00f36"
+    },
+    {
+      "record_id": "fma:58170",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:58170",
+      "parent_recording_id": "fma:track:58170",
+      "related_group": "fma:artist:11383",
+      "split": "development",
+      "sha256": "2827fa38d253bb64285d0496c0b24f2b765d738870b6568dd7e23eccaa7da28a"
+    },
+    {
+      "record_id": "fma:127296",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:127296",
+      "parent_recording_id": "fma:track:127296",
+      "related_group": "fma:artist:21081",
+      "split": "holdout",
+      "sha256": "1ff7bbb5c2a5d655bc429378945c8717e2410adfa9e7b7e9a7d709fd33c67b2f"
+    },
+    {
+      "record_id": "fma:129053",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:129053",
+      "parent_recording_id": "fma:track:129053",
+      "related_group": "fma:artist:21268",
+      "split": "holdout",
+      "sha256": "c521eba3286ba88da794fe39e0667aaaed6896a7f226604c4dfb44a256ef6bb3"
+    },
+    {
+      "record_id": "fma:51275",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:51275",
+      "parent_recording_id": "fma:track:51275",
+      "related_group": "fma:artist:11479",
+      "split": "holdout",
+      "sha256": "1a21213eb76a3e723333d9264dd90aa85790280911adefeb889d917496824aa1"
+    },
+    {
+      "record_id": "fma:21404",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:21404",
+      "parent_recording_id": "fma:track:21404",
+      "related_group": "fma:artist:5637",
+      "split": "validation",
+      "sha256": "9a2594bcee4c7475b9319e54217802dde25110b4770b4be9d9dad178666b6999"
+    },
+    {
+      "record_id": "fma:64788",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:64788",
+      "parent_recording_id": "fma:track:64788",
+      "related_group": "fma:artist:12725",
+      "split": "validation",
+      "sha256": "c46807b994e65aff51060e8921c0e42a4aba49c2d25ce7fe559a8811ff233dec"
+    },
+    {
+      "record_id": "fma:67357",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:67357",
+      "parent_recording_id": "fma:track:67357",
+      "related_group": "fma:artist:6758",
+      "split": "development",
+      "sha256": "360847205dc4847b6ebc6ac92e74a8ba9283de513c69de82d54b82bc3c6e199b"
+    },
+    {
+      "record_id": "fma:108429",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108429",
+      "parent_recording_id": "fma:track:108429",
+      "related_group": "fma:artist:18870",
+      "split": "validation",
+      "sha256": "0efd9a40841859cb8baa427ccc7ea6f3504e04fe427de697f836d49bdcc1f0d8"
+    },
+    {
+      "record_id": "fma:55290",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:55290",
+      "parent_recording_id": "fma:track:55290",
+      "related_group": "fma:artist:9367",
+      "split": "development",
+      "sha256": "71e7d60c108a6b5cc881656a124c34f70a681f103333f07f294bcfad8e4d5415"
+    },
+    {
+      "record_id": "fma:127184",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:127184",
+      "parent_recording_id": "fma:track:127184",
+      "related_group": "fma:artist:15469",
+      "split": "holdout",
+      "sha256": "2117167a53592208c59031bc7b3342559b543895b567d65753c0206c35c95b5f"
+    },
+    {
+      "record_id": "fma:23039",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:23039",
+      "parent_recording_id": "fma:track:23039",
+      "related_group": "fma:artist:6045",
+      "split": "development",
+      "sha256": "a4514bbca7a385eb65b30861a33fda6ba5dbcc2d71063858ff6ccb7e0590e77c"
+    },
+    {
+      "record_id": "fma:27548",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:27548",
+      "parent_recording_id": "fma:track:27548",
+      "related_group": "fma:artist:6957",
+      "split": "validation",
+      "sha256": "aa41915333cbdfb644b8a8cdd220e70d28946aa2608132030e864c5fd6f52a57"
+    },
+    {
+      "record_id": "fma:51268",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:51268",
+      "parent_recording_id": "fma:track:51268",
+      "related_group": "fma:artist:11479",
+      "split": "holdout",
+      "sha256": "39fcf214a9a0f5c1c476ca0e49ac369e2b6a5bc7ef9a6e144ec30ef68e111687"
+    },
+    {
+      "record_id": "fma:12390",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:12390",
+      "parent_recording_id": "fma:track:12390",
+      "related_group": "fma:artist:3346",
+      "split": "development",
+      "sha256": "f641dfb44e8800f1d15b7ed6504327124d8fef8d95b09457b06b653cfb78711d"
+    },
+    {
+      "record_id": "fma:58474",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:58474",
+      "parent_recording_id": "fma:track:58474",
+      "related_group": "fma:artist:7949",
+      "split": "holdout",
+      "sha256": "85368eda14fd4684b64785672ad8d3950a9c52a7dc0b39e689263cb98091964e"
+    },
+    {
+      "record_id": "fma:67360",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:67360",
+      "parent_recording_id": "fma:track:67360",
+      "related_group": "fma:artist:6758",
+      "split": "development",
+      "sha256": "3c6194b67c7ea57b8ae1376000b259ea54b6eaee4a4ada1dee808631a5a76a41"
+    },
+    {
+      "record_id": "fma:3534",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:3534",
+      "parent_recording_id": "fma:track:3534",
+      "related_group": "fma:artist:610",
+      "split": "holdout",
+      "sha256": "976f850109d8025c59c27932b6d716a58e01dcb203a8663d64e692cfb0714738"
+    },
+    {
+      "record_id": "fma:16163",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:16163",
+      "parent_recording_id": "fma:track:16163",
+      "related_group": "fma:artist:4455",
+      "split": "development",
+      "sha256": "f28e145ef095c6c86753d959080eabc36172f11e373b97c9b13270fbb47e6289"
+    },
+    {
+      "record_id": "fma:70873",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:70873",
+      "parent_recording_id": "fma:track:70873",
+      "related_group": "fma:artist:9713",
+      "split": "validation",
+      "sha256": "c3441e5045e68846587c11091bb679dd3dd569319560ca1f47e9c2ecacba9b6b"
+    },
+    {
+      "record_id": "fma:10810",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:10810",
+      "parent_recording_id": "fma:track:10810",
+      "related_group": "fma:artist:2735",
+      "split": "development",
+      "sha256": "2071eed8e084cc46db88fe655dfa14819bd7e34ecd4cd0f881ce3f13542574ae"
+    },
+    {
+      "record_id": "fma:12147",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:12147",
+      "parent_recording_id": "fma:track:12147",
+      "related_group": "fma:artist:3200",
+      "split": "validation",
+      "sha256": "27694951095c3fc5e2813868576ea68fbc8dda8e5f466843b746c51389a1afe5"
+    },
+    {
+      "record_id": "fma:49039",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:49039",
+      "parent_recording_id": "fma:track:49039",
+      "related_group": "fma:artist:1032",
+      "split": "holdout",
+      "sha256": "d095f5f71d1f352f0a2000834e31b48669c2d0f6a0f8e7f7a8044e6ca64a323a"
+    },
+    {
+      "record_id": "fma:108457",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108457",
+      "parent_recording_id": "fma:track:108457",
+      "related_group": "fma:artist:18873",
+      "split": "holdout",
+      "sha256": "16c1927dce30fc21b76e6561cbc874811139ba5aaba18a8845b4903a3e407fd0"
+    },
+    {
+      "record_id": "fma:64366",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:64366",
+      "parent_recording_id": "fma:track:64366",
+      "related_group": "fma:artist:13451",
+      "split": "holdout",
+      "sha256": "137872d76fc56199cc6447e5d3e8dc78bd799638df98bc34850b24971655d8b1"
+    },
+    {
+      "record_id": "fma:145710",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:145710",
+      "parent_recording_id": "fma:track:145710",
+      "related_group": "fma:artist:23102",
+      "split": "development",
+      "sha256": "180f7bbde2f338ab262bb85988384635ae0d609caa8476a5ab3edfa51bf98c2c"
+    },
+    {
+      "record_id": "fma:64006",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:64006",
+      "parent_recording_id": "fma:track:64006",
+      "related_group": "fma:artist:8375",
+      "split": "validation",
+      "sha256": "5675429407e5483e7bc67d995083a1672dac6eb20713871ccaeb14943381269a"
+    },
+    {
+      "record_id": "fma:48453",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:48453",
+      "parent_recording_id": "fma:track:48453",
+      "related_group": "fma:artist:11093",
+      "split": "validation",
+      "sha256": "acfb3b393c11644111c97a05ed2f06a52b42be3dabf8a29c0d3c57e13570147f"
+    },
+    {
+      "record_id": "fma:36560",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:36560",
+      "parent_recording_id": "fma:track:36560",
+      "related_group": "fma:artist:8728",
+      "split": "validation",
+      "sha256": "4f9890e2afe9f92a35cf513658694911e9e57a563d5e0cb9ed614a9a83dc0488"
+    },
+    {
+      "record_id": "fma:16339",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:16339",
+      "parent_recording_id": "fma:track:16339",
+      "related_group": "fma:artist:1762",
+      "split": "development",
+      "sha256": "50d4e9be7874b98f5a6539f3456568def580e24e000bddc5b6d985fc274647cb"
+    },
+    {
+      "record_id": "fma:69181",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:69181",
+      "parent_recording_id": "fma:track:69181",
+      "related_group": "fma:artist:14160",
+      "split": "holdout",
+      "sha256": "9dd03082d8ba1207dee05d6e812f72d6d7e172b2f551c81696ecb5ad327828e3"
+    },
+    {
+      "record_id": "fma:19415",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:19415",
+      "parent_recording_id": "fma:track:19415",
+      "related_group": "fma:artist:5202",
+      "split": "validation",
+      "sha256": "20d605d8b16b681a30e73021e13b624fed6175e35d39888505e90019f74a44d3"
+    },
+    {
+      "record_id": "fma:34511",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:34511",
+      "parent_recording_id": "fma:track:34511",
+      "related_group": "fma:artist:8472",
+      "split": "holdout",
+      "sha256": "ea91a7dfa200f8173cf7d712884895009a07bfe4ddd4f2d0fa95eee85ab5d6ab"
+    },
+    {
+      "record_id": "fma:7527",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:7527",
+      "parent_recording_id": "fma:track:7527",
+      "related_group": "fma:artist:1939",
+      "split": "development",
+      "sha256": "3d1fcdfa5821cc167e99afa0507b005d28013de41bee6c04df813af84558af19"
+    },
+    {
+      "record_id": "fma:21587",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:21587",
+      "parent_recording_id": "fma:track:21587",
+      "related_group": "fma:artist:5643",
+      "split": "validation",
+      "sha256": "acb777c12c595e466cad35d1f9c6b61216be76ab1b88e15d7fbc95804a1256b3"
+    },
+    {
+      "record_id": "fma:85957",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:85957",
+      "parent_recording_id": "fma:track:85957",
+      "related_group": "fma:artist:1123",
+      "split": "development",
+      "sha256": "53f68ede01eca662792736fcdf314163c6badc983581faf1c3c10f26a8ee055c"
+    },
+    {
+      "record_id": "fma:69745",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:69745",
+      "parent_recording_id": "fma:track:69745",
+      "related_group": "fma:artist:7272",
+      "split": "development",
+      "sha256": "421369ac4e8d71859ddc057b8067b78516e05063189b30572a9f77dc776efb04"
+    },
+    {
+      "record_id": "fma:85427",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:85427",
+      "parent_recording_id": "fma:track:85427",
+      "related_group": "fma:artist:16470",
+      "split": "holdout",
+      "sha256": "651159d804f9b2298d519fee8e792998489077fadc638a6ccced07da1463811f"
+    },
+    {
+      "record_id": "fma:51120",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:51120",
+      "parent_recording_id": "fma:track:51120",
+      "related_group": "fma:artist:11447",
+      "split": "development",
+      "sha256": "406c8703bd5bf1ed8b5f34d82ac4630b29e35a644373f1c080ae9219f2236706"
+    },
+    {
+      "record_id": "fma:25104",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:25104",
+      "parent_recording_id": "fma:track:25104",
+      "related_group": "fma:artist:6447",
+      "split": "validation",
+      "sha256": "1281187d352c1f51e7af1e1ab284e13a3cc76d95a60f68ed406dad6ea56a64d7"
+    },
+    {
+      "record_id": "fma:21401",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:21401",
+      "parent_recording_id": "fma:track:21401",
+      "related_group": "fma:artist:5637",
+      "split": "validation",
+      "sha256": "5effaf1ef077fab214a642228ff7606247ceb3049410eb1279a1abfa1432123d"
+    },
+    {
+      "record_id": "fma:104065",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:104065",
+      "parent_recording_id": "fma:track:104065",
+      "related_group": "fma:artist:18248",
+      "split": "development",
+      "sha256": "c4956b67ac43bb69023f8b9b77131a9f1aacc8e1faa1c643ce9681751a347adb"
+    },
+    {
+      "record_id": "fma:93943",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:93943",
+      "parent_recording_id": "fma:track:93943",
+      "related_group": "fma:artist:17350",
+      "split": "development",
+      "sha256": "50a993d746a16f42a34ba59c182c7d4a2e896c8dead5124c4b8b2e09dc20e7c6"
+    },
+    {
+      "record_id": "fma:1039",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:1039",
+      "parent_recording_id": "fma:track:1039",
+      "related_group": "fma:artist:190",
+      "split": "validation",
+      "sha256": "8bfca735e5b649613088eb4429c7c4bb8ec08bbd59c805e16d78eb86807fe09a"
+    },
+    {
+      "record_id": "fma:75783",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:75783",
+      "parent_recording_id": "fma:track:75783",
+      "related_group": "fma:artist:15310",
+      "split": "validation",
+      "sha256": "afb35a2183800ab441e5f2e2b96399177e57956139995065e89344c3432ccf73"
+    },
+    {
+      "record_id": "fma:143218",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:143218",
+      "parent_recording_id": "fma:track:143218",
+      "related_group": "fma:artist:22790",
+      "split": "holdout",
+      "sha256": "6ad6b152a6ec80b3daeb7cc7184210df23f20d414df8f90c73c6bfcb3621068f"
+    },
+    {
+      "record_id": "fma:124992",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:124992",
+      "parent_recording_id": "fma:track:124992",
+      "related_group": "fma:artist:12676",
+      "split": "development",
+      "sha256": "2566cb0b0fcfed982fe657e94caeae151c58f4d236290385b78b0f4862f23582"
+    },
+    {
+      "record_id": "fma:108502",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108502",
+      "parent_recording_id": "fma:track:108502",
+      "related_group": "fma:artist:18884",
+      "split": "validation",
+      "sha256": "be7378281cd32001577f7f57a5860fcd7b5c43186c3296cae1e8dec6bf159f2e"
+    },
+    {
+      "record_id": "fma:114400",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:114400",
+      "parent_recording_id": "fma:track:114400",
+      "related_group": "fma:artist:19498",
+      "split": "development",
+      "sha256": "aded2be8644067608368bcf78c311387be6b2d04deb76600dcf31e4165c180a5"
+    },
+    {
+      "record_id": "fma:95250",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:95250",
+      "parent_recording_id": "fma:track:95250",
+      "related_group": "fma:artist:7491",
+      "split": "holdout",
+      "sha256": "b7f32ac3aa1ff9039b58690a316b296dde065e8b8592789fd7cf9113f16b9d9c"
+    },
+    {
+      "record_id": "fma:75230",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:75230",
+      "parent_recording_id": "fma:track:75230",
+      "related_group": "fma:artist:15249",
+      "split": "holdout",
+      "sha256": "88ad3da476794238aaa71764581fc71fdb9f1d28e0c64440e5ede68ca207500b"
+    },
+    {
+      "record_id": "fma:129268",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:129268",
+      "parent_recording_id": "fma:track:129268",
+      "related_group": "fma:artist:21287",
+      "split": "development",
+      "sha256": "abf9fa81fe9dfdbcab87eb4fd5b95cd5a50511cc8d644a00138dee372af3c0ab"
+    },
+    {
+      "record_id": "fma:85027",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:85027",
+      "parent_recording_id": "fma:track:85027",
+      "related_group": "fma:artist:16402",
+      "split": "development",
+      "sha256": "5c837678a2409e7766f8ab065dc634b76e3e2b895e6b359212b401a0ef1ad37f"
+    },
+    {
+      "record_id": "fma:17735",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:17735",
+      "parent_recording_id": "fma:track:17735",
+      "related_group": "fma:artist:4198",
+      "split": "holdout",
+      "sha256": "8c38e9cfaac13df812dad7b9f0315d682590405dc8c62a318e8b9d0cca46caa6"
+    },
+    {
+      "record_id": "fma:108992",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108992",
+      "parent_recording_id": "fma:track:108992",
+      "related_group": "fma:artist:18953",
+      "split": "development",
+      "sha256": "0ce162c5b3ac9c34364165ddbc9fa43e9e147a8a82ab3c29c27f9ac7febcb21e"
+    },
+    {
+      "record_id": "fma:124394",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:124394",
+      "parent_recording_id": "fma:track:124394",
+      "related_group": "fma:artist:20763",
+      "split": "holdout",
+      "sha256": "43985781abd29d717a7da4f4bf61e72e2e5b439008eea6bbddc81a7e14c3178c"
+    },
+    {
+      "record_id": "fma:10670",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:10670",
+      "parent_recording_id": "fma:track:10670",
+      "related_group": "fma:artist:2630",
+      "split": "development",
+      "sha256": "af1c53c6981d45e1028b8e13c6487225a5bce42f534866392a68dc21f9063c55"
+    },
+    {
+      "record_id": "fma:91092",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:91092",
+      "parent_recording_id": "fma:track:91092",
+      "related_group": "fma:artist:17023",
+      "split": "development",
+      "sha256": "3a840a127c00769b7d1b731e04ab4af5fca2286737766e1734711521b3477893"
+    },
+    {
+      "record_id": "fma:101951",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:101951",
+      "parent_recording_id": "fma:track:101951",
+      "related_group": "fma:artist:18238",
+      "split": "holdout",
+      "sha256": "8273cc8436e1f1fb339010e2cff4c78b4c2feeefd115a37ea632cf448824a93d"
+    },
+    {
+      "record_id": "fma:121251",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:121251",
+      "parent_recording_id": "fma:track:121251",
+      "related_group": "fma:artist:20289",
+      "split": "holdout",
+      "sha256": "0937c7b96d1b80f76866649d120af9dcf24bfba6dda86eb0f4fb01c9dc5d3632"
+    },
+    {
+      "record_id": "fma:86443",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:86443",
+      "parent_recording_id": "fma:track:86443",
+      "related_group": "fma:artist:16606",
+      "split": "holdout",
+      "sha256": "f82e9aa9d936a8aeb4bf81d04fd91e0bf19f6c56ea1de6163f219a7062725e1a"
+    },
+    {
+      "record_id": "fma:35537",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:35537",
+      "parent_recording_id": "fma:track:35537",
+      "related_group": "fma:artist:5911",
+      "split": "holdout",
+      "sha256": "771085dd6be8b3b16f840b06c133391f356bb6893fe4ae2f93fd675262924ee0"
+    },
+    {
+      "record_id": "fma:50446",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:50446",
+      "parent_recording_id": "fma:track:50446",
+      "related_group": "fma:artist:11374",
+      "split": "holdout",
+      "sha256": "60f16556ea70aa8bcccb53310e0d9103d1d698c6f201db0af034c00856a106b7"
+    },
+    {
+      "record_id": "fma:135370",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:135370",
+      "parent_recording_id": "fma:track:135370",
+      "related_group": "fma:artist:21958",
+      "split": "development",
+      "sha256": "b982482743b5401da7c1316b09f81ef43627d83a9348fea6f52e4074ddcedfe5"
+    },
+    {
+      "record_id": "fma:84757",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:84757",
+      "parent_recording_id": "fma:track:84757",
+      "related_group": "fma:artist:11235",
+      "split": "development",
+      "sha256": "8ab9a319dcbfe6d3a12190e8d9835f2df4a567eac16c277b3a073f7790185d98"
+    },
+    {
+      "record_id": "fma:71303",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:71303",
+      "parent_recording_id": "fma:track:71303",
+      "related_group": "fma:artist:14551",
+      "split": "holdout",
+      "sha256": "c4c90e69d0385675266e41931224be9b17c1287321c48e484fc5f11c406ca7da"
+    },
+    {
+      "record_id": "fma:44917",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:44917",
+      "parent_recording_id": "fma:track:44917",
+      "related_group": "fma:artist:10382",
+      "split": "validation",
+      "sha256": "aa53d8fee67430fdf85cf289365e7df05ec60657220ba6067095caf30018b5b5"
+    },
+    {
+      "record_id": "fma:84290",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:84290",
+      "parent_recording_id": "fma:track:84290",
+      "related_group": "fma:artist:1057",
+      "split": "holdout",
+      "sha256": "522609b433884f4d1ce8ee07f5a4f30926de4f08107843648d90ad6d1f93c1ef"
+    },
+    {
+      "record_id": "fma:91329",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:91329",
+      "parent_recording_id": "fma:track:91329",
+      "related_group": "fma:artist:2915",
+      "split": "validation",
+      "sha256": "30c07c054e5f8d205eb7c143f60ca392d43a849487a9f7f66e34d50fbed0f9e0"
+    },
+    {
+      "record_id": "fma:137424",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:137424",
+      "parent_recording_id": "fma:track:137424",
+      "related_group": "fma:artist:22156",
+      "split": "validation",
+      "sha256": "f39cafc107655463e6c22ee93d3db7cb191d1882f6d40d98ceee74525e4bcab8"
+    },
+    {
+      "record_id": "fma:17462",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:17462",
+      "parent_recording_id": "fma:track:17462",
+      "related_group": "fma:artist:4743",
+      "split": "validation",
+      "sha256": "4e1eebed2c91fd3a58af88bd8bd1e8f458a4dd7c4cbcb898835747e380697325"
+    },
+    {
+      "record_id": "fma:19685",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:19685",
+      "parent_recording_id": "fma:track:19685",
+      "related_group": "fma:artist:1110",
+      "split": "holdout",
+      "sha256": "d1af7e81d2c693b6b637db5cd7249da7b26d9275a333a0f9fcfc3e1b853472f2"
+    },
+    {
+      "record_id": "fma:36481",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:36481",
+      "parent_recording_id": "fma:track:36481",
+      "related_group": "fma:artist:8722",
+      "split": "holdout",
+      "sha256": "dc0724daa0af1225b38e8f47c94b1b2c6f02885e009c9a67f26d882fdaecf56a"
+    },
+    {
+      "record_id": "fma:109356",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:109356",
+      "parent_recording_id": "fma:track:109356",
+      "related_group": "fma:artist:15300",
+      "split": "development",
+      "sha256": "bd838e3d178001ee055d31c5c7765214467bb9ef692e6cd4a496d0ea4959cef6"
+    },
+    {
+      "record_id": "fma:56929",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:56929",
+      "parent_recording_id": "fma:track:56929",
+      "related_group": "fma:artist:12354",
+      "split": "development",
+      "sha256": "06cc13f7a74e8587e0d0cfb9b18d73ff285d7756b3771b2cd8f367dd0f799e81"
+    },
+    {
+      "record_id": "fma:6776",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:6776",
+      "parent_recording_id": "fma:track:6776",
+      "related_group": "fma:artist:889",
+      "split": "development",
+      "sha256": "50815be6aef3710e404fa19728fe129cd76d4200cf2d291eaa8d9e2d4cf394f9"
+    },
+    {
+      "record_id": "fma:56559",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:56559",
+      "parent_recording_id": "fma:track:56559",
+      "related_group": "fma:artist:12277",
+      "split": "development",
+      "sha256": "d210fd79e098d38746dc964bd3ed09e4adf95b4da1eda0d3e49893d808a496f1"
+    },
+    {
+      "record_id": "fma:107101",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:107101",
+      "parent_recording_id": "fma:track:107101",
+      "related_group": "fma:artist:18730",
+      "split": "development",
+      "sha256": "b55a4dbc7b4a24abca4406bd1ba68b8159bb5156ec43cdc739b1ecc26187cfdb"
+    },
+    {
+      "record_id": "fma:73192",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:73192",
+      "parent_recording_id": "fma:track:73192",
+      "related_group": "fma:artist:14775",
+      "split": "development",
+      "sha256": "ab26be3d3587f55f3618142674da42df2b2da1b8692033dd92dca51a92a4c9d0"
+    },
+    {
+      "record_id": "fma:146483",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:146483",
+      "parent_recording_id": "fma:track:146483",
+      "related_group": "fma:artist:23325",
+      "split": "validation",
+      "sha256": "68dde4d98585fb862459ee2e6193f2ea9724e059a1b37ded21cc50ba10e026a5"
+    },
+    {
+      "record_id": "fma:28692",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:28692",
+      "parent_recording_id": "fma:track:28692",
+      "related_group": "fma:artist:6978",
+      "split": "validation",
+      "sha256": "9079669f66a3f189340a1ea3f4624ac0e3d060fce7df764192d4d8122c7ffbbf"
+    },
+    {
+      "record_id": "fma:83790",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:83790",
+      "parent_recording_id": "fma:track:83790",
+      "related_group": "fma:artist:16205",
+      "split": "validation",
+      "sha256": "fdca5f31e1a645c52f6b38392e4db3a3d3e7e6016319e28af1860f869180fd35"
+    },
+    {
+      "record_id": "fma:114430",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:114430",
+      "parent_recording_id": "fma:track:114430",
+      "related_group": "fma:artist:8370",
+      "split": "holdout",
+      "sha256": "46e17830e08889da862712defe92cc888f9e6b239a2b2e15f19c1990ccbacf24"
+    },
+    {
+      "record_id": "fma:86262",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:86262",
+      "parent_recording_id": "fma:track:86262",
+      "related_group": "fma:artist:16586",
+      "split": "development",
+      "sha256": "6a10a39f309a1169834250ff0d8aef777356d00c52d6c9ccc7131322d31ba00d"
+    },
+    {
+      "record_id": "fma:61820",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:61820",
+      "parent_recording_id": "fma:track:61820",
+      "related_group": "fma:artist:13158",
+      "split": "development",
+      "sha256": "eefe22428d40b3497ece8b577c7930663cccb385bc4a84ca96e46837f13be582"
+    },
+    {
+      "record_id": "fma:66535",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:66535",
+      "parent_recording_id": "fma:track:66535",
+      "related_group": "fma:artist:10027",
+      "split": "holdout",
+      "sha256": "a7364bb5a88a4dac7afd1ba765cebbe9259de010f9dcd4bada10a37487f0bfa7"
+    },
+    {
+      "record_id": "fma:108505",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:108505",
+      "parent_recording_id": "fma:track:108505",
+      "related_group": "fma:artist:18884",
+      "split": "validation",
+      "sha256": "cd71275140181a30a0e9a946c637cff835f90f933ecf98a56652ef68b7d044a5"
+    },
+    {
+      "record_id": "fma:4777",
+      "dataset": "FMA",
+      "original_source_id": "fma:track:4777",
+      "parent_recording_id": "fma:track:4777",
+      "related_group": "fma:artist:823",
+      "split": "holdout",
+      "sha256": "4e4ef2500b7961aaaff67f71a875e30d0d48335424ef36bc4248c4f14fb2e67f"
+    },
+    {
+      "record_id": "librispeech:6930-75918-0000",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:75918",
+      "parent_recording_id": "librispeech:chapter:75918",
+      "related_group": "librispeech:speaker:6930",
+      "split": "development",
+      "sha256": "9ce35224156f071ab58eb7feb8a5ceae600f6f9f353da2a6cbf797b6b1ac8a23"
+    },
+    {
+      "record_id": "librispeech:6930-76324-0006",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:76324",
+      "parent_recording_id": "librispeech:chapter:76324",
+      "related_group": "librispeech:speaker:6930",
+      "split": "development",
+      "sha256": "4873994e64812d4ea670632dcdc4d462244e97d92224b033381269ee3c630fd1"
+    },
+    {
+      "record_id": "librispeech:6930-81414-0007",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:81414",
+      "parent_recording_id": "librispeech:chapter:81414",
+      "related_group": "librispeech:speaker:6930",
+      "split": "development",
+      "sha256": "6ee83ff0bef9b5b9701806482ba75614efe7d1ef1bf5540c6732e62bc36a0a49"
+    },
+    {
+      "record_id": "librispeech:1320-122617-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:122617",
+      "parent_recording_id": "librispeech:chapter:122617",
+      "related_group": "librispeech:speaker:1320",
+      "split": "holdout",
+      "sha256": "bbe9ef85bbe228c73a414f064c9bd992c94135d73f9900b33104ad93c07d0594"
+    },
+    {
+      "record_id": "librispeech:1320-122612-0005",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:122612",
+      "parent_recording_id": "librispeech:chapter:122612",
+      "related_group": "librispeech:speaker:1320",
+      "split": "holdout",
+      "sha256": "f2ae6c60e32d69c7afdafe54694fe4b52c0128d4c0b3021f9dc854c9e3611eb8"
+    },
+    {
+      "record_id": "librispeech:5639-40744-0032",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:40744",
+      "parent_recording_id": "librispeech:chapter:40744",
+      "related_group": "librispeech:speaker:5639",
+      "split": "validation",
+      "sha256": "ecba1c65406f3d2fdfe383a22385dfe19cc117b71b126817f5e20df791f22a50"
+    },
+    {
+      "record_id": "librispeech:260-123440-0018",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:123440",
+      "parent_recording_id": "librispeech:chapter:123440",
+      "related_group": "librispeech:speaker:260",
+      "split": "holdout",
+      "sha256": "a80d66d866b8f9114094301a965a7b6d0a62d9467c96885ff1098a27f5b02cb4"
+    },
+    {
+      "record_id": "librispeech:260-123286-0000",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:123286",
+      "parent_recording_id": "librispeech:chapter:123286",
+      "related_group": "librispeech:speaker:260",
+      "split": "holdout",
+      "sha256": "d654a43d06f0e8b586b525e8ec83d6e3c0dc83c3f4742f8e25fd291db77248b3"
+    },
+    {
+      "record_id": "librispeech:260-123288-0018",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:123288",
+      "parent_recording_id": "librispeech:chapter:123288",
+      "related_group": "librispeech:speaker:260",
+      "split": "holdout",
+      "sha256": "0ed15058018063a7fc8c7707fc24686919c0dfbfe8cc21276e5d121a4ff9f7d9"
+    },
+    {
+      "record_id": "librispeech:7729-102255-0045",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:102255",
+      "parent_recording_id": "librispeech:chapter:102255",
+      "related_group": "librispeech:speaker:7729",
+      "split": "development",
+      "sha256": "52b2863422cf066b046facaf8c9608e81179a61be437b8e321c2832b2119805c"
+    },
+    {
+      "record_id": "librispeech:2094-142345-0059",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:142345",
+      "parent_recording_id": "librispeech:chapter:142345",
+      "related_group": "librispeech:speaker:2094",
+      "split": "holdout",
+      "sha256": "d9e10be49f95d6c601d63e3c229eeda6cf29a03a040d10078bf6cd0975964554"
+    },
+    {
+      "record_id": "librispeech:3575-170457-0016",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:170457",
+      "parent_recording_id": "librispeech:chapter:170457",
+      "related_group": "librispeech:speaker:3575",
+      "split": "holdout",
+      "sha256": "4bb3d2070e18ea324ad48f7f3d84a1c71fff283d632e3081a88df601b395fbd4"
+    },
+    {
+      "record_id": "librispeech:2961-960-0012",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:960",
+      "parent_recording_id": "librispeech:chapter:960",
+      "related_group": "librispeech:speaker:2961",
+      "split": "development",
+      "sha256": "f826af04b7df4abba8fa174409ac319b5792d787066060042653cf38fa877f4c"
+    },
+    {
+      "record_id": "librispeech:2961-961-0017",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:961",
+      "parent_recording_id": "librispeech:chapter:961",
+      "related_group": "librispeech:speaker:2961",
+      "split": "development",
+      "sha256": "258d757fbc6afeb4623ac3e83bac5f34bac17ac71333271eacb9a530e797f48e"
+    },
+    {
+      "record_id": "librispeech:8463-287645-0008",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:287645",
+      "parent_recording_id": "librispeech:chapter:287645",
+      "related_group": "librispeech:speaker:8463",
+      "split": "development",
+      "sha256": "314be02258cadb927690ee20ade1283cdc3835e87d1fe1b32a206d9ac808da1e"
+    },
+    {
+      "record_id": "librispeech:8463-294825-0019",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:294825",
+      "parent_recording_id": "librispeech:chapter:294825",
+      "related_group": "librispeech:speaker:8463",
+      "split": "development",
+      "sha256": "5bd3e72abe88404ba73f8ded5296f339daf0647a31587743e18a03f11228b85b"
+    },
+    {
+      "record_id": "librispeech:8463-294828-0017",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:294828",
+      "parent_recording_id": "librispeech:chapter:294828",
+      "related_group": "librispeech:speaker:8463",
+      "split": "development",
+      "sha256": "11a3b46b58ea04ede2bd7862d2ea4b328a7edd78e6e91869e7eb48f17fffac10"
+    },
+    {
+      "record_id": "librispeech:8230-279154-0036",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:279154",
+      "parent_recording_id": "librispeech:chapter:279154",
+      "related_group": "librispeech:speaker:8230",
+      "split": "development",
+      "sha256": "85ea2cdbfedcfa02a0d0d43fa75089781f0ba7e722234323283e22f67b448651"
+    },
+    {
+      "record_id": "librispeech:7176-92135-0018",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:92135",
+      "parent_recording_id": "librispeech:chapter:92135",
+      "related_group": "librispeech:speaker:7176",
+      "split": "development",
+      "sha256": "383cfcbb7e5e785ba590aa3acfe038ad2bc57886abd5c15d43b1732b7735f6a6"
+    },
+    {
+      "record_id": "librispeech:7176-88083-0021",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:88083",
+      "parent_recording_id": "librispeech:chapter:88083",
+      "related_group": "librispeech:speaker:7176",
+      "split": "development",
+      "sha256": "d93caacf3a0662d6b796ee6bcdab2984a75aacc71104cd66bdf3a35d869b571b"
+    },
+    {
+      "record_id": "librispeech:1995-1836-0007",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:1836",
+      "parent_recording_id": "librispeech:chapter:1836",
+      "related_group": "librispeech:speaker:1995",
+      "split": "holdout",
+      "sha256": "8a916af61a0a38c5d0a74b7f4af81398d24db3b531772451b57ae8a61da8a271"
+    },
+    {
+      "record_id": "librispeech:1995-1826-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:1826",
+      "parent_recording_id": "librispeech:chapter:1826",
+      "related_group": "librispeech:speaker:1995",
+      "split": "holdout",
+      "sha256": "dcdd947d0f230e0e2a96fbb0501c185d6c262739c140c7f600939f58e606c8fb"
+    },
+    {
+      "record_id": "librispeech:1995-1837-0011",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:1837",
+      "parent_recording_id": "librispeech:chapter:1837",
+      "related_group": "librispeech:speaker:1995",
+      "split": "holdout",
+      "sha256": "feeeea4a6918fdaa9b380d5df901b15b6be5e14776eb71594f93f5d7c91cca6c"
+    },
+    {
+      "record_id": "librispeech:1284-1181-0019",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:1181",
+      "parent_recording_id": "librispeech:chapter:1181",
+      "related_group": "librispeech:speaker:1284",
+      "split": "holdout",
+      "sha256": "f26219eb99c7e5aac1fcc29097ec2a2891397991031285358f48c8c4a4c9ea8c"
+    },
+    {
+      "record_id": "librispeech:1284-1180-0027",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:1180",
+      "parent_recording_id": "librispeech:chapter:1180",
+      "related_group": "librispeech:speaker:1284",
+      "split": "holdout",
+      "sha256": "9c4d5811c87e0273494850f3401459de8eafd6731f43a615c07f9ff944262a95"
+    },
+    {
+      "record_id": "librispeech:1284-134647-0001",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:134647",
+      "parent_recording_id": "librispeech:chapter:134647",
+      "related_group": "librispeech:speaker:1284",
+      "split": "holdout",
+      "sha256": "40c764345c38ef4cfa288fd2bc5566a2a36e4914f3f6e5cc172b63db02ae7799"
+    },
+    {
+      "record_id": "librispeech:5142-36600-0000",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:36600",
+      "parent_recording_id": "librispeech:chapter:36600",
+      "related_group": "librispeech:speaker:5142",
+      "split": "development",
+      "sha256": "65de9e5aa38cc2a744b03ea10b404ca842014658122afc34b91dd0ad7d4b45c1"
+    },
+    {
+      "record_id": "librispeech:5142-33396-0054",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:33396",
+      "parent_recording_id": "librispeech:chapter:33396",
+      "related_group": "librispeech:speaker:5142",
+      "split": "development",
+      "sha256": "4416a0fd2c34f5f38f6af918599488e931fa3f477418bf3ed0f0f0c4f6a2e0c7"
+    },
+    {
+      "record_id": "librispeech:5142-36586-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:36586",
+      "parent_recording_id": "librispeech:chapter:36586",
+      "related_group": "librispeech:speaker:5142",
+      "split": "development",
+      "sha256": "c555f8217d787f651d569d333bc84a84b8c160665d752e8e92f9b7653d17b10b"
+    },
+    {
+      "record_id": "librispeech:8455-210777-0069",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:210777",
+      "parent_recording_id": "librispeech:chapter:210777",
+      "related_group": "librispeech:speaker:8455",
+      "split": "holdout",
+      "sha256": "fdc9d83bb218d069554e1328312e5a173bd2bfffa9160c408f67c32501d08d7d"
+    },
+    {
+      "record_id": "librispeech:2830-3980-0046",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:3980",
+      "parent_recording_id": "librispeech:chapter:3980",
+      "related_group": "librispeech:speaker:2830",
+      "split": "holdout",
+      "sha256": "38c43a3b712a1b70a47286a15a9dfa919e0c8ef3b0de7dbaebd73a74cd11a2a9"
+    },
+    {
+      "record_id": "librispeech:2830-3979-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:3979",
+      "parent_recording_id": "librispeech:chapter:3979",
+      "related_group": "librispeech:speaker:2830",
+      "split": "holdout",
+      "sha256": "1c9efaa4c501d7d3a27948e262ea7c00475621347e7aaf5303a40a8839d411d9"
+    },
+    {
+      "record_id": "librispeech:4446-2271-0024",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:2271",
+      "parent_recording_id": "librispeech:chapter:2271",
+      "related_group": "librispeech:speaker:4446",
+      "split": "validation",
+      "sha256": "2315b0e069c78ebd3214b47f70220c50e51bc687fc0953a6e0d91c01597a37f8"
+    },
+    {
+      "record_id": "librispeech:4446-2273-0020",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:2273",
+      "parent_recording_id": "librispeech:chapter:2273",
+      "related_group": "librispeech:speaker:4446",
+      "split": "validation",
+      "sha256": "25162b52e09522f0dca12cf6fb6db5207fd5f8de1839bba6f3ea5f59d95c8bc1"
+    },
+    {
+      "record_id": "librispeech:4446-2275-0031",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:2275",
+      "parent_recording_id": "librispeech:chapter:2275",
+      "related_group": "librispeech:speaker:4446",
+      "split": "validation",
+      "sha256": "47e43bf62e8d659b99b43e19cdcbb162f8db9734b50aa45d1819cd9bb2a3ffd5"
+    },
+    {
+      "record_id": "librispeech:4077-13754-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:13754",
+      "parent_recording_id": "librispeech:chapter:13754",
+      "related_group": "librispeech:speaker:4077",
+      "split": "validation",
+      "sha256": "313a40d78133893c303d760dc06d4fd421bd7a8207bc291027c3429cc4d8023c"
+    },
+    {
+      "record_id": "librispeech:4077-13751-0020",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:13751",
+      "parent_recording_id": "librispeech:chapter:13751",
+      "related_group": "librispeech:speaker:4077",
+      "split": "validation",
+      "sha256": "1b5fc4368ac88e2d4ca05ce36156b44fa875582e3a9918719477bcdfdd3a5cb7"
+    },
+    {
+      "record_id": "librispeech:1221-135767-0022",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:135767",
+      "parent_recording_id": "librispeech:chapter:135767",
+      "related_group": "librispeech:speaker:1221",
+      "split": "development",
+      "sha256": "605e4a0996766b31d74e9d07af1c4d5105c5ec715e1784dc1c159c7ac05cd494"
+    },
+    {
+      "record_id": "librispeech:1221-135766-0014",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:135766",
+      "parent_recording_id": "librispeech:chapter:135766",
+      "related_group": "librispeech:speaker:1221",
+      "split": "development",
+      "sha256": "9378d3b134dfadc2aec857f0a212c18c01e453de25643b3ef68a8705cd775814"
+    },
+    {
+      "record_id": "librispeech:908-157963-0018",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:157963",
+      "parent_recording_id": "librispeech:chapter:157963",
+      "related_group": "librispeech:speaker:908",
+      "split": "development",
+      "sha256": "53efff3282f4691482a4e735887fab9130c78ec10f3bdb79bf68f8c212898134"
+    },
+    {
+      "record_id": "librispeech:908-31957-0021",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:31957",
+      "parent_recording_id": "librispeech:chapter:31957",
+      "related_group": "librispeech:speaker:908",
+      "split": "development",
+      "sha256": "72c362947dd01bb0ec9010c9412a7cd8ff487be65c9fc94c7d34131fe853726f"
+    },
+    {
+      "record_id": "librispeech:7021-79759-0005",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:79759",
+      "parent_recording_id": "librispeech:chapter:79759",
+      "related_group": "librispeech:speaker:7021",
+      "split": "holdout",
+      "sha256": "b572750ee5d155cf6310c255dfa5ca275bef42f278efab2053e3c7bb6cda1b4b"
+    },
+    {
+      "record_id": "librispeech:7021-79740-0000",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:79740",
+      "parent_recording_id": "librispeech:chapter:79740",
+      "related_group": "librispeech:speaker:7021",
+      "split": "holdout",
+      "sha256": "68b1a264d445b05eab1218dae0522e6da5d66ad88e2bcb918c11c39ab27fb621"
+    },
+    {
+      "record_id": "librispeech:7021-79730-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:79730",
+      "parent_recording_id": "librispeech:chapter:79730",
+      "related_group": "librispeech:speaker:7021",
+      "split": "holdout",
+      "sha256": "fb151b9781dbd0338c8b6d3de1e3d25d09f246ff6b1c74d8f4221f4c6e16a8c0"
+    },
+    {
+      "record_id": "librispeech:7021-85628-0000",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:85628",
+      "parent_recording_id": "librispeech:chapter:85628",
+      "related_group": "librispeech:speaker:7021",
+      "split": "holdout",
+      "sha256": "8ccea4e97d6044cde3a147f5b14d1c272b80703041ba43d8286d8a956eba9474"
+    },
+    {
+      "record_id": "librispeech:8224-274384-0011",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:274384",
+      "parent_recording_id": "librispeech:chapter:274384",
+      "related_group": "librispeech:speaker:8224",
+      "split": "holdout",
+      "sha256": "27d5cf0e893faefdee55473a16cb9cd85279c1fbde41f9b4893f28fc6df48921"
+    },
+    {
+      "record_id": "librispeech:8224-274381-0008",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:274381",
+      "parent_recording_id": "librispeech:chapter:274381",
+      "related_group": "librispeech:speaker:8224",
+      "split": "holdout",
+      "sha256": "24259edfce3ef4cb128d74314ba5a9913e2e4c40730739b03aa0a6b1532faca7"
+    },
+    {
+      "record_id": "librispeech:4507-16021-0025",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:16021",
+      "parent_recording_id": "librispeech:chapter:16021",
+      "related_group": "librispeech:speaker:4507",
+      "split": "development",
+      "sha256": "52ce72362866dbb53ce55528dba5c6c061da39213ba41e4f78c9bdb00cefcf97"
+    },
+    {
+      "record_id": "librispeech:672-122797-0038",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:122797",
+      "parent_recording_id": "librispeech:chapter:122797",
+      "related_group": "librispeech:speaker:672",
+      "split": "holdout",
+      "sha256": "36ff5a150b4322cdcdf0c883a3fa9fb25b7c12c649a4626422af95a384a7187e"
+    },
+    {
+      "record_id": "librispeech:5105-28241-0010",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:28241",
+      "parent_recording_id": "librispeech:chapter:28241",
+      "related_group": "librispeech:speaker:5105",
+      "split": "validation",
+      "sha256": "275ad09671d0219a846e771f4f793eb1991918e40a6efd2c305a9beb391fb3ca"
+    },
+    {
+      "record_id": "librispeech:5105-28240-0016",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:28240",
+      "parent_recording_id": "librispeech:chapter:28240",
+      "related_group": "librispeech:speaker:5105",
+      "split": "validation",
+      "sha256": "732e88f375c39278df4b5e8d75a6138328b653aacf081f4bfab2a320bd7b6890"
+    },
+    {
+      "record_id": "librispeech:5105-28233-0009",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:28233",
+      "parent_recording_id": "librispeech:chapter:28233",
+      "related_group": "librispeech:speaker:5105",
+      "split": "validation",
+      "sha256": "6ab48fbb08a96a7c7a6b0ccb12e9609ff22bc95bb2d62dc57366f7095807cbee"
+    },
+    {
+      "record_id": "librispeech:3729-6852-0036",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:6852",
+      "parent_recording_id": "librispeech:chapter:6852",
+      "related_group": "librispeech:speaker:3729",
+      "split": "development",
+      "sha256": "3a90450a2b4bf0b20a380212655a2b15f63d2ce07837d53d91f32f1ba7c77229"
+    },
+    {
+      "record_id": "librispeech:1089-134691-0016",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:134691",
+      "parent_recording_id": "librispeech:chapter:134691",
+      "related_group": "librispeech:speaker:1089",
+      "split": "holdout",
+      "sha256": "dfc5585231bc0e2f512980f5d51c303553ecbf3d383b767046ba0c9ee9c1a4d3"
+    },
+    {
+      "record_id": "librispeech:1089-134686-0030",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:134686",
+      "parent_recording_id": "librispeech:chapter:134686",
+      "related_group": "librispeech:speaker:1089",
+      "split": "holdout",
+      "sha256": "c34eca555b34763a3ec2e4790f848cba338af56b387ac2a4e2ec2bc53b713ac5"
+    },
+    {
+      "record_id": "librispeech:1188-133604-0019",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:133604",
+      "parent_recording_id": "librispeech:chapter:133604",
+      "related_group": "librispeech:speaker:1188",
+      "split": "validation",
+      "sha256": "4fff5e6a89bd8cd955570ef4b4eee3a0728bb8ce98b9b814179c1ba6a669685b"
+    },
+    {
+      "record_id": "librispeech:2300-131720-0037",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:131720",
+      "parent_recording_id": "librispeech:chapter:131720",
+      "related_group": "librispeech:speaker:2300",
+      "split": "holdout",
+      "sha256": "ac09892cd39ae17446b7c4a175d6482c6fd53bc564bd01689648c8f1c309fd1c"
+    },
+    {
+      "record_id": "librispeech:6829-68769-0016",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:68769",
+      "parent_recording_id": "librispeech:chapter:68769",
+      "related_group": "librispeech:speaker:6829",
+      "split": "validation",
+      "sha256": "0fcb2aa07a9a39099e3f103d9365a7392bccc10a0844f78b8f07164176950828"
+    },
+    {
+      "record_id": "librispeech:6829-68771-0035",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:68771",
+      "parent_recording_id": "librispeech:chapter:68771",
+      "related_group": "librispeech:speaker:6829",
+      "split": "validation",
+      "sha256": "680b1541bb867342ca9ad74d239bec96082a453c0cf2535f7593ad6cd1981ea3"
+    },
+    {
+      "record_id": "librispeech:1580-141083-0047",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:141083",
+      "parent_recording_id": "librispeech:chapter:141083",
+      "related_group": "librispeech:speaker:1580",
+      "split": "validation",
+      "sha256": "b09ab965531adb88c4424d525c0c5a62c6591456d62859aaf866c34ba7e6738e"
+    },
+    {
+      "record_id": "librispeech:1580-141084-0040",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:141084",
+      "parent_recording_id": "librispeech:chapter:141084",
+      "related_group": "librispeech:speaker:1580",
+      "split": "validation",
+      "sha256": "a4ffe77c0b61bb19b182523241febc2d462409e3b88868a0ddce80a8cae997fe"
+    },
+    {
+      "record_id": "librispeech:4970-29095-0016",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:29095",
+      "parent_recording_id": "librispeech:chapter:29095",
+      "related_group": "librispeech:speaker:4970",
+      "split": "development",
+      "sha256": "e846e0ee17287ee4f47447505a46d932c2f7ffaee844058e7682287367bbe14c"
+    },
+    {
+      "record_id": "librispeech:4970-29093-0007",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:29093",
+      "parent_recording_id": "librispeech:chapter:29093",
+      "related_group": "librispeech:speaker:4970",
+      "split": "development",
+      "sha256": "cfc5dab205cbb3ef4aa2f97e86cfe181999aa2e1eb2bddfc8e6f7a0b350b5696"
+    },
+    {
+      "record_id": "librispeech:4992-41797-0001",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:41797",
+      "parent_recording_id": "librispeech:chapter:41797",
+      "related_group": "librispeech:speaker:4992",
+      "split": "development",
+      "sha256": "09c24f770860e694fb782ff968b1dbde8d1816a40857996895777c799a546f18"
+    },
+    {
+      "record_id": "librispeech:4992-23283-0013",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:23283",
+      "parent_recording_id": "librispeech:chapter:23283",
+      "related_group": "librispeech:speaker:4992",
+      "split": "development",
+      "sha256": "7d5e299105b21a84f0c15147d0ed1b56e8f9fb5ab0d4299cb8d1b977c26f91a6"
+    },
+    {
+      "record_id": "librispeech:4992-41806-0005",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:41806",
+      "parent_recording_id": "librispeech:chapter:41806",
+      "related_group": "librispeech:speaker:4992",
+      "split": "development",
+      "sha256": "0b58fad8e1d4a5a5eabf288e78d2a890ebd8d1998a34ace816693370b28ae52e"
+    },
+    {
+      "record_id": "librispeech:61-70968-0004",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:70968",
+      "parent_recording_id": "librispeech:chapter:70968",
+      "related_group": "librispeech:speaker:61",
+      "split": "holdout",
+      "sha256": "2dcfde6a6365ccc73bc196294fe07b874b8c0d0827b6b6b1da1f03375d29f39d"
+    },
+    {
+      "record_id": "librispeech:61-70970-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:70970",
+      "parent_recording_id": "librispeech:chapter:70970",
+      "related_group": "librispeech:speaker:61",
+      "split": "holdout",
+      "sha256": "07a9cee74f0d53cd796c458c39b2835c3d997d48cdf0b5cf6dda12a450709768"
+    },
+    {
+      "record_id": "librispeech:8555-292519-0005",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:292519",
+      "parent_recording_id": "librispeech:chapter:292519",
+      "related_group": "librispeech:speaker:8555",
+      "split": "validation",
+      "sha256": "449adbd1a60f05b3841f3b76c8544c7fcd5a91f2746498523173b341894b57a4"
+    },
+    {
+      "record_id": "librispeech:8555-284447-0011",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:284447",
+      "parent_recording_id": "librispeech:chapter:284447",
+      "related_group": "librispeech:speaker:8555",
+      "split": "validation",
+      "sha256": "af164feef2fb71988b559a2b0fcd5d4aa91c7529c09e801106596ebdb259d654"
+    },
+    {
+      "record_id": "librispeech:8555-284449-0010",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:284449",
+      "parent_recording_id": "librispeech:chapter:284449",
+      "related_group": "librispeech:speaker:8555",
+      "split": "validation",
+      "sha256": "3ae3f189e214d213fe02cecc304589f5a7c37dc39f5c8c4ce83393363c8e8d62"
+    },
+    {
+      "record_id": "librispeech:237-134500-0014",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:134500",
+      "parent_recording_id": "librispeech:chapter:134500",
+      "related_group": "librispeech:speaker:237",
+      "split": "development",
+      "sha256": "48fbfe7b599e8346e14ee0bad2f828d29e3b27a713bc68e5585ba529aaf90466"
+    },
+    {
+      "record_id": "librispeech:237-134493-0002",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:134493",
+      "parent_recording_id": "librispeech:chapter:134493",
+      "related_group": "librispeech:speaker:237",
+      "split": "development",
+      "sha256": "6392d5b316fa0fa59ebdb4c17d4c3292fb1dd68529e98ccdb3de2054a8c0b7c2"
+    },
+    {
+      "record_id": "librispeech:237-126133-0020",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:126133",
+      "parent_recording_id": "librispeech:chapter:126133",
+      "related_group": "librispeech:speaker:237",
+      "split": "development",
+      "sha256": "04451ba20dec05427ee4daf18b2f7f16da848b53a9fcff9a06e9f349c0b8f2f8"
+    },
+    {
+      "record_id": "librispeech:3570-5694-0021",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:5694",
+      "parent_recording_id": "librispeech:chapter:5694",
+      "related_group": "librispeech:speaker:3570",
+      "split": "holdout",
+      "sha256": "3fdab4b39c9e18ae48d3d5d5c504c4d61369d6bab777e0ccbcfc7aada4828c70"
+    },
+    {
+      "record_id": "librispeech:3570-5695-0002",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:5695",
+      "parent_recording_id": "librispeech:chapter:5695",
+      "related_group": "librispeech:speaker:3570",
+      "split": "holdout",
+      "sha256": "89129b79a35cc61499e0101a7f10b4383c28a15cde18f4ddfc2a9cbd7da2be71"
+    },
+    {
+      "record_id": "librispeech:3570-5696-0009",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:5696",
+      "parent_recording_id": "librispeech:chapter:5696",
+      "related_group": "librispeech:speaker:3570",
+      "split": "holdout",
+      "sha256": "fdbb283a63cc438dad8fc6157afec50a0d4a4c4ec3468cccf493a43bab7213ca"
+    },
+    {
+      "record_id": "librispeech:5683-32865-0002",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:32865",
+      "parent_recording_id": "librispeech:chapter:32865",
+      "related_group": "librispeech:speaker:5683",
+      "split": "holdout",
+      "sha256": "7304ebe34fbdbf8f8a7ec918b8f71acfd2749c72aa050d65e4571921ba4db232"
+    },
+    {
+      "record_id": "librispeech:5683-32879-0023",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:32879",
+      "parent_recording_id": "librispeech:chapter:32879",
+      "related_group": "librispeech:speaker:5683",
+      "split": "holdout",
+      "sha256": "5eb83e2f8318e10ad292da2aa86f5b8f55af85b28c75af9dc3bf85edd265753b"
+    },
+    {
+      "record_id": "librispeech:5683-32866-0010",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:32866",
+      "parent_recording_id": "librispeech:chapter:32866",
+      "related_group": "librispeech:speaker:5683",
+      "split": "holdout",
+      "sha256": "b3267fd35ddf25660000587e29503f9f309b47b832c8fef999680b3fb1de8c82"
+    },
+    {
+      "record_id": "librispeech:121-121726-0004",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:121726",
+      "parent_recording_id": "librispeech:chapter:121726",
+      "related_group": "librispeech:speaker:121",
+      "split": "development",
+      "sha256": "44b0420506873ae701c23442188985b373540acd9d505718deffedb81cc2b22c"
+    },
+    {
+      "record_id": "librispeech:121-123859-0000",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:123859",
+      "parent_recording_id": "librispeech:chapter:123859",
+      "related_group": "librispeech:speaker:121",
+      "split": "development",
+      "sha256": "bd507b31ede22afb0a49e9386ce62c3168cf6b2d93e88b6b548ff109d9d070b0"
+    },
+    {
+      "record_id": "librispeech:121-127105-0022",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:127105",
+      "parent_recording_id": "librispeech:chapter:127105",
+      "related_group": "librispeech:speaker:121",
+      "split": "development",
+      "sha256": "fb25d5d8b07290d6d072475eaddac1ba51fc33c58f07ab475d2dd176dab6414e"
+    },
+    {
+      "record_id": "librispeech:121-123852-0003",
+      "dataset": "LibriSpeech",
+      "original_source_id": "librispeech:chapter:123852",
+      "parent_recording_id": "librispeech:chapter:123852",
+      "related_group": "librispeech:speaker:121",
+      "split": "development",
+      "sha256": "5a10c9d928483a6850edfdac439751bae191b7af126165627d330bc83bc6083e"
+    },
+    {
+      "record_id": "tut-sed2017:b004",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:b004",
+      "parent_recording_id": "tut:sed2017:b004",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "5b5d3fe32751f498934ca3a6c6489b5b94659a066bf849c7b40451fca95b2a5d"
+    },
+    {
+      "record_id": "tut-sed2017:a005",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:a005",
+      "parent_recording_id": "tut:sed2017:a005",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "a1a8462cad88005f9d5ceebdc0dcf4b22f3477c3ba20d520dd869dc180021c67"
+    },
+    {
+      "record_id": "tut-sed2017:a011",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:a011",
+      "parent_recording_id": "tut:sed2017:a011",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "7977ed72900c4763c0f95cfcc3fc27d710bac213213db2d6d044e423be2ba024"
+    },
+    {
+      "record_id": "tut-sed2017:b002",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:b002",
+      "parent_recording_id": "tut:sed2017:b002",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "34b71f9bc09de5d96aae739893b26d49e8e587077cd1dd06cb7545d1a09580d7"
+    },
+    {
+      "record_id": "tut-sed2017:a002",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:a002",
+      "parent_recording_id": "tut:sed2017:a002",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "fd8e159749dfb292c3b6506299a881e73e13d1ee455127465a9985367fe3a37b"
+    },
+    {
+      "record_id": "tut-sed2017:b092",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:b092",
+      "parent_recording_id": "tut:sed2017:b092",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "793e354899117f518d12241d1674a5c0ff738e8f52124b6bd362dab176597746"
+    },
+    {
+      "record_id": "tut-sed2017:a009",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:a009",
+      "parent_recording_id": "tut:sed2017:a009",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "a253e10a3400e4d167dc1aed6f3a4193f3267ca8f65d325f905d206665ef5b99"
+    },
+    {
+      "record_id": "tut-sed2017:a123",
+      "dataset": "TUT-SED2017",
+      "original_source_id": "tut:sed2017:a123",
+      "parent_recording_id": "tut:sed2017:a123",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "c12766f3e82b1611d91b3797896778d60fcce23ef1765225e24fe95caf80286f"
+    },
+    {
+      "record_id": "tut-sed2016:b009",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b009",
+      "parent_recording_id": "tut:sed2016:b009",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "50bd8704e457297f4d220a7f35c049504b9b2c80c87d38b1f7a42bdb3d44883e"
+    },
+    {
+      "record_id": "tut-sed2016:a013",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a013",
+      "parent_recording_id": "tut:sed2016:a013",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "901c98df425a0e92cf83b14c9f0d2e3d477ca5ecd1cf10c63087d6909f6c0310"
+    },
+    {
+      "record_id": "tut-sed2016:a010",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a010",
+      "parent_recording_id": "tut:sed2016:a010",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "27dc4c90541e7390514dd484de5891b1e0fe91f74c2c90f9c40ca9ffe2e92989"
+    },
+    {
+      "record_id": "tut-sed2016:b007",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b007",
+      "parent_recording_id": "tut:sed2016:b007",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "5f3fb36094e44fb0a500d7c7dda18611cce628c1892131926e029738898df5c2"
+    },
+    {
+      "record_id": "tut-sed2016:a003",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a003",
+      "parent_recording_id": "tut:sed2016:a003",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "033b046b3ae14f9904280e6d0935e9aed0fd283bd7513ad353cdea3b2a5eed21"
+    },
+    {
+      "record_id": "tut-sed2016:b003",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b003",
+      "parent_recording_id": "tut:sed2016:b003",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "75b7808e24514e0844638c20932f3b3b454039cc201834a5061ed3a3be12ddd6"
+    },
+    {
+      "record_id": "tut-sed2016:a012",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a012",
+      "parent_recording_id": "tut:sed2016:a012",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "89b124dd34361243d46d9dc80974fcc0a576019f3233af0d0d19b62232989547"
+    },
+    {
+      "record_id": "tut-sed2016:a001",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a001",
+      "parent_recording_id": "tut:sed2016:a001",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "9480d841eababf054e16bfe44651394ccddffbd0a6564120a573dd9f09ea2649"
+    },
+    {
+      "record_id": "tut-sed2016:a030",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a030",
+      "parent_recording_id": "tut:sed2016:a030",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "4fea7c0e70f3f20e52b4a79a60274b72543992bea3de6c7991f8dd7a9387e43a"
+    },
+    {
+      "record_id": "tut-sed2016:b030",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b030",
+      "parent_recording_id": "tut:sed2016:b030",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "35b93e4fb6cfe67602e8ab4893a90276b56cfd39322b383ff3e0414674a3ed39"
+    },
+    {
+      "record_id": "tut-sed2016:b029",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b029",
+      "parent_recording_id": "tut:sed2016:b029",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "c80195e2fcfed6a9dca9d466f1d3ce0382a9a2b9e1a22d112c7401c225b5a0e1"
+    },
+    {
+      "record_id": "tut-sed2016:a036",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a036",
+      "parent_recording_id": "tut:sed2016:a036",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "9ca1ab262ff508bbc55970d001a6d72f5d813cfe88553e8a7ec4919a492addb4"
+    },
+    {
+      "record_id": "tut-sed2016:a031",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a031",
+      "parent_recording_id": "tut:sed2016:a031",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "8665ff9b13ef5e7dab9e0534f8fd835d511c6a474543e1bcaf9dd9b894ec4242"
+    },
+    {
+      "record_id": "tut-sed2016:a034",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a034",
+      "parent_recording_id": "tut:sed2016:a034",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "ac5219291eb3b119a3ea9ba1e28b77c7e57666338a26e1a03a9b178010862ab6"
+    },
+    {
+      "record_id": "tut-sed2016:b033",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b033",
+      "parent_recording_id": "tut:sed2016:b033",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "fc40563f5ade7135f5e1764fd39fa69e45e85846b3df5ae8606fe8a58b7058dd"
+    },
+    {
+      "record_id": "tut-sed2016:b032",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b032",
+      "parent_recording_id": "tut:sed2016:b032",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "79e6614b6abccc2ba2cdc3f7e68adc964be8f22237a8d6f524e26d5d7b58e5da"
+    },
+    {
+      "record_id": "tut-sed2016:a038",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a038",
+      "parent_recording_id": "tut:sed2016:a038",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "2f81d61bfed9d18db7ca9b9b5795bc116230c2081cbe53704a98ebdb26bc0120"
+    },
+    {
+      "record_id": "tut-sed2016:b044",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b044",
+      "parent_recording_id": "tut:sed2016:b044",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "7f1ea028c1b7a5f251b75414a7858bbb70e800001a7611ddb99f9f7912d6c19e"
+    },
+    {
+      "record_id": "tut-sed2016:b005",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b005",
+      "parent_recording_id": "tut:sed2016:b005",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "ca778164b553fbede84622477dff0b5e6db710e70d58a92a120420bfe6912277"
+    },
+    {
+      "record_id": "tut-sed2016:b008",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b008",
+      "parent_recording_id": "tut:sed2016:b008",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "30fc1e1b974699c9729948c57020f2739e0e5ca72b17cc2543c2ee4381280a99"
+    },
+    {
+      "record_id": "tut-sed2016:b006",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b006",
+      "parent_recording_id": "tut:sed2016:b006",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "0c47b261a178f207897c51d89455cb1e46d0e12ad1e5fcd9689f14f65c12f8a9"
+    },
+    {
+      "record_id": "tut-sed2016:a008",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a008",
+      "parent_recording_id": "tut:sed2016:a008",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "ff080a27ae8c0aed5e2d68222f0b7b5ac31bc022ecd1ee38d802f1f273cd6235"
+    },
+    {
+      "record_id": "tut-sed2016:a033",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a033",
+      "parent_recording_id": "tut:sed2016:a033",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "32bba63168d04671e0ac264853b892978098cbd7304038129c2e83e8153b161c"
+    },
+    {
+      "record_id": "tut-sed2016:a035",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a035",
+      "parent_recording_id": "tut:sed2016:a035",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "124875e023766235d4778fa9f64a367608396f38e8df3d821da565617acd63c5"
+    },
+    {
+      "record_id": "tut-sed2016:b043",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:b043",
+      "parent_recording_id": "tut:sed2016:b043",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "0d0290d09177f6280410dadb0557be1806a7771bfe3b86d91c135ee5ae9a2be6"
+    },
+    {
+      "record_id": "tut-sed2016:a029",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a029",
+      "parent_recording_id": "tut:sed2016:a029",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "6e308cd9e5fc17144938512882ecda371cd3c15a7d52fc005df76ec53a14e406"
+    },
+    {
+      "record_id": "tut-sed2016:a037",
+      "dataset": "TUT-SED2016",
+      "original_source_id": "tut:sed2016:a037",
+      "parent_recording_id": "tut:sed2016:a037",
+      "related_group": "tut:sed2017:unknown-session",
+      "split": "development",
+      "sha256": "c1a54e5966898635d809a4b779cfb115e9b55face7604a2eca29dad0a0987378"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "mapping": {
+    "cutlery": {
+      "index": 359,
+      "display_name": "Cutlery, silverware"
+    },
+    "dishes": {
+      "index": 358,
+      "display_name": "Dishes, pots, and pans"
+    },
+    "cupboard": {
+      "index": 356,
+      "display_name": "Cupboard open or close"
+    },
+    "drawer": {
+      "index": 357,
+      "display_name": "Drawer open or close"
+    },
+    "water tap running": {
+      "index": 364,
+      "display_name": "Water tap, faucet"
+    },
+    "glass jingling": {
+      "index": 489,
+      "display_name": "Jingle, tinkle"
+    },
+    "(object) rustling": {
+      "index": 481,
+      "display_name": "Rustle"
+    },
+    "people walking": {
+      "index": 48,
+      "display_name": "Walk, footsteps"
+    },
+    "bird singing": {
+      "index": 107,
+      "display_name": "Bird vocalization, bird call, bird song"
+    },
+    "car passing by": {
+      "index": 308,
+      "display_name": "Car passing by"
+    },
+    "children shouting": {
+      "index": 10,
+      "display_name": "Children shouting"
+    },
+    "people speaking": {
+      "index": 0,
+      "display_name": "Speech"
+    },
+    "wind blowing": {
+      "index": 277,
+      "display_name": "Wind"
+    },
+    "(object) banging": {
+      "index": 460,
+      "display_name": "Bang"
+    },
+    "(object) rattling": {
+      "index": 130,
+      "display_name": "Rattle"
+    },
+    "(object) knocking": {
+      "index": 353,
+      "display_name": "Knock"
+    },
+    "(object) squeaking": {
+      "index": 355,
+      "display_name": "Squeak"
+    },
+    "person breathing": {
+      "index": 36,
+      "display_name": "Breathing"
+    },
+    "(object) ticking": {
+      "index": 401,
+      "display_name": "Tick"
+    },
+    "engine running": {
+      "index": 337,
+      "display_name": "Engine"
+    },
+    "water pouring": {
+      "index": 443,
+      "display_name": "Pour"
+    },
+    "vacuum cleaner": {
+      "index": 371,
+      "display_name": "Vacuum cleaner"
+    },
+    "water splashing": {
+      "index": 439,
+      "display_name": "Splash, splatter"
+    },
+    "engine starting": {
+      "index": 345,
+      "display_name": "Engine starting"
+    },
+    "leaves rustling": {
+      "index": 278,
+      "display_name": "Rustling leaves"
+    },
+    "snapping fingers": {
+      "index": 57,
+      "display_name": "Finger snapping"
+    },
+    "person whistling": {
+      "index": 35,
+      "display_name": "Whistling"
+    },
+    "pouring drink": {
+      "index": 443,
+      "display_name": "Pour"
+    },
+    "(object) scraping": {
+      "index": 469,
+      "display_name": "Scrape"
+    },
+    "typing": {
+      "index": 378,
+      "display_name": "Typing"
+    },
+    "writing": {
+      "index": 381,
+      "display_name": "Writing"
+    },
+    "dog barking": {
+      "index": 70,
+      "display_name": "Bark"
+    },
+    "people shouting": {
+      "index": 6,
+      "display_name": "Shout"
+    },
+    "children speaking": {
+      "index": 0,
+      "display_name": "Speech"
+    },
+    "music playing": {
+      "index": 132,
+      "display_name": "Music"
+    },
+    "person sneezing": {
+      "index": 44,
+      "display_name": "Sneeze"
+    },
+    "microwave running": {
+      "index": 362,
+      "display_name": "Microwave oven"
+    },
+    "person clapping": {
+      "index": 58,
+      "display_name": "Clapping"
+    },
+    "people laughing": {
+      "index": 13,
+      "display_name": "Laughter"
+    },
+    "children laughing": {
+      "index": 13,
+      "display_name": "Laughter"
+    },
+    "water dripping": {
+      "index": 442,
+      "display_name": "Drip"
+    },
+    "(object) beeping": {
+      "index": 475,
+      "display_name": "Beep, bleep"
+    },
+    "(object) jingling": {
+      "index": 489,
+      "display_name": "Jingle, tinkle"
+    },
+    "person coughing": {
+      "index": 42,
+      "display_name": "Cough"
+    },
+    "bicycle passing by": {
+      "index": 335,
+      "display_name": "Bicycle"
+    },
+    "bus passing by": {
+      "index": 315,
+      "display_name": "Bus"
+    },
+    "truck passing by": {
+      "index": 310,
+      "display_name": "Truck"
+    },
+    "airplane passing by": {
+      "index": 329,
+      "display_name": "Aircraft"
+    }
+  },
+  "negative_targets": {
+    "home": [
+      "cutlery",
+      "dishes",
+      "people walking",
+      "water tap running"
+    ],
+    "residential_area": [
+      "car passing by",
+      "children shouting",
+      "people walking",
+      "wind blowing"
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "policy": "Explicit selected canonical classes; no inferred ancestors; not complete family coverage",
+  "families": [
+    {
+      "family": "Speech",
+      "canonical_names": [
+        "Speech"
+      ],
+      "indices": [
+        0
+      ],
+      "before": 0,
+      "after": 101
+    },
+    {
+      "family": "Conversation",
+      "canonical_names": [
+        "Conversation"
+      ],
+      "indices": [
+        2
+      ],
+      "before": 0,
+      "after": 0
+    },
+    {
+      "family": "Music",
+      "canonical_names": [
+        "Music"
+      ],
+      "indices": [
+        132
+      ],
+      "before": 0,
+      "after": 365
+    },
+    {
+      "family": "Musical instruments",
+      "canonical_names": [
+        "Musical instrument"
+      ],
+      "indices": [
+        133
+      ],
+      "before": 0,
+      "after": 0
+    },
+    {
+      "family": "Household appliances",
+      "canonical_names": [
+        "Vacuum cleaner",
+        "Toothbrush",
+        "Microwave oven",
+        "Water tap, faucet"
+      ],
+      "indices": [
+        362,
+        364,
+        369,
+        371
+      ],
+      "before": 21,
+      "after": 28
+    },
+    {
+      "family": "Household objects",
+      "canonical_names": [
+        "Cutlery, silverware",
+        "Dishes, pots, and pans",
+        "Cupboard open or close",
+        "Drawer open or close"
+      ],
+      "indices": [
+        356,
+        357,
+        358,
+        359
+      ],
+      "before": 0,
+      "after": 14
+    },
+    {
+      "family": "Electronic sounds",
+      "canonical_names": [
+        "Alarm clock",
+        "Telephone",
+        "Beep, bleep",
+        "Buzzer"
+      ],
+      "indices": [
+        383,
+        389,
+        392,
+        475
+      ],
+      "before": 4,
+      "after": 5
+    },
+    {
+      "family": "Human vocalizations",
+      "canonical_names": [
+        "Laughter",
+        "Sneeze",
+        "Cough",
+        "Snoring",
+        "Baby cry, infant cry",
+        "Breathing",
+        "Children shouting",
+        "Shout"
+      ],
+      "indices": [
+        6,
+        10,
+        13,
+        20,
+        36,
+        38,
+        42,
+        44
+      ],
+      "before": 46,
+      "after": 58
+    },
+    {
+      "family": "Office sounds",
+      "canonical_names": [
+        "Computer keyboard",
+        "Typing",
+        "Writing",
+        "Knock",
+        "Creak"
+      ],
+      "indices": [
+        353,
+        378,
+        380,
+        381,
+        480
+      ],
+      "before": 24,
+      "after": 34
+    },
+    {
+      "family": "Transport sounds",
+      "canonical_names": [
+        "Car",
+        "Car passing by",
+        "Vehicle horn, car horn, honking",
+        "Train",
+        "Helicopter",
+        "Aircraft",
+        "Bus",
+        "Truck",
+        "Bicycle"
+      ],
+      "indices": [
+        301,
+        302,
+        308,
+        310,
+        315,
+        323,
+        329,
+        333,
+        335
+      ],
+      "before": 64,
+      "after": 82
+    },
+    {
+      "family": "Mechanical sounds",
+      "canonical_names": [
+        "Engine",
+        "Engine starting",
+        "Chainsaw",
+        "Sawing"
+      ],
+      "indices": [
+        337,
+        341,
+        345,
+        415
+      ],
+      "before": 38,
+      "after": 44
+    },
+    {
+      "family": "Animal sounds",
+      "canonical_names": [
+        "Dog",
+        "Cat",
+        "Pig",
+        "Cattle, bovinae",
+        "Chicken, rooster",
+        "Sheep",
+        "Frog",
+        "Crow",
+        "Insect",
+        "Cricket",
+        "Bird vocalization, bird call, bird song"
+      ],
+      "indices": [
+        69,
+        76,
+        85,
+        88,
+        92,
+        94,
+        107,
+        112,
+        121,
+        122,
+        127
+      ],
+      "before": 160,
+      "after": 173
+    },
+    {
+      "family": "Environmental sounds",
+      "canonical_names": [
+        "Rain",
+        "Wind",
+        "Thunderstorm",
+        "Waves, surf",
+        "Fire"
+      ],
+      "indices": [
+        277,
+        280,
+        283,
+        289,
+        292
+      ],
+      "before": 108,
+      "after": 111
+    }
+  ]
+}

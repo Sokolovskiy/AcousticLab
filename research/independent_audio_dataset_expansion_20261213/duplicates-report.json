@@ -1,0 +1,47 @@
+{
+  "acquired": 455,
+  "accepted": 452,
+  "quarantine": [
+    {
+      "record_id": "librispeech:7127-75947-0011",
+      "reason": "duplicate",
+      "matches": [
+        {
+          "path": "models/validation/audioset-strong-live/validation/-2CFBsjxxzw.flac",
+          "correlation": 1.0
+        }
+      ]
+    },
+    {
+      "record_id": "librispeech:7127-75946-0019",
+      "reason": "duplicate",
+      "matches": [
+        {
+          "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-187979-A-21.wav",
+          "correlation": 1.0
+        }
+      ]
+    },
+    {
+      "record_id": "librispeech:5142-36377-0003",
+      "reason": "duplicate",
+      "matches": [
+        {
+          "path": "models/validation/fsd50k/val_audio/37812.wav",
+          "correlation": 1.0
+        }
+      ]
+    }
+  ],
+  "historical_references": 6761,
+  "historical_decode_errors": [],
+  "correlation_comparisons": 7655,
+  "method": "File SHA256; decoded native-rate interleaved little-endian float32 PCM SHA256 with rate/shape header; 8kHz mono polyphase derivative; 32-band mean log-spectrum cosine top10 >=.95 retrieval; full-shorter shifted absolute normalized waveform correlation >=.985",
+  "limitations": [
+    "Candidate retrieval is approximate, top10 only",
+    "Shorter full waveform matching can miss partially overlapping crops, heavy codecs, speed changes, background overlays and same-session recordings",
+    "Uploader grouping avoids known uploader leakage within new splits; historical uploader coincidence is not automatically an acoustic duplicate"
+  ],
+  "baseline_cache_reused": true,
+  "no_absolute_independence_claim": true
+}

@@ -1,0 +1,33 @@
+Input #0, wav, from 'C:/Projects/AcousticLab/research/independent_audio_dataset_expansion_20261213/audio/1-115920-A-22.wav':
+  Duration: 00:00:05.00, bitrate: 705 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 1 channels, s16, 705 kb/s
+Input #0, mp3, from 'C:/Projects/AcousticLab/research/independent_audio_dataset_expansion_20261213/audio/fma-97545.mp3':
+  Metadata:
+    title           : The Voice of the Sorrowful Rain
+    artist          : Amitron_7
+    track           : 19
+    album           : Come Ye Sinners to the Gospel Feast
+    disc            : 2/2
+    date            : 2014-12-27T10:50:25
+    genre           : Electronic
+    copyright       : Attribution-NonCommercial-ShareAlike 3.0 International: http://creativecommons.org/licenses/by-nc-sa/3.0/
+    TDAT            : 2014-12-27 10:50:25
+    compilation     : 0
+    comment         : URL: http://freemusicarchive.org/music/Amitron_7/Come_Ye_Sinners_to_the_Gospel_Feast/209_amitron_7_-_the_voice_of_the_sorrowful_rain
+                    : Comments: http://freemusicarchive.org/
+                    : Curator:
+                    : Copyright: Attribution-NonCommercial-ShareAlike 3.0 International: http://creativecommons.org/licenses/by-nc-sa/3.0/
+    album_artist    : Amitron_7
+    encoder         : Lavf57.63.100
+  Duration: 00:00:30.01, start: 0.011995, bitrate: 216 kb/s
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 216 kb/s
+      Metadata:
+        encoder         : LAME3.97
+[mp3float @ 00000197B4E06BC0] Could not update timestamps for skipped samples.
+Input #0, flac, from 'C:/Projects/AcousticLab/research/independent_audio_dataset_expansion_20261213/audio/librispeech-6930-75918-0000.flac':
+  Duration: 00:00:03.51, start: 0.000000, bitrate: 169 kb/s
+  Stream #0:0: Audio: flac, 16000 Hz, mono, s16
+Input #0, wav, from 'C:/Projects/AcousticLab/research/independent_audio_dataset_expansion_20261213/audio/tut-sed2017-b004.wav':
+  Duration: 00:02:36.22, bitrate: 1411 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, 2 channels, s16, 1411 kb/s
+{'records': [{'dataset': 'ESC-50', 'record_id': 'esc50:115920', 'sample_rate': 44100, 'channels': 1, 'duration_seconds': 5.0, 'playback_advanced': True, 'imported_events_displayed': True, 'pause_state': True, 'seek_position_ms': 1000, 'backend_error': '', 'saved_pending': True, 'pass': True}, {'dataset': 'FMA', 'record_id': 'fma:97545', 'sample_rate': 44100, 'channels': 2, 'duration_seconds': 30.00269841269841, 'playback_advanced': True, 'imported_events_displayed': True, 'pause_state': True, 'seek_position_ms': 1000, 'backend_error': '', 'saved_pending': True, 'pass': True}, {'dataset': 'LibriSpeech', 'record_id': 'librispeech:6930-75918-0000', 'sample_rate': 16000, 'channels': 1, 'duration_seconds': 3.505, 'playback_advanced': True, 'imported_events_displayed': True, 'pause_state': True, 'seek_position_ms': 1000, 'backend_error': '', 'saved_pending': True, 'pass': True}, {'dataset': 'TUT-SED2017', 'record_id': 'tut-sed2017:b004', 'sample_rate': 44100, 'channels': 2, 'duration_seconds': 156.21528344671202, 'playback_advanced': True, 'imported_events_displayed': True, 'pause_state': True, 'seek_position_ms': 1000, 'backend_error': '', 'saved_pending': True, 'pass': True}], 'holdout_locked': True, 'human_reviewed': 0, 'manual_listening': False, 'application_audio_muted': True, 'system_volume_changed': False, 'offscreen_widget_rendered': True, 'pass': True}

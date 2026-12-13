@@ -1,0 +1,111 @@
+{
+  "before": {
+    "records": 677,
+    "known_parent_ids": 677,
+    "independent_known_groups": 434,
+    "corpora": {
+      "ESC-50": 677
+    },
+    "duration_by_corpus": {
+      "ESC-50": 3385.0
+    },
+    "duration_seconds": 3385.0,
+    "duration_distribution": {
+      "min": 5.0,
+      "p05": 5.0,
+      "median": 5.0,
+      "p95": 5.0,
+      "max": 5.0
+    },
+    "sample_rates": {
+      "44100": 677
+    },
+    "channels": {
+      "1": 677
+    },
+    "splits": {
+      "holdout": 270,
+      "development": 273,
+      "validation": 134
+    },
+    "states": {
+      "Unknown": 352816,
+      "Positive": 578
+    },
+    "supported_classes": 43,
+    "multilabel_records": 0,
+    "timed_records": 0,
+    "mapped_events": 0,
+    "original_events": 0,
+    "overlapping_event_pairs": 0,
+    "manually_reviewed": 0
+  },
+  "after": {
+    "records": 1156,
+    "known_parent_ids": 1156,
+    "independent_known_groups": 824,
+    "corpora": {
+      "ESC-50": 677,
+      "FMA": 360,
+      "LibriSpeech": 84,
+      "TUT-SED2017": 8,
+      "TUT-SED2016": 27
+    },
+    "duration_by_corpus": {
+      "ESC-50": 3385.0,
+      "FMA": 10795.905956065722,
+      "LibriSpeech": 641.685,
+      "TUT-SED2016": 5852.194829931973,
+      "TUT-SED2017": 1749.435056689342
+    },
+    "duration_seconds": 22424.220842687075,
+    "duration_distribution": {
+      "min": 1.695,
+      "p05": 5.0,
+      "median": 5.0,
+      "p95": 30.00269841269841,
+      "max": 344.4041723356009
+    },
+    "sample_rates": {
+      "44100": 1053,
+      "48000": 18,
+      "22050": 1,
+      "16000": 84
+    },
+    "channels": {
+      "1": 763,
+      "2": 393
+    },
+    "splits": {
+      "holdout": 449,
+      "development": 483,
+      "validation": 224
+    },
+    "states": {
+      "Unknown": 601880,
+      "Positive": 1501,
+      "Negative": 51
+    },
+    "supported_classes": 81,
+    "multilabel_records": 259,
+    "timed_records": 35,
+    "mapped_events": 1363,
+    "original_events": 2321,
+    "overlapping_event_pairs": 689,
+    "manually_reviewed": 0
+  },
+  "buckets_before": {
+    "0": 479,
+    "1-9": 13,
+    "10-19": 21,
+    "20-49": 9,
+    "50+": 0
+  },
+  "buckets_after": {
+    "0": 441,
+    "1-9": 38,
+    "10-19": 24,
+    "20-49": 17,
+    "50+": 2
+  }
+}

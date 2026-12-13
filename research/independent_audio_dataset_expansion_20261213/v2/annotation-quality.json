@@ -1,0 +1,200 @@
+{
+  "imported_review_status": "pending",
+  "human_reviewed": 0,
+  "confidence_not_supplied": true,
+  "raw_events": 2321,
+  "mapped_events": 1363,
+  "unmapped_events": 958,
+  "all_mapped_intervals_checked": true,
+  "overlap_pairs": 689,
+  "negatives_scope": "TUT 2017 Car/Walk; TUT 2016 exact scene-specific target classes listed in supplement-source-mapping.json; published all-audible-event protocol",
+  "speech_negatives_prohibited": "children class mixes talking and yelling; absence of people speaking is not absence of Speech",
+  "source_timing_limitation": "TUT additional listeners verified presence, not onset/offset",
+  "metric_eligible": [
+    {
+      "index": "10",
+      "name": "Children shouting",
+      "positive": 3,
+      "negative": 9,
+      "by_split": {
+        "development": {
+          "Positive": 3,
+          "Negative": 9,
+          "Unknown": 471
+        },
+        "validation": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 224
+        },
+        "holdout": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 449
+        }
+      }
+    },
+    {
+      "index": "48",
+      "name": "Walk, footsteps",
+      "positive": 42,
+      "negative": 7,
+      "by_split": {
+        "development": {
+          "Positive": 34,
+          "Negative": 7,
+          "Unknown": 442
+        },
+        "validation": {
+          "Positive": 3,
+          "Negative": 0,
+          "Unknown": 221
+        },
+        "holdout": {
+          "Positive": 5,
+          "Negative": 0,
+          "Unknown": 444
+        }
+      }
+    },
+    {
+      "index": "277",
+      "name": "Wind",
+      "positive": 24,
+      "negative": 9,
+      "by_split": {
+        "development": {
+          "Positive": 12,
+          "Negative": 9,
+          "Unknown": 462
+        },
+        "validation": {
+          "Positive": 4,
+          "Negative": 0,
+          "Unknown": 220
+        },
+        "holdout": {
+          "Positive": 8,
+          "Negative": 0,
+          "Unknown": 441
+        }
+      }
+    },
+    {
+      "index": "301",
+      "name": "Car",
+      "positive": 7,
+      "negative": 1,
+      "by_split": {
+        "development": {
+          "Positive": 7,
+          "Negative": 1,
+          "Unknown": 475
+        },
+        "validation": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 224
+        },
+        "holdout": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 449
+        }
+      }
+    },
+    {
+      "index": "308",
+      "name": "Car passing by",
+      "positive": 10,
+      "negative": 2,
+      "by_split": {
+        "development": {
+          "Positive": 10,
+          "Negative": 2,
+          "Unknown": 471
+        },
+        "validation": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 224
+        },
+        "holdout": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 449
+        }
+      }
+    },
+    {
+      "index": "358",
+      "name": "Dishes, pots, and pans",
+      "positive": 8,
+      "negative": 7,
+      "by_split": {
+        "development": {
+          "Positive": 8,
+          "Negative": 7,
+          "Unknown": 468
+        },
+        "validation": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 224
+        },
+        "holdout": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 449
+        }
+      }
+    },
+    {
+      "index": "359",
+      "name": "Cutlery, silverware",
+      "positive": 8,
+      "negative": 7,
+      "by_split": {
+        "development": {
+          "Positive": 8,
+          "Negative": 7,
+          "Unknown": 468
+        },
+        "validation": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 224
+        },
+        "holdout": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 449
+        }
+      }
+    },
+    {
+      "index": "364",
+      "name": "Water tap, faucet",
+      "positive": 6,
+      "negative": 9,
+      "by_split": {
+        "development": {
+          "Positive": 6,
+          "Negative": 9,
+          "Unknown": 468
+        },
+        "validation": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 224
+        },
+        "holdout": {
+          "Positive": 0,
+          "Negative": 0,
+          "Unknown": 449
+        }
+      }
+    }
+  ],
+  "unrestricted_522_class_metrics_eligible": false
+}
