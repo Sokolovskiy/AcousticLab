@@ -1,0 +1,43 @@
+{
+  "recordings": 188,
+  "groups": 16,
+  "seconds": 2657.914041666668,
+  "splits": {
+    "train": 63,
+    "validation": 114,
+    "test": 11
+  },
+  "split_groups": {
+    "train": 10,
+    "validation": 5,
+    "test": 1
+  },
+  "verified_negative_families": [
+    "engine",
+    "fan",
+    "quiet_indoor",
+    "real_background",
+    "replayed_drill_power_tool",
+    "replayed_fixed_wing_aircraft",
+    "replayed_insect",
+    "replayed_siren_alarm",
+    "speech",
+    "speech_and_ambient",
+    "transport",
+    "unresolved_non_drone",
+    "wind"
+  ],
+  "missing_negative_families": [
+    "chainsaw",
+    "diesel",
+    "helicopter",
+    "vacuum_cleaner",
+    "whistle"
+  ],
+  "fpv_verified": false,
+  "human_listening_performed": false,
+  "duplicate_policy": "Exact file and decoded PCM hashes plus conservative source/session/batch union; unknown approximate reuploads not excluded with certainty",
+  "old_records_audited": 135,
+  "existing_final_holdout_accessed": false,
+  "annotation_limitation": "Publisher protocol/labels, not independent human verification of audibility or precise onset"
+}

@@ -1,0 +1,28 @@
+{
+  "parameters": 3752394,
+  "original_weights_sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+  "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+  "config_sha256": "487170279c316bc4a97a0c4b394a2f5c71e16270f1dac3ddb92dc5580ae71ee6",
+  "manifest_sha256": "633058097b7f30107d3bc6abf5e0b720f0e2a83a7ed91c39c3f646002ef2bd9d",
+  "frontend": "src.models.yamnet.patches: mono16k magnitude log-mel, 96x64, patch hop48",
+  "architecture": "One MobileNetV1 backbone, 1024-D embedding, Dense(522), independent sigmoid",
+  "original_classes": 521,
+  "drone_index": 521,
+  "drone_id": "custom:drone",
+  "python": "3.11.9",
+  "tensorflow": "2.15.1",
+  "exports": {
+    "fp32": {
+      "filename": "yamnet_extended_fp32.tflite",
+      "sha256": "db623f0f651171a4a2b44e3a6822e99e044e4fa1202ae334a842dc0465edba8e",
+      "bytes": 14938916,
+      "drone_threshold": 0.781
+    }
+  },
+  "hardware_validated": false,
+  "status": "ISOLATED_RESEARCH_CANDIDATE",
+  "equalization_max_abs_error": 1.4603137969970703e-06,
+  "experiment": "electric_multicopter",
+  "automatic_promotion": false,
+  "C": 0.1
+}

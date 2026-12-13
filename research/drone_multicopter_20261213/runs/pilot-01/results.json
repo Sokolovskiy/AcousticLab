@@ -1,0 +1,13 @@
+{
+  "status": "not_accepted",
+  "production_changed": false,
+  "existing_final_holdout_accessed": false,
+  "selected_C": 0.01,
+  "test_accessed": false,
+  "reasons": [
+    "No new independent closed test with both labels; pilot only",
+    "Verified negative-family coverage missing: chainsaw, diesel, helicopter, vacuum_cleaner, whistle",
+    "FPV coverage is not verified"
+  ],
+  "format_evaluation": "Deferred until FP32 passes independent test and evidence gates"
+}

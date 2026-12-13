@@ -1,0 +1,147 @@
+{
+  "source_manifest": "research/extended_independent_baseline_20261213/evaluated-annotation-manifest.json",
+  "source_sha256": "25fbe5e8993c43b5a25117cd5f3bcf3f9ecbb0c495efbfc61644c5962519dca5",
+  "selection": "First three distinct source groups per requested class, sorted record ID; no model scores",
+  "existing_final_holdout_accessed": false,
+  "training_use": false,
+  "records": [
+    {
+      "record_id": "esc50:118657",
+      "path": "research/non_music_expansion_20261213/audio/3-118657-A-41.wav",
+      "sha256": "e3ea73b1d6c8390853acf5e390eae7d90b314d749c03cdab3a4560d924687aba",
+      "source_split": "development",
+      "source_group": 118,
+      "requested_negative_family": "chainsaw",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "esc50:165856",
+      "path": "research/non_music_expansion_20261213/audio/3-165856-A-41.wav",
+      "sha256": "4382daa9057a7ccd87814f783f8cc72260a243e989cab1680977711cc2117d6b",
+      "source_split": "development",
+      "source_group": 150,
+      "requested_negative_family": "chainsaw",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "esc50:170338",
+      "path": "research/non_music_expansion_20261213/audio/5-170338-A-41.wav",
+      "sha256": "db6e46d327b67ba496c758b58e18dcbef90ab832ed84596985ff84ad5bce8538",
+      "source_split": "validation",
+      "source_group": 648,
+      "requested_negative_family": "chainsaw",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "esc50:193480",
+      "path": "research/non_music_expansion_20261213/audio/4-193480-A-40.wav",
+      "sha256": "1cf1759e082bf6f1ff9387cefa9cd7050f05154ed8c5e0dc490f43ee9a6dc1b5",
+      "source_split": "development",
+      "source_group": 206,
+      "requested_negative_family": "helicopter",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "esc50:205898",
+      "path": "research/non_music_expansion_20261213/audio/5-205898-A-40.wav",
+      "sha256": "8d688e82f3ff6f075be0479c57c8a5cdffa09c2ed46dd3950f3682208b94dd21",
+      "source_split": "development",
+      "source_group": 241,
+      "requested_negative_family": "helicopter",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "esc50:141681",
+      "path": "research/non_music_expansion_20261213/audio/2-141681-A-36.wav",
+      "sha256": "026fec8e7c4352de859263c9ddd2e1550b43c88508c34df8fb5b36ece4f11c1c",
+      "source_split": "development",
+      "source_group": 74,
+      "requested_negative_family": "vacuum_cleaner",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "esc50:188365",
+      "path": "research/non_music_expansion_20261213/audio/5-188365-A-36.wav",
+      "sha256": "b18b10fd9ceb79b47445240e36b77651334a69fee351b9a47896f6cd0fd97ab8",
+      "source_split": "development",
+      "source_group": 230,
+      "requested_negative_family": "vacuum_cleaner",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "esc50:194680",
+      "path": "research/non_music_expansion_20261213/audio/4-194680-A-36.wav",
+      "sha256": "7cfaaaa5fd15d746f66a0131d44cbdd6b0f0ddb3690da99b6f8857ea3f69b2b5",
+      "source_split": "validation",
+      "source_group": 636,
+      "requested_negative_family": "vacuum_cleaner",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    },
+    {
+      "record_id": "tut-sed2016:a029",
+      "path": "research/non_music_expansion_20261213/audio/tut2016-a029.wav",
+      "sha256": "6e308cd9e5fc17144938512882ecda371cd3c15a7d52fc005df76ec53a14e406",
+      "source_split": "development",
+      "source_group": 448,
+      "requested_negative_family": "whistle",
+      "label": null,
+      "verified": false,
+      "status": "pending",
+      "scope": [
+        521
+      ],
+      "instruction": "Listen to the full recording, annotate multicopter presence/absence/unknown and time intervals; other source labels do not prove absence"
+    }
+  ],
+  "unavailable_families": [
+    "diesel"
+  ]
+}

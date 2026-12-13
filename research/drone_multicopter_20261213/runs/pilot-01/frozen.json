@@ -1,0 +1,21 @@
+{
+  "C": 0.01,
+  "threshold": 0.9435288906097412,
+  "input_lock": {
+    "manifest_sha256": "633058097b7f30107d3bc6abf5e0b720f0e2a83a7ed91c39c3f646002ef2bd9d",
+    "protocol_sha256": "487170279c316bc4a97a0c4b394a2f5c71e16270f1dac3ddb92dc5580ae71ee6",
+    "code_sha256": {
+      "core.py": "f09d5f1d3a089b9273d4984d67697b92ec342ba01102f80e285a5113263d304a",
+      "download.py": "8bde513f234670097cd663f2d323ba6e4d6bdac578ce25fae236e85749ea524f",
+      "finalize.py": "18627e652a47785ff9db9d75db661f0a30a8d0cd872c0a46b2635978049ddf69",
+      "prepare.py": "86b50db7d124a722fa9aea20754d65c80327dcca43abc53c5c44b95cb87d47c2",
+      "run.py": "fae9fbf4f13e230383f81b76a29a57cf9d0cd4c1b6973cc0cdc2126f59422710",
+      "sources.py": "aa14d6b1a7e7b3186635f6ef858557a1c032727f62e01fb51419e6fe294a6efa",
+      "test_drone_multicopter.py": "17cf2aee9c634cd230c6bc79522520c30c6572b49b77222a7875e1fd32dc0e06"
+    },
+    "baseline_metadata_sha256": "76ca2543159900e4c4b363b49c9d89984c201f976e509f3c07af671656cf4f21"
+  },
+  "model_sha256": "cf4b0be661268d9d80320761479d833870c2f4a01bbda0cd08d0c9180aabe5f2",
+  "metadata_sha256": "d9a6083d716b99d4764b810fe4f3783f8b618a0b66ce428ba9f34ecd649fe87a",
+  "test_accessed": false
+}

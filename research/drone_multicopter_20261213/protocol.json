@@ -1,0 +1,23 @@
+{
+  "target": "Electric multicopters, including FPV; fixed-wing and combustion UAVs excluded",
+  "seed": 20261213,
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "sample_rate": 16000,
+  "mel_patch": [96, 64],
+  "internal_patch_hop": 48,
+  "regularization_candidates": [0.01, 0.1, 1.0],
+  "baseline_threshold": 0.781,
+  "baseline_directory": "research/yamnet_extended/models",
+  "fp32_old_output_tolerance": 0.00001,
+  "split_fractions": [0.7, 0.15, 0.15],
+  "negative_families": ["fan", "vacuum_cleaner", "engine", "diesel", "chainsaw", "helicopter", "transport", "wind", "speech", "whistle"],
+  "selection": "Maximize window recall subject to false alarms/hour AND negative-window rate no higher than deployed baseline; ties: fewer alarms, smaller C, higher threshold",
+  "event_definition": "Consecutive positive decisions at adjacent 0.5 s starts within one verified interval; alarm timestamp is window end; no smoothing",
+  "exposure": "Union of evaluated full windows within verified negative intervals; no unknown or unevaluated tail time",
+  "latency": "First positive window end minus annotated positive interval start; censored misses reported separately; cropped intervals do not establish physical onset",
+  "uncertainty": "2000 paired source-group bootstrap replicates; percentile 95% intervals; undefined replicates excluded and counted",
+  "synthetic_augmentation": false,
+  "automatic_promotion": false,
+  "existing_final_holdout_access": false
+}
