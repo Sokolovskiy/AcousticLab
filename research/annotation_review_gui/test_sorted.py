@@ -88,23 +88,44 @@ def test_event_click_seeks_and_highlights_without_changing_annotations(tmp_path)
     end = float(window.events.item(row, 2).text())
     rect = window.events.visualItemRect(window.events.item(row, 4))
     assert rect.isValid() and window.events.viewport().rect().contains(rect.center())
-    state = window.player.playbackState()
     QtTest.QTest.mouseClick(window.events.viewport(), QtCore.Qt.MouseButton.LeftButton, pos=rect.center())
     QtTest.QTest.qWait(100)
-    assert abs(window.player.position() - round(start * 1000)) < 30
-    assert window.player.playbackState() == state
+    assert round(start * 1000) <= window.player.position() < round(end * 1000)
+    assert window.player.playbackState() == window.player.PlaybackState.PlayingState
     assert window.event_region.getRegion() == (start, end)
     assert not window.event_region.movable
     after = window.collect()
     assert after['clip_states'] == before['clip_states'] and after['events'] == before['events']
     assert window.events.viewport().height() >= 5 * window.events.verticalHeader().defaultSectionSize()
     assert window.review_tables.widget(1) is window.events
+    for _ in range(35):
+        if window.event_playback_bounds is None:
+            break
+        QtTest.QTest.qWait(100)
+    assert window.event_playback_bounds is None
+    assert window.player.playbackState() == window.player.PlaybackState.PausedState
+    assert abs(window.player.position() - round(end * 1000)) < 30
+    window.seek_event(row)
+    assert window.event_playback_bounds == (round(start * 1000), round(end * 1000))
     window.events.item(row, 2).setText(str(end - .01))
+    assert window.event_playback_bounds is None
+    assert window.player.playbackState() == window.player.PlaybackState.PausedState
     assert window.event_region.getRegion() == (start, end - .01)
     window.events.item(row, 2).setText('nan')
     assert window.event_region is None
     window.events.item(row, 2).setText(str(end))
     assert window.event_region.getRegion() == (start, end)
+    window.seek_event(row)
+    other = header.logicalIndex(1)
+    window.seek_event(other)
+    assert window.event_playback_bounds[0] == round(float(window.events.item(other, 1).text()) * 1000)
+    window.play.click()
+    assert window.event_playback_bounds is None
+    window.seek_event(row)
+    window.seek.sliderMoved.emit(1000)
+    assert window.event_playback_bounds is None
+    window.seek_event(row)
     window.record_list.setCurrentRow(0)
     assert window.event_region is None
+    assert window.event_playback_bounds is None
     window.close()

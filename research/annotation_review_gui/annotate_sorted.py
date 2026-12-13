@@ -19,6 +19,7 @@ class AnnotationWindow(AuditWindow):
         self.sort_pending = False
         self.event_sort_pending = False
         self.event_region = None
+        self.event_playback_bounds = None
         super().__init__(**kwargs)
         self.original_details.hide()
         button = QtWidgets.QPushButton('Порядок: Positive → Negative → Unknown')
@@ -39,6 +40,14 @@ class AnnotationWindow(AuditWindow):
         self.events.setSelectionBehavior(QtWidgets.QAbstractItemView.SelectionBehavior.SelectRows)
         self.events.setSelectionMode(QtWidgets.QAbstractItemView.SelectionMode.SingleSelection)
         self.events.cellClicked.connect(self.seek_event)
+        self.event_playback_timer = QtCore.QTimer(self)
+        self.event_playback_timer.setTimerType(QtCore.Qt.TimerType.PreciseTimer)
+        self.event_playback_timer.setInterval(10)
+        self.event_playback_timer.timeout.connect(self.check_event_end)
+        self.player.positionChanged.connect(self.check_event_end)
+        self.player.playbackStateChanged.connect(self.sync_event_timer)
+        self.play.clicked.connect(self.cancel_event_playback)
+        self.seek.sliderMoved.connect(self.cancel_event_playback)
         # Share available height between both tables; the user can resize them with the divider.
         body = self.table.parentWidget().layout()
         table_position = body.indexOf(self.table)
@@ -61,9 +70,36 @@ class AnnotationWindow(AuditWindow):
         super().load_record(item, previous)
         if self.current != old_record:
             self.event_region = None
+            self.cancel_event_playback()
 
     def seek_event(self, row, column=0):
-        self.highlight_event(row, seek=True)
+        self.cancel_event_playback()
+        self.player.pause()
+        bounds = self.highlight_event(row, seek=True)
+        if bounds is not None:
+            start, end = bounds
+            self.event_playback_bounds = (round(start * 1000), round(end * 1000))
+            self.player.play()
+
+    def cancel_event_playback(self, *args):
+        self.event_playback_bounds = None
+        if hasattr(self, 'event_playback_timer'):
+            self.event_playback_timer.stop()
+
+    def sync_event_timer(self, state):
+        if self.event_playback_bounds is not None and state == self.player.PlaybackState.PlayingState:
+            self.event_playback_timer.start()
+        else:
+            self.event_playback_timer.stop()
+
+    def check_event_end(self, *args):
+        if self.event_playback_bounds is None:
+            return
+        end = self.event_playback_bounds[1]
+        if self.player.position() >= end:
+            self.cancel_event_playback()
+            self.player.pause()
+            self.player.setPosition(end)
 
     def highlight_event(self, row, seek=False):
         try:
@@ -86,6 +122,7 @@ class AnnotationWindow(AuditWindow):
             self.event_region.setRegion((start, end))
         if seek:
             self.player.setPosition(round(start * 1000))
+        return start, end
 
     def add_event(self, event=None):
         super().add_event(event)
@@ -99,6 +136,9 @@ class AnnotationWindow(AuditWindow):
         if item.column() == 1:
             self.schedule_event_sort()
         if item.column() in (1, 2) and item.row() == self.events.currentRow():
+            if self.event_playback_bounds is not None:
+                self.cancel_event_playback()
+                self.player.pause()
             self.highlight_event(item.row())
 
     def schedule_event_sort(self):
