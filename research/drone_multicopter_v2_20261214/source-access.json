@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://zenodo.org/api/records/22682339",
+    "status": 200,
+    "path": "itu-record.json"
+  },
+  {
+    "url": "https://huggingface.co/api/datasets/imm61/itu-aris-lab-acoustic-drone-dataset",
+    "status": 200,
+    "path": "itu-hf.json"
+  },
+  {
+    "url": "https://huggingface.co/datasets/imm61/itu-aris-lab-acoustic-drone-dataset/raw/main/README.md",
+    "status": 200,
+    "path": "itu-README.txt"
+  },
+  {
+    "url": "https://data.nasa.gov/api/3/action/package_show?id=small-uas-flyover-acoustics-data",
+    "error": "HTTPSConnectionPool(host='data.nasa.gov', port=443): Max retries exceeded with url: /api/3/action/package_show?id=small-uas-flyover-acoustics-data (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.nasa.gov', port=443) at 0x184fc3ca690>, 'Connection to data.nasa.gov timed out. (connect timeout=15)'))"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/README.md",
+    "status": 200,
+    "path": "esc50-README.txt"
+  }
+]

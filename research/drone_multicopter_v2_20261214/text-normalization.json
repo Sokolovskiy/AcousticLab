@@ -1,0 +1,37 @@
+[
+  {
+    "path": "sources/15190811-description.txt",
+    "original": "private/text-originals/sources__15190811-description.txt",
+    "original_sha256": "336bb55c5e5eb5f23c16da9f3ec83325c80b4e96982de6e53ef82ae7e88b5744",
+    "published_sha256": "45c59c2d3fbe17948591ae84905d117d9eac611d17580181359b33adb27bb5c5",
+    "transformation": "Readability only: strip trailing whitespace and use LF; exact original retained privately"
+  },
+  {
+    "path": "sources/TUT-2016-EULA.txt",
+    "original": "private/text-originals/sources__TUT-2016-EULA.txt",
+    "original_sha256": "1674d06c78cc44c81604d1d95ebac97f5f7aeb5c30443dc16ec00bad56907b79",
+    "published_sha256": "ce754cd4ded7df0cf40f0477651a97f0a5069003b8628e7e7fe8523311446a09",
+    "transformation": "Readability only: strip trailing whitespace and use LF; exact original retained privately"
+  },
+  {
+    "path": "sources/itu-README.txt",
+    "original": "private/text-originals/sources__itu-README.txt",
+    "original_sha256": "7c1ccf799c51f205e5025c965401c9355d468e4e8dddb2a072b5c4fa9d93fcb6",
+    "published_sha256": "00eb3bfce7aaeefd62cd18a2cd1c8f4ac0646c8862379277976c5daa7527dd81",
+    "transformation": "Readability only: strip trailing whitespace and use LF; exact original retained privately"
+  },
+  {
+    "path": "tests-attempt-01.txt",
+    "original": "private/text-originals/tests-attempt-01.txt",
+    "original_sha256": "7ecece1447891b848145e88c5832c4f4f4c996b360270be4760f28f9a827d882",
+    "published_sha256": "a58542bbca08117eccd76b2dd16a8f9c3e8f952af1ffd681bfed8eb38611cc12",
+    "transformation": "Readability only: strip trailing whitespace and use LF; exact original retained privately"
+  },
+  {
+    "path": "tests-attempt-01.xml",
+    "original": "private/text-originals/tests-attempt-01.xml",
+    "original_sha256": "3785739ae29f97b974a7f73952b0f9f04e2d2fae47fb2f4d162c803b6075ccca",
+    "published_sha256": "824e11df07fc8ded3c6c00ad7e856cdddd3ac6b9e6e1d0df899a305354bf8548",
+    "transformation": "Readability only: strip trailing whitespace and use LF; exact original retained privately"
+  }
+]

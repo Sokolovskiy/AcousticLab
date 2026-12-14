@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "0eaa10207a30bfe29cd44f1957172aca8a82355b70a4e68a47349821b5fe00b8",
+  "exclusion_metadata_sha256": "2c75e6a3b15e24f6b3319a7f8ed3bb01ea1caa88f9c7a8ecdb6f8059561d77be",
+  "checked_records": 206,
+  "source_identity_overlaps": [],
+  "passed": true,
+  "reserved_audio_opened": false,
+  "reserved_labels_used": false,
+  "limitation": "Exact hashes and known FSD50K replay ancestry only; anonymous DADS origins and unknown approximate duplicates remain unresolved"
+}

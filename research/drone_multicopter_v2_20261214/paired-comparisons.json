@@ -1,0 +1,302 @@
+{
+  "0.01": {
+    "versus_baseline": {
+      "groups": 6,
+      "repeats": 2000,
+      "intervals": {
+        "recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.41910631741140214,
+            0.3135593220338983
+          ]
+        },
+        "false_alarms_per_hour_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -212.61744966442959,
+            39.2777262560689
+          ]
+        },
+        "precision_delta": {
+          "valid_replicates": 1997,
+          "ci95": [
+            -0.7850155790973025,
+            0.6711317659923456
+          ]
+        },
+        "event_recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.9090909090909091,
+            0.5
+          ]
+        },
+        "negative_window_rate_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -0.03305785123966942,
+            0.0028735632183908046
+          ]
+        },
+        "latency_median_seconds_delta": {
+          "valid_replicates": 1811,
+          "ci95": [
+            -18.5,
+            17.0
+          ]
+        }
+      },
+      "limitation": "Few source groups and short negative exposure limit inference; bootstrap cannot establish independence"
+    },
+    "versus_unchanged_previous_pilot": {
+      "groups": 6,
+      "repeats": 2000,
+      "intervals": {
+        "recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.06779661016949153,
+            0.2090395480225989
+          ]
+        },
+        "false_alarms_per_hour_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -7.855545251213783,
+            19.328859060402692
+          ]
+        },
+        "precision_delta": {
+          "valid_replicates": 1997,
+          "ci95": [
+            -0.4691358024691358,
+            0.25236966824644547
+          ]
+        },
+        "event_recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.9090909090909091,
+            0.16666666666666674
+          ]
+        },
+        "negative_window_rate_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -0.0022988505747126436,
+            0.0027548209366391185
+          ]
+        },
+        "latency_median_seconds_delta": {
+          "valid_replicates": 1828,
+          "ci95": [
+            -2.4999999999999996,
+            15.500000000000002
+          ]
+        }
+      },
+      "limitation": "Few source groups and short negative exposure limit inference; bootstrap cannot establish independence"
+    }
+  },
+  "0.1": {
+    "versus_baseline": {
+      "groups": 6,
+      "repeats": 2000,
+      "intervals": {
+        "recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.4160246533127889,
+            0.3728813559322034
+          ]
+        },
+        "false_alarms_per_hour_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -38.657718120805384,
+            0.0
+          ]
+        },
+        "precision_delta": {
+          "valid_replicates": 2000,
+          "ci95": [
+            -0.705786304724972,
+            0.6750301083902047
+          ]
+        },
+        "event_recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.875,
+            0.6666666666666667
+          ]
+        },
+        "negative_window_rate_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -0.00632183908045977,
+            0.0027548209366391185
+          ]
+        },
+        "latency_median_seconds_delta": {
+          "valid_replicates": 1947,
+          "ci95": [
+            -18.5,
+            17.0
+          ]
+        }
+      },
+      "limitation": "Few source groups and short negative exposure limit inference; bootstrap cannot establish independence"
+    },
+    "versus_unchanged_previous_pilot": {
+      "groups": 6,
+      "repeats": 2000,
+      "intervals": {
+        "recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.058111380145278446,
+            0.268361581920904
+          ]
+        },
+        "false_alarms_per_hour_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -47.13327150728267,
+            193.28859060402687
+          ]
+        },
+        "precision_delta": {
+          "valid_replicates": 2000,
+          "ci95": [
+            -0.5660912698412698,
+            0.38525756569585434
+          ]
+        },
+        "event_recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.875,
+            0.33333333333333337
+          ]
+        },
+        "negative_window_rate_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -0.011494252873563218,
+            0.03856749311294766
+          ]
+        },
+        "latency_median_seconds_delta": {
+          "valid_replicates": 1964,
+          "ci95": [
+            -2.4999999999999996,
+            14.000000000000002
+          ]
+        }
+      },
+      "limitation": "Few source groups and short negative exposure limit inference; bootstrap cannot establish independence"
+    }
+  },
+  "1.0": {
+    "versus_baseline": {
+      "groups": 6,
+      "repeats": 2000,
+      "intervals": {
+        "recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.33590138674884434,
+            0.3248587570621469
+          ]
+        },
+        "false_alarms_per_hour_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -19.638863128034444,
+            96.64429530201346
+          ]
+        },
+        "precision_delta": {
+          "valid_replicates": 2000,
+          "ci95": [
+            -0.4152046783625731,
+            0.6588940706195869
+          ]
+        },
+        "event_recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.33333333333333337,
+            0.6666666666666667
+          ]
+        },
+        "negative_window_rate_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -0.010344827586206896,
+            0.03581267217630854
+          ]
+        },
+        "latency_median_seconds_delta": {
+          "valid_replicates": 1981,
+          "ci95": [
+            -18.5,
+            8.0
+          ]
+        }
+      },
+      "limitation": "Few source groups and short negative exposure limit inference; bootstrap cannot establish independence"
+    },
+    "versus_unchanged_previous_pilot": {
+      "groups": 6,
+      "repeats": 2000,
+      "intervals": {
+        "recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.04519774011299435,
+            0.24482109227871943
+          ]
+        },
+        "false_alarms_per_hour_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -66.77213463531712,
+            328.5906040268457
+          ]
+        },
+        "precision_delta": {
+          "valid_replicates": 2000,
+          "ci95": [
+            -0.4826086956521739,
+            0.45904496340188217
+          ]
+        },
+        "event_recall_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -0.33333333333333337,
+            0.33333333333333337
+          ]
+        },
+        "negative_window_rate_delta": {
+          "valid_replicates": 1824,
+          "ci95": [
+            -0.015517241379310345,
+            0.07162534435261708
+          ]
+        },
+        "latency_median_seconds_delta": {
+          "valid_replicates": 1998,
+          "ci95": [
+            -2.4999999999999996,
+            11.000000000000002
+          ]
+        }
+      },
+      "limitation": "Few source groups and short negative exposure limit inference; bootstrap cannot establish independence"
+    }
+  }
+}

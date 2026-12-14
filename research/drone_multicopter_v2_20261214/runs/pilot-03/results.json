@@ -1,0 +1,13 @@
+{
+  "status": "not_accepted",
+  "production_changed": false,
+  "existing_final_holdout_accessed": false,
+  "selected_C": null,
+  "test_accessed": false,
+  "reasons": [
+    "No FP32 candidate improved validation recall under the false-alarm constraints",
+    "Verified negative-family coverage missing: chainsaw, diesel, helicopter, vacuum_cleaner, whistle",
+    "FPV coverage is not verified"
+  ],
+  "format_evaluation": "Deferred until FP32 passes independent test and evidence gates"
+}

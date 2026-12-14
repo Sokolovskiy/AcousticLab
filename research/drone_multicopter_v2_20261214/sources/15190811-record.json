@@ -1,0 +1,315 @@
+{
+  "created": "2025-04-16T16:43:52.089349+00:00",
+  "modified": "2025-04-16T16:43:53.133349+00:00",
+  "id": 15190811,
+  "conceptrecid": "15190810",
+  "doi": "10.5281/zenodo.15190811",
+  "conceptdoi": "10.5281/zenodo.15190810",
+  "doi_url": "https://doi.org/10.5281/zenodo.15190811",
+  "metadata": {
+    "title": "Dataset of acoustic signals of unmanned aerial vehicles and speech obtained in external environmental conditions",
+    "doi": "10.5281/zenodo.15190811",
+    "publication_date": "2023-09-22",
+    "description": "<p>The content consists of acoustic signals recorded in the presence of unmanned aerial vehicles and speech signal recorded in the presence of unmanned aerial vehicle. The details on the acquisition of signals and information about the files can be found in the data description.</p>\n<p>This research was funded in whole by National Science Centre, Poland, Grant number: 2022/06/X/ST7/00586. For the purpose of Open Access, the author has applied a CC-BY public copyright licence to any Author Accepted Manuscript (AAM) version arising from this submission.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Mięsikowska, Marzena",
+        "affiliation": "Kielce University of Technology",
+        "orcid": "0000-0002-8560-123X"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.3390/s24175663",
+        "relation": "isPartOf",
+        "resource_type": "publication-article",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "978-83-66903-71-5",
+        "relation": "isPartOf",
+        "resource_type": "publication-section",
+        "scheme": "isbn"
+      },
+      {
+        "identifier": "10.23919/SPA59660.2023.10274459",
+        "relation": "isPartOf",
+        "resource_type": "publication-conferenceproceeding",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "1429-6063",
+        "relation": "isPartOf",
+        "resource_type": "publication-section",
+        "scheme": "issn"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "2022/06/X/ST7/00586",
+        "internal_id": "03ha2q922::2022/06/X/ST7/00586",
+        "funder": {
+          "name": "National Science Centre"
+        },
+        "title": "System akustyczny dla bezzałogowego statku powietrznego",
+        "url": "https://www.ncn.gov.pl/"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "15190810"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Dataset of acoustic signals of unmanned aerial vehicles and speech obtained in external environmental conditions",
+  "links": {
+    "self": "https://zenodo.org/api/records/15190811",
+    "self_html": "https://zenodo.org/records/15190811",
+    "preview_html": "https://zenodo.org/records/15190811?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.15190811",
+    "self_doi": "https://doi.org/10.5281/zenodo.15190811",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15190811",
+    "reserve_doi": "https://zenodo.org/api/records/15190811/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/15190810",
+    "parent_html": "https://zenodo.org/records/15190810",
+    "parent_doi": "https://doi.org/10.5281/zenodo.15190810",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15190810",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15190811/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15190811/sequence/default",
+    "files": "https://zenodo.org/api/records/15190811/files",
+    "media_files": "https://zenodo.org/api/records/15190811/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:15190811:dataset_files_information.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:15190811:dataset_files_information.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:15190811:dataset_files_information.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:15190811:dataset_files_information.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:15190811:dataset_files_information.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:15190811:dataset_files_information.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/15190811/versions/latest",
+    "latest_html": "https://zenodo.org/records/15190811/latest",
+    "versions": "https://zenodo.org/api/records/15190811/versions",
+    "draft": "https://zenodo.org/api/records/15190811/draft",
+    "access_links": "https://zenodo.org/api/records/15190811/access/links",
+    "access_grants": "https://zenodo.org/api/records/15190811/access/grants",
+    "access_users": "https://zenodo.org/api/records/15190811/access/users",
+    "access_request": "https://zenodo.org/api/records/15190811/access/request",
+    "access": "https://zenodo.org/api/records/15190811/access",
+    "communities": "https://zenodo.org/api/records/15190811/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/15190811/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/15190811/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/15190811/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/15190811/quota-increase",
+    "requests": "https://zenodo.org/api/records/15190811/requests"
+  },
+  "updated": "2025-04-16T16:43:53.133349+00:00",
+  "recid": "15190811",
+  "revision": 4,
+  "files": [
+    {
+      "id": "fd57912f-85c2-4d7f-a01f-97f3aec0a089",
+      "key": "X4_D1_MATRICE300.zip",
+      "size": 425563898,
+      "checksum": "md5:c6af83f75d91461cacffddcaddb69715",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D1_MATRICE300.zip/content"
+      }
+    },
+    {
+      "id": "0a24b04e-3bfc-4546-b437-fd126b9a9499",
+      "key": "X4_D2_MAVIC3.zip",
+      "size": 455654436,
+      "checksum": "md5:ae8d1a6f4c78e2981fd497e96d395338",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D2_MAVIC3.zip/content"
+      }
+    },
+    {
+      "id": "2e584477-4fcd-443b-853b-e6368057f555",
+      "key": "X4_D3_MavicAir2S.zip",
+      "size": 529344565,
+      "checksum": "md5:685dc8d7a20fe46f1fda68c573c55b07",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D3_MavicAir2S.zip/content"
+      }
+    },
+    {
+      "id": "71188f00-97e6-492e-919b-ab668fb099a2",
+      "key": "X4_D11_MavicMini2.zip",
+      "size": 749135974,
+      "checksum": "md5:b477919ce54b0bcaeff6296e4eeca205",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D11_MavicMini2.zip/content"
+      }
+    },
+    {
+      "id": "45f071af-21a6-4a06-a25f-765d3a46edee",
+      "key": "X4_D4_MavicAir2.zip",
+      "size": 522797820,
+      "checksum": "md5:c2d9dc52861f720c05dca7bf7621bdef",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D4_MavicAir2.zip/content"
+      }
+    },
+    {
+      "id": "ef3b51fb-5be4-4c3f-8c72-6566aaaca575",
+      "key": "X4_D9_Phantom4.zip",
+      "size": 995189432,
+      "checksum": "md5:ef83623d6a7dd26790eb1acb2c39823a",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D9_Phantom4.zip/content"
+      }
+    },
+    {
+      "id": "ab97925d-5be1-45c2-aafa-51f7e5e93fbe",
+      "key": "X4_D5_MavicMini2.zip",
+      "size": 643784828,
+      "checksum": "md5:91d6c60b98d96b8eab482faeb9c2e165",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D5_MavicMini2.zip/content"
+      }
+    },
+    {
+      "id": "ac0f47e0-3906-44c6-96a1-2e71cbad5fa6",
+      "key": "X4_D6_Mavic2Pro.zip",
+      "size": 684484276,
+      "checksum": "md5:ac978e357238238e438fde9542b8a07f",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D6_Mavic2Pro.zip/content"
+      }
+    },
+    {
+      "id": "0a52b8cf-e823-46f4-a582-b12046c0428a",
+      "key": "X4_D8_Mavic3.zip",
+      "size": 764056436,
+      "checksum": "md5:64d850d7e2c583e5c7c1f8d5aded281d",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D8_Mavic3.zip/content"
+      }
+    },
+    {
+      "id": "6468f8ef-9e1c-4e5a-9b8b-c9a3099b267e",
+      "key": "X4_D7_Mavic2Pro.zip",
+      "size": 623581244,
+      "checksum": "md5:9b9109bb3aba105a23f07d8340c18d86",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D7_Mavic2Pro.zip/content"
+      }
+    },
+    {
+      "id": "5ca9d0df-c428-4ca9-b32e-7f295b7fd148",
+      "key": "X6_D12_YuneecH520.zip",
+      "size": 977379915,
+      "checksum": "md5:451c15819f413a7eb1bd97020e8b5f72",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X6_D12_YuneecH520.zip/content"
+      }
+    },
+    {
+      "id": "03a8d73e-acfa-4529-a7cb-472a46c3db4f",
+      "key": "X4_D10_Mavic2Zoom.zip",
+      "size": 649514546,
+      "checksum": "md5:041482df3959f37db5ebb57a08fe2c3f",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D10_Mavic2Zoom.zip/content"
+      }
+    },
+    {
+      "id": "1dc37440-7fc4-4cf1-8e24-2186de515006",
+      "key": "X6_D13_YuneecH520ERTK.zip",
+      "size": 837300136,
+      "checksum": "md5:e9166a03c3ecbe1607ab65cddfcd7bca",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X6_D13_YuneecH520ERTK.zip/content"
+      }
+    },
+    {
+      "id": "8b329cc5-b4f3-453c-bfce-6f987c3e8b80",
+      "key": "X6_D15_X6D.zip",
+      "size": 849589174,
+      "checksum": "md5:911ffecfeb5bdce33f7086932282acec",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X6_D15_X6D.zip/content"
+      }
+    },
+    {
+      "id": "18625b9d-13f1-4a5d-815b-8e5c7352143d",
+      "key": "X6_D14_S900.zip",
+      "size": 741304975,
+      "checksum": "md5:1452f7eac4fb51cd27b0d93b6fc33c93",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X6_D14_S900.zip/content"
+      }
+    },
+    {
+      "id": "70102ce4-7e1d-4626-b7d7-bd06c8167246",
+      "key": "X6_D16_Y6.zip",
+      "size": 815563181,
+      "checksum": "md5:626cec0944645fb3c7a7c526a67ff29c",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X6_D16_Y6.zip/content"
+      }
+    },
+    {
+      "id": "cb0d3140-a1f7-443d-95fa-d2f46264bab5",
+      "key": "X4_D17_Phantom4.zip",
+      "size": 779734087,
+      "checksum": "md5:b804f6b04d46aaaf0ef9e2999af40710",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/X4_D17_Phantom4.zip/content"
+      }
+    },
+    {
+      "id": "08c93bd0-d604-4b30-9dbe-835d1484d9c7",
+      "key": "dataset_files_information.docx",
+      "size": 733590,
+      "checksum": "md5:71bc659dc5ccedb7b724faf79ca8e4bb",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/dataset_files_information.docx/content"
+      }
+    },
+    {
+      "id": "510d4165-015a-46e2-af3d-d2e42add61a2",
+      "key": "dataset_files_information.pdf",
+      "size": 761259,
+      "checksum": "md5:f1c7222066aafb0cb926d6ea1d43e5a1",
+      "links": {
+        "self": "https://zenodo.org/api/records/15190811/files/dataset_files_information.pdf/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1299140"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 14955,
+    "unique_downloads": 7225,
+    "views": 2083,
+    "unique_views": 1819,
+    "version_downloads": 14955,
+    "version_unique_downloads": 7225,
+    "version_unique_views": 1819,
+    "version_views": 2083
+  },
+  "state": "done",
+  "submitted": true
+}

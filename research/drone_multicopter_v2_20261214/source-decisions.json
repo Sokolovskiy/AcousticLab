@@ -1,0 +1,94 @@
+{
+  "checked_date": "2026-12-14",
+  "decisions": [
+    {
+      "source": "NASA Small UAS Flyover",
+      "url": "https://data.nasa.gov/dataset/small-uas-flyover-acoustics-data",
+      "decision": "quarantine",
+      "license": "License not specified in primary catalog",
+      "reason": "Public access is not a documented training grant; metadata API timed out; no audio admitted"
+    },
+    {
+      "source": "ITU ARIS",
+      "url": "https://zenodo.org/records/22682339",
+      "decision": "candidate_not_admitted",
+      "license": "CC-BY-4.0",
+      "reason": "Single continuous 3.12 h session; aircraft subtype absent from captured primary metadata. Background is described as unlabelled stretches. Need target and interval confirmation",
+      "conservative_group": "itu-aris:single-session",
+      "independent_sessions": 1,
+      "revision": "c17df31a416412b245f371f127716de3db679c0f"
+    },
+    {
+      "source": "Poland outdoor UAV",
+      "url": "https://zenodo.org/records/15190811",
+      "decision": "controlled_recording_development",
+      "license": "CC-BY-4.0",
+      "documentation": "sources/15190811-description.txt",
+      "reason": "Physical X4/X6 multicopters, named recorder and explicit dates/locations. Merge aircraft on same day and site; channel 0 and bounded first 30 s",
+      "limitation": "Publisher presence protocol does not establish independent human audibility or physical onset"
+    },
+    {
+      "source": "Fraunhofer IDMT Berne 2022",
+      "url": "https://zenodo.org/records/17525810",
+      "decision": "review_pending",
+      "license": "CC-BY-4.0",
+      "reason": "Real flights, but includes Align helicopters. Only confirmed electric multicopters may be admitted; all campaign segments stay together until finer independence is documented"
+    },
+    {
+      "source": "UaVirBASE",
+      "url": "https://zenodo.org/records/15391924",
+      "decision": "metadata_only",
+      "license": "CC-BY-4.0",
+      "reason": "13.8 GB microphone archive; prioritize smaller documented flight corpora; possible shared author/source ancestry with Poland corpus requires examination"
+    },
+    {
+      "source": "ESC-50 human negatives",
+      "url": "https://github.com/karolpiczak/ESC-50/tree/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6",
+      "decision": "admit_scoped_human_negatives",
+      "license": "Per-record CC0 / CC-BY / CC-BY-NC",
+      "reason": "Eight exact audio hashes, per-record original attribution retained; dataset is noncommercial; no background categories inferred"
+    },
+    {
+      "source": "TUT Sound Events 2016 human negative",
+      "url": "https://zenodo.org/records/45759",
+      "decision": "admit_internal_noncommercial_research_only",
+      "license": "TUT EULA, internal noncommercial scientific research",
+      "reason": "One exact human Negative; no redistribution or commercial rights inferred"
+    },
+    {
+      "source": "Pixabay FPV masters",
+      "url": "https://pixabay.com/service/terms/",
+      "decision": "quarantine_redistributed_chunks",
+      "license": "Primary pages advertise Pixabay Content License",
+      "reason": "All four primary master pages identified. Local chunks came from a third-party archive with no reliable source-time map. Direct primary acquisition returned HTTP 403. Permission for redistribution of substantially unchanged audio is restricted; archive disclaimer is not an additional grant",
+      "primary_pages": [
+        "https://pixabay.com/sound-effects/technology-dji-avata-sound-237674/",
+        "https://pixabay.com/sound-effects/technology-overfly-dji-avata-audio-237675/",
+        "https://pixabay.com/sound-effects/technology-dji-fpv-370961/",
+        "https://pixabay.com/sound-effects/technology-drone-fly-amp-crash-200744/"
+      ]
+    },
+    {
+      "source": "Freesound diesel review",
+      "decision": "human_review_pending",
+      "url": "https://freesound.org/s/423606/",
+      "primary_license": "CC-BY-NC-4.0",
+      "archived_FSD50K_license": "CC-BY-3.0",
+      "reason": "License disagreement retained; conservatively restrict to internal noncommercial research, do not train until human absence review",
+      "other_sources": [
+        {
+          "url": "https://freesound.org/s/241756/",
+          "license": "CC0"
+        },
+        {
+          "url": "https://freesound.org/s/332850/",
+          "license": "CC0"
+        }
+      ]
+    }
+  ],
+  "local_license_evidence": {
+    "research/independent_audio_dataset_expansion_20261213/sources/tut2016/TUT-sound-events-2016-development/EULA.pdf": "5c7d25b2018b68d336972b4d987c8628e4fd60d571c869b945c738cca33ce067",
+    "research/independent_audio_dataset_20261213/ESC50-LICENSE.txt": "f6aec3a3283a2efdcbb1feff334adad7ab17c097bdec0cbb4eebdb9e16886074"
+  }
+}

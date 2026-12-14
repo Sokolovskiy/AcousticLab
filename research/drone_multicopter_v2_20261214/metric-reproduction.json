@@ -1,0 +1,11 @@
+{
+  "candidates": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "baseline": true,
+  "previous_pilot": true,
+  "passed": true,
+  "method": "Recomputed all candidate validation statistics from exact saved scores and windows"
+}

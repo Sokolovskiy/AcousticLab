@@ -1,0 +1,33 @@
+{
+  "recordings": 206,
+  "groups": 27,
+  "seconds": 3148.7684634353755,
+  "splits": {
+    "train": 89,
+    "validation": 117
+  },
+  "split_groups": {
+    "train": 21,
+    "validation": 6,
+    "test": 0
+  },
+  "window_counts": {
+    "train:1": 1250,
+    "train:0": 2202,
+    "validation:0": 2103,
+    "validation:1": 531
+  },
+  "missing_negative_families": [
+    "chainsaw",
+    "diesel",
+    "helicopter",
+    "vacuum_cleaner",
+    "whistle"
+  ],
+  "fpv_verified": false,
+  "imported_human_negatives": 9,
+  "overlay_sha256": "bc2e673bebdf62ff35ea62248348dab2d73bf1555703d5cd76608cdae94dbeaf",
+  "existing_final_holdout_accessed": false,
+  "closed_test_available": false,
+  "split_policy": "Retain previous development validation; all historical test negatives become development train. New limited campaign groups stay development; no fabricated 70/15/15 split."
+}

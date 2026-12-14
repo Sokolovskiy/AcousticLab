@@ -1,0 +1,11 @@
+data/
+private/
+**/cache/
+**/audio/
+**/local-review/
+*.tflite
+*.npz
+*.npy
+__pycache__/
+/diff-check-initial.txt
+/diff-check-crlf.txt

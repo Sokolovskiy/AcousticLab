@@ -1,0 +1,13 @@
+{
+  "protocol": "electric-multicopter-human-review-v1",
+  "parents": {
+    "models/validation/fsd50k/FSD50K.metadata/dev_clips_info_FSD50K.json": "b31a2eb130aea6d545d4b48511b24dfd0120420567a8d1066c52d54968bb3735"
+  },
+  "files": {
+    "class-mapping.json": "3963db77d84ec7d3172339705491b214757e0965dca76b4eb4d99791e7914d72",
+    "development-manifest.json": "c426b731447435e2c714fd19fb4b423d263bd7e0991e875cc1cc4dab96c56e1a",
+    "validation-manifest.json": "1c638082fcaa928a3e0d4a004a31e49a3774b9b56e934068a218b318b6586225"
+  },
+  "records": 4,
+  "predictions_present": false
+}
