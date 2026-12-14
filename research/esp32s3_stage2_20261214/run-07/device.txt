@@ -1,0 +1,113 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xde4
+load:0x403cb700,len:0x2f58
+entry 0x403c8904
+I (24) boot: ESP-IDF v6.1 2nd stage bootloader
+I (25) boot: compile time Dec 14 2026 16:45:42
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (27) boot: efuse block revision: v1.4
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 16MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00ff0000
+I (76) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=40c260h (4244064) map
+I (860) esp_image: segment 1: paddr=0041c288 vaddr=3fc8ff00 size=03080h ( 12416) load
+I (863) esp_image: segment 2: paddr=0041f310 vaddr=40374000 size=00d08h (  3336) load
+I (865) esp_image: segment 3: paddr=00420020 vaddr=42000020 size=2fc90h (195728) map
+I (907) esp_image: segment 4: paddr=0044fcb8 vaddr=40374d08 size=0b0ech ( 45292) load
+I (918) esp_image: segment 5: paddr=0045adac vaddr=50000000 size=00024h (    36) load
+I (924) boot: Loaded app from partition at offset 0x10000
+I (924) boot: Disabling RNG early entropy source...
+BENCH {"event":"start","model_sha256":"07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80","inputs_sha256":"cae54757db91612ebcd7d0067f318540b5748cb2d8db9b87014f0a14e1706b37"}
+BENCH {"event":"memory","stage":"baseline","internal_free":380787,"internal_largest":286720,"internal_min":348756,"psram_free":8386308,"psram_min":8386308}
+BENCH {"event":"allocated","used":388044,"reserved":524288,"arena_external":true,"input_bytes":12288,"output_bytes":1044}
+BENCH {"event":"memory","stage":"allocated","internal_free":380787,"internal_largest":286720,"internal_min":348756,"psram_free":7862016,"psram_min":7862016}
+BENCH {"event":"invoke","sample":0,"repeat":0,"us":43568162,"ok":true}
+BENCH {"event":"input_hash","sample":0,"repeat":0,"before":3817879676,"after":2512201640,"reload":1}
+BENCH {"event":"node","sample":0,"repeat":0,"node":0,"tensor":63,"us":31,"hash":507732772,"bytes":12,"type":2,"head":[1,0,96,0,64,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":1,"tensor":64,"us":140,"hash":4218009092,"bytes":4,"type":2,"head":[1,0,0,0,0,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":2,"tensor":65,"us":34,"hash":842772597,"bytes":16,"type":2,"head":[1,0,96,0,64,0,1,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":3,"tensor":66,"us":322,"hash":3817879676,"bytes":12288,"type":7,"head":[42,1495,533,-4199,-7005,-4923,-616,2398]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":4,"tensor":67,"us":574021,"hash":798404748,"bytes":98304,"type":7,"head":[121,828,0,492,902,0,246,902]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":5,"tensor":68,"us":325695,"hash":391956190,"bytes":98304,"type":7,"head":[1024,775,0,0,0,0,0,230]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":6,"tensor":69,"us":2098394,"hash":1943411324,"bytes":196608,"type":7,"head":[7,0,0,403,0,1135,727,1134]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":7,"tensor":70,"us":164602,"hash":1036000453,"bytes":49152,"type":7,"head":[0,0,0,0,0,1014,395,370]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":8,"tensor":71,"us":1992718,"hash":573158477,"bytes":98304,"type":7,"head":[0,0,421,1512,0,1190,0,939]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":9,"tensor":72,"us":319478,"hash":2147601274,"bytes":98304,"type":7,"head":[0,0,0,578,2196,2031,2091,241]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":10,"tensor":73,"us":3881091,"hash":2017516091,"bytes":98304,"type":7,"head":[0,2685,1213,816,1023,1363,1468,850]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":11,"tensor":74,"us":80949,"hash":359802295,"bytes":24576,"type":7,"head":[0,258,0,0,0,585,2424,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":12,"tensor":75,"us":1974182,"hash":447839873,"bytes":49152,"type":7,"head":[0,0,3996,0,1379,0,6274,1235]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":13,"tensor":76,"us":154338,"hash":1524980757,"bytes":49152,"type":7,"head":[0,0,0,0,2358,427,0,1302]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":14,"tensor":77,"us":3961726,"hash":4243612189,"bytes":49152,"type":7,"head":[0,2432,9032,10840,0,2511,0,2982]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":15,"tensor":78,"us":39337,"hash":3762608645,"bytes":12288,"type":7,"head":[1809,0,0,5772,0,0,4711,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":16,"tensor":79,"us":1978518,"hash":273795812,"bytes":24576,"type":7,"head":[4842,9218,4048,2348,350,3697,0,8471]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":17,"tensor":80,"us":71784,"hash":1862188258,"bytes":24576,"type":7,"head":[669,4306,767,0,477,0,21,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":18,"tensor":81,"us":3928965,"hash":3612659104,"bytes":24576,"type":7,"head":[2853,10304,556,1449,2230,0,204,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":19,"tensor":82,"us":73299,"hash":786024108,"bytes":24576,"type":7,"head":[0,6268,79,480,0,2560,2316,1352]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":20,"tensor":83,"us":3928472,"hash":827486308,"bytes":24576,"type":7,"head":[3213,1955,0,657,0,603,733,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":21,"tensor":84,"us":72084,"hash":852743966,"bytes":24576,"type":7,"head":[0,106,0,0,908,1134,0,160]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":22,"tensor":85,"us":3930501,"hash":3796622519,"bytes":24576,"type":7,"head":[44,1256,772,1079,0,0,330,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":23,"tensor":86,"us":72369,"hash":296724438,"bytes":24576,"type":7,"head":[149,0,0,117,474,68,0,472]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":24,"tensor":87,"us":3928453,"hash":1006104433,"bytes":24576,"type":7,"head":[0,0,0,0,0,294,205,67]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":25,"tensor":88,"us":72305,"hash":2090981970,"bytes":24576,"type":7,"head":[141,22,224,86,0,100,50,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":26,"tensor":89,"us":3929028,"hash":4220641853,"bytes":24576,"type":7,"head":[0,426,98,69,0,0,65,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":27,"tensor":90,"us":18416,"hash":3965932218,"bytes":6144,"type":7,"head":[0,0,2,34,10,0,0,73]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":28,"tensor":91,"us":1964181,"hash":1478159112,"bytes":12288,"type":7,"head":[0,0,77,32,35,0,308,129]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":29,"tensor":92,"us":31901,"hash":2001916674,"bytes":12288,"type":7,"head":[0,0,0,0,0,0,1574,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":30,"tensor":93,"us":3916563,"hash":2063076145,"bytes":12288,"type":7,"head":[0,0,78,648,0,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":31,"tensor":94,"us":5466,"hash":1145906225,"bytes":2048,"type":7,"head":[0,0,16,457,0,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":32,"tensor":95,"us":43394,"hash":672476378,"bytes":1044,"type":7,"head":[-247,-472,-493,-405,-1392,-710,-501,-751]}
+BENCH {"event":"node","sample":0,"repeat":0,"node":33,"tensor":96,"us":111,"hash":3203571298,"bytes":1044,"type":7,"head":[169,1,1,6,1,1,1,1]}
+BENCH {"event":"output","sample":0,"repeat":0,"hex":"a9000100010006000100010001000100010001000100010001000400010001000100010001000100010001000100010003000100010001000200010001000100010001000100010001000100010001000100010001000100010001000a000100010001000100010001000100010001003e0001001300010001000100010001000f00010001000d000200010001000100010001000100010001000100010001000100040001000600010001000100010001000100010001000100010001000100010001000100010001000100010002000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100040004000100d70cef170200010001000100010001000100010001000100010001000100050001000100010001000100070005000100992879011500681068037b007a0379010300b5010f000900ff2a0b000100010001000100080009000700010001000d0004000100010001000900010004000100010001000e0013000100010001000100010001000100010001000100010001000200070001000100010001000700010003000200010001000100010001000100010001000100010002000100010001003900260004000100390001000400020002000100010001000100010001001d000b000c00010001000100010001001c0007000100010034002e0001000100430008000100010001000100020001000100010008000100010001000100040001000100010001000100010001000100010001000100010001000100010001000100010001000900010001000100010001000100010001000100010001000100010001000100010001000100010001000200010001000100010001000100050004000100010001000100010001000100010001000100010004007b000e000100010001000100010003000100010001000100cd0001000100010005000300780001000100010012000100010001000100020001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000a0001000100010001000100010001000100010001000100010001008c0041000100010001000100010001003900090001000100010001000500010014000100010019010800010001000f000300010001000100010001000100010001000100010001000100010001000100220001000a0001000100010001000300010008001c020d000100010001000100010001000100290001000100010001002d000100010001000100010001000900010001000100010001000100010001000100010007000100010001002f000100640e8b021c00c800860001000c00010001000100010001000100010001000100010001000300010001004626"}
+BENCH {"event":"invoke","sample":0,"repeat":1,"us":43567995,"ok":true}
+BENCH {"event":"input_hash","sample":0,"repeat":1,"before":3817879676,"after":2512201640,"reload":1}
+BENCH {"event":"node","sample":0,"repeat":1,"node":0,"tensor":63,"us":23,"hash":507732772,"bytes":12,"type":2,"head":[1,0,96,0,64,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":1,"tensor":64,"us":97,"hash":4218009092,"bytes":4,"type":2,"head":[1,0,0,0,0,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":2,"tensor":65,"us":37,"hash":842772597,"bytes":16,"type":2,"head":[1,0,96,0,64,0,1,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":3,"tensor":66,"us":358,"hash":3817879676,"bytes":12288,"type":7,"head":[42,1495,533,-4199,-7005,-4923,-616,2398]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":4,"tensor":67,"us":573992,"hash":798404748,"bytes":98304,"type":7,"head":[121,828,0,492,902,0,246,902]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":5,"tensor":68,"us":325650,"hash":391956190,"bytes":98304,"type":7,"head":[1024,775,0,0,0,0,0,230]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":6,"tensor":69,"us":2098397,"hash":1943411324,"bytes":196608,"type":7,"head":[7,0,0,403,0,1135,727,1134]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":7,"tensor":70,"us":164608,"hash":1036000453,"bytes":49152,"type":7,"head":[0,0,0,0,0,1014,395,370]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":8,"tensor":71,"us":1992718,"hash":573158477,"bytes":98304,"type":7,"head":[0,0,421,1512,0,1190,0,939]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":9,"tensor":72,"us":319472,"hash":2147601274,"bytes":98304,"type":7,"head":[0,0,0,578,2196,2031,2091,241]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":10,"tensor":73,"us":3881090,"hash":2017516091,"bytes":98304,"type":7,"head":[0,2685,1213,816,1023,1363,1468,850]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":11,"tensor":74,"us":80947,"hash":359802295,"bytes":24576,"type":7,"head":[0,258,0,0,0,585,2424,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":12,"tensor":75,"us":1974185,"hash":447839873,"bytes":49152,"type":7,"head":[0,0,3996,0,1379,0,6274,1235]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":13,"tensor":76,"us":154340,"hash":1524980757,"bytes":49152,"type":7,"head":[0,0,0,0,2358,427,0,1302]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":14,"tensor":77,"us":3961722,"hash":4243612189,"bytes":49152,"type":7,"head":[0,2432,9032,10840,0,2511,0,2982]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":15,"tensor":78,"us":39339,"hash":3762608645,"bytes":12288,"type":7,"head":[1809,0,0,5772,0,0,4711,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":16,"tensor":79,"us":1978516,"hash":273795812,"bytes":24576,"type":7,"head":[4842,9218,4048,2348,350,3697,0,8471]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":17,"tensor":80,"us":71784,"hash":1862188258,"bytes":24576,"type":7,"head":[669,4306,767,0,477,0,21,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":18,"tensor":81,"us":3928963,"hash":3612659104,"bytes":24576,"type":7,"head":[2853,10304,556,1449,2230,0,204,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":19,"tensor":82,"us":73303,"hash":786024108,"bytes":24576,"type":7,"head":[0,6268,79,480,0,2560,2316,1352]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":20,"tensor":83,"us":3928463,"hash":827486308,"bytes":24576,"type":7,"head":[3213,1955,0,657,0,603,733,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":21,"tensor":84,"us":72084,"hash":852743966,"bytes":24576,"type":7,"head":[0,106,0,0,908,1134,0,160]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":22,"tensor":85,"us":3930501,"hash":3796622519,"bytes":24576,"type":7,"head":[44,1256,772,1079,0,0,330,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":23,"tensor":86,"us":72374,"hash":296724438,"bytes":24576,"type":7,"head":[149,0,0,117,474,68,0,472]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":24,"tensor":87,"us":3928465,"hash":1006104433,"bytes":24576,"type":7,"head":[0,0,0,0,0,294,205,67]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":25,"tensor":88,"us":72309,"hash":2090981970,"bytes":24576,"type":7,"head":[141,22,224,86,0,100,50,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":26,"tensor":89,"us":3929031,"hash":4220641853,"bytes":24576,"type":7,"head":[0,426,98,69,0,0,65,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":27,"tensor":90,"us":18413,"hash":3965932218,"bytes":6144,"type":7,"head":[0,0,2,34,10,0,0,73]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":28,"tensor":91,"us":1964173,"hash":1478159112,"bytes":12288,"type":7,"head":[0,0,77,32,35,0,308,129]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":29,"tensor":92,"us":31907,"hash":2001916674,"bytes":12288,"type":7,"head":[0,0,0,0,0,0,1574,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":30,"tensor":93,"us":3916560,"hash":2063076145,"bytes":12288,"type":7,"head":[0,0,78,648,0,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":31,"tensor":94,"us":5444,"hash":1145906225,"bytes":2048,"type":7,"head":[0,0,16,457,0,0,0,0]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":32,"tensor":95,"us":43365,"hash":672476378,"bytes":1044,"type":7,"head":[-247,-472,-493,-405,-1392,-710,-501,-751]}
+BENCH {"event":"node","sample":0,"repeat":1,"node":33,"tensor":96,"us":101,"hash":3203571298,"bytes":1044,"type":7,"head":[169,1,1,6,1,1,1,1]}
+BENCH {"event":"output","sample":0,"repeat":1,"hex":"a9000100010006000100010001000100010001000100010001000400010001000100010001000100010001000100010003000100010001000200010001000100010001000100010001000100010001000100010001000100010001000a000100010001000100010001000100010001003e0001001300010001000100010001000f00010001000d000200010001000100010001000100010001000100010001000100040001000600010001000100010001000100010001000100010001000100010001000100010001000100010002000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100040004000100d70cef170200010001000100010001000100010001000100010001000100050001000100010001000100070005000100992879011500681068037b007a0379010300b5010f000900ff2a0b000100010001000100080009000700010001000d0004000100010001000900010004000100010001000e0013000100010001000100010001000100010001000100010001000200070001000100010001000700010003000200010001000100010001000100010001000100010002000100010001003900260004000100390001000400020002000100010001000100010001001d000b000c00010001000100010001001c0007000100010034002e0001000100430008000100010001000100020001000100010008000100010001000100040001000100010001000100010001000100010001000100010001000100010001000100010001000900010001000100010001000100010001000100010001000100010001000100010001000100010001000200010001000100010001000100050004000100010001000100010001000100010001000100010004007b000e000100010001000100010003000100010001000100cd0001000100010005000300780001000100010012000100010001000100020001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000100010001000a0001000100010001000100010001000100010001000100010001008c0041000100010001000100010001003900090001000100010001000500010014000100010019010800010001000f000300010001000100010001000100010001000100010001000100010001000100220001000a0001000100010001000300010008001c020d000100010001000100010001000100290001000100010001002d000100010001000100010001000900010001000100010001000100010001000100010007000100010001002f000100640e8b021c00c800860001000c00010001000100010001000100010001000100010001000300010001004626"}
+BENCH {"event":"memory","stage":"sample_complete","internal_free":380787,"internal_largest":286720,"internal_min":348756,"psram_free":7862016,"psram_min":7862016}
+BENCH {"event":"memory","stage":"complete","internal_free":380787,"internal_largest":286720,"internal_min":348756,"psram_free":7862016,"psram_min":7862016}
+BENCH {"event":"complete","samples":1}

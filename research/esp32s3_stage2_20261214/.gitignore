@@ -1,0 +1,8 @@
+# Dense tensor snapshots remain local; compact measured summaries are tracked.
+/run-03/device.txt
+/run-04/device.txt
+/run-08/device.txt
+/run-09/device.txt
+# Keep original UART bytes unchanged; canonical transcripts are tracked.
+/run-05/device.txt
+/run-10/device.txt

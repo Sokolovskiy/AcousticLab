@@ -1,0 +1,119 @@
+{
+  "hardware_measured": false,
+  "final_holdout_used": false,
+  "attribution": "ESC-50, CC BY-NC 3.0; see source rows and original dataset attribution",
+  "tensorflow": "2.15.1",
+  "numpy": "1.26.4",
+  "formats": [
+    {
+      "format": "extended_fp32",
+      "source": "research/yamnet_extended/models/yamnet_extended_fp32.tflite",
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "model_bytes": 14938916,
+      "input_dtype": "float32",
+      "output_dtype": "float32",
+      "desktop_mean_invoke_us": 16096.383333333333,
+      "desktop_top1_to_fp32": 1.0,
+      "desktop_max_abs_to_fp32": 0.0,
+      "desktop_mean_abs_to_fp32": 0.0,
+      "operators": {
+        "CONV_2D": 14,
+        "DEPTHWISE_CONV_2D": 13,
+        "FULLY_CONNECTED": 1,
+        "LOGISTIC": 1,
+        "MEAN": 1,
+        "RESHAPE": 1
+      }
+    },
+    {
+      "format": "extended_fp16",
+      "source": "research/extended_formats_20261212/runs/extended-04/Extended-FP16.tflite",
+      "sha256": "2ec32e4a2c058c6a11a0643bbaf102ea926b0c832d6ce5b44f26acda6e202037",
+      "model_bytes": 7488500,
+      "input_dtype": "float32",
+      "output_dtype": "float32",
+      "desktop_mean_invoke_us": 10524.858333333332,
+      "desktop_top1_to_fp32": 1.0,
+      "desktop_max_abs_to_fp32": 0.0014196224510669708,
+      "desktop_mean_abs_to_fp32": 1.5770059690112248e-05,
+      "operators": {
+        "CONV_2D": 14,
+        "DEPTHWISE_CONV_2D": 13,
+        "DEQUANTIZE": 56,
+        "FULLY_CONNECTED": 1,
+        "LOGISTIC": 1,
+        "MEAN": 1,
+        "PACK": 1,
+        "RESHAPE": 1,
+        "SHAPE": 1,
+        "STRIDED_SLICE": 1
+      }
+    },
+    {
+      "format": "extended_int8",
+      "source": "research/yamnet_extended/models/yamnet_extended_int8.tflite",
+      "sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+      "model_bytes": 4045200,
+      "input_dtype": "int8",
+      "output_dtype": "int8",
+      "desktop_mean_invoke_us": 17698.683333333338,
+      "desktop_top1_to_fp32": 0.3333333333333333,
+      "desktop_max_abs_to_fp32": 0.4815802574157715,
+      "desktop_mean_abs_to_fp32": 0.004498536423831925,
+      "operators": {
+        "CONV_2D": 14,
+        "DEPTHWISE_CONV_2D": 13,
+        "FULLY_CONNECTED": 1,
+        "LOGISTIC": 1,
+        "MEAN": 1,
+        "RESHAPE": 1
+      }
+    },
+    {
+      "format": "extended_int16x8",
+      "source": "research/extended_formats_20261212/runs/extended-04/Extended-INT16x8.tflite",
+      "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+      "model_bytes": 4183152,
+      "input_dtype": "int16",
+      "output_dtype": "int16",
+      "desktop_mean_invoke_us": 64243.275,
+      "desktop_top1_to_fp32": 1.0,
+      "desktop_max_abs_to_fp32": 0.06977301836013794,
+      "desktop_mean_abs_to_fp32": 0.00041948643575025766,
+      "operators": {
+        "CONV_2D": 14,
+        "DEPTHWISE_CONV_2D": 13,
+        "FULLY_CONNECTED": 1,
+        "LOGISTIC": 1,
+        "MEAN": 1,
+        "PACK": 1,
+        "RESHAPE": 1,
+        "SHAPE": 1,
+        "STRIDED_SLICE": 1
+      }
+    },
+    {
+      "format": "extended_qat_int8",
+      "source": "research/extended_formats_20261212/runs/extended-04/Extended-QAT-trained-INT8.tflite",
+      "sha256": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871",
+      "model_bytes": 4050960,
+      "input_dtype": "int8",
+      "output_dtype": "int8",
+      "desktop_mean_invoke_us": 18823.850000000002,
+      "desktop_top1_to_fp32": 0.8333333333333334,
+      "desktop_max_abs_to_fp32": 0.49576837196946144,
+      "desktop_mean_abs_to_fp32": 0.005730778126033151,
+      "operators": {
+        "CONV_2D": 14,
+        "DEPTHWISE_CONV_2D": 13,
+        "FULLY_CONNECTED": 1,
+        "LOGISTIC": 1,
+        "MEAN": 1,
+        "PACK": 1,
+        "RESHAPE": 1,
+        "SHAPE": 1,
+        "STRIDED_SLICE": 1
+      }
+    }
+  ]
+}

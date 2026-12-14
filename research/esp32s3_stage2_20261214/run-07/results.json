@@ -1,0 +1,1609 @@
+{
+  "hardware_measured": true,
+  "invocations": 2,
+  "node_observations": 68,
+  "intermediate_hashes_repeatable": true,
+  "outputs_bit_exact_between_repeats": true,
+  "comparisons": [
+    {
+      "sample": 0,
+      "repeat": 0,
+      "first_divergent_node": null,
+      "divergent_nodes": []
+    },
+    {
+      "sample": 0,
+      "repeat": 1,
+      "first_divergent_node": null,
+      "divergent_nodes": []
+    }
+  ],
+  "operator_profile": {
+    "SHAPE": {
+      "mean_us": 27.0,
+      "min_us": 23,
+      "max_us": 31,
+      "share_of_kernel_time": 6.202220006549315e-07,
+      "share_of_invoke": 6.197197794711098e-07
+    },
+    "STRIDED_SLICE": {
+      "mean_us": 118.5,
+      "min_us": 97,
+      "max_us": 140,
+      "share_of_kernel_time": 2.722085447318866e-06,
+      "share_of_invoke": 2.7198812543454264e-06
+    },
+    "PACK": {
+      "mean_us": 35.5,
+      "min_us": 34,
+      "max_us": 37,
+      "share_of_kernel_time": 8.154770749351877e-07,
+      "share_of_invoke": 8.148167470823851e-07
+    },
+    "RESHAPE": {
+      "mean_us": 340.0,
+      "min_us": 322,
+      "max_us": 358,
+      "share_of_kernel_time": 7.810202971210248e-06,
+      "share_of_invoke": 7.803878704451012e-06
+    },
+    "CONV_2D": {
+      "mean_us": 41986794.5,
+      "min_us": 41986776,
+      "max_us": 41986813,
+      "share_of_kernel_time": 0.9644864328102768,
+      "share_of_invoke": 0.9637054454903261
+    },
+    "DEPTHWISE_CONV_2D": {
+      "mean_us": 1496543.5,
+      "min_us": 1496530,
+      "max_us": 1496557,
+      "share_of_kernel_time": 0.03437737791248642,
+      "share_of_invoke": 0.03434954102921936
+    },
+    "MEAN": {
+      "mean_us": 5455.0,
+      "min_us": 5444,
+      "max_us": 5466,
+      "share_of_kernel_time": 0.0001253078153175056,
+      "share_of_invoke": 0.00012520634803758903
+    },
+    "FULLY_CONNECTED": {
+      "mean_us": 43379.5,
+      "min_us": 43365,
+      "max_us": 43394,
+      "share_of_kernel_time": 0.0009964785287929852,
+      "share_of_invoke": 0.0009956716360580372
+    },
+    "LOGISTIC": {
+      "mean_us": 106.0,
+      "min_us": 101,
+      "max_us": 111,
+      "share_of_kernel_time": 2.4349456322008422e-06,
+      "share_of_invoke": 2.432973949034727e-06
+    }
+  },
+  "mean_invoke_us": 43568078.5,
+  "mean_kernel_sum_us": 43532799.5,
+  "mean_instrumentation_overhead_us": 35279.0,
+  "memory": [
+    {
+      "event": "memory",
+      "stage": "baseline",
+      "internal_free": 380787,
+      "internal_largest": 286720,
+      "internal_min": 348756,
+      "psram_free": 8386308,
+      "psram_min": 8386308
+    },
+    {
+      "event": "allocated",
+      "used": 388044,
+      "reserved": 524288,
+      "arena_external": true,
+      "input_bytes": 12288,
+      "output_bytes": 1044
+    },
+    {
+      "event": "memory",
+      "stage": "allocated",
+      "internal_free": 380787,
+      "internal_largest": 286720,
+      "internal_min": 348756,
+      "psram_free": 7862016,
+      "psram_min": 7862016
+    },
+    {
+      "event": "memory",
+      "stage": "sample_complete",
+      "internal_free": 380787,
+      "internal_largest": 286720,
+      "internal_min": 348756,
+      "psram_free": 7862016,
+      "psram_min": 7862016
+    },
+    {
+      "event": "memory",
+      "stage": "complete",
+      "internal_free": 380787,
+      "internal_largest": 286720,
+      "internal_min": 348756,
+      "psram_free": 7862016,
+      "psram_min": 7862016
+    }
+  ],
+  "nodes": [
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 0,
+      "tensor": 63,
+      "us": 31,
+      "hash": 507732772,
+      "bytes": 12,
+      "type": 2,
+      "head": [
+        1,
+        0,
+        96,
+        0,
+        64,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 1,
+      "tensor": 64,
+      "us": 140,
+      "hash": 4218009092,
+      "bytes": 4,
+      "type": 2,
+      "head": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 2,
+      "tensor": 65,
+      "us": 34,
+      "hash": 842772597,
+      "bytes": 16,
+      "type": 2,
+      "head": [
+        1,
+        0,
+        96,
+        0,
+        64,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 3,
+      "tensor": 66,
+      "us": 322,
+      "hash": 3817879676,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        42,
+        1495,
+        533,
+        -4199,
+        -7005,
+        -4923,
+        -616,
+        2398
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 4,
+      "tensor": 67,
+      "us": 574021,
+      "hash": 798404748,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        121,
+        828,
+        0,
+        492,
+        902,
+        0,
+        246,
+        902
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 5,
+      "tensor": 68,
+      "us": 325695,
+      "hash": 391956190,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        1024,
+        775,
+        0,
+        0,
+        0,
+        0,
+        0,
+        230
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 6,
+      "tensor": 69,
+      "us": 2098394,
+      "hash": 1943411324,
+      "bytes": 196608,
+      "type": 7,
+      "head": [
+        7,
+        0,
+        0,
+        403,
+        0,
+        1135,
+        727,
+        1134
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 7,
+      "tensor": 70,
+      "us": 164602,
+      "hash": 1036000453,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1014,
+        395,
+        370
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 8,
+      "tensor": 71,
+      "us": 1992718,
+      "hash": 573158477,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        421,
+        1512,
+        0,
+        1190,
+        0,
+        939
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 9,
+      "tensor": 72,
+      "us": 319478,
+      "hash": 2147601274,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        578,
+        2196,
+        2031,
+        2091,
+        241
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 10,
+      "tensor": 73,
+      "us": 3881091,
+      "hash": 2017516091,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        0,
+        2685,
+        1213,
+        816,
+        1023,
+        1363,
+        1468,
+        850
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 11,
+      "tensor": 74,
+      "us": 80949,
+      "hash": 359802295,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        258,
+        0,
+        0,
+        0,
+        585,
+        2424,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 12,
+      "tensor": 75,
+      "us": 1974182,
+      "hash": 447839873,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        3996,
+        0,
+        1379,
+        0,
+        6274,
+        1235
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 13,
+      "tensor": 76,
+      "us": 154338,
+      "hash": 1524980757,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        2358,
+        427,
+        0,
+        1302
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 14,
+      "tensor": 77,
+      "us": 3961726,
+      "hash": 4243612189,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        2432,
+        9032,
+        10840,
+        0,
+        2511,
+        0,
+        2982
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 15,
+      "tensor": 78,
+      "us": 39337,
+      "hash": 3762608645,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        1809,
+        0,
+        0,
+        5772,
+        0,
+        0,
+        4711,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 16,
+      "tensor": 79,
+      "us": 1978518,
+      "hash": 273795812,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        4842,
+        9218,
+        4048,
+        2348,
+        350,
+        3697,
+        0,
+        8471
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 17,
+      "tensor": 80,
+      "us": 71784,
+      "hash": 1862188258,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        669,
+        4306,
+        767,
+        0,
+        477,
+        0,
+        21,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 18,
+      "tensor": 81,
+      "us": 3928965,
+      "hash": 3612659104,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        2853,
+        10304,
+        556,
+        1449,
+        2230,
+        0,
+        204,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 19,
+      "tensor": 82,
+      "us": 73299,
+      "hash": 786024108,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        6268,
+        79,
+        480,
+        0,
+        2560,
+        2316,
+        1352
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 20,
+      "tensor": 83,
+      "us": 3928472,
+      "hash": 827486308,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        3213,
+        1955,
+        0,
+        657,
+        0,
+        603,
+        733,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 21,
+      "tensor": 84,
+      "us": 72084,
+      "hash": 852743966,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        106,
+        0,
+        0,
+        908,
+        1134,
+        0,
+        160
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 22,
+      "tensor": 85,
+      "us": 3930501,
+      "hash": 3796622519,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        44,
+        1256,
+        772,
+        1079,
+        0,
+        0,
+        330,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 23,
+      "tensor": 86,
+      "us": 72369,
+      "hash": 296724438,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        149,
+        0,
+        0,
+        117,
+        474,
+        68,
+        0,
+        472
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 24,
+      "tensor": 87,
+      "us": 3928453,
+      "hash": 1006104433,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        294,
+        205,
+        67
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 25,
+      "tensor": 88,
+      "us": 72305,
+      "hash": 2090981970,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        141,
+        22,
+        224,
+        86,
+        0,
+        100,
+        50,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 26,
+      "tensor": 89,
+      "us": 3929028,
+      "hash": 4220641853,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        426,
+        98,
+        69,
+        0,
+        0,
+        65,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 27,
+      "tensor": 90,
+      "us": 18416,
+      "hash": 3965932218,
+      "bytes": 6144,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        2,
+        34,
+        10,
+        0,
+        0,
+        73
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 28,
+      "tensor": 91,
+      "us": 1964181,
+      "hash": 1478159112,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        77,
+        32,
+        35,
+        0,
+        308,
+        129
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 29,
+      "tensor": 92,
+      "us": 31901,
+      "hash": 2001916674,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1574,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 30,
+      "tensor": 93,
+      "us": 3916563,
+      "hash": 2063076145,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        78,
+        648,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 31,
+      "tensor": 94,
+      "us": 5466,
+      "hash": 1145906225,
+      "bytes": 2048,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        16,
+        457,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 32,
+      "tensor": 95,
+      "us": 43394,
+      "hash": 672476378,
+      "bytes": 1044,
+      "type": 7,
+      "head": [
+        -247,
+        -472,
+        -493,
+        -405,
+        -1392,
+        -710,
+        -501,
+        -751
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 0,
+      "node": 33,
+      "tensor": 96,
+      "us": 111,
+      "hash": 3203571298,
+      "bytes": 1044,
+      "type": 7,
+      "head": [
+        169,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 0,
+      "tensor": 63,
+      "us": 23,
+      "hash": 507732772,
+      "bytes": 12,
+      "type": 2,
+      "head": [
+        1,
+        0,
+        96,
+        0,
+        64,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 1,
+      "tensor": 64,
+      "us": 97,
+      "hash": 4218009092,
+      "bytes": 4,
+      "type": 2,
+      "head": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 2,
+      "tensor": 65,
+      "us": 37,
+      "hash": 842772597,
+      "bytes": 16,
+      "type": 2,
+      "head": [
+        1,
+        0,
+        96,
+        0,
+        64,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 3,
+      "tensor": 66,
+      "us": 358,
+      "hash": 3817879676,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        42,
+        1495,
+        533,
+        -4199,
+        -7005,
+        -4923,
+        -616,
+        2398
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 4,
+      "tensor": 67,
+      "us": 573992,
+      "hash": 798404748,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        121,
+        828,
+        0,
+        492,
+        902,
+        0,
+        246,
+        902
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 5,
+      "tensor": 68,
+      "us": 325650,
+      "hash": 391956190,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        1024,
+        775,
+        0,
+        0,
+        0,
+        0,
+        0,
+        230
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 6,
+      "tensor": 69,
+      "us": 2098397,
+      "hash": 1943411324,
+      "bytes": 196608,
+      "type": 7,
+      "head": [
+        7,
+        0,
+        0,
+        403,
+        0,
+        1135,
+        727,
+        1134
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 7,
+      "tensor": 70,
+      "us": 164608,
+      "hash": 1036000453,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1014,
+        395,
+        370
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 8,
+      "tensor": 71,
+      "us": 1992718,
+      "hash": 573158477,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        421,
+        1512,
+        0,
+        1190,
+        0,
+        939
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 9,
+      "tensor": 72,
+      "us": 319472,
+      "hash": 2147601274,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        578,
+        2196,
+        2031,
+        2091,
+        241
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 10,
+      "tensor": 73,
+      "us": 3881090,
+      "hash": 2017516091,
+      "bytes": 98304,
+      "type": 7,
+      "head": [
+        0,
+        2685,
+        1213,
+        816,
+        1023,
+        1363,
+        1468,
+        850
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 11,
+      "tensor": 74,
+      "us": 80947,
+      "hash": 359802295,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        258,
+        0,
+        0,
+        0,
+        585,
+        2424,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 12,
+      "tensor": 75,
+      "us": 1974185,
+      "hash": 447839873,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        3996,
+        0,
+        1379,
+        0,
+        6274,
+        1235
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 13,
+      "tensor": 76,
+      "us": 154340,
+      "hash": 1524980757,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        2358,
+        427,
+        0,
+        1302
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 14,
+      "tensor": 77,
+      "us": 3961722,
+      "hash": 4243612189,
+      "bytes": 49152,
+      "type": 7,
+      "head": [
+        0,
+        2432,
+        9032,
+        10840,
+        0,
+        2511,
+        0,
+        2982
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 15,
+      "tensor": 78,
+      "us": 39339,
+      "hash": 3762608645,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        1809,
+        0,
+        0,
+        5772,
+        0,
+        0,
+        4711,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 16,
+      "tensor": 79,
+      "us": 1978516,
+      "hash": 273795812,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        4842,
+        9218,
+        4048,
+        2348,
+        350,
+        3697,
+        0,
+        8471
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 17,
+      "tensor": 80,
+      "us": 71784,
+      "hash": 1862188258,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        669,
+        4306,
+        767,
+        0,
+        477,
+        0,
+        21,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 18,
+      "tensor": 81,
+      "us": 3928963,
+      "hash": 3612659104,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        2853,
+        10304,
+        556,
+        1449,
+        2230,
+        0,
+        204,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 19,
+      "tensor": 82,
+      "us": 73303,
+      "hash": 786024108,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        6268,
+        79,
+        480,
+        0,
+        2560,
+        2316,
+        1352
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 20,
+      "tensor": 83,
+      "us": 3928463,
+      "hash": 827486308,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        3213,
+        1955,
+        0,
+        657,
+        0,
+        603,
+        733,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 21,
+      "tensor": 84,
+      "us": 72084,
+      "hash": 852743966,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        106,
+        0,
+        0,
+        908,
+        1134,
+        0,
+        160
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 22,
+      "tensor": 85,
+      "us": 3930501,
+      "hash": 3796622519,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        44,
+        1256,
+        772,
+        1079,
+        0,
+        0,
+        330,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 23,
+      "tensor": 86,
+      "us": 72374,
+      "hash": 296724438,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        149,
+        0,
+        0,
+        117,
+        474,
+        68,
+        0,
+        472
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 24,
+      "tensor": 87,
+      "us": 3928465,
+      "hash": 1006104433,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        294,
+        205,
+        67
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 25,
+      "tensor": 88,
+      "us": 72309,
+      "hash": 2090981970,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        141,
+        22,
+        224,
+        86,
+        0,
+        100,
+        50,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 26,
+      "tensor": 89,
+      "us": 3929031,
+      "hash": 4220641853,
+      "bytes": 24576,
+      "type": 7,
+      "head": [
+        0,
+        426,
+        98,
+        69,
+        0,
+        0,
+        65,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 27,
+      "tensor": 90,
+      "us": 18413,
+      "hash": 3965932218,
+      "bytes": 6144,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        2,
+        34,
+        10,
+        0,
+        0,
+        73
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 28,
+      "tensor": 91,
+      "us": 1964173,
+      "hash": 1478159112,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        77,
+        32,
+        35,
+        0,
+        308,
+        129
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 29,
+      "tensor": 92,
+      "us": 31907,
+      "hash": 2001916674,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1574,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 30,
+      "tensor": 93,
+      "us": 3916560,
+      "hash": 2063076145,
+      "bytes": 12288,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        78,
+        648,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 31,
+      "tensor": 94,
+      "us": 5444,
+      "hash": 1145906225,
+      "bytes": 2048,
+      "type": 7,
+      "head": [
+        0,
+        0,
+        16,
+        457,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 32,
+      "tensor": 95,
+      "us": 43365,
+      "hash": 672476378,
+      "bytes": 1044,
+      "type": 7,
+      "head": [
+        -247,
+        -472,
+        -493,
+        -405,
+        -1392,
+        -710,
+        -501,
+        -751
+      ]
+    },
+    {
+      "event": "node",
+      "sample": 0,
+      "repeat": 1,
+      "node": 33,
+      "tensor": 96,
+      "us": 101,
+      "hash": 3203571298,
+      "bytes": 1044,
+      "type": 7,
+      "head": [
+        169,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "numerical": {
+    "all_outputs_bit_exact_to_correct_input_desktop": true,
+    "max_lsb": 0.0,
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "rmse": 0.0,
+    "top1_agreement": 1.0
+  },
+  "full_tensor_snapshots": [],
+  "captured_input_desktop_replay": [],
+  "input_hash_events": [
+    {
+      "event": "input_hash",
+      "sample": 0,
+      "repeat": 0,
+      "before": 3817879676,
+      "after": 2512201640,
+      "reload": 1
+    },
+    {
+      "event": "input_hash",
+      "sample": 0,
+      "repeat": 1,
+      "before": 3817879676,
+      "after": 2512201640,
+      "reload": 1
+    }
+  ],
+  "device_log_sha256": "f561feab622a4d717cc51e385adb4039c98ee5bc9d0c935775786107004a20b6",
+  "build": {
+    "command": [
+      "python",
+      "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+      "-C",
+      "C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/firmware",
+      "-B",
+      "C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/run-01/build",
+      "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/small-arena-01",
+      "build"
+    ],
+    "app_bytes": 4500992,
+    "app_sha256": "df1eb3a62e661a8a51c28e1913486e4d9626f37f25f7165e9a915bb532bc50f8",
+    "build_exit": 0
+  }
+}

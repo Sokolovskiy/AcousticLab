@@ -1,0 +1,210 @@
+{
+  "model_sha256": "4e530bb516d398f3913aab6cdc57b48338405659a4cb1455d126d3daf0bd50a9",
+  "inputs_sha256": "020f4b4d04e8f539f31ed27476172ae70672d385afb5c5be46abe59ec253aaf4",
+  "samples": [
+    {
+      "sample": 0,
+      "name": "desktop_intermediates",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "hash": 798404748,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 1,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 68,
+          "hash": 391956190,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 2,
+          "op": "MEAN",
+          "tensor": 94,
+          "hash": 1145906225,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 3,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "hash": 672476378,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 4,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "hash": 3203571298,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int16"
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "name": "synthetic_zero",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "hash": 2506295749,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 1,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 68,
+          "hash": 4148135494,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 2,
+          "op": "MEAN",
+          "tensor": 94,
+          "hash": 3523624389,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 3,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "hash": 1656647991,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 4,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "hash": 2945032138,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int16"
+        }
+      ]
+    },
+    {
+      "sample": 2,
+      "name": "synthetic_random",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "hash": 6499823,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 1,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 68,
+          "hash": 3130070694,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 2,
+          "op": "MEAN",
+          "tensor": 94,
+          "hash": 2670677573,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 3,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "hash": 1140711828,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int16"
+        },
+        {
+          "node": 4,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "hash": 3856166301,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int16"
+        }
+      ]
+    }
+  ],
+  "source_sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+  "source_nodes": [
+    4,
+    5,
+    31,
+    32,
+    33
+  ],
+  "working_model_changed": false
+}

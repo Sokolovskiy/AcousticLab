@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+    "-C",
+    "C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/firmware",
+    "-B",
+    "C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/run-01/build",
+    "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/small-arena-01",
+    "build"
+  ],
+  "app_bytes": 4500992,
+  "app_sha256": "df1eb3a62e661a8a51c28e1913486e4d9626f37f25f7165e9a915bb532bc50f8",
+  "build_exit": 0
+}

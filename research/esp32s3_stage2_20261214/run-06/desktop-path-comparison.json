@@ -1,0 +1,89 @@
+{
+  "tensorflow": "2.15.1",
+  "default_delegates": false,
+  "threads": 1,
+  "model_sha256": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871",
+  "inputs_sha256": "9a582a7a967cc8a1f711047e4246598e483a549b82f5873f4c8ce0b043ee8afc",
+  "desktop_paths": {
+    "reference": {
+      "max_lsb": 0,
+      "max_abs": 0.0,
+      "top1_agreement": 1.0,
+      "all_outputs_bit_exact": true,
+      "node_differences": []
+    },
+    "builtin": {
+      "max_lsb": 4,
+      "max_abs": 0.015625,
+      "top1_agreement": 1.0,
+      "all_outputs_bit_exact": false,
+      "node_differences": [
+        {
+          "sample": 0,
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 8
+        },
+        {
+          "sample": 1,
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 4
+        },
+        {
+          "sample": 1,
+          "node": 33,
+          "op": "LOGISTIC",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 4,
+          "desktop_different_elements_from_reference": 1
+        },
+        {
+          "sample": 2,
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 1
+        },
+        {
+          "sample": 3,
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 2
+        },
+        {
+          "sample": 4,
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 3
+        },
+        {
+          "sample": 4,
+          "node": 33,
+          "op": "LOGISTIC",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 1
+        },
+        {
+          "sample": 5,
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 5
+        }
+      ]
+    }
+  },
+  "interpretation": "Measured Micro bytes versus explicit desktop reference and builtin kernels; no tolerance adjustment"
+}

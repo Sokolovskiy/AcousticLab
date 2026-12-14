@@ -1,0 +1,24 @@
+dependencies:
+  espressif/esp-nn:
+    dependencies: []
+    source:
+      path: ../../esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-nn
+      type: local
+    version: 1.6.0
+  espressif/esp-tflite-micro:
+    dependencies: []
+    source:
+      path: ../../esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro
+      type: local
+    version: 1.4.4
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+direct_dependencies:
+- espressif/esp-nn
+- espressif/esp-tflite-micro
+- idf
+manifest_hash: 16dc4aaf1be3e8a353cf69db98a2aa2a240426205f7594c2f414142d2a304e8a
+target: esp32s3
+version: 3.0.0

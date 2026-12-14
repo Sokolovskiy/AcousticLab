@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+    "-C",
+    "C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/firmware",
+    "-B",
+    "C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/run-01/build",
+    "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_stage2_20261214/internal-qat-01",
+    "build"
+  ],
+  "app_bytes": 4393408,
+  "app_sha256": "50111592e04aa1f55c2ca44c7d3b1116b01bba347f3734793296cfc6e6ddd47b",
+  "build_exit": 0
+}

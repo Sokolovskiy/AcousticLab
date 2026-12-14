@@ -1,0 +1,65 @@
+{
+  "tensorflow": "2.15.1",
+  "default_delegates": false,
+  "threads": 1,
+  "model_sha256": "fc276339bff8cda2021728f97917d05029f875c17835d7d7ff9329d997195ae7",
+  "inputs_sha256": "3e26ed6b8874ffb2dc9a39c9c2bf8f086eb71a153a51f33821f136721b4f8a9c",
+  "desktop_paths": {
+    "reference": {
+      "max_lsb": 0,
+      "max_abs": 0.0,
+      "top1_agreement": 1.0,
+      "all_outputs_bit_exact": true,
+      "node_differences": []
+    },
+    "builtin": {
+      "max_lsb": 1,
+      "max_abs": 0.00390625,
+      "top1_agreement": 1.0,
+      "all_outputs_bit_exact": false,
+      "node_differences": [
+        {
+          "sample": 0,
+          "node": 29,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 3
+        },
+        {
+          "sample": 0,
+          "node": 30,
+          "op": "LOGISTIC",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 1
+        },
+        {
+          "sample": 4,
+          "node": 29,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 1
+        },
+        {
+          "sample": 5,
+          "node": 29,
+          "op": "FULLY_CONNECTED",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 4
+        },
+        {
+          "sample": 5,
+          "node": 30,
+          "op": "LOGISTIC",
+          "micro_hash_matches_desktop": false,
+          "desktop_max_lsb_from_reference": 1,
+          "desktop_different_elements_from_reference": 1
+        }
+      ]
+    }
+  },
+  "interpretation": "Measured Micro bytes versus explicit desktop reference and builtin kernels; no tolerance adjustment"
+}

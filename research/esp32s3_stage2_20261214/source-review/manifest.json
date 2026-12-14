@@ -1,0 +1,631 @@
+{
+  "checked_date": "2026-12-14",
+  "upstream": [
+    {
+      "repository": "espressif/esp-dl",
+      "commit": "e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a",
+      "commit_date": "2026-12-14T08:02:43Z",
+      "url": "https://github.com/espressif/esp-dl/commit/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a"
+    },
+    {
+      "repository": "espressif/esp-nn",
+      "commit": "52d274223e3df576a56d97846bb851ad4cd43633",
+      "commit_date": "2026-12-11T13:39:39Z",
+      "url": "https://github.com/espressif/esp-nn/commit/52d274223e3df576a56d97846bb851ad4cd43633"
+    },
+    {
+      "repository": "espressif/esp-tflite-micro",
+      "commit": "131773e66a9860ae88a32bde952676af4615f338",
+      "commit_date": "2026-12-01T05:26:52Z",
+      "url": "https://github.com/espressif/esp-tflite-micro/commit/131773e66a9860ae88a32bde952676af4615f338"
+    },
+    {
+      "repository": "tensorflow/tflite-micro",
+      "commit": "eef8939b0ff9d8ed5638cb33fec118959f7d8fbb",
+      "commit_date": "2026-12-14T01:45:40Z",
+      "url": "https://github.com/tensorflow/tflite-micro/commit/eef8939b0ff9d8ed5638cb33fec118959f7d8fbb"
+    },
+    {
+      "repository": "ARM-software/CMSIS-NN",
+      "commit": "f71cc0028b81cfc68e9251368e0fc35d62cf15ff",
+      "commit_date": "2026-12-11T13:52:30Z",
+      "url": "https://github.com/ARM-software/CMSIS-NN/commit/f71cc0028b81cfc68e9251368e0fc35d62cf15ff"
+    }
+  ],
+  "snapshots": [
+    {
+      "url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.15.1/tensorflow/lite/kernels/internal/reference/integer_ops/conv.h",
+      "path": "source-review\\tf215-conv.h",
+      "sha256": "370f80020b9aa44e61bb3a0a0d081c035432f99aaf1cb66c6c3d072700a4bec8",
+      "license": "Apache-2.0; original file headers retained",
+      "upstream_raw_sha256": "370f80020b9aa44e61bb3a0a0d081c035432f99aaf1cb66c6c3d072700a4bec8",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.15.1/tensorflow/lite/kernels/internal/common.cc",
+      "path": "source-review\\tf215-common.cc",
+      "sha256": "138b5b5daa55f0d9fe2db33f8553266aa404013a9b2a4ec3833cb84beb52dba5",
+      "license": "Apache-2.0; original file headers retained",
+      "upstream_raw_sha256": "138b5b5daa55f0d9fe2db33f8553266aa404013a9b2a4ec3833cb84beb52dba5",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.15.1/tensorflow/lite/kernels/activations.cc",
+      "path": "source-review\\tf215-activations.cc",
+      "sha256": "23c7a49862349067fbf6e19b36bdeaf22bbf9af606f9a0b9735f329ccf0ba4b5",
+      "license": "Apache-2.0; original file headers retained",
+      "upstream_raw_sha256": "23c7a49862349067fbf6e19b36bdeaf22bbf9af606f9a0b9735f329ccf0ba4b5",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/espressif/esp-dl/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/operator_support_state.md",
+      "path": "source-review\\espressif-esp-dl-operator_support_state.md",
+      "sha256": "70332feddab3f2f7d797da1e90b1bad23b05f24fe9c45bb7d87b9801fc77efd3",
+      "purpose": "Versioned runtime documentation evidence",
+      "upstream_raw_sha256": "fa082236dfef8bc58c6a84a381dc09f29035ab6c6c6277cd76665e1a9963d3eb",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/espressif/esp-nn/52d274223e3df576a56d97846bb851ad4cd43633/README.md",
+      "path": "source-review\\espressif-esp-nn-README.md",
+      "sha256": "fd9309b88d145b6bd5235775fc48cccf3984f45d6e19702d162a831053d2a317",
+      "purpose": "Versioned runtime documentation evidence",
+      "upstream_raw_sha256": "fd9309b88d145b6bd5235775fc48cccf3984f45d6e19702d162a831053d2a317",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/espressif/esp-tflite-micro/131773e66a9860ae88a32bde952676af4615f338/README.md",
+      "path": "source-review\\espressif-esp-tflite-micro-README.md",
+      "sha256": "9420d8b494b69c73c128a35ec3ca0712b18df5a5cfd829a7812a7fd8d069ade6",
+      "purpose": "Versioned runtime documentation evidence",
+      "upstream_raw_sha256": "9420d8b494b69c73c128a35ec3ca0712b18df5a5cfd829a7812a7fd8d069ade6",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tensorflow/tflite-micro/eef8939b0ff9d8ed5638cb33fec118959f7d8fbb/README.md",
+      "path": "source-review\\tensorflow-tflite-micro-README.md",
+      "sha256": "7c8150c11e873ca2e7e4d70bbfbe89dbcd80dcb45952175a9006e12ddba35e1c",
+      "purpose": "Versioned runtime documentation evidence",
+      "upstream_raw_sha256": "7c8150c11e873ca2e7e4d70bbfbe89dbcd80dcb45952175a9006e12ddba35e1c",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ARM-software/CMSIS-NN/f71cc0028b81cfc68e9251368e0fc35d62cf15ff/README.md",
+      "path": "source-review\\ARM-software-CMSIS-NN-README.md",
+      "sha256": "66baaeb13cc0aed3cdb6a3aa8ce76331c742de520a84d2827d016d35971240f1",
+      "purpose": "Versioned runtime documentation evidence",
+      "upstream_raw_sha256": "66baaeb13cc0aed3cdb6a3aa8ce76331c742de520a84d2827d016d35971240f1",
+      "normalization": "Trailing whitespace removed; LF line endings"
+    }
+  ],
+  "local_dispatch": [
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\CMakeLists.txt",
+      "sha256": "1266076912e3a5226902894a7016ca0b31d7015b85c90fe2315e745a1121a91a",
+      "lines": [
+        {
+          "line": 57,
+          "text": "# ESP_NN_BISECT_REF (debug aid): semicolon list of kernel basenames to keep"
+        },
+        {
+          "line": 63,
+          "text": "    if(DEFINED ESP_NN_BISECT_REF AND \"${k}\" IN_LIST ESP_NN_BISECT_REF)"
+        },
+        {
+          "line": 117,
+          "text": "# reference implementations internally (their #if ESP_NN paths compile out),"
+        },
+        {
+          "line": 119,
+          "text": "# -DESP_NN_OFF_PROBE=1 on the CMake command line forces the same"
+        },
+        {
+          "line": 122,
+          "text": "if(CONFIG_ESP_TFLITE_MICRO_USE_ESP_NN AND NOT DEFINED ESP_NN_OFF_PROBE)"
+        },
+        {
+          "line": 123,
+          "text": "    target_compile_options(${COMPONENT_LIB} PRIVATE -DESP_NN)"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\conv.cc",
+      "sha256": "e19587fee6769262e3dbbf666da379e102d86ee909092d803a123578c7d9804f",
+      "lines": [
+        {
+          "line": 29,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 42,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 87,
+          "text": "          (input->type == kTfLiteInt16 && filter->type == kTfLiteInt8) ||"
+        },
+        {
+          "line": 109,
+          "text": "  if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 138,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 177,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 272,
+          "text": "    reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 322,
+          "text": "    case kTfLiteInt16: {"
+        },
+        {
+          "line": 324,
+          "text": "        reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 337,
+          "text": "        reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 346,
+          "text": "            tflite::micro::GetOptionalTensorData<std::int64_t>(bias),"
+        },
+        {
+          "line": 365,
+          "text": "          reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 379,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 383,
+          "text": "          reference_integer_ops::ConvPerChannel("
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\depthwise_conv.cc",
+      "sha256": "5986498b81691d3987691efe931af60d9f686c748e3986c3179b361a3c9587da",
+      "lines": [
+        {
+          "line": 29,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 41,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 52,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 148,
+          "text": "    reference_integer_ops::DepthwiseConvPerChannel("
+        },
+        {
+          "line": 250,
+          "text": "          (input->type == kTfLiteInt16 && filter->type == kTfLiteInt8),"
+        },
+        {
+          "line": 266,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 349,
+          "text": "          reference_integer_ops::DepthwiseConvPerChannel("
+        },
+        {
+          "line": 363,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 367,
+          "text": "          reference_integer_ops::DepthwiseConvPerChannel("
+        },
+        {
+          "line": 390,
+          "text": "    case kTfLiteInt16: {"
+        },
+        {
+          "line": 393,
+          "text": "          reference_integer_ops::DepthwiseConvPerChannel("
+        },
+        {
+          "line": 402,
+          "text": "              tflite::micro::GetOptionalTensorData<int64_t>(bias),"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\fully_connected.cc",
+      "sha256": "c2d228c3f988b1bdc9dc0d65cfed967cdad84b59afec38dabcd10c845673c9ec",
+      "lines": [
+        {
+          "line": 26,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 72,
+          "text": "      (input->type == kTfLiteInt16 && filter->type != kTfLiteInt8)) {"
+        },
+        {
+          "line": 146,
+          "text": "          tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 159,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 175,
+          "text": "              tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 197,
+          "text": "#if defined(ESP_NN_HAS_FC_S8_BATCH) && CONFIG_IDF_TARGET_ESP32S3"
+        },
+        {
+          "line": 204,
+          "text": "            // ESP32-S3 only: esp-nn defines ESP_NN_HAS_FC_S8_BATCH on every"
+        },
+        {
+          "line": 231,
+          "text": "            tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 245,
+          "text": "#if ESP_NN"
+        },
+        {
+          "line": 261,
+          "text": "              tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 294,
+          "text": "            tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 317,
+          "text": "    case kTfLiteInt16: {"
+        },
+        {
+          "line": 328,
+          "text": "                ? tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 341,
+          "text": "                : tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 353,
+          "text": "                ? tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 363,
+          "text": "                      tflite::micro::GetOptionalTensorData<int64_t>(bias),"
+        },
+        {
+          "line": 366,
+          "text": "                : tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 373,
+          "text": "                      tflite::micro::GetOptionalTensorData<int64_t>(bias),"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\reduce_common.cc",
+      "sha256": "ce7469e84d9a508c1aa38964539d43d5fe99375a3f346a2f2d43133b0da9e54c",
+      "lines": [
+        {
+          "line": 243,
+          "text": "  if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 252,
+          "text": "  if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 360,
+          "text": "    case kTfLiteInt16: {"
+        },
+        {
+          "line": 362,
+          "text": "          context, EvalIntegerMean<int16_t>(context, node, num_axis, op_data,"
+        },
+        {
+          "line": 422,
+          "text": "    case kTfLiteInt16: {"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\logistic_common.cc",
+      "sha256": "ffc15b9e9fa4d7f52d037c2209f3b08ea33f1185be66457d2d934edb3a049542",
+      "lines": [
+        {
+          "line": 62,
+          "text": "  } else if (input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 171,
+          "text": "  reference_integer_ops::Logistic("
+        },
+        {
+          "line": 181,
+          "text": "  reference_integer_ops::Logistic("
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\internal\\common.cc",
+      "sha256": "3638e8f6ef7995f43d1ac1c7bd7d83952b0a1ec7a58086c22db1c5ad3ef266c2",
+      "lines": [
+        {
+          "line": 38,
+          "text": "  const int64_t total_shift = 31 - shift;"
+        },
+        {
+          "line": 39,
+          "text": "  const int64_t round = static_cast<int64_t>(1) << (total_shift - 1);"
+        },
+        {
+          "line": 40,
+          "text": "  int64_t result = x * static_cast<int64_t>(quantized_multiplier) + round;"
+        },
+        {
+          "line": 49,
+          "text": "int32_t MultiplyByQuantizedMultiplier(int64_t x, int32_t quantized_multiplier,"
+        },
+        {
+          "line": 61,
+          "text": "  TFLITE_DCHECK(x >= -(static_cast<int64_t>(1) << 47) &&"
+        },
+        {
+          "line": 62,
+          "text": "                x < (static_cast<int64_t>(1) << 47));"
+        },
+        {
+          "line": 68,
+          "text": "  const int64_t total_shift = 15 - shift;"
+        },
+        {
+          "line": 69,
+          "text": "  const int64_t round = static_cast<int64_t>(1) << (total_shift - 1);"
+        },
+        {
+          "line": 70,
+          "text": "  int64_t result = x * static_cast<int64_t>(reduced_multiplier) + round;"
+        },
+        {
+          "line": 90,
+          "text": "int32_t MultiplyByQuantizedMultiplier(int64_t x, int32_t quantized_multiplier,"
+        },
+        {
+          "line": 102,
+          "text": "  assert(x >= -(static_cast<int64_t>(1) << 47) &&"
+        },
+        {
+          "line": 103,
+          "text": "         x < (static_cast<int64_t>(1) << 47));"
+        },
+        {
+          "line": 109,
+          "text": "  x = (x * (int64_t)reduced_multiplier) + ((int64_t)1 << (total_shift - 1));"
+        }
+      ]
+    },
+    {
+      "path": "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/micro_allocation_info.cc",
+      "sha256": "6efceeaf44c6798f4794ec50dfe320dc9675ae9417eb08167e3268d569ec135c",
+      "lines": [
+        {
+          "line": 247,
+          "text": "  // Mark all inputs as created at the start of the subgraph invocation."
+        },
+        {
+          "line": 248,
+          "text": "  for (size_t i = 0;"
+        },
+        {
+          "line": 249,
+          "text": "       subgraph->inputs() != nullptr && i < subgraph->inputs()->size(); ++i) {"
+        },
+        {
+          "line": 250,
+          "text": "    const int tensor_index = subgraph->inputs()->Get(i);"
+        },
+        {
+          "line": 251,
+          "text": "    AllocationInfo* current = &subgraph_allocation_info[tensor_index];"
+        },
+        {
+          "line": 252,
+          "text": "    UpdateFirstCreated(current, allocation_scope_count_);"
+        },
+        {
+          "line": 253,
+          "text": "    // This will ensure that the tensors that are inputs to the subgraphs"
+        },
+        {
+          "line": 254,
+          "text": "    // but not used in any ops also have a reasonable lifetime."
+        },
+        {
+          "line": 255,
+          "text": "    UpdateLastUsed(current, allocation_scope_count_);"
+        },
+        {
+          "line": 256,
+          "text": "  }"
+        },
+        {
+          "line": 257,
+          "text": ""
+        },
+        {
+          "line": 258,
+          "text": "  for (uint32_t i = 0; i < operators_size; i++) {"
+        },
+        {
+          "line": 259,
+          "text": "    // Each operator has a new allocation scope."
+        },
+        {
+          "line": 260,
+          "text": "    allocation_scope_count_++;"
+        },
+        {
+          "line": 261,
+          "text": "    const auto* op = subgraph->operators()->Get(i);"
+        },
+        {
+          "line": 262,
+          "text": "    // Figure out when the first creation and use of each tensor is."
+        },
+        {
+          "line": 263,
+          "text": "    for (size_t n = 0; op->outputs() != nullptr && n < op->outputs()->size();"
+        },
+        {
+          "line": 264,
+          "text": "         ++n) {"
+        },
+        {
+          "line": 265,
+          "text": "      const int tensor_index = op->outputs()->Get(n);"
+        },
+        {
+          "line": 266,
+          "text": "      AllocationInfo* current = &subgraph_allocation_info[tensor_index];"
+        },
+        {
+          "line": 267,
+          "text": "      UpdateFirstCreated(current, allocation_scope_count_);"
+        },
+        {
+          "line": 268,
+          "text": "    }"
+        },
+        {
+          "line": 269,
+          "text": ""
+        },
+        {
+          "line": 270,
+          "text": "    // Keep track of scope count before any subgraphs, so that scratch buffers'"
+        },
+        {
+          "line": 271,
+          "text": "    // lifetime within a control flow op properly overlaps with all subgraphs."
+        },
+        {
+          "line": 272,
+          "text": "    int start_allocation_scope_count = allocation_scope_count_;"
+        },
+        {
+          "line": 273,
+          "text": ""
+        },
+        {
+          "line": 274,
+          "text": "    // Control flow operators can invoke subgraphs. Plan these subgraphs"
+        },
+        {
+          "line": 275,
+          "text": "    // before continuing on to the rest of the graph."
+        },
+        {
+          "line": 276,
+          "text": "    MarkSubgraphLifetimesIfNecessary(op, scratch_buffer_requests,"
+        },
+        {
+          "line": 277,
+          "text": "                                     scratch_buffer_handles, allocations);"
+        },
+        {
+          "line": 278,
+          "text": ""
+        },
+        {
+          "line": 279,
+          "text": "    // Figure out when the last use of each tensor is."
+        },
+        {
+          "line": 280,
+          "text": "    for (size_t n = 0; op->inputs() != nullptr && n < op->inputs()->size();"
+        },
+        {
+          "line": 281,
+          "text": "         ++n) {"
+        },
+        {
+          "line": 282,
+          "text": "      const int tensor_index = op->inputs()->Get(n);"
+        },
+        {
+          "line": 283,
+          "text": "      // Optional bias tensors can have an index of -1 when they are omitted."
+        },
+        {
+          "line": 284,
+          "text": "      if (tensor_index >= 0) {"
+        },
+        {
+          "line": 285,
+          "text": "        AllocationInfo* current = &subgraph_allocation_info[tensor_index];"
+        },
+        {
+          "line": 286,
+          "text": "        // No need to update creation since it is either marked by the subgraph"
+        },
+        {
+          "line": 287,
+          "text": "        // or producer op, or it is not part of the memory plan (weight, bias"
+        },
+        {
+          "line": 288,
+          "text": "        // tensor)."
+        },
+        {
+          "line": 289,
+          "text": "        UpdateLastUsed(current, allocation_scope_count_);"
+        },
+        {
+          "line": 290,
+          "text": "      }"
+        },
+        {
+          "line": 291,
+          "text": "    }"
+        },
+        {
+          "line": 292,
+          "text": "    for (size_t n = 0; op->outputs() != nullptr && n < op->outputs()->size();"
+        },
+        {
+          "line": 293,
+          "text": "         ++n) {"
+        }
+      ]
+    }
+  ],
+  "stage1_matching_source_hashes": [
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/CMakeLists.txt",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/conv.cc",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/depthwise_conv.cc",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/fully_connected.cc",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/reduce_common.cc",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/logistic_common.cc"
+  ]
+}

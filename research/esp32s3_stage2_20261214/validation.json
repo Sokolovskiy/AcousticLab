@@ -1,0 +1,38 @@
+{
+  "initial_head": "dfe57fc4c4b1cdbc78ca259a05e9794beca3f5eb",
+  "scope": "research/esp32s3_stage2_20261214 only",
+  "repository_pytest": {
+    "command": ".venv/Scripts/python.exe -m pytest -q",
+    "passed": 146,
+    "warnings": 66,
+    "duration_seconds": 62.93,
+    "exit_code": 0
+  },
+  "collector_tests": {
+    "stage2_passed": 8,
+    "stage1_passed": 7,
+    "prior_benchmark_passed": 6,
+    "exit_code": 0
+  },
+  "python_compileall": {
+    "exit_code": 0
+  },
+  "git_diff_check": 0,
+  "hardware_evidence_verifier": "PASS: ten physical series, independent operator controls, Stage1 output reproduction, captured-input replay, SRAM/PSRAM configurations, exact ELF payloads and final flash verification",
+  "git_cached_scope_review": "Reviewed source, report, measured results, configurations, upstream snapshots, licenses and manifests; only new Stage 2 research files staged",
+  "git_cached_diff_check": 0,
+  "push_performed": false,
+  "physical_measurement_series": 10,
+  "measured_invocations": 87,
+  "models_and_prior_research_unchanged": true,
+  "git_final_status_check": "Performed after commit and reported in final response",
+  "whitespace_resolution": {
+    "initial_findings": [
+      "run-05/device.txt:29 ESP-IDF boot banner trailing space",
+      "run-10/device.txt:29 ESP-IDF boot banner trailing space"
+    ],
+    "raw_observations": "Retained byte-for-byte locally with SHA-256",
+    "tracked_derivative": "Canonical LF transcripts with identical BENCH JSON events; transcript hashes and provenance retained",
+    "check_rules_relaxed": false
+  }
+}

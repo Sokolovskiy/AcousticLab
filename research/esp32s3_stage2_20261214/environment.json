@@ -1,0 +1,19 @@
+{
+  "idf_head": "fff9895c82d744c7237be8847347bdd1b07c6643",
+  "idf_version": "ESP-IDF v6.1",
+  "build_python": "Python 3.14.6",
+  "compiler": "xtensa-esp-elf-g++.exe (crosstool-NG esp-15.2.0_20251204) 15.2.0",
+  "cmake": "cmake version 4.0.3",
+  "component_versions": {
+    "esp_nn": "1.6.0",
+    "esp_tflite_micro": "1.4.4"
+  },
+  "board": "ESP32-S3 N16R8",
+  "cpu_mhz": 240,
+  "flash_mhz": 80,
+  "psram_mhz": 80,
+  "desktop_python": "3.11.9",
+  "tensorflow": "2.15.1",
+  "numpy": "1.26.4",
+  "idf_tracked_diff_exit": 0
+}

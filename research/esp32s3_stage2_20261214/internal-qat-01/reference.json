@@ -1,0 +1,2592 @@
+{
+  "model_sha256": "9a2f478186ea400c718db48576614aefb7b0d4f77e20136fd537db7cb7553871",
+  "inputs_sha256": "9a582a7a967cc8a1f711047e4246598e483a549b82f5873f4c8ce0b043ee8afc",
+  "samples": [
+    {
+      "sample": 0,
+      "name": "door_wood_knock",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "SHAPE",
+          "tensor": 7,
+          "shape": [
+            3
+          ],
+          "dtype": "int32",
+          "hash": 507732772
+        },
+        {
+          "node": 1,
+          "op": "STRIDED_SLICE",
+          "tensor": 8,
+          "shape": [],
+          "dtype": "int32",
+          "hash": 4218009092
+        },
+        {
+          "node": 2,
+          "op": "PACK",
+          "tensor": 9,
+          "shape": [
+            4
+          ],
+          "dtype": "int32",
+          "hash": 842772597
+        },
+        {
+          "node": 3,
+          "op": "RESHAPE",
+          "tensor": 10,
+          "shape": [
+            1,
+            96,
+            64,
+            1
+          ],
+          "dtype": "int8",
+          "hash": 980047018
+        },
+        {
+          "node": 4,
+          "op": "CONV_2D",
+          "tensor": 13,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 278395409
+        },
+        {
+          "node": 5,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 16,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 1957203832
+        },
+        {
+          "node": 6,
+          "op": "CONV_2D",
+          "tensor": 19,
+          "shape": [
+            1,
+            48,
+            32,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 4225370281
+        },
+        {
+          "node": 7,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 22,
+          "shape": [
+            1,
+            24,
+            16,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 899141329
+        },
+        {
+          "node": 8,
+          "op": "CONV_2D",
+          "tensor": 25,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 2273596530
+        },
+        {
+          "node": 9,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 28,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 3607827907
+        },
+        {
+          "node": 10,
+          "op": "CONV_2D",
+          "tensor": 31,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1652602563
+        },
+        {
+          "node": 11,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 34,
+          "shape": [
+            1,
+            12,
+            8,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1860531776
+        },
+        {
+          "node": 12,
+          "op": "CONV_2D",
+          "tensor": 37,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 3551551075
+        },
+        {
+          "node": 13,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 40,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 4275533855
+        },
+        {
+          "node": 14,
+          "op": "CONV_2D",
+          "tensor": 43,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1729752120
+        },
+        {
+          "node": 15,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 46,
+          "shape": [
+            1,
+            6,
+            4,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 237076848
+        },
+        {
+          "node": 16,
+          "op": "CONV_2D",
+          "tensor": 49,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1510766016
+        },
+        {
+          "node": 17,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 52,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1916440037
+        },
+        {
+          "node": 18,
+          "op": "CONV_2D",
+          "tensor": 55,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2681049658
+        },
+        {
+          "node": 19,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 58,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1140664253
+        },
+        {
+          "node": 20,
+          "op": "CONV_2D",
+          "tensor": 61,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2291986671
+        },
+        {
+          "node": 21,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 64,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1648452121
+        },
+        {
+          "node": 22,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2241917495
+        },
+        {
+          "node": 23,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 70,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1543291192
+        },
+        {
+          "node": 24,
+          "op": "CONV_2D",
+          "tensor": 73,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1089835961
+        },
+        {
+          "node": 25,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 76,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1222406986
+        },
+        {
+          "node": 26,
+          "op": "CONV_2D",
+          "tensor": 79,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1129744333
+        },
+        {
+          "node": 27,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 82,
+          "shape": [
+            1,
+            3,
+            2,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3759920188
+        },
+        {
+          "node": 28,
+          "op": "CONV_2D",
+          "tensor": 85,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 284428679
+        },
+        {
+          "node": 29,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 88,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 496308392
+        },
+        {
+          "node": 30,
+          "op": "CONV_2D",
+          "tensor": 91,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 3085001081
+        },
+        {
+          "node": 31,
+          "op": "MEAN",
+          "tensor": 92,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 721273826
+        },
+        {
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 730561680
+        },
+        {
+          "node": 33,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 3018660643
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "name": "keyboard_typing",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "SHAPE",
+          "tensor": 7,
+          "shape": [
+            3
+          ],
+          "dtype": "int32",
+          "hash": 507732772
+        },
+        {
+          "node": 1,
+          "op": "STRIDED_SLICE",
+          "tensor": 8,
+          "shape": [],
+          "dtype": "int32",
+          "hash": 4218009092
+        },
+        {
+          "node": 2,
+          "op": "PACK",
+          "tensor": 9,
+          "shape": [
+            4
+          ],
+          "dtype": "int32",
+          "hash": 842772597
+        },
+        {
+          "node": 3,
+          "op": "RESHAPE",
+          "tensor": 10,
+          "shape": [
+            1,
+            96,
+            64,
+            1
+          ],
+          "dtype": "int8",
+          "hash": 1172209417
+        },
+        {
+          "node": 4,
+          "op": "CONV_2D",
+          "tensor": 13,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 2600441380
+        },
+        {
+          "node": 5,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 16,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 3038348813
+        },
+        {
+          "node": 6,
+          "op": "CONV_2D",
+          "tensor": 19,
+          "shape": [
+            1,
+            48,
+            32,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 2873817641
+        },
+        {
+          "node": 7,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 22,
+          "shape": [
+            1,
+            24,
+            16,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 2707467288
+        },
+        {
+          "node": 8,
+          "op": "CONV_2D",
+          "tensor": 25,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1823716780
+        },
+        {
+          "node": 9,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 28,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 2121910570
+        },
+        {
+          "node": 10,
+          "op": "CONV_2D",
+          "tensor": 31,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1776314949
+        },
+        {
+          "node": 11,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 34,
+          "shape": [
+            1,
+            12,
+            8,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 3184397076
+        },
+        {
+          "node": 12,
+          "op": "CONV_2D",
+          "tensor": 37,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 4089119638
+        },
+        {
+          "node": 13,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 40,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 2529988336
+        },
+        {
+          "node": 14,
+          "op": "CONV_2D",
+          "tensor": 43,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1484721551
+        },
+        {
+          "node": 15,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 46,
+          "shape": [
+            1,
+            6,
+            4,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1252879559
+        },
+        {
+          "node": 16,
+          "op": "CONV_2D",
+          "tensor": 49,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4084149412
+        },
+        {
+          "node": 17,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 52,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3294243811
+        },
+        {
+          "node": 18,
+          "op": "CONV_2D",
+          "tensor": 55,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1710935113
+        },
+        {
+          "node": 19,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 58,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1688610278
+        },
+        {
+          "node": 20,
+          "op": "CONV_2D",
+          "tensor": 61,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 755625483
+        },
+        {
+          "node": 21,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 64,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1042328160
+        },
+        {
+          "node": 22,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 726166858
+        },
+        {
+          "node": 23,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 70,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 288062677
+        },
+        {
+          "node": 24,
+          "op": "CONV_2D",
+          "tensor": 73,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1208000136
+        },
+        {
+          "node": 25,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 76,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2518947396
+        },
+        {
+          "node": 26,
+          "op": "CONV_2D",
+          "tensor": 79,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2309364341
+        },
+        {
+          "node": 27,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 82,
+          "shape": [
+            1,
+            3,
+            2,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1793563363
+        },
+        {
+          "node": 28,
+          "op": "CONV_2D",
+          "tensor": 85,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 2391988369
+        },
+        {
+          "node": 29,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 88,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 428123543
+        },
+        {
+          "node": 30,
+          "op": "CONV_2D",
+          "tensor": 91,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 417001219
+        },
+        {
+          "node": 31,
+          "op": "MEAN",
+          "tensor": 92,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 2750532956
+        },
+        {
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 3746030524
+        },
+        {
+          "node": 33,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 906517374
+        }
+      ]
+    },
+    {
+      "sample": 2,
+      "name": "vacuum_cleaner",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "SHAPE",
+          "tensor": 7,
+          "shape": [
+            3
+          ],
+          "dtype": "int32",
+          "hash": 507732772
+        },
+        {
+          "node": 1,
+          "op": "STRIDED_SLICE",
+          "tensor": 8,
+          "shape": [],
+          "dtype": "int32",
+          "hash": 4218009092
+        },
+        {
+          "node": 2,
+          "op": "PACK",
+          "tensor": 9,
+          "shape": [
+            4
+          ],
+          "dtype": "int32",
+          "hash": 842772597
+        },
+        {
+          "node": 3,
+          "op": "RESHAPE",
+          "tensor": 10,
+          "shape": [
+            1,
+            96,
+            64,
+            1
+          ],
+          "dtype": "int8",
+          "hash": 117724109
+        },
+        {
+          "node": 4,
+          "op": "CONV_2D",
+          "tensor": 13,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 2193157687
+        },
+        {
+          "node": 5,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 16,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 1132111139
+        },
+        {
+          "node": 6,
+          "op": "CONV_2D",
+          "tensor": 19,
+          "shape": [
+            1,
+            48,
+            32,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 3550827374
+        },
+        {
+          "node": 7,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 22,
+          "shape": [
+            1,
+            24,
+            16,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 869260459
+        },
+        {
+          "node": 8,
+          "op": "CONV_2D",
+          "tensor": 25,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 3857474171
+        },
+        {
+          "node": 9,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 28,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 2234088885
+        },
+        {
+          "node": 10,
+          "op": "CONV_2D",
+          "tensor": 31,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 4287115464
+        },
+        {
+          "node": 11,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 34,
+          "shape": [
+            1,
+            12,
+            8,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 3980593597
+        },
+        {
+          "node": 12,
+          "op": "CONV_2D",
+          "tensor": 37,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 2143881875
+        },
+        {
+          "node": 13,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 40,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1952400822
+        },
+        {
+          "node": 14,
+          "op": "CONV_2D",
+          "tensor": 43,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1117629477
+        },
+        {
+          "node": 15,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 46,
+          "shape": [
+            1,
+            6,
+            4,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 860423642
+        },
+        {
+          "node": 16,
+          "op": "CONV_2D",
+          "tensor": 49,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4027990428
+        },
+        {
+          "node": 17,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 52,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2784386632
+        },
+        {
+          "node": 18,
+          "op": "CONV_2D",
+          "tensor": 55,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 537018134
+        },
+        {
+          "node": 19,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 58,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1863053733
+        },
+        {
+          "node": 20,
+          "op": "CONV_2D",
+          "tensor": 61,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4180066344
+        },
+        {
+          "node": 21,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 64,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4016567295
+        },
+        {
+          "node": 22,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2955086128
+        },
+        {
+          "node": 23,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 70,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3535384534
+        },
+        {
+          "node": 24,
+          "op": "CONV_2D",
+          "tensor": 73,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3025734875
+        },
+        {
+          "node": 25,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 76,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2358744952
+        },
+        {
+          "node": 26,
+          "op": "CONV_2D",
+          "tensor": 79,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 95863949
+        },
+        {
+          "node": 27,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 82,
+          "shape": [
+            1,
+            3,
+            2,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1740698694
+        },
+        {
+          "node": 28,
+          "op": "CONV_2D",
+          "tensor": 85,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 1845047992
+        },
+        {
+          "node": 29,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 88,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 624296406
+        },
+        {
+          "node": 30,
+          "op": "CONV_2D",
+          "tensor": 91,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 1179016636
+        },
+        {
+          "node": 31,
+          "op": "MEAN",
+          "tensor": 92,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 1133431876
+        },
+        {
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 848386331
+        },
+        {
+          "node": 33,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 897849064
+        }
+      ]
+    },
+    {
+      "sample": 3,
+      "name": "pouring_water",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "SHAPE",
+          "tensor": 7,
+          "shape": [
+            3
+          ],
+          "dtype": "int32",
+          "hash": 507732772
+        },
+        {
+          "node": 1,
+          "op": "STRIDED_SLICE",
+          "tensor": 8,
+          "shape": [],
+          "dtype": "int32",
+          "hash": 4218009092
+        },
+        {
+          "node": 2,
+          "op": "PACK",
+          "tensor": 9,
+          "shape": [
+            4
+          ],
+          "dtype": "int32",
+          "hash": 842772597
+        },
+        {
+          "node": 3,
+          "op": "RESHAPE",
+          "tensor": 10,
+          "shape": [
+            1,
+            96,
+            64,
+            1
+          ],
+          "dtype": "int8",
+          "hash": 2874150001
+        },
+        {
+          "node": 4,
+          "op": "CONV_2D",
+          "tensor": 13,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 3595045578
+        },
+        {
+          "node": 5,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 16,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 1244245305
+        },
+        {
+          "node": 6,
+          "op": "CONV_2D",
+          "tensor": 19,
+          "shape": [
+            1,
+            48,
+            32,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 2837783441
+        },
+        {
+          "node": 7,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 22,
+          "shape": [
+            1,
+            24,
+            16,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 3605144577
+        },
+        {
+          "node": 8,
+          "op": "CONV_2D",
+          "tensor": 25,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 4145895463
+        },
+        {
+          "node": 9,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 28,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 3603553999
+        },
+        {
+          "node": 10,
+          "op": "CONV_2D",
+          "tensor": 31,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 3276552853
+        },
+        {
+          "node": 11,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 34,
+          "shape": [
+            1,
+            12,
+            8,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 2141990459
+        },
+        {
+          "node": 12,
+          "op": "CONV_2D",
+          "tensor": 37,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 3730176686
+        },
+        {
+          "node": 13,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 40,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 575120853
+        },
+        {
+          "node": 14,
+          "op": "CONV_2D",
+          "tensor": 43,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 3532548380
+        },
+        {
+          "node": 15,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 46,
+          "shape": [
+            1,
+            6,
+            4,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 555470327
+        },
+        {
+          "node": 16,
+          "op": "CONV_2D",
+          "tensor": 49,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1190039423
+        },
+        {
+          "node": 17,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 52,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2613835258
+        },
+        {
+          "node": 18,
+          "op": "CONV_2D",
+          "tensor": 55,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4280486401
+        },
+        {
+          "node": 19,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 58,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 105196395
+        },
+        {
+          "node": 20,
+          "op": "CONV_2D",
+          "tensor": 61,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 699585033
+        },
+        {
+          "node": 21,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 64,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2889109822
+        },
+        {
+          "node": 22,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 164899952
+        },
+        {
+          "node": 23,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 70,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3026050035
+        },
+        {
+          "node": 24,
+          "op": "CONV_2D",
+          "tensor": 73,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 12711084
+        },
+        {
+          "node": 25,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 76,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 671992702
+        },
+        {
+          "node": 26,
+          "op": "CONV_2D",
+          "tensor": 79,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4122827225
+        },
+        {
+          "node": 27,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 82,
+          "shape": [
+            1,
+            3,
+            2,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3128472899
+        },
+        {
+          "node": 28,
+          "op": "CONV_2D",
+          "tensor": 85,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 3470921557
+        },
+        {
+          "node": 29,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 88,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 3176902914
+        },
+        {
+          "node": 30,
+          "op": "CONV_2D",
+          "tensor": 91,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 1693550931
+        },
+        {
+          "node": 31,
+          "op": "MEAN",
+          "tensor": 92,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 3360407542
+        },
+        {
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 3262723056
+        },
+        {
+          "node": 33,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 3275808388
+        }
+      ]
+    },
+    {
+      "sample": 4,
+      "name": "coughing",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "SHAPE",
+          "tensor": 7,
+          "shape": [
+            3
+          ],
+          "dtype": "int32",
+          "hash": 507732772
+        },
+        {
+          "node": 1,
+          "op": "STRIDED_SLICE",
+          "tensor": 8,
+          "shape": [],
+          "dtype": "int32",
+          "hash": 4218009092
+        },
+        {
+          "node": 2,
+          "op": "PACK",
+          "tensor": 9,
+          "shape": [
+            4
+          ],
+          "dtype": "int32",
+          "hash": 842772597
+        },
+        {
+          "node": 3,
+          "op": "RESHAPE",
+          "tensor": 10,
+          "shape": [
+            1,
+            96,
+            64,
+            1
+          ],
+          "dtype": "int8",
+          "hash": 2894222752
+        },
+        {
+          "node": 4,
+          "op": "CONV_2D",
+          "tensor": 13,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 476899097
+        },
+        {
+          "node": 5,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 16,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 1673231314
+        },
+        {
+          "node": 6,
+          "op": "CONV_2D",
+          "tensor": 19,
+          "shape": [
+            1,
+            48,
+            32,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 3960686554
+        },
+        {
+          "node": 7,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 22,
+          "shape": [
+            1,
+            24,
+            16,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 2121080643
+        },
+        {
+          "node": 8,
+          "op": "CONV_2D",
+          "tensor": 25,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 219399071
+        },
+        {
+          "node": 9,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 28,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 4131786892
+        },
+        {
+          "node": 10,
+          "op": "CONV_2D",
+          "tensor": 31,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1852747307
+        },
+        {
+          "node": 11,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 34,
+          "shape": [
+            1,
+            12,
+            8,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 3032824748
+        },
+        {
+          "node": 12,
+          "op": "CONV_2D",
+          "tensor": 37,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 2334100639
+        },
+        {
+          "node": 13,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 40,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 2866068149
+        },
+        {
+          "node": 14,
+          "op": "CONV_2D",
+          "tensor": 43,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1878242463
+        },
+        {
+          "node": 15,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 46,
+          "shape": [
+            1,
+            6,
+            4,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 3039314621
+        },
+        {
+          "node": 16,
+          "op": "CONV_2D",
+          "tensor": 49,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 217749256
+        },
+        {
+          "node": 17,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 52,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4264361019
+        },
+        {
+          "node": 18,
+          "op": "CONV_2D",
+          "tensor": 55,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3341758642
+        },
+        {
+          "node": 19,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 58,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2806047834
+        },
+        {
+          "node": 20,
+          "op": "CONV_2D",
+          "tensor": 61,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3016644429
+        },
+        {
+          "node": 21,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 64,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 794469452
+        },
+        {
+          "node": 22,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1172231581
+        },
+        {
+          "node": 23,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 70,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1807295455
+        },
+        {
+          "node": 24,
+          "op": "CONV_2D",
+          "tensor": 73,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1981756359
+        },
+        {
+          "node": 25,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 76,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 953492532
+        },
+        {
+          "node": 26,
+          "op": "CONV_2D",
+          "tensor": 79,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1289453511
+        },
+        {
+          "node": 27,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 82,
+          "shape": [
+            1,
+            3,
+            2,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 753183387
+        },
+        {
+          "node": 28,
+          "op": "CONV_2D",
+          "tensor": 85,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 2011170597
+        },
+        {
+          "node": 29,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 88,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 2922391858
+        },
+        {
+          "node": 30,
+          "op": "CONV_2D",
+          "tensor": 91,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 1568966873
+        },
+        {
+          "node": 31,
+          "op": "MEAN",
+          "tensor": 92,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 554983778
+        },
+        {
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 2858523379
+        },
+        {
+          "node": 33,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 1013396499
+        }
+      ]
+    },
+    {
+      "sample": 5,
+      "name": "water_drops",
+      "nodes": [
+        {
+          "node": 0,
+          "op": "SHAPE",
+          "tensor": 7,
+          "shape": [
+            3
+          ],
+          "dtype": "int32",
+          "hash": 507732772
+        },
+        {
+          "node": 1,
+          "op": "STRIDED_SLICE",
+          "tensor": 8,
+          "shape": [],
+          "dtype": "int32",
+          "hash": 4218009092
+        },
+        {
+          "node": 2,
+          "op": "PACK",
+          "tensor": 9,
+          "shape": [
+            4
+          ],
+          "dtype": "int32",
+          "hash": 842772597
+        },
+        {
+          "node": 3,
+          "op": "RESHAPE",
+          "tensor": 10,
+          "shape": [
+            1,
+            96,
+            64,
+            1
+          ],
+          "dtype": "int8",
+          "hash": 2586149771
+        },
+        {
+          "node": 4,
+          "op": "CONV_2D",
+          "tensor": 13,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 542708233
+        },
+        {
+          "node": 5,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 16,
+          "shape": [
+            1,
+            48,
+            32,
+            32
+          ],
+          "dtype": "int8",
+          "hash": 3296228297
+        },
+        {
+          "node": 6,
+          "op": "CONV_2D",
+          "tensor": 19,
+          "shape": [
+            1,
+            48,
+            32,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 113486736
+        },
+        {
+          "node": 7,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 22,
+          "shape": [
+            1,
+            24,
+            16,
+            64
+          ],
+          "dtype": "int8",
+          "hash": 2891355910
+        },
+        {
+          "node": 8,
+          "op": "CONV_2D",
+          "tensor": 25,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1378538991
+        },
+        {
+          "node": 9,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 28,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1921188009
+        },
+        {
+          "node": 10,
+          "op": "CONV_2D",
+          "tensor": 31,
+          "shape": [
+            1,
+            24,
+            16,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 2153152670
+        },
+        {
+          "node": 11,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 34,
+          "shape": [
+            1,
+            12,
+            8,
+            128
+          ],
+          "dtype": "int8",
+          "hash": 1387766584
+        },
+        {
+          "node": 12,
+          "op": "CONV_2D",
+          "tensor": 37,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 665490105
+        },
+        {
+          "node": 13,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 40,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1071734086
+        },
+        {
+          "node": 14,
+          "op": "CONV_2D",
+          "tensor": 43,
+          "shape": [
+            1,
+            12,
+            8,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1676253908
+        },
+        {
+          "node": 15,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 46,
+          "shape": [
+            1,
+            6,
+            4,
+            256
+          ],
+          "dtype": "int8",
+          "hash": 1532158424
+        },
+        {
+          "node": 16,
+          "op": "CONV_2D",
+          "tensor": 49,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1976983336
+        },
+        {
+          "node": 17,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 52,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1662025350
+        },
+        {
+          "node": 18,
+          "op": "CONV_2D",
+          "tensor": 55,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4099812056
+        },
+        {
+          "node": 19,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 58,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1399389337
+        },
+        {
+          "node": 20,
+          "op": "CONV_2D",
+          "tensor": 61,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3764454563
+        },
+        {
+          "node": 21,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 64,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1901673147
+        },
+        {
+          "node": 22,
+          "op": "CONV_2D",
+          "tensor": 67,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 720828601
+        },
+        {
+          "node": 23,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 70,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 1112746169
+        },
+        {
+          "node": 24,
+          "op": "CONV_2D",
+          "tensor": 73,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 3978535715
+        },
+        {
+          "node": 25,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 76,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 634788992
+        },
+        {
+          "node": 26,
+          "op": "CONV_2D",
+          "tensor": 79,
+          "shape": [
+            1,
+            6,
+            4,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 4130506294
+        },
+        {
+          "node": 27,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 82,
+          "shape": [
+            1,
+            3,
+            2,
+            512
+          ],
+          "dtype": "int8",
+          "hash": 2036677400
+        },
+        {
+          "node": 28,
+          "op": "CONV_2D",
+          "tensor": 85,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 2342668253
+        },
+        {
+          "node": 29,
+          "op": "DEPTHWISE_CONV_2D",
+          "tensor": 88,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 2579515115
+        },
+        {
+          "node": 30,
+          "op": "CONV_2D",
+          "tensor": 91,
+          "shape": [
+            1,
+            3,
+            2,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 4074218250
+        },
+        {
+          "node": 31,
+          "op": "MEAN",
+          "tensor": 92,
+          "shape": [
+            1,
+            1024
+          ],
+          "dtype": "int8",
+          "hash": 1020243039
+        },
+        {
+          "node": 32,
+          "op": "FULLY_CONNECTED",
+          "tensor": 95,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 1045403445
+        },
+        {
+          "node": 33,
+          "op": "LOGISTIC",
+          "tensor": 96,
+          "shape": [
+            1,
+            522
+          ],
+          "dtype": "int8",
+          "hash": 4143515452
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "original": "device.txt",
+  "original_sha256": "964a7066f878319ed44b5b2dbd296b2942ddadb7eddc12dfce2f065a2a425801",
+  "canonical_transcript": "device-transcript.txt",
+  "canonical_sha256": "b059622be04aadd69039a50b052a4df34100a6c2ad0ba96d3ba189b518cbd4b3",
+  "normalization": "Only line endings and trailing whitespace; raw UART file retained unchanged. BENCH JSON data unchanged.",
+  "reason": "ESP-IDF boot banner contains trailing spaces; do not alter original physical observations or relax Git checks."
+}
