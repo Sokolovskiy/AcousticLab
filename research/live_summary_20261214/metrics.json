@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ddl-290321-T004-MINI",
+    "family": "drone",
+    "windows": 9,
+    "current_transitions": 0,
+    "stable_transitions": 1,
+    "short_current_runs": 0,
+    "short_runs_without_same_stable_winner": 0,
+    "confirmation_delay_from_current_run_start_seconds": [
+      0.5000000000000001
+    ],
+    "false_events": null,
+    "annotated_short_event_misses": null,
+    "physical_onset_latency": null,
+    "limitation": "No exhaustive 522-class temporal ground truth; run metrics are descriptive proxies."
+  },
+  {
+    "id": "flip-rec-20261013-0001",
+    "family": "quiet_indoor",
+    "windows": 19,
+    "current_transitions": 0,
+    "stable_transitions": 1,
+    "short_current_runs": 0,
+    "short_runs_without_same_stable_winner": 0,
+    "confirmation_delay_from_current_run_start_seconds": [
+      0.5000000000000001
+    ],
+    "false_events": null,
+    "annotated_short_event_misses": null,
+    "physical_onset_latency": null,
+    "limitation": "No exhaustive 522-class temporal ground truth; run metrics are descriptive proxies."
+  },
+  {
+    "id": "flip-rec-20261013-0003",
+    "family": "wind",
+    "windows": 19,
+    "current_transitions": 0,
+    "stable_transitions": 1,
+    "short_current_runs": 0,
+    "short_runs_without_same_stable_winner": 0,
+    "confirmation_delay_from_current_run_start_seconds": [
+      0.5000000000000001
+    ],
+    "false_events": null,
+    "annotated_short_event_misses": null,
+    "physical_onset_latency": null,
+    "limitation": "No exhaustive 522-class temporal ground truth; run metrics are descriptive proxies."
+  },
+  {
+    "id": "flip-rec-20261013-0020",
+    "family": "engine",
+    "windows": 18,
+    "current_transitions": 0,
+    "stable_transitions": 1,
+    "short_current_runs": 0,
+    "short_runs_without_same_stable_winner": 0,
+    "confirmation_delay_from_current_run_start_seconds": [
+      0.5000000000000001
+    ],
+    "false_events": null,
+    "annotated_short_event_misses": null,
+    "physical_onset_latency": null,
+    "limitation": "No exhaustive 522-class temporal ground truth; run metrics are descriptive proxies."
+  },
+  {
+    "id": "flip-rec-20261013-0039",
+    "family": "fan",
+    "windows": 19,
+    "current_transitions": 0,
+    "stable_transitions": 1,
+    "short_current_runs": 0,
+    "short_runs_without_same_stable_winner": 0,
+    "confirmation_delay_from_current_run_start_seconds": [
+      0.5000000000000001
+    ],
+    "false_events": null,
+    "annotated_short_event_misses": null,
+    "physical_onset_latency": null,
+    "limitation": "No exhaustive 522-class temporal ground truth; run metrics are descriptive proxies."
+  },
+  {
+    "id": "flip-rec-20261013-0011",
+    "family": "speech",
+    "windows": 19,
+    "current_transitions": 0,
+    "stable_transitions": 1,
+    "short_current_runs": 0,
+    "short_runs_without_same_stable_winner": 0,
+    "confirmation_delay_from_current_run_start_seconds": [
+      0.5000000000000001
+    ],
+    "false_events": null,
+    "annotated_short_event_misses": null,
+    "physical_onset_latency": null,
+    "limitation": "No exhaustive 522-class temporal ground truth; run metrics are descriptive proxies."
+  },
+  {
+    "id": "flip-rec-20261013-0050",
+    "family": "replayed_siren_alarm",
+    "windows": 19,
+    "current_transitions": 6,
+    "stable_transitions": 3,
+    "short_current_runs": 3,
+    "short_runs_without_same_stable_winner": 3,
+    "confirmation_delay_from_current_run_start_seconds": [
+      0.5000000000000001,
+      0.0,
+      1.0
+    ],
+    "false_events": null,
+    "annotated_short_event_misses": null,
+    "physical_onset_latency": null,
+    "limitation": "No exhaustive 522-class temporal ground truth; run metrics are descriptive proxies."
+  }
+]
