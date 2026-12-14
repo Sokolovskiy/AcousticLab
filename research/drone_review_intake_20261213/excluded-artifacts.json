@@ -1,0 +1,34 @@
+[
+  {
+    "path": "research/drone_review_intake_20261213/private/gA7-gb7l3Fc.m4a",
+    "bytes": 58236836,
+    "sha256": "dd2e9f2e7abc50a8f073666c6ba88463b81db063ed78e928f3c333d8b4e50dfc",
+    "purpose": "Quarantined waveform-analysis input; not for training or republication",
+    "restore_from": "Source IDs/URL and codec conversion recipe in loop_check.py and loop-analysis.json; exact source bytes required",
+    "backup_status": "not_confirmed"
+  },
+  {
+    "path": "research/drone_review_intake_20261213/private/long-8khz.wav",
+    "bytes": 57615286,
+    "sha256": "2497067bfc63cc6670d85dbb0c4811710d1ecc183f80bd1c534ba112bfdb5724",
+    "purpose": "Quarantined waveform-analysis input; not for training or republication",
+    "restore_from": "Source IDs/URL and codec conversion recipe in loop_check.py and loop-analysis.json; exact source bytes required",
+    "backup_status": "not_confirmed"
+  },
+  {
+    "path": "research/drone_review_intake_20261213/private/short-8khz.wav",
+    "bytes": 1276618,
+    "sha256": "3e8d95f90529d00a8d48817239d96a2a7401ef5baea908d0cdc5d9590624b857",
+    "purpose": "Quarantined waveform-analysis input; not for training or republication",
+    "restore_from": "Source IDs/URL and codec conversion recipe in loop_check.py and loop-analysis.json; exact source bytes required",
+    "backup_status": "not_confirmed"
+  },
+  {
+    "path": "research/drone_review_intake_20261213/private/source-review.json",
+    "bytes": 224169,
+    "sha256": "078f872f42011878ed93343353aa8e5a4a859319338d3d3b598f8582772b9df5",
+    "purpose": "Frozen private human review evidence",
+    "restore_from": "research/drone_manual_review_20261213/local-review/default/development-reviews.json at the recorded SHA256",
+    "backup_status": "not_confirmed"
+  }
+]

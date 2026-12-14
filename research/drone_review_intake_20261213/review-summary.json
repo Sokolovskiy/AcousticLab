@@ -1,0 +1,28 @@
+{
+  "records": 20,
+  "statuses": {
+    "reviewed": 20
+  },
+  "drone_states": {
+    "Negative": 10,
+    "Positive": 10
+  },
+  "source_kinds": {
+    "negative": {
+      "Negative": 9
+    },
+    "fpv": {
+      "Positive": 10,
+      "Negative": 1
+    }
+  },
+  "quarantined": 11,
+  "next_training_review_eligible": 9,
+  "human_background_family_states": {
+    "Unknown": 9
+  },
+  "positive_interval_seconds": 10.0,
+  "negative_interval_seconds": 221.85442176870748,
+  "model_training_performed": false,
+  "original_reviews_modified": false
+}
