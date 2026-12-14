@@ -1,0 +1,2054 @@
+[
+  {
+    "path": "models/validation/fsd50k/val_audio/241756.wav",
+    "bytes": 331710,
+    "sha256": "3abec3674665a36483c419e3961dcead7d4e7a528dd5c5d3e2f69bf192f918ba",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "models/validation/fsd50k/val_audio/332850.wav",
+    "bytes": 1545342,
+    "sha256": "78caf1dcf08c58a5b7eab62498c132271154b995e8126babc2d44bdb3f5fc5c0",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "models/validation/fsd50k/val_audio/423606.wav",
+    "bytes": 190040,
+    "sha256": "69b8e3e9f7e16ffb9e56ae9c684e833c03d104e3bfd21eb446ab66a01deff692",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "models/yamnet-reference.h5",
+    "bytes": 15296092,
+    "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact reference/baseline model bytes identified by the parent manifest and verify hash; metadata alone cannot reconstruct lost model bytes",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/C-0.01/candidate.tflite",
+    "bytes": 14938916,
+    "sha256": "94824e60a7dddc34a2cd06fa8d6cd2d7e48403fdb64d64591f99b1582a106a5e",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/C-0.01/scores.npz",
+    "bytes": 8459767,
+    "sha256": "e51a85f701ba0ad142f9f1042dce7cf005dcfe7a5e3c7fb7a3ac3260f574c142",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/C-0.1/candidate.tflite",
+    "bytes": 14938916,
+    "sha256": "921f3b659ea2547b5b9569c0bd82fa93a41291986aa6e353a90ccddcd71f0819",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/C-0.1/scores.npz",
+    "bytes": 8459715,
+    "sha256": "97ca3c43434b0483e52347f271f5a883c271a294431bef198d7481455cf61bba",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/C-1/candidate.tflite",
+    "bytes": 14938916,
+    "sha256": "61c074f843fc84e00596627b153f9fd64d748db3b00643b32a911fc5da5f3a10",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/C-1/scores.npz",
+    "bytes": 8459637,
+    "sha256": "93d44ddd6582652e22ef62e9bdd4357b68fb08de3e0c404928cdabfa01df7806",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/features.npz",
+    "bytes": 92238650,
+    "sha256": "9da5fdf4d3d9e5b93bcd9587d037bc2eeafe7fa16f287a83e4a8aff9480e8fd6",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-01/training-weights.npy",
+    "bytes": 28088,
+    "sha256": "d6bd376e3e845da5ca736f4d5b210185fc4196fa20f0b2f7bd84d64b4f188e35",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/analysis/decisions.npz",
+    "bytes": 650,
+    "sha256": "4e51ae1e91f47ad3a06f9421af2623f88a14dfd6ee18300f738e37e54f9c7c5a",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/C-0.01/candidate.tflite",
+    "bytes": 14938916,
+    "sha256": "15a491243de20eed689c877c90a5b739f49a740cf09eeb20e88dfcdf0a610a06",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/C-0.01/scores.npz",
+    "bytes": 8458371,
+    "sha256": "5246bf482efd03716654233f0cbec851485fd8a353f29fa6fd0340e78b99bbd1",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/C-0.1/candidate.tflite",
+    "bytes": 14938916,
+    "sha256": "7e681f8aa4f8cdfe76d28e3207911200ff056c8df76787fd2e2872701f493b82",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/C-0.1/scores.npz",
+    "bytes": 8458327,
+    "sha256": "61829a8553a736fe8df6d5b6d1a189754effc879d1920dbf21aeb7f24c4296d8",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/C-1/candidate.tflite",
+    "bytes": 14938916,
+    "sha256": "55fffa0114fb7813a3b60aa9fb18e5814acd279c5ba7f7c724565d43a038fd02",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/C-1/scores.npz",
+    "bytes": 8458223,
+    "sha256": "2787e59d6b3878c8c9ec525466d4c45f4d5cb2829834bf50e3a8551a80da6933",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/features.npz",
+    "bytes": 92473113,
+    "sha256": "a8a5aadd0fc78603ad14d92dda93424f319b3afe19fa99c9f7ec7f53e2573f96",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_false_alarms_20261214/runs/run-02/training-weights.npy",
+    "bytes": 28088,
+    "sha256": "d6bd376e3e845da5ca736f4d5b210185fc4196fa20f0b2f7bd84d64b4f188e35",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact bytes from independent artifact backup (not confirmed); rerun locked code/inputs/environment to regenerate a replacement, without a byte-identity guarantee",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260425-0020.wav",
+    "bytes": 5760080,
+    "sha256": "cddd88bba56ca755f81d73121193c335adb0f3893cd2696ad141225ef234e5f4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260425-0023.wav",
+    "bytes": 5760080,
+    "sha256": "5872bb675bceab90bee1a08706cbb55edcd324f158e31f69d3060ff8947336ed",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260427-0020.wav",
+    "bytes": 5760080,
+    "sha256": "fdb5d23345dcd556c6f9562733d2be430f7d2188e5ae6c4afaf3888fe76f78ab",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260427-0023.wav",
+    "bytes": 5760080,
+    "sha256": "1701588b3b5dbf2880d6b9601fa46ad25b372119e1a197f3b5e32600b2b2e9bc",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260513-0020.wav",
+    "bytes": 5760080,
+    "sha256": "330e78cefc5363b72d2848dc7d567c12439697467478edc880aa005adbd4c83e",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260513-0023.wav",
+    "bytes": 5760080,
+    "sha256": "4ee132f9c973517002aa5ecc7c015f50adbc4d3a496d72e7d772340a53dead7a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260517-0020.wav",
+    "bytes": 5760080,
+    "sha256": "4ec0af406499af3e713f352fbd0043964392d891425f1df73e2d0656b5728f15",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260517-0023.wav",
+    "bytes": 5760080,
+    "sha256": "e5e67795dc4fb25fc735f7e166e1276c038bbbbc1c076dcce6879072d122e0d1",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260522-0020.wav",
+    "bytes": 5760080,
+    "sha256": "dd939effeb991451a9c479e1dd36eeadbc58705c5658a3956d35a7c854f5fd7f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260522-0023.wav",
+    "bytes": 5760080,
+    "sha256": "4f67c829c169d4969cb75fea42094e497519ebd5be44675c5bda1d8e049adbe4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260525-0019.wav",
+    "bytes": 5760080,
+    "sha256": "d192e678c8567d604d7eca110a419ee957f0a082478cb11f3e820dd8ff9c6bfe",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260525-0024.wav",
+    "bytes": 5760080,
+    "sha256": "dbff7afe98dbdb4468fa60edb53a44915716deff1f7c77fc223c819f099794ef",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260701-0008.wav",
+    "bytes": 5760080,
+    "sha256": "1258dae2cf724bb69522a7f496f6c432384043eccf4d14138a9d727c1d4e0dd4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260701-0019.wav",
+    "bytes": 5760080,
+    "sha256": "c845228799e6d35f6e6c718c0baa99e8ed91b21f55086546e270631b307b8880",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260702-0004.wav",
+    "bytes": 5760080,
+    "sha256": "7be1d913bc9f87992221211af35a67dd603a62f97f3c807bf7e2bf6a52611d33",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20260702-0031.wav",
+    "bytes": 5760080,
+    "sha256": "7617bf894c05ffdae4291379d671802381c1344c425ef3e1c4c0a9c249d5a15a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0001.wav",
+    "bytes": 5760080,
+    "sha256": "2ed166ab9c535129316228202af070fdc4d0a46100d1cdc57cea482d5c01109e",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0002.wav",
+    "bytes": 5760080,
+    "sha256": "65dba65264ac645772e1f514ef3a4683b0bf65b328e8a2059a680288d4d6fa59",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0003.wav",
+    "bytes": 5760080,
+    "sha256": "4df2b21b657a260a5c5723ebac5286598194c7882d2b19b252dee4e3f8296521",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0004.wav",
+    "bytes": 5760080,
+    "sha256": "ea0da74bc6b0e0845319c1cac9b6dcfb11baedb9927ea5f3749cb58bf63a69a8",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0005.wav",
+    "bytes": 5760080,
+    "sha256": "866a7b836fad864e30bee416ca2865cc5a28808f6fcaaecd5ef3020014edb0b4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0006.wav",
+    "bytes": 5760080,
+    "sha256": "d2d8edd14142c45158176cf37e99473ad5c0e0a07f3614c8213201f19977d1ab",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0007.wav",
+    "bytes": 5760080,
+    "sha256": "dc2ae994fa48b0fee786c4b7b05a86dbdbc7ec5899befc479d660c03e58fdfd4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0008.wav",
+    "bytes": 5760080,
+    "sha256": "226d34b6f4df15a7090d6578548eefdc552e725d7254f3de4627cd0dd9dca460",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0009.wav",
+    "bytes": 5760080,
+    "sha256": "66b45e124a6e941747da6d8a0ba35aee647f4e0923acaa0c323c69530a574a03",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0010.wav",
+    "bytes": 5760080,
+    "sha256": "a7906182bc66427c282e8e8b5683c0c29a55b7deb77ee6bce9f46888cc9e422f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0011.wav",
+    "bytes": 5760080,
+    "sha256": "c40e0b6d0de75ff957a1c356503666fd90b3bc264d6cabcf0aa4979ad73464df",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0001.wav",
+    "bytes": 5760080,
+    "sha256": "7825f82fff9f446dc759ec25c276f64fc9013053d8bb0539ed25e999618da125",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0002.wav",
+    "bytes": 5760080,
+    "sha256": "51c2b93c4bb80e02e339ba10125aec16201571a79968ce56031236f5445515fe",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0003.wav",
+    "bytes": 5760080,
+    "sha256": "12bf40e543331a13a6d5b018c5b32ebf8ddc50a506b66ea02846909b45a36bb8",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0004.wav",
+    "bytes": 5760080,
+    "sha256": "866012f6154901703993dc7f18c6a1bd56f6fa5acc8e821141c0a9e3609a1473",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0005.wav",
+    "bytes": 5760080,
+    "sha256": "c5facfee77f8d7285c90193f68e790f06d6aac3759e6c58cf5f24b69763e61a6",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0006.wav",
+    "bytes": 5760080,
+    "sha256": "95158de13d68da93652c47f9a314b173b05d956799e219d8befefd9b67f5c140",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0011.wav",
+    "bytes": 2867280,
+    "sha256": "076b0d6738331e93e514c350afcafedb0102376d0101469d41a8dfb6c7a6dc33",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0015.wav",
+    "bytes": 5365840,
+    "sha256": "bafe6d4d0423c7544f48af27a65f8e536d7912adae638756f3c7b4f1b5716fa2",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0020.wav",
+    "bytes": 1843280,
+    "sha256": "230ab340ee5cf3bef99d6d7d2a9d80c6dff93f0ec5e9dec19ed2d5fc44172416",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0025.wav",
+    "bytes": 2531408,
+    "sha256": "0110d789a3abafbf82e11782c1d96e983fe391166e062edbd2d475b8d89b3628",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0030.wav",
+    "bytes": 2834512,
+    "sha256": "f31c3df6e34222647365ae7a826b49f017e7b4190b95cf63e6aa86617440e601",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0035.wav",
+    "bytes": 5562448,
+    "sha256": "dc799f3516da1d15cd1022a92399ce1aba4d51565432269d1bfc96e37973ed70",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0039.wav",
+    "bytes": 3203152,
+    "sha256": "a8b9f854a4b097f17731164154324d07d72c8630b505297964159370dbfb7708",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0045.wav",
+    "bytes": 3186768,
+    "sha256": "a9f423e2fc8f76992b3d8f35969bcac1bca1d92848029af26bd1e0843c57be0f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0050.wav",
+    "bytes": 3088464,
+    "sha256": "313a736de539c680d23dd26157ac09dbb31bee63917ef003d66c912172204a0d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0001.wav",
+    "bytes": 5760080,
+    "sha256": "03e8d9eb16a678ae035319839d4d5cc0431111cfc63f81b485b064f8cf967eff",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0002.wav",
+    "bytes": 5760080,
+    "sha256": "a95e44971bbef7adca5bde19afafa3f7e3bbeec13455e2a473cca75c0ade3fcf",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0003.wav",
+    "bytes": 5760080,
+    "sha256": "6dcd610756535400862639dc840c45adeaa1969e07f14d5515b148bd223aaf6a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0004.wav",
+    "bytes": 5760080,
+    "sha256": "a9a326843e8878c0fc7f97223e67ed68bda99259347138db4823bb704275b320",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0005.wav",
+    "bytes": 5760080,
+    "sha256": "c25800f4de1d32800376ff7a9c2d957a14277e2350d5dd0eebb1d469a556f27d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0006.wav",
+    "bytes": 5760080,
+    "sha256": "112b1ffb73d9f25ca645c8d8127e40532441467bdf3462e15691308fb4688eb7",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0007.wav",
+    "bytes": 5760080,
+    "sha256": "e412b2d42b2e89e6ea7202ba50af66fd00f1bdd636e434eb529357181c1d427b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0008.wav",
+    "bytes": 5760080,
+    "sha256": "9fdf5dc05a47923bf4403ddf0805a11f26e65099a57ed10e25feb1044da056e0",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0009.wav",
+    "bytes": 5760080,
+    "sha256": "94e0d1ad39880d6e53695020a0a0ac709e209d2b21cdef48b2adb3206070ef47",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0010.wav",
+    "bytes": 5760080,
+    "sha256": "363c269db1a9d731e9c8005b1b93ae5154e4b344d991d34f47c29d0939c536e6",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0012.wav",
+    "bytes": 5760080,
+    "sha256": "cc0db3f72a1ba0dcbe403b66124a7b722b84922e1bc4a6ffd940d8d2e5d6217e",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D1_MATRICE300-0.wav",
+    "bytes": 5292080,
+    "sha256": "89a58bca9f7af220f5e3931b920c6d2a10afb37b0f3ecbf8de507ca71474face",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D1_MATRICE300-1.wav",
+    "bytes": 5292080,
+    "sha256": "580180e7898aa2de0a655b2561dd0a7422a0ae1b8b18df517f3a4001f397de1a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D1_MATRICE300-2.wav",
+    "bytes": 5292080,
+    "sha256": "4a990b4116bc3149ae8fc8d4b7eb7aec6ce34c39d08ae0c2a31b19d6aaf9689a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D2_MAVIC3-0.wav",
+    "bytes": 5292080,
+    "sha256": "890ec39b7b579032746ef934a41d22b897c4133c66361d3d9deaeb015865f4c9",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D2_MAVIC3-1.wav",
+    "bytes": 5292080,
+    "sha256": "f747daac646149292f21cdc83530609b168e81c3101c4d4891637fcbc3e90516",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D2_MAVIC3-2.wav",
+    "bytes": 5292080,
+    "sha256": "c6b085f5675a4a197b5d0f6139ccbb841381080fb103ac02e685e344c9efdbed",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D3_MavicAir2S-0.wav",
+    "bytes": 5292080,
+    "sha256": "58363203717860f1a7b606c6f3061c7f3d1f5c78a880b5cb71aa36f4e9cae897",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D3_MavicAir2S-1.wav",
+    "bytes": 5292080,
+    "sha256": "add18c8569c16e6ba28c66a6c7b1d0561ea7cea965763f6d114a92c8d74914cf",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_multicopter_v2_20261214/data/15190811/X4_D3_MavicAir2S-2.wav",
+    "bytes": 5292080,
+    "sha256": "e669a04be211ce3acc84dd812fa905c4a10db91357bbc32c36eb5e2596cd3f80",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-002.wav",
+    "bytes": 256080,
+    "sha256": "326a76b9f521ba46f702a26c060234597566ab5f489592ff5cae710ca84a0934",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-003.wav",
+    "bytes": 256080,
+    "sha256": "028110d8480891d4244d3fa9457e424ea1cc2300ea8265d1e086bb378cd8626c",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-004.wav",
+    "bytes": 640084,
+    "sha256": "28624e8f08f7c6a64da489173271d0388abea667122e134a7e710ec67a950cce",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-005.wav",
+    "bytes": 640084,
+    "sha256": "5197cb914cdaf70c43d214bdee65ece4c90986e58d93d9359d683f0a615b303b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-006.wav",
+    "bytes": 640084,
+    "sha256": "b2c9d8cdf891ca6bb1878acc9e8aadca38222225822ce330f2944ac46565a32d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-007.wav",
+    "bytes": 640084,
+    "sha256": "be790181413fbaa448011fc99fe08f66f07763b6a7e4d24bd37f15f26120b5b8",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-008.wav",
+    "bytes": 640084,
+    "sha256": "a11d1d2cd34d0d9c17bd31e808b149a1946f8bc966c1df46d744f4ad7bc8998b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-009.wav",
+    "bytes": 640084,
+    "sha256": "6ffb510a6daa6f6a806ed7a4b5f9baefb003d95d323f6394f7296ca9e9be7aff",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-010.wav",
+    "bytes": 640084,
+    "sha256": "e64e8e38622bb0388a311d02d88fd1604854166d8b83500a3b806fb3c2f1d98f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-011.wav",
+    "bytes": 640084,
+    "sha256": "d2e49c5a1aaafa70d37ec94d37beda6fb078d4918243ab40ce5e993ff5fffccc",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-012.wav",
+    "bytes": 640084,
+    "sha256": "5b092a7617cc2a7beac4737635b1bf75fa1464c729e65efd1cebab08c01e29d3",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-013.wav",
+    "bytes": 640084,
+    "sha256": "e22671a523a26dacfcef0b0587f32c96bc5806caa6161ee1c507ac12ba3be85b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-014.wav",
+    "bytes": 201416,
+    "sha256": "4cb7dc4f72d7331b7a488372fd7cff9c1178aaa060773bf6c0d5e46ce542d7ae",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-015.wav",
+    "bytes": 640084,
+    "sha256": "7fd6a956b1bbcc38ac20d5e0450a5c03d3d666a51190c61f5c734ae02e6f3957",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-016.wav",
+    "bytes": 640084,
+    "sha256": "f64587297c9b1c498aceab7e86488c15dc0db36489793ed3a1fddbc2d9d36118",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-017.wav",
+    "bytes": 640084,
+    "sha256": "cb8fb211c2708e69337672f600401ced2a71e9ae4d16d033941917e4674ed525",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-018.wav",
+    "bytes": 640084,
+    "sha256": "4b04483c51e5060019750a34e52a4296af33d842931f45920b4fdb7a53f5b879",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-019.wav",
+    "bytes": 640084,
+    "sha256": "1448eb8ed0a7d9219e87319d3f382c34da0b125ca10ee891ba75d34fbc433c2e",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-020.wav",
+    "bytes": 640084,
+    "sha256": "9c6ab7245e8f318546cb7a9ff759dbc0905d83be3ae51107617aff90ee17c26f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-021.wav",
+    "bytes": 640084,
+    "sha256": "c3cc0b324f05d7d7c26549ad115eb6a769608d86712eb9d0027ba6a7374ff8e8",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-022.wav",
+    "bytes": 640084,
+    "sha256": "57d054b09dc0becc80fc4203e7cf481e13508c8dffbd4ca03e4560dc3f7286f9",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-023.wav",
+    "bytes": 640084,
+    "sha256": "794264681ead9975bd5dc643f998f6772c438160190472d9c4b54a3c4b590e24",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-024.wav",
+    "bytes": 640084,
+    "sha256": "2cd249fae9dd4f11c2febcc83562444b89562d282bb8c2c87bc279d7c4a9fdd3",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-025.wav",
+    "bytes": 256080,
+    "sha256": "fbd9868d3c361396d61ded9b5a10d336c967fe3984dcdc26aca4b00eb6f150da",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-026.wav",
+    "bytes": 640084,
+    "sha256": "12fedc5ee56a0f1d871ed0974d5bd7873e7ac7255b63011ccb6559f5994f883e",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-027.wav",
+    "bytes": 640084,
+    "sha256": "3aaa30bfa77946d3767f30859c5d49cf3f4108389cf089f81aeb297c7cce0d07",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-028.wav",
+    "bytes": 640084,
+    "sha256": "c99b6801695ec036c69ba54211eaa8f2557fa5e99d98da4e5b60411f0a06c1a3",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-029.wav",
+    "bytes": 640084,
+    "sha256": "f1abb56afcd5cc4c4c646f43618e2022293e8a0b574c52f6d757b1a0450e5dbd",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-030.wav",
+    "bytes": 640084,
+    "sha256": "9a87d55b66b001978daecf46a7dde0d8ad04729dc0520acb35feafb2772dcd26",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-031.wav",
+    "bytes": 640084,
+    "sha256": "55c8a8f9f821bb47c0fdadbc616bf32d06cba7b33ce27ff185df4631bcc8f128",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-032.wav",
+    "bytes": 640084,
+    "sha256": "28063d1576a8aa710bed3b7e8f5de95a9eb4f6c6ed32c12397b7b0e787943b2e",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-033.wav",
+    "bytes": 640084,
+    "sha256": "a7f10302fcbdbeb3327909f16ba0c074d38881c6cd106eedaabe5d86bb1ce2f0",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-034.wav",
+    "bytes": 640084,
+    "sha256": "0be8d751db7d6925674b7e6d55d60dd2012a39c2039c480bda8d1b6f0da678c0",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-035.wav",
+    "bytes": 640084,
+    "sha256": "a9703085087f391dd4cdf6b84c837ce77670cc803bede2a0369686595bc4cd1c",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-036.wav",
+    "bytes": 256080,
+    "sha256": "d3f9c124e3b5168d6994a223c3c0e219df9109e42b8a72f2df3c46d640f5c0a3",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-037.wav",
+    "bytes": 640084,
+    "sha256": "eda64e1768982e88550d079207eb9142e7792f5606252190be6d115afa5d0080",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-038.wav",
+    "bytes": 640084,
+    "sha256": "fa2ff7d40ef4761f0843e0662819ef48a4d3d8a1399f26baa2ea7e29cb2bc8b3",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-039.wav",
+    "bytes": 640084,
+    "sha256": "021598d8dcab826a66234b429a3b870df887d43c9b815d19937e3eb6e7122343",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-040.wav",
+    "bytes": 640084,
+    "sha256": "f513ce01092859e3ca165fa557e640d362f307e7a7a286e195e621c744a77ce9",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-041.wav",
+    "bytes": 640084,
+    "sha256": "a2c2319e572981f8c05db6ba7ff1af58c47ad8dc8e5495960205398d65adf9aa",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-042.wav",
+    "bytes": 640084,
+    "sha256": "5b896e0a8b6cf83170b228925b57e8003577e68f136dfd45c13e05773d44ce31",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-043.wav",
+    "bytes": 640084,
+    "sha256": "51f7110fc2e01f60b9a31f9bc09e1486fa2694186f5ebcf25925ea3fc5cc3b09",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-044.wav",
+    "bytes": 640084,
+    "sha256": "f2a610ff0a9f77f7b9c796304d3ec418548e988e25bfb51b8226b0d6f0d628f7",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-045.wav",
+    "bytes": 640084,
+    "sha256": "577ff2b2930cb2cc9615f9c2a7d5a425b7cb22f9b06ecf7b5a6900045f142d1b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-046.wav",
+    "bytes": 640084,
+    "sha256": "2a140fe3c73c826d3a1c551947a933f681c4b413e748896f139c52cf23ffc1fd",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-047.wav",
+    "bytes": 256080,
+    "sha256": "bc0962f8d23fc20928b9ee363ba371b9ae1bc3bf5dd98a920419f02fc680d6cc",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-048.wav",
+    "bytes": 640084,
+    "sha256": "379f697750b946efb25e43e565af57b2f3fa34d86122139455d71851cb8447da",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-049.wav",
+    "bytes": 640084,
+    "sha256": "c0bdbca2e2a79f43c4e8f6ffee82362f87a38bb8340384c7987f74b2761d73f9",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-050.wav",
+    "bytes": 640084,
+    "sha256": "5123c34723c46401629ffa6392ac3426b529c3ce164470e50afa00845b8f61bf",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-051.wav",
+    "bytes": 640084,
+    "sha256": "25895221bbb8d6331043a77d75804dab32b83774c04478ee0e2893830de8bb56",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-052.wav",
+    "bytes": 640084,
+    "sha256": "3732abe248db53a342b1432e0fb33859da03499729bd86b1af53485397252f56",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-053.wav",
+    "bytes": 640084,
+    "sha256": "64209da43e538638ffd5dea37d5786fcf41a530beae4b4474a0fe2800bc0e4f4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-054.wav",
+    "bytes": 640084,
+    "sha256": "d6eb2e308bd652a0535d29b6fff9dff0055257cb56470f36586a0e8a09d551fb",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-055.wav",
+    "bytes": 640084,
+    "sha256": "866dca6a86406f5b2b9d64ca5cf0cab5d3dba29ed34a0efe317753f9e38c3dc7",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-056.wav",
+    "bytes": 640084,
+    "sha256": "a4a64b9dc444203a884d3968b82f3a3ab9db953d24848aefbb90e30d6e4f1353",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-057.wav",
+    "bytes": 640084,
+    "sha256": "9956f7db08d49f9c8f61fa507f4004ca72e34557cbe19d03b6fbf45043acb9b0",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-058.wav",
+    "bytes": 256080,
+    "sha256": "0867768805f9d1738e80743aa0d1029a225a0d1b6437b0202a7db528fbd0ee6c",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-059.wav",
+    "bytes": 640084,
+    "sha256": "06c6aee37e202ecf5cc5c36559e4a33089c67ea25c0936c708998ecef71eb520",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-060.wav",
+    "bytes": 640084,
+    "sha256": "5b5384aea19604bfc746f68e07b72a2baa7106282ee630a0a762a3a1a14c71bc",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-061.wav",
+    "bytes": 640084,
+    "sha256": "c8c5de57c43c5a7acca62d79a815a63f86cb5a45306cde176224c282ad894595",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-062.wav",
+    "bytes": 640084,
+    "sha256": "399670050cc0322b26a82e655986872ca47d17707549bc343221007b86d15ee3",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-063.wav",
+    "bytes": 640084,
+    "sha256": "efa9425d24e16cefe7e9fc20a5720f00abcebd0d427ddd0b616a5793e5a43d8f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-064.wav",
+    "bytes": 640084,
+    "sha256": "3c11a58916388ecd8b87dac1fde1947022123c0f3d6c33a365c3fc0a9d27d73b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-065.wav",
+    "bytes": 640084,
+    "sha256": "d1b6f93cd91e2e27ecbf666e21e642b7d99abc938c27170835f802cd03ae1b59",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-066.wav",
+    "bytes": 640084,
+    "sha256": "2219c71040995c425218248cbbe05bf2f6f32f9f74aeb35b4bc14e65339c05e7",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-067.wav",
+    "bytes": 640084,
+    "sha256": "e95c8e8c31bf487f0cced3a87d1e433d7ecafa915b56a9ed707d37d04b035e76",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-068.wav",
+    "bytes": 640084,
+    "sha256": "8d0d134bf13449b38d79db13109fe4a70b94313d67cd4b2816c0c8c96b312318",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-069.wav",
+    "bytes": 256080,
+    "sha256": "bd1123327e69897a695bfba3fe581a605283139f79f7d60ce745821ad1492555",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-070.wav",
+    "bytes": 640084,
+    "sha256": "4828b39b0d928ab43e672fcb75cc645811ca557cab66a8d975ccf715d4c7db72",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-071.wav",
+    "bytes": 640084,
+    "sha256": "abff2b987f41345b32a845976979c7374f6c5f01bdf040766df0bf3c80186bd7",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-072.wav",
+    "bytes": 640084,
+    "sha256": "12b4421ccea5a93c31cb15b84744e6fa3b3d2d00066d5ee35c358981bd343601",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-073.wav",
+    "bytes": 640084,
+    "sha256": "87e29db303d4dde480ddee903c10def0caed19410825065c72bfe5a137b02ce9",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-074.wav",
+    "bytes": 640084,
+    "sha256": "96510d8ceaf032a5f40d440a4456f4bb777ba017c821e554dcc1f007d9906e09",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-075.wav",
+    "bytes": 640084,
+    "sha256": "8d69e6bab77f3f07ea6a1f901fca63c73c9fc638478fcb54c6f39862c5313d0b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-076.wav",
+    "bytes": 640084,
+    "sha256": "b9438c3ebe69effd014f3cb6a013c540edcb43233281fb8ef8d0f6f9733098cf",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-077.wav",
+    "bytes": 640084,
+    "sha256": "88c66ad51abca2b8bd5940d49159ed583471473b7fa12c117f8200389524e7b9",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-078.wav",
+    "bytes": 640084,
+    "sha256": "fc2542db6c3e479abd1c3d6d29a097c90d7334d26a02520a4955d9a4129ec368",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-079.wav",
+    "bytes": 640084,
+    "sha256": "3937b1a373a9cc4b7de4c353d4d08bb9e32308c13426e4d7a0dcdb3a2a379982",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-080.wav",
+    "bytes": 256080,
+    "sha256": "876f90ed7084c0053da5f2e0e71170e8003dc5e1868d1b4adbcf5eca44e6931d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-081.wav",
+    "bytes": 640084,
+    "sha256": "ab09e44b3640735eb85281598fe3f68412c5e503f57305b78671414d93a9c0be",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-082.wav",
+    "bytes": 640084,
+    "sha256": "1c86c1b0373a3533ce995e6293497b55622385df54a702732f2737b5fd916283",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-083.wav",
+    "bytes": 640084,
+    "sha256": "ec35ae4066024967ec86ae25d5f09d04e946bec4dc5aa74fda1e693e394326bd",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-084.wav",
+    "bytes": 640084,
+    "sha256": "26da1f1af28112f9b211c285132dffd58c355797aeec751289e630bdfe6e396d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-085.wav",
+    "bytes": 640084,
+    "sha256": "1aab7c639f4292f252f622230d73ade5169d041e525237d8761829fa53e6c7d2",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-086.wav",
+    "bytes": 640084,
+    "sha256": "5140dd29f0de22a67dee8c498d684505ddd458c6fdaf16d1518368d02a759219",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-087.wav",
+    "bytes": 640084,
+    "sha256": "980af232acb1759a65154e572302884e9e32fc011441b2d07209f5cfe8288755",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-088.wav",
+    "bytes": 640084,
+    "sha256": "0c3039d8489b9925c67be971e098affca55fb9bae58241177b2cf6cbefa3be87",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-089.wav",
+    "bytes": 640084,
+    "sha256": "378d2341935a0f2e63aa8f46d6777ada37666c9d8afb97ff556cc2fa0ed5e96f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-090.wav",
+    "bytes": 640084,
+    "sha256": "7caa343ca9b3e3b11ab82b058d259295b89035300398ab433c65cd1b79abacf0",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-091.wav",
+    "bytes": 256080,
+    "sha256": "2f18ae2a4de6775b6d06e74a7c7f3de6f32e125113c965d41a09dfd3d80bd299",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-092.wav",
+    "bytes": 640084,
+    "sha256": "82ce7d7c694347adfd3e599c357a2b921e4117744113e28d7682ddfba3d138dd",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-093.wav",
+    "bytes": 640084,
+    "sha256": "69c151c42eebc6d7ddcbfac589d693a51a8f3fe6185a0766a6d7ea635e9e058f",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-094.wav",
+    "bytes": 640084,
+    "sha256": "df65e6c78e713f881851801d3b6feb194211175bc9010ca81f5a6ce2459947c1",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-095.wav",
+    "bytes": 640084,
+    "sha256": "13c663bf6927cad2f1476b269487123a06c02cfc7d312327cfa5304a82fbec1b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-096.wav",
+    "bytes": 640084,
+    "sha256": "fad8b40731c9a1c313421955d067ee918d4c4cb1f690273bbe5091e6366d4bba",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-097.wav",
+    "bytes": 640084,
+    "sha256": "4cc57f4b9a7f10c81aa77c3339d470c21c5f78ea92b65bde7bec32b06abdd718",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-098.wav",
+    "bytes": 640084,
+    "sha256": "dae42d528c56a8b48f8b818e75914880c4071482c569b87a747257eb3981ff8d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/dads-negative-099.wav",
+    "bytes": 640084,
+    "sha256": "ed5bc51d1dec76834b08ff6e6514a25267d1ddbcb9d375d173ce1b68d5b9b53a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-290321-T004-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "a993e34749fe3299d5ec4724e4630ef1b6840e69deb74e56ac1e9bb2470e9948",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-290321-T005-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "d1402a75cbd03a7a3be6555c8d314250f7677841644a50ccab5aa080b5b13b94",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-290321-T006-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "4283dfdf0ffe8fcbf77682d6c487e94a8cacf187ffb18034b8e1e7ecfd32edba",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-290321-T007-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "1c0a10ad22bd06cba0de0837734ce4ebcc8e4ed75db2679b3342ba384409f174",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-290321-T008-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "4346e07a8f390be6850a77fcbcc8e839edcbf2d24d12f9dd9f00146bb01997b4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T003-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "3bec556b84dc8fe9a9bce80c85044a44b6b17b21ec7182b20ee1ec0d8234a063",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T004-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "3999d11a467628fd649062d4e5aa75c375d0097212dc7e94bef2f818965fb13b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T006-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "762eb47675c5933e3d7a25e974c3bbf3824b6ae8b8cc6534687f79b654cf9670",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T007-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "c67f86684e47c5aad2ca3dad9a7d51c04541975425e4bc7e5fe7c1d3f1fca6e0",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T008-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "ca9e7312770e72cbc33383a1d961c9da78b7a067e9d6bd10b4413e870f8d3f30",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T009-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "45fb528ea26556edc3df03d23de4c76236fcbc55cff0088ff6a7dd125cef4419",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T010-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "4f61686409db09dc8c0c9a14ecf126f9ba4aceb9352f57519058b08353081680",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T011-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "80996052bd7e802d1c516ec58322c8e4cfc18e21f878b25aaf0d7714e8e8c2bb",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T012-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "43646599c64dca2225223a7eff0199ba888aacac75ae5d26ba4b034eac1757eb",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T013-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "5c85d92762fcbc881d1d92229dc387a72b02faaeac5df9127ba6ada97c2130a8",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T014-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "832d9009f29c0b86afe6530797e791cc878228e37f8a1393f96bc5ec512d24e7",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T015-PRO4.wav",
+    "bytes": 15360136,
+    "sha256": "bd0fd121b0a2647a660469a759a002c5639b6417e67e57c60d86f4284b647084",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T016-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "0f519a6389375a637d6b0445c60037283b29061407e4ff1b32213da9975634ad",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T017-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "c4a1e6759676c133e6ad0f03aeea94aac243ee54dbd7096faa54f6f7c7782e3d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T018-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "c646520ceb7fe645472534b533e6733a265e0ec00cb342d48401461918598bfe",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T019-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "50210da4f029c0ec74a9acfa581380deeef251055e2ce4243e8511a19bff3e36",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T020-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "c07f85345fbad0d3b249ccebd8697412516e4d48538c1289df11899c77fee80d",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T021-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "d8ceddd1403883d97a04d392f4f57e4d4b96ca9e8e826eb2c48c68f48c7fff98",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T022-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "20e5ed32793f098cba0802e96ea99d0b612d73143794ac5fae2d4794bd40ca1b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T023-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "e51caf0fb2caf8e2809f0ddd9bc3042f46715a6f69a44d03443ba2056f76c9c2",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T024-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "fa3b206050a146ef56004f0518fb2875f871c885877e294022628e95c12f4a09",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T025-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "723876a76446160cae5a1ec5f0377676770589dd01b5dac5fb8b790333515f57",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T026-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "e65b96cbea6e3a83506cd30e460edc77e3daf94dcf7973a11eac0b8fafef1bef",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T027-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "907ee82222e5e725ca27b0512bd00096c1ef0e45e044c4552e8799bcedf98db7",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T029-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "e0cf4ad98a9e970ebc34e1ad10d5f9be6032a14054c55bc5b2e1f2943a541adc",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T030-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "d6fdf88985cdf17ef71ad7279e9186df3717113ba4b1b0de10811b493b7421eb",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T032-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "d75b5e77bcd8ecc8bf6e026d53e1ef6fee38f51928edd04e1517b6d2c883ca9c",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T033-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "5329072f56cd4252d6037b1d8ff3d31a25d595190b075f2d0a909ae5ef5db77a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/ddl-310321-T034-MINI.wav",
+    "bytes": 15360136,
+    "sha256": "1b74578413d187c994353168d39379b81268fdbca7ac5d977ad13aa9a1681269",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/source-only-01.wav",
+    "bytes": 1920080,
+    "sha256": "09a8ea1cb5f21622cba99b2481418eebb76277f455083b373acb8deb617be49a",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/source-only-03.wav",
+    "bytes": 15360136,
+    "sha256": "ee8bc46f1693b959e3150fdd142b067935b67e7fce0aab69aab37129696e38b8",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/drone_only_v3/data/audio/source-only-05.wav",
+    "bytes": 15360136,
+    "sha256": "a2b2da6cda5fb65f2944a047b9ce8cc11e0ac1a948d00da04535ae558035a3b4",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/2-141681-A-36.wav",
+    "bytes": 441044,
+    "sha256": "026fec8e7c4352de859263c9ddd2e1550b43c88508c34df8fb5b36ece4f11c1c",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/3-118657-A-41.wav",
+    "bytes": 441044,
+    "sha256": "e3ea73b1d6c8390853acf5e390eae7d90b314d749c03cdab3a4560d924687aba",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/3-165856-A-41.wav",
+    "bytes": 441044,
+    "sha256": "4382daa9057a7ccd87814f783f8cc72260a243e989cab1680977711cc2117d6b",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/4-193480-A-40.wav",
+    "bytes": 441044,
+    "sha256": "1cf1759e082bf6f1ff9387cefa9cd7050f05154ed8c5e0dc490f43ee9a6dc1b5",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/4-194680-A-36.wav",
+    "bytes": 441044,
+    "sha256": "7cfaaaa5fd15d746f66a0131d44cbdd6b0f0ddb3690da99b6f8857ea3f69b2b5",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/5-170338-A-41.wav",
+    "bytes": 441044,
+    "sha256": "db6e46d327b67ba496c758b58e18dcbef90ab832ed84596985ff84ad5bce8538",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/5-188365-A-36.wav",
+    "bytes": 441044,
+    "sha256": "b18b10fd9ceb79b47445240e36b77651334a69fee351b9a47896f6cd0fd97ab8",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/5-205898-A-40.wav",
+    "bytes": 441044,
+    "sha256": "8d688e82f3ff6f075be0479c57c8a5cdffa09c2ed46dd3950f3682208b94dd21",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/non_music_expansion_20261213/audio/tut2016-a029.wav",
+    "bytes": 47854124,
+    "sha256": "6e308cd9e5fc17144938512882ecda371cd3c15a7d52fc005df76ec53a14e406",
+    "purpose": "Exact admitted source audio",
+    "recovery": "Restore exact bytes using source manifest/provenance and verify hash",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  },
+  {
+    "path": "research/yamnet_extended/models/yamnet_extended_fp32.tflite",
+    "bytes": 14938916,
+    "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "purpose": "Exact model or reproducible inference/training evidence",
+    "recovery": "Restore exact reference/baseline model bytes identified by the parent manifest and verify hash; metadata alone cannot reconstruct lost model bytes",
+    "backup_status": "Independent backup not confirmed; only local copy verified",
+    "git_included": false
+  }
+]

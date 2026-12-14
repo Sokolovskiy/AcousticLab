@@ -1,0 +1,92 @@
+{
+  "discrepancies": 111,
+  "by_split": {
+    "train": 102,
+    "validation": 9
+  },
+  "examples": [
+    {
+      "recording_id": "human:esc50:118657",
+      "split": "train",
+      "index": 7,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:118657",
+      "split": "train",
+      "index": 8,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:165856",
+      "split": "train",
+      "index": 7,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:165856",
+      "split": "train",
+      "index": 8,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:170338",
+      "split": "train",
+      "index": 7,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:170338",
+      "split": "train",
+      "index": 8,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:193480",
+      "split": "train",
+      "index": 7,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:193480",
+      "split": "train",
+      "index": 8,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:205898",
+      "split": "train",
+      "index": 7,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    },
+    {
+      "recording_id": "human:esc50:205898",
+      "split": "train",
+      "index": 8,
+      "rate": 44100,
+      "old_samples": 42997,
+      "production_samples": 42998
+    }
+  ],
+  "old_run": "run-01",
+  "canonical_run": "run-02",
+  "selection_uses_only_canonical_run": true
+}

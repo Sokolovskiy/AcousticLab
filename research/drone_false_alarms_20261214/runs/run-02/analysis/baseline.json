@@ -1,0 +1,29 @@
+{
+  "windows": 2634,
+  "positive_windows": 531,
+  "negative_windows": 2103,
+  "tp": 100,
+  "fp": 47,
+  "fn": 431,
+  "tn": 2056,
+  "window_precision": 0.6802721088435374,
+  "window_recall": 0.18832391713747645,
+  "positive_negative_window_fraction": 0.02234902520209225,
+  "positive_positive_window_fraction": 0.18832391713747645,
+  "false_events": 33,
+  "negative_seconds": 1102.800000000001,
+  "fa_per_hour": 107.72578890097923,
+  "positive_events": 9,
+  "detected_events": 6,
+  "missed_events": 3,
+  "event_recall": 0.6666666666666666,
+  "median_latency_seconds": 1.4750113378684808,
+  "event_latency": {
+    "flip-rec-20260701-0008::0": 0.975,
+    "flip-rec-20260702-0004::0": 26.475,
+    "flip-rec-20260702-0031::0": 14.475,
+    "X4_D3_MavicAir2S-0::0": 1.4750113378684808,
+    "X4_D3_MavicAir2S-1::0": 1.4750113378684808,
+    "X4_D3_MavicAir2S-2::0": 0.9750113378684807
+  }
+}

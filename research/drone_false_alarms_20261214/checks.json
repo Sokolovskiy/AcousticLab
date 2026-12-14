@@ -1,0 +1,20 @@
+{
+  "pytest": {
+    "tests": 199,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "pytest_warnings": 66,
+  "pip_check": "passed",
+  "metric_reproduction": {
+    "baseline_exact": true,
+    "sweep_rows": 3200,
+    "families_and_paired_bootstrap_exact": true,
+    "passed": true
+  },
+  "initial_git_diff_check": "passed",
+  "final_staged_diff_check": "passed",
+  "dependency_lock_line_endings_normalized": true,
+  "plot_visual_review": "passed"
+}
