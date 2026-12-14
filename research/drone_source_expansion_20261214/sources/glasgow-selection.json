@@ -1,0 +1,12 @@
+{
+  "source_url": "https://researchdata.gla.ac.uk/1348/",
+  "license": "CC-BY-4.0",
+  "archive_url": "https://researchdata.gla.ac.uk/1348/1/ACSAC_2022_Drone_Authentication.7z",
+  "expected_archive_bytes": 1372133976,
+  "member_suffix": "noise/_uav_2022noise_n_noise_1m_.WAV",
+  "expected_original_sha256": "a5058fbe1f6dd37093dae4604ad209204e1c4f02261de1bef235be399dd7f62a",
+  "selection": "First 300 continuous seconds of the single real-room-noise session; no augmentation, no score filtering",
+  "group_id": "glasgow1348:single-room-noise-session-2022",
+  "label": 0,
+  "paper_evidence": "ACSAC 2022 paper section 3: separately recorded real indoor room noise, used as non-drone impostor class"
+}

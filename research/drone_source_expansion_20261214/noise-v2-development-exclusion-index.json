@@ -1,0 +1,1616 @@
+{
+  "records": {
+    "research/drone_only_v3/data/audio/ddl-290321-T004-MINI.wav": {
+      "sha256": "a993e34749fe3299d5ec4724e4630ef1b6840e69deb74e56ac1e9bb2470e9948",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a709856f436232a282037fe2d0ee2cd918ff5e43279c3b778560cc293370f4c0"
+    },
+    "research/drone_only_v3/data/audio/ddl-290321-T005-MINI.wav": {
+      "sha256": "d1402a75cbd03a7a3be6555c8d314250f7677841644a50ccab5aa080b5b13b94",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ae7941a2ef0ef58e6f8a6934fd131823bab3a3b0551973127b6d8664d4b9a16c"
+    },
+    "research/drone_only_v3/data/audio/ddl-290321-T006-MINI.wav": {
+      "sha256": "4283dfdf0ffe8fcbf77682d6c487e94a8cacf187ffb18034b8e1e7ecfd32edba",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "4addf7bc21c90684a2bfe863738744071888532c12d6d6e8f384ce7f237f4e38"
+    },
+    "research/drone_only_v3/data/audio/ddl-290321-T007-MINI.wav": {
+      "sha256": "1c0a10ad22bd06cba0de0837734ce4ebcc8e4ed75db2679b3342ba384409f174",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "62c178aac3b725ec1adae1c48c9ba91cd0e66fa490f8f3bffc5b90280ac6c5da"
+    },
+    "research/drone_only_v3/data/audio/ddl-290321-T008-MINI.wav": {
+      "sha256": "4346e07a8f390be6850a77fcbcc8e839edcbf2d24d12f9dd9f00146bb01997b4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "bdd5ed516913bf9701d449f75634c1e2e64d731655c88effe54ddd92c3c55d7f"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T003-PRO4.wav": {
+      "sha256": "3bec556b84dc8fe9a9bce80c85044a44b6b17b21ec7182b20ee1ec0d8234a063",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "81b01874902b06c5b378fc1ff5425b05d34c9c5abc32861b8bd5de6cae0f4314"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T004-PRO4.wav": {
+      "sha256": "3999d11a467628fd649062d4e5aa75c375d0097212dc7e94bef2f818965fb13b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "8395d0908a94284767929d9010b3d528da7fb96bf15ba8919b38b6c87fb04700"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T006-PRO4.wav": {
+      "sha256": "762eb47675c5933e3d7a25e974c3bbf3824b6ae8b8cc6534687f79b654cf9670",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "c09368cc84a0aaf701a4c1d6cc10133d58bc36f95fabeb5ff7fedbfb3282190d"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T007-PRO4.wav": {
+      "sha256": "c67f86684e47c5aad2ca3dad9a7d51c04541975425e4bc7e5fe7c1d3f1fca6e0",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3bcbd8709084c00a17750d3f1e66da2c8eacb9c09094b32b4f0835c3160f22dd"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T008-PRO4.wav": {
+      "sha256": "ca9e7312770e72cbc33383a1d961c9da78b7a067e9d6bd10b4413e870f8d3f30",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "18a8fe6fcd0c255b7791bf36a438a485d458b61771658454d7696d4a619a6827"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T009-PRO4.wav": {
+      "sha256": "45fb528ea26556edc3df03d23de4c76236fcbc55cff0088ff6a7dd125cef4419",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "96f54de8ebe5efa4a6d4801072ef1672455437ed0c784665afc751132ae01388"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T010-PRO4.wav": {
+      "sha256": "4f61686409db09dc8c0c9a14ecf126f9ba4aceb9352f57519058b08353081680",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "c1c418366810dbbbff36ad6ff035f6b49c5793acd7c0f73bc84a6334df5372c1"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T011-PRO4.wav": {
+      "sha256": "80996052bd7e802d1c516ec58322c8e4cfc18e21f878b25aaf0d7714e8e8c2bb",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ff751aca6746555d9982ca7637b3ffefdcac603a8c4e223d181553b5e6ed208b"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T012-PRO4.wav": {
+      "sha256": "43646599c64dca2225223a7eff0199ba888aacac75ae5d26ba4b034eac1757eb",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b0c0b32d8c1ac38744c3d0a03c9c318ecf69cdacf382345eae5671f41cae2bae"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T013-PRO4.wav": {
+      "sha256": "5c85d92762fcbc881d1d92229dc387a72b02faaeac5df9127ba6ada97c2130a8",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e4a75b09ac51c02ad73d60470b6310b3ec7bb9214735512e318314728af44523"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T014-PRO4.wav": {
+      "sha256": "832d9009f29c0b86afe6530797e791cc878228e37f8a1393f96bc5ec512d24e7",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "90b03b3eded4db7c8f1f1936896721f57bdad05b54cb38310c1eb7d8b520ef28"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T015-PRO4.wav": {
+      "sha256": "bd0fd121b0a2647a660469a759a002c5639b6417e67e57c60d86f4284b647084",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "515f1ab4395d612deb141a58f78e663c340914591423971548acd08499d0de7c"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T016-MINI.wav": {
+      "sha256": "0f519a6389375a637d6b0445c60037283b29061407e4ff1b32213da9975634ad",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3fafb16be7bebd04f853600736614b1a1830fe2ce4da22b70554372324e5b159"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T017-MINI.wav": {
+      "sha256": "c4a1e6759676c133e6ad0f03aeea94aac243ee54dbd7096faa54f6f7c7782e3d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "2a1357df0021465a260d3d396ba06470641fbb3896575e5a21c4b145e3662e74"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T018-MINI.wav": {
+      "sha256": "c646520ceb7fe645472534b533e6733a265e0ec00cb342d48401461918598bfe",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "7c191c109a165a90ba3bef1e9c35a8191ffd729bc9debe256b4cf69174dbdbe4"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T019-MINI.wav": {
+      "sha256": "50210da4f029c0ec74a9acfa581380deeef251055e2ce4243e8511a19bff3e36",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b4eea457e8f8b1844997e904fbd4fe5addb3e975759d13a833385d15e61b9dce"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T020-MINI.wav": {
+      "sha256": "c07f85345fbad0d3b249ccebd8697412516e4d48538c1289df11899c77fee80d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "094111c2b2aca060b920c2193b7b72aad40428cf7dec18fec67ba7e65fc434d7"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T021-MINI.wav": {
+      "sha256": "d8ceddd1403883d97a04d392f4f57e4d4b96ca9e8e826eb2c48c68f48c7fff98",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "2fdc88d32222e1398cf67278083da31dcff1bbc27463c31f0c1d7987c7041d73"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T022-MINI.wav": {
+      "sha256": "20e5ed32793f098cba0802e96ea99d0b612d73143794ac5fae2d4794bd40ca1b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "426e027d57e1cbae04478fb8231820d1cc97d1b9bfc3644cca8f55b550b34eb3"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T023-MINI.wav": {
+      "sha256": "e51caf0fb2caf8e2809f0ddd9bc3042f46715a6f69a44d03443ba2056f76c9c2",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "2dd9a1e2b2bb0ecb62d30c32fd7c8126fd0c424e5f4694fd05c6770ea0051dd4"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T024-MINI.wav": {
+      "sha256": "fa3b206050a146ef56004f0518fb2875f871c885877e294022628e95c12f4a09",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6b7ed4e433f218c20cdfaf81328d7c34d5f49a1acb43db92a2b5c1fd7f724763"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T025-MINI.wav": {
+      "sha256": "723876a76446160cae5a1ec5f0377676770589dd01b5dac5fb8b790333515f57",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "c03f446540993cdc3ce0e7f015cf1c44aa05d8a388a8eaa7c4d8a00b104ee594"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T026-MINI.wav": {
+      "sha256": "e65b96cbea6e3a83506cd30e460edc77e3daf94dcf7973a11eac0b8fafef1bef",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "fc6fceac8697728dce4c9731b766021c0b397d9049c468d44140a0b35bd3515a"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T027-MINI.wav": {
+      "sha256": "907ee82222e5e725ca27b0512bd00096c1ef0e45e044c4552e8799bcedf98db7",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f0df47266722e7cc5c8b4c3c795ac019d349963e1a7387a3897cf1bc6f5585ac"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T029-MINI.wav": {
+      "sha256": "e0cf4ad98a9e970ebc34e1ad10d5f9be6032a14054c55bc5b2e1f2943a541adc",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f8f0937fc9922fafb35d813f2a5cdb936001321e73e188e329cd6fc0134acd3b"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T030-MINI.wav": {
+      "sha256": "d6fdf88985cdf17ef71ad7279e9186df3717113ba4b1b0de10811b493b7421eb",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b1e9877db3fe02d31205f4d175ddade585c3b1141c0a7a593d8aca1391c66653"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T032-MINI.wav": {
+      "sha256": "d75b5e77bcd8ecc8bf6e026d53e1ef6fee38f51928edd04e1517b6d2c883ca9c",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6d2ffa24d161ffb3ed456aa1817a985965f6a2da2c6b7b4052d416858e0e2dc7"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T033-MINI.wav": {
+      "sha256": "5329072f56cd4252d6037b1d8ff3d31a25d595190b075f2d0a909ae5ef5db77a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6974158cb4be72b3dc2b9d2a29fcf1c783bf8e7047654c1ddf78b249a2101e6e"
+    },
+    "research/drone_only_v3/data/audio/ddl-310321-T034-MINI.wav": {
+      "sha256": "1b74578413d187c994353168d39379b81268fdbca7ac5d977ad13aa9a1681269",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "4e60259a123acbd0b2a7997c3230ecb1cbe23369aaa7b1bdfc3c7053909634bd"
+    },
+    "research/drone_only_v3/data/audio/source-only-01.wav": {
+      "sha256": "09a8ea1cb5f21622cba99b2481418eebb76277f455083b373acb8deb617be49a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ba2a520e7295f3a13e3d3d8ff62dc81547b8b3aa8205e506d8887b800d3b225d"
+    },
+    "research/drone_only_v3/data/audio/source-only-03.wav": {
+      "sha256": "ee8bc46f1693b959e3150fdd142b067935b67e7fce0aab69aab37129696e38b8",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "fdc828bd7174bec3e764e543efdd9f61c2c8bed43119c56355422b35dc39d734"
+    },
+    "research/drone_only_v3/data/audio/source-only-05.wav": {
+      "sha256": "a2b2da6cda5fb65f2944a047b9ce8cc11e0ac1a948d00da04535ae558035a3b4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "bed925917a1413aa8dc0b77edaf801af2aa61a28cee93a032131e6a57845a81d"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-002.wav": {
+      "sha256": "326a76b9f521ba46f702a26c060234597566ab5f489592ff5cae710ca84a0934",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "7b5d7c648460854c4e9e9f6a3b3c52a9ea1ce5dba38f79e91a1d157d7cf4115f"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-003.wav": {
+      "sha256": "028110d8480891d4244d3fa9457e424ea1cc2300ea8265d1e086bb378cd8626c",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "405f4dc9f27f4c42046199a38cad035391d7d7c603060f2cd874579c049b4611"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-004.wav": {
+      "sha256": "28624e8f08f7c6a64da489173271d0388abea667122e134a7e710ec67a950cce",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "9f56dd82d48819ce1c0a30de3dcb9be6d153b1f6bf7cbcd0c85005495893974c"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-005.wav": {
+      "sha256": "5197cb914cdaf70c43d214bdee65ece4c90986e58d93d9359d683f0a615b303b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "82ba659f53ef5e0d528723c2c8adc68ab809a19b1baffdf8a0c6120fa50532a4"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-006.wav": {
+      "sha256": "b2c9d8cdf891ca6bb1878acc9e8aadca38222225822ce330f2944ac46565a32d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "48e503044f920088a3e114f696c85f6e3a4a435e8eb93a98bc8dbdf8486457ee"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-007.wav": {
+      "sha256": "be790181413fbaa448011fc99fe08f66f07763b6a7e4d24bd37f15f26120b5b8",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "4681d5c5426605be452fb2004fdeb6286151bfb12105e815c56fb5b705efe778"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-008.wav": {
+      "sha256": "a11d1d2cd34d0d9c17bd31e808b149a1946f8bc966c1df46d744f4ad7bc8998b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "63915ab8246a7ed6102ae7042eed7fba7b538376e1e1c3fb835bb9f191d82edc"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-009.wav": {
+      "sha256": "6ffb510a6daa6f6a806ed7a4b5f9baefb003d95d323f6394f7296ca9e9be7aff",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "81161a1c6b677bfc77829619a2d92e1a0cefca2e52240319119834d0d3794dba"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-010.wav": {
+      "sha256": "e64e8e38622bb0388a311d02d88fd1604854166d8b83500a3b806fb3c2f1d98f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "715814f824d7dd50be85209a1c6eb80d52875966002fbc4ce0cd6b078a7b6e73"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-011.wav": {
+      "sha256": "d2e49c5a1aaafa70d37ec94d37beda6fb078d4918243ab40ce5e993ff5fffccc",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "47d166f0d423a01ac9e2f5f17b28ae9e2f6d0b874dc42b3adde96f762a00ec05"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-012.wav": {
+      "sha256": "5b092a7617cc2a7beac4737635b1bf75fa1464c729e65efd1cebab08c01e29d3",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "2a9a2a5624c8d8b5eb474a82c122d4d19a3b7f81f316245dd0e4c5cb084d649a"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-013.wav": {
+      "sha256": "e22671a523a26dacfcef0b0587f32c96bc5806caa6161ee1c507ac12ba3be85b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "4d26082d22895072c79445dd16fb7c21791a08dd09418989c55a2a8d86b6aca4"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-014.wav": {
+      "sha256": "4cb7dc4f72d7331b7a488372fd7cff9c1178aaa060773bf6c0d5e46ce542d7ae",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d3cda4e919ff3f40b31ba547125d2dd0e29d4393d6f0a67011985f7046b2adb6"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-015.wav": {
+      "sha256": "7fd6a956b1bbcc38ac20d5e0450a5c03d3d666a51190c61f5c734ae02e6f3957",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "9c6a94f07723c0f4c0364975dc9cb44909668068c53ce49d4a2641158faf3c4e"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-016.wav": {
+      "sha256": "f64587297c9b1c498aceab7e86488c15dc0db36489793ed3a1fddbc2d9d36118",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3278f356f8a9b9f97ce0020a526ec566002d9e7ef0ac7a69a21e6c7d94dd2a97"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-017.wav": {
+      "sha256": "cb8fb211c2708e69337672f600401ced2a71e9ae4d16d033941917e4674ed525",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f892619f76f434ff3ceac0ea7620fb451c6edf6ad6ac88963360b9d85169fbe6"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-018.wav": {
+      "sha256": "4b04483c51e5060019750a34e52a4296af33d842931f45920b4fdb7a53f5b879",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "265edacbd3c22c0efa8d2d41d65099c3b00570db5f6735af81c21693cf9c6f2e"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-019.wav": {
+      "sha256": "1448eb8ed0a7d9219e87319d3f382c34da0b125ca10ee891ba75d34fbc433c2e",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6d5f14e1830cee845e75de884e0907027ff92af3588f9dab762e55d6ad46f28c"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-020.wav": {
+      "sha256": "9c6ab7245e8f318546cb7a9ff759dbc0905d83be3ae51107617aff90ee17c26f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "fe76d5d0fc7d05be18d81c0e39ae872e009dde2198ce80bb3dedd5990b8602ac"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-021.wav": {
+      "sha256": "c3cc0b324f05d7d7c26549ad115eb6a769608d86712eb9d0027ba6a7374ff8e8",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a976a89a5de797d797c90244ea8f8ed2321f68484f503acd2441203d19d5d969"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-022.wav": {
+      "sha256": "57d054b09dc0becc80fc4203e7cf481e13508c8dffbd4ca03e4560dc3f7286f9",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "2e9c55f68bc7526f2e9d7c74c6a79738c87ffa44cbe5d972b2ea0ced9629fe30"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-023.wav": {
+      "sha256": "794264681ead9975bd5dc643f998f6772c438160190472d9c4b54a3c4b590e24",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "9b74e54f4e01e9f5226550788d0b7db8b909e5a6f25be8e52a7b342722a8a124"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-024.wav": {
+      "sha256": "2cd249fae9dd4f11c2febcc83562444b89562d282bb8c2c87bc279d7c4a9fdd3",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "972ac8f74470ee5cbc68d2243e8a6bad292d934c4c55e2f5cab28e827a9988b0"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-025.wav": {
+      "sha256": "fbd9868d3c361396d61ded9b5a10d336c967fe3984dcdc26aca4b00eb6f150da",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6b40daed77940798f272a9240299dec4489c4d9d7daf4507831a38d4660d4e4b"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-026.wav": {
+      "sha256": "12fedc5ee56a0f1d871ed0974d5bd7873e7ac7255b63011ccb6559f5994f883e",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "39f1422fcefee46ad41a3ddc1b618c2da4d24d5caf4d97a87e60cede2297edfd"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-027.wav": {
+      "sha256": "3aaa30bfa77946d3767f30859c5d49cf3f4108389cf089f81aeb297c7cce0d07",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "607fd947012fa86db652b4e1c5f3cb01baca8c72ee4bfd6440c886968713446d"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-028.wav": {
+      "sha256": "c99b6801695ec036c69ba54211eaa8f2557fa5e99d98da4e5b60411f0a06c1a3",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1c1e1187c859d78188bdea77d7e74a38f22a1e0f1b3ea7425a6c0613b50e7bcc"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-029.wav": {
+      "sha256": "f1abb56afcd5cc4c4c646f43618e2022293e8a0b574c52f6d757b1a0450e5dbd",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "90c083b146af6ce1773388c47a802f5a9e7a99b0e4ffbccc30783e70502b2e02"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-030.wav": {
+      "sha256": "9a87d55b66b001978daecf46a7dde0d8ad04729dc0520acb35feafb2772dcd26",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e04ae5653434f4a989398165536a86cf8de481ca67cd5a946785f6611d426b97"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-031.wav": {
+      "sha256": "55c8a8f9f821bb47c0fdadbc616bf32d06cba7b33ce27ff185df4631bcc8f128",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d647b54261da350df4f5ab8c93d4d33c8d8fdb932daa3b75530ed4c836ed583c"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-032.wav": {
+      "sha256": "28063d1576a8aa710bed3b7e8f5de95a9eb4f6c6ed32c12397b7b0e787943b2e",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "91123724db0be4bcb453c46ceaf47ee276adbdd5e58b22d4f7d28e20f241155a"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-033.wav": {
+      "sha256": "a7f10302fcbdbeb3327909f16ba0c074d38881c6cd106eedaabe5d86bb1ce2f0",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b10a56f18f1d45125fcd74820db56760d19239a90c97fc70fb55bacc101dedd3"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-034.wav": {
+      "sha256": "0be8d751db7d6925674b7e6d55d60dd2012a39c2039c480bda8d1b6f0da678c0",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "c9a0e4bde04951457d9243c2987f1b7d5bc56f2dfe66a262c5978380a6758a9b"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-035.wav": {
+      "sha256": "a9703085087f391dd4cdf6b84c837ce77670cc803bede2a0369686595bc4cd1c",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e90920b5f9e67e458fefca1661f9d39e89877cd3bf341e8da45bb34a6b46866c"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-036.wav": {
+      "sha256": "d3f9c124e3b5168d6994a223c3c0e219df9109e42b8a72f2df3c46d640f5c0a3",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "92c1adb91570a23cc706427ff3af3abaa9a55df83de15976328def6b448d8999"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-037.wav": {
+      "sha256": "eda64e1768982e88550d079207eb9142e7792f5606252190be6d115afa5d0080",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3e81ee92404021c7ffe802dcbb772057978cb727a104f2514a97066f85a25117"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-038.wav": {
+      "sha256": "fa2ff7d40ef4761f0843e0662819ef48a4d3d8a1399f26baa2ea7e29cb2bc8b3",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "5f98867bbc585e04b9ffd03285d34fc3cc67d41894ea20a2d89bc5d962acfb60"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-039.wav": {
+      "sha256": "021598d8dcab826a66234b429a3b870df887d43c9b815d19937e3eb6e7122343",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "0ec381fb4d54ef9d6af3ee754166643b0733b447cb921d8c22c9a9f186aa9561"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-040.wav": {
+      "sha256": "f513ce01092859e3ca165fa557e640d362f307e7a7a286e195e621c744a77ce9",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d221a8f8d64b897d089ad0d1571d49bd0b3bbf6ef9557e26234904554990b33b"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-041.wav": {
+      "sha256": "a2c2319e572981f8c05db6ba7ff1af58c47ad8dc8e5495960205398d65adf9aa",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "89a29bec00580c023fbcbb6eee6eb80de9c5df589f66c4e33b9274da61f158e1"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-042.wav": {
+      "sha256": "5b896e0a8b6cf83170b228925b57e8003577e68f136dfd45c13e05773d44ce31",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "fee7db2e10d2b49b6e35f1c8eac7f8e2190b1f68e2276d22c097d77a35d024ed"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-043.wav": {
+      "sha256": "51f7110fc2e01f60b9a31f9bc09e1486fa2694186f5ebcf25925ea3fc5cc3b09",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e1e5fa00ee664e3e8af0c407d9fd780182dd0cf71918add7fa295b443f54d644"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-044.wav": {
+      "sha256": "f2a610ff0a9f77f7b9c796304d3ec418548e988e25bfb51b8226b0d6f0d628f7",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "0aa07f1883e1fa0ac5ffdb44ffd32c55957feae1a36de3d5cbe5ac7aa5c6f652"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-045.wav": {
+      "sha256": "577ff2b2930cb2cc9615f9c2a7d5a425b7cb22f9b06ecf7b5a6900045f142d1b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d30eb2f23f952776c3d2565071399ab0f0056174a626de3b392d908f57ced31c"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-046.wav": {
+      "sha256": "2a140fe3c73c826d3a1c551947a933f681c4b413e748896f139c52cf23ffc1fd",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "42866200496e12cb9e112e18229f40fcb72cef180c05831a06f22659fe081c19"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-047.wav": {
+      "sha256": "bc0962f8d23fc20928b9ee363ba371b9ae1bc3bf5dd98a920419f02fc680d6cc",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "c2a4dd812da833ce2074a49bfe34a643396b2d101b78b10c8d2f6fc79685f382"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-048.wav": {
+      "sha256": "379f697750b946efb25e43e565af57b2f3fa34d86122139455d71851cb8447da",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3ae0a981b0537bf6c7cb9a8f72d6e2cc1f70960504fa479555d9487a5f6eefa2"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-049.wav": {
+      "sha256": "c0bdbca2e2a79f43c4e8f6ffee82362f87a38bb8340384c7987f74b2761d73f9",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d1077ee6312866c62ecdf37a2e4566ffaa953f0c19954b6b1dd2b3e471b6e9c5"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-050.wav": {
+      "sha256": "5123c34723c46401629ffa6392ac3426b529c3ce164470e50afa00845b8f61bf",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1be6b6e81899ad39fc14efaf3f40e2ba8ca2d423d7637c13906a8e17bce71cea"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-051.wav": {
+      "sha256": "25895221bbb8d6331043a77d75804dab32b83774c04478ee0e2893830de8bb56",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "53b9a37f3aab15157dca2ed6503baaf248baa59533a476d0549d85d49b816e04"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-052.wav": {
+      "sha256": "3732abe248db53a342b1432e0fb33859da03499729bd86b1af53485397252f56",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "0ac42a163b4e3f8af2ace2a87c71f97d72d20fbdf2a5cfb57842812f70d90e68"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-053.wav": {
+      "sha256": "64209da43e538638ffd5dea37d5786fcf41a530beae4b4474a0fe2800bc0e4f4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1a31514415364c80ff2a062dca66a6915f6ee78eaf7a99ed099540f6f9b6d294"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-054.wav": {
+      "sha256": "d6eb2e308bd652a0535d29b6fff9dff0055257cb56470f36586a0e8a09d551fb",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "362dbfa350d9155fb60bb81acb121d7e43dec26560b056b28af0842bc9e07aaf"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-055.wav": {
+      "sha256": "866dca6a86406f5b2b9d64ca5cf0cab5d3dba29ed34a0efe317753f9e38c3dc7",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ebfd0b0766aadd688cda8d2532c4484cab069f669b2d88302873cb029d28702e"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-056.wav": {
+      "sha256": "a4a64b9dc444203a884d3968b82f3a3ab9db953d24848aefbb90e30d6e4f1353",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f3d6649824cba6cba02423f23c1795bbfc650fe59b957e4923702e45c5e56338"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-057.wav": {
+      "sha256": "9956f7db08d49f9c8f61fa507f4004ca72e34557cbe19d03b6fbf45043acb9b0",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "339e5d117b9953a000e75169cfd98b21d236ba2b429a29a250671c17dc2a228d"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-058.wav": {
+      "sha256": "0867768805f9d1738e80743aa0d1029a225a0d1b6437b0202a7db528fbd0ee6c",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "639d186f7f398dd86f5f28c6f72de8af3b460b1ffefb02b0a94775c9d5727d04"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-059.wav": {
+      "sha256": "06c6aee37e202ecf5cc5c36559e4a33089c67ea25c0936c708998ecef71eb520",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "8ec78dfdb1a99a5803f0f99a9922a324f3ba766f5d823c69e6b829f7187fd512"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-060.wav": {
+      "sha256": "5b5384aea19604bfc746f68e07b72a2baa7106282ee630a0a762a3a1a14c71bc",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b8a3c6b35513f41b2d49e8e917b6cd0caf2f789d545818af6d69a6fc7820f611"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-061.wav": {
+      "sha256": "c8c5de57c43c5a7acca62d79a815a63f86cb5a45306cde176224c282ad894595",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "41e98981a87b0006cd488213dfe4195b78a8b4f409302e32e9bb19cff2475a2d"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-062.wav": {
+      "sha256": "399670050cc0322b26a82e655986872ca47d17707549bc343221007b86d15ee3",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "53d80021dd000219cd0d14f6c0b4bc1715d6b9494fba56e348054a115cdbf147"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-063.wav": {
+      "sha256": "efa9425d24e16cefe7e9fc20a5720f00abcebd0d427ddd0b616a5793e5a43d8f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "4b874a2026a78daae6ccec5a437186c8ade51f6b015905b39a62140b4dc28005"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-064.wav": {
+      "sha256": "3c11a58916388ecd8b87dac1fde1947022123c0f3d6c33a365c3fc0a9d27d73b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a6b2ece652568a36c8ce6b60a896742a06ad4f6ed5d44996d3aef7717d5be434"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-065.wav": {
+      "sha256": "d1b6f93cd91e2e27ecbf666e21e642b7d99abc938c27170835f802cd03ae1b59",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "de0d148af9434d3ac5ffe626fe03211b53c21b7cf2614a22c368a5ac43bf15d8"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-066.wav": {
+      "sha256": "2219c71040995c425218248cbbe05bf2f6f32f9f74aeb35b4bc14e65339c05e7",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "64b742e82e07d66ce7d5b2ebcf6161d0525aa092345fc600c9293fe6390dfc7a"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-067.wav": {
+      "sha256": "e95c8e8c31bf487f0cced3a87d1e433d7ecafa915b56a9ed707d37d04b035e76",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "15e4676798618461c243e722636f79973d9d4d37714646a7d3e779efaa19f9e3"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-068.wav": {
+      "sha256": "8d0d134bf13449b38d79db13109fe4a70b94313d67cd4b2816c0c8c96b312318",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6f24458febf23da5fc362356678d2b23601689164c69867ce8de5d281cd5035f"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-069.wav": {
+      "sha256": "bd1123327e69897a695bfba3fe581a605283139f79f7d60ce745821ad1492555",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e4756dcb73ff52f9235399ce7271f5bb5ed18bdf785461cd6aae4143a2a0a8f8"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-070.wav": {
+      "sha256": "4828b39b0d928ab43e672fcb75cc645811ca557cab66a8d975ccf715d4c7db72",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "4119b74aa9ea87fdc2b19953f7645dd3e92ed5ce0e64b84956966dcdf48cf065"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-071.wav": {
+      "sha256": "abff2b987f41345b32a845976979c7374f6c5f01bdf040766df0bf3c80186bd7",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a7779667debc3dac4c5c8b01c001f54c18489d72d56b9a1cd7492f1d63b6227d"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-072.wav": {
+      "sha256": "12b4421ccea5a93c31cb15b84744e6fa3b3d2d00066d5ee35c358981bd343601",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1db05a82574e49c794e48ea1f7e9704161f1386c50d4d82f3cfab2fcbee36145"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-073.wav": {
+      "sha256": "87e29db303d4dde480ddee903c10def0caed19410825065c72bfe5a137b02ce9",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "2fab193976a2cfd4cb413542c91a9c3f2c349b0fc124c8ebca98a8ef8371a396"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-074.wav": {
+      "sha256": "96510d8ceaf032a5f40d440a4456f4bb777ba017c821e554dcc1f007d9906e09",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e6eac5a33747e4df8a9d1bdb8b2adf1c3d51a7c2c24ca666f5428bf91a6fa508"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-075.wav": {
+      "sha256": "8d69e6bab77f3f07ea6a1f901fca63c73c9fc638478fcb54c6f39862c5313d0b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1b03612953bb4d6fb0128c60a793a05d732b6ec7660398a9b25b100d46d5297a"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-076.wav": {
+      "sha256": "b9438c3ebe69effd014f3cb6a013c540edcb43233281fb8ef8d0f6f9733098cf",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "787bb0a4793a28b165afc99a10e2e79866867b389934602ee8399120bf7754c9"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-077.wav": {
+      "sha256": "88c66ad51abca2b8bd5940d49159ed583471473b7fa12c117f8200389524e7b9",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b1d47b5e9a25dc5c81707c00b7d17d31ff8f81847836f1a0c9d7373edd61ecb5"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-078.wav": {
+      "sha256": "fc2542db6c3e479abd1c3d6d29a097c90d7334d26a02520a4955d9a4129ec368",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "081071695b5d382b1954f495727242f349d7340d0b88793b56cef5d60457bfec"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-079.wav": {
+      "sha256": "3937b1a373a9cc4b7de4c353d4d08bb9e32308c13426e4d7a0dcdb3a2a379982",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "9a527fad8fcb1c65ef69a8b890974c928a67c3fbfef40de8cf4d668a738134cc"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-080.wav": {
+      "sha256": "876f90ed7084c0053da5f2e0e71170e8003dc5e1868d1b4adbcf5eca44e6931d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a9aa9617c22c7db458eb785b07a5e4de89618f2a0a1716d9653bdd91f3377835"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-081.wav": {
+      "sha256": "ab09e44b3640735eb85281598fe3f68412c5e503f57305b78671414d93a9c0be",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "5ae9df1e9d09cacd89c74df4ea305776d57ce3bcafa17c47cc3a768c4c01a88e"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-082.wav": {
+      "sha256": "1c86c1b0373a3533ce995e6293497b55622385df54a702732f2737b5fd916283",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f9efaa7277d32e05e0e77d3d565e07af510e530e833adc3a36a184d94c7b5ac8"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-083.wav": {
+      "sha256": "ec35ae4066024967ec86ae25d5f09d04e946bec4dc5aa74fda1e693e394326bd",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "cd2fd67c19c5429531d1b7c9b9edbe599a709602c254cdd3085f8fc5336a2768"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-084.wav": {
+      "sha256": "26da1f1af28112f9b211c285132dffd58c355797aeec751289e630bdfe6e396d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "4958c8ebd877b810ed972635678de91fd7e5591abcf01dc5fcfedd76e4ce2494"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-085.wav": {
+      "sha256": "1aab7c639f4292f252f622230d73ade5169d041e525237d8761829fa53e6c7d2",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "24040050b21cfecdcd69917ef354a28bdffaf9820def34c4c89e234a51692737"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-086.wav": {
+      "sha256": "5140dd29f0de22a67dee8c498d684505ddd458c6fdaf16d1518368d02a759219",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "216856141739abcb5661017ae8f2084a54364047f6dc2f181287f2f5a69b54a4"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-087.wav": {
+      "sha256": "980af232acb1759a65154e572302884e9e32fc011441b2d07209f5cfe8288755",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "771aa5e4603e1ef8e2c187da03e890aa34a7a85e1efda48bdafa59d15643b362"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-088.wav": {
+      "sha256": "0c3039d8489b9925c67be971e098affca55fb9bae58241177b2cf6cbefa3be87",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "21b9c66cf8a8aa4d3876764dd26f8063f9541ce20d36f89787fcd4b5ca904a97"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-089.wav": {
+      "sha256": "378d2341935a0f2e63aa8f46d6777ada37666c9d8afb97ff556cc2fa0ed5e96f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3c3df3d82d0539beba68eb7e6dbb0db2116925392118460ae052d0d8e9bcdccd"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-090.wav": {
+      "sha256": "7caa343ca9b3e3b11ab82b058d259295b89035300398ab433c65cd1b79abacf0",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "297993a2ff7ea8095a293597739dd351f1268722c74c645d6e8bc81b3560d04d"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-091.wav": {
+      "sha256": "2f18ae2a4de6775b6d06e74a7c7f3de6f32e125113c965d41a09dfd3d80bd299",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "dbfc977dd4273258d70597969f07b1fe42f426b20b2ea90f3e9251d04d869944"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-092.wav": {
+      "sha256": "82ce7d7c694347adfd3e599c357a2b921e4117744113e28d7682ddfba3d138dd",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ac7f39f29720e36b3cfa3ebaf325ece89d56d5de2abd3d046de094f15c86e465"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-093.wav": {
+      "sha256": "69c151c42eebc6d7ddcbfac589d693a51a8f3fe6185a0766a6d7ea635e9e058f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "7a491b766150bd92ae0414e28eed5db3cddb18d37644492b44b4ba1d5d5296a0"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-094.wav": {
+      "sha256": "df65e6c78e713f881851801d3b6feb194211175bc9010ca81f5a6ce2459947c1",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f0ddb72f60929ac7a58aa8e5dcef1e0ed3e7f69a06cb71bd0b8d1fd29e91ac45"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-095.wav": {
+      "sha256": "13c663bf6927cad2f1476b269487123a06c02cfc7d312327cfa5304a82fbec1b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "151bb5f42f4f7376f1196b276644ad4b15700df9093a9e30d2528dec619467e4"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-096.wav": {
+      "sha256": "fad8b40731c9a1c313421955d067ee918d4c4cb1f690273bbe5091e6366d4bba",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d393a4ee419885e4a0147886a0c32124d46193f79ebd6b5cb71512593aa649ce"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-097.wav": {
+      "sha256": "4cc57f4b9a7f10c81aa77c3339d470c21c5f78ea92b65bde7bec32b06abdd718",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3f2ac46fec82695b7fee67d8a77944bb662d4792a4733ee4268241dc8aa2cf65"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-098.wav": {
+      "sha256": "dae42d528c56a8b48f8b818e75914880c4071482c569b87a747257eb3981ff8d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b862a40a5e93ea69c89d89de2f61f5c1339fde0033a9c447c02e3bb9b31196a5"
+    },
+    "research/drone_only_v3/data/audio/dads-negative-099.wav": {
+      "sha256": "ed5bc51d1dec76834b08ff6e6514a25267d1ddbcb9d375d173ce1b68d5b9b53a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d115eb828a2c6c8d87706f997f1ed668757af06d1d0154ef13bedb77f4d99c3f"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0001.wav": {
+      "sha256": "03e8d9eb16a678ae035319839d4d5cc0431111cfc63f81b485b064f8cf967eff",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f19a2cd1e56ffa7d5f5268f4c94ed17736c78d8b1ae28e3f548a84b527c95b36"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0002.wav": {
+      "sha256": "a95e44971bbef7adca5bde19afafa3f7e3bbeec13455e2a473cca75c0ade3fcf",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "38034c4f5203c3778a1d4761fd46ef946397c3c7e2a9527cf287671f6bf0fa79"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0003.wav": {
+      "sha256": "6dcd610756535400862639dc840c45adeaa1969e07f14d5515b148bd223aaf6a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6ccee1531820fe91e7990002d04a3bdafef3088f8df3f6a517c064fbcb4b160b"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0004.wav": {
+      "sha256": "a9a326843e8878c0fc7f97223e67ed68bda99259347138db4823bb704275b320",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "44f87822e857ee3315570b1a4e06669d7689fd652280d9f8db7cf75fd8c54ec4"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0005.wav": {
+      "sha256": "c25800f4de1d32800376ff7a9c2d957a14277e2350d5dd0eebb1d469a556f27d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b129c22df42090ff7e52386f1c288f641e9565234161f38174b568a900535e38"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0006.wav": {
+      "sha256": "112b1ffb73d9f25ca645c8d8127e40532441467bdf3462e15691308fb4688eb7",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "2d157e22d40c47728dfd6ff5e240d1730d1bd6cae41c2a2f9331c1cd58da479a"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0007.wav": {
+      "sha256": "e412b2d42b2e89e6ea7202ba50af66fd00f1bdd636e434eb529357181c1d427b",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a20ef3c403e7b6257d630ffc7a061732ea9b0ec4a8a43cf087fa4cb8031d947b"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0008.wav": {
+      "sha256": "9fdf5dc05a47923bf4403ddf0805a11f26e65099a57ed10e25feb1044da056e0",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "25d1e0ad8a8112198983a341972cafa0b6161b058cb113fe5bbf0995283b821e"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0009.wav": {
+      "sha256": "94e0d1ad39880d6e53695020a0a0ac709e209d2b21cdef48b2adb3206070ef47",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3e2f33a90f06316535aebdddcb431211d549cf1553437d5640fa2a60b6b11a6c"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0010.wav": {
+      "sha256": "363c269db1a9d731e9c8005b1b93ae5154e4b344d991d34f47c29d0939c536e6",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "9e1ee492dabac727f3a339f5c3662bf99511a6fd1e62ae1c1490d10922144bfa"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-undated-0012.wav": {
+      "sha256": "cc0db3f72a1ba0dcbe403b66124a7b722b84922e1bc4a6ffd940d8d2e5d6217e",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "84a5c8f280df55cee68da203d8f280b6aaf28dc587497f0be15a29ba9b6410d1"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0001.wav": {
+      "sha256": "2ed166ab9c535129316228202af070fdc4d0a46100d1cdc57cea482d5c01109e",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ac73951dd65ec9d5d4e990896f232db379089203ca126359ce671b02a631e7ca"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0002.wav": {
+      "sha256": "65dba65264ac645772e1f514ef3a4683b0bf65b328e8a2059a680288d4d6fa59",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "64aeef71a6814dfe6cc5b4c57412c6f13cf72d5dad3c9539e43f3b17bd4be9f8"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0003.wav": {
+      "sha256": "4df2b21b657a260a5c5723ebac5286598194c7882d2b19b252dee4e3f8296521",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "55f3a3a1e396de857045a883498022af3ddc8d094fb08e23911a3edaa356022e"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0004.wav": {
+      "sha256": "ea0da74bc6b0e0845319c1cac9b6dcfb11baedb9927ea5f3749cb58bf63a69a8",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "bc74ec2c2cfe63d8f19f8699424bfeb2d9a97e981b7f8f59e93ada89d509345b"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0005.wav": {
+      "sha256": "866a7b836fad864e30bee416ca2865cc5a28808f6fcaaecd5ef3020014edb0b4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a7ad141a3850ad34b76d768d8b84d99abc9818e90aab35575d05bdd3b6683da1"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0006.wav": {
+      "sha256": "d2d8edd14142c45158176cf37e99473ad5c0e0a07f3614c8213201f19977d1ab",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "29a556558efcdfe570d7519c20a8f3e5d953b6034605f274316e2559f24aa2c9"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0007.wav": {
+      "sha256": "dc2ae994fa48b0fee786c4b7b05a86dbdbc7ec5899befc479d660c03e58fdfd4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e1ea1832fa13b07822be8c686641a8d96da2d80d549c098b1207a956779d5dae"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0008.wav": {
+      "sha256": "226d34b6f4df15a7090d6578548eefdc552e725d7254f3de4627cd0dd9dca460",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e661e383bcec058c378e7a8ea5d157c0384ee3e5844e610245e718deb2c07946"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0009.wav": {
+      "sha256": "66b45e124a6e941747da6d8a0ba35aee647f4e0923acaa0c323c69530a574a03",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "73be0292da89aa108835dec11b7b988ceb3f36c41e37abe545d39a05d117f8e7"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0010.wav": {
+      "sha256": "a7906182bc66427c282e8e8b5683c0c29a55b7deb77ee6bce9f46888cc9e422f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "dd3dc9a40b87d07571ec4fe457332c83ed49c7b65dfbb19dac3778179b7e040b"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261012-0011.wav": {
+      "sha256": "c40e0b6d0de75ff957a1c356503666fd90b3bc264d6cabcf0aa4979ad73464df",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "dbc81309999e7b6db0e225be601fb1ff0888e06f33baba28e57c05a3734ea83d"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0001.wav": {
+      "sha256": "7825f82fff9f446dc759ec25c276f64fc9013053d8bb0539ed25e999618da125",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "0885967380517c8ee6b10757bd34218760ee72331c13b9042f92c4c81c08fbbd"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0002.wav": {
+      "sha256": "51c2b93c4bb80e02e339ba10125aec16201571a79968ce56031236f5445515fe",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "7a75a6fb16926c2b6cf83fe6ddcaae0b70014c8983ef233c6f12a44d0e056ae1"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0003.wav": {
+      "sha256": "12bf40e543331a13a6d5b018c5b32ebf8ddc50a506b66ea02846909b45a36bb8",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "0ee6c383c12264d74d16eead1710c65805c8c0b688aa08d0227f47581d678064"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0004.wav": {
+      "sha256": "866012f6154901703993dc7f18c6a1bd56f6fa5acc8e821141c0a9e3609a1473",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6b87704bfb97a0b1d93b7a7cf49f0f50ff4ddfa75c87c61722e1a546fbb0c23f"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0005.wav": {
+      "sha256": "c5facfee77f8d7285c90193f68e790f06d6aac3759e6c58cf5f24b69763e61a6",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "65608703de227fd1fda578362140713cc985190ba6ddd1f42b0900aede94652d"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260425-0020.wav": {
+      "sha256": "cddd88bba56ca755f81d73121193c335adb0f3893cd2696ad141225ef234e5f4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "73a2e30b592c63a57c7bb4a5b2e808da1cf6997cb15fb2dd57ee5d630c42a031"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260425-0023.wav": {
+      "sha256": "5872bb675bceab90bee1a08706cbb55edcd324f158e31f69d3060ff8947336ed",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "7aae14290048701ed6cb7212015fd5799acd6494c76025b7f3a88575dc22ce0d"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260427-0020.wav": {
+      "sha256": "fdb5d23345dcd556c6f9562733d2be430f7d2188e5ae6c4afaf3888fe76f78ab",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "fcc47762614cdda4b80c0fffab70138d9aed96b5249b5f7ccbdbd0226e65cfd3"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260427-0023.wav": {
+      "sha256": "1701588b3b5dbf2880d6b9601fa46ad25b372119e1a197f3b5e32600b2b2e9bc",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "772a53f9152e4ceb4b5f67dbc90003d459ee99ad3cb097e5d95a9897f3f5cbdf"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260513-0020.wav": {
+      "sha256": "330e78cefc5363b72d2848dc7d567c12439697467478edc880aa005adbd4c83e",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "3d58725176b8eb00637dab50866c82acd980cf53dd6949984ff9957ab69d388e"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260513-0023.wav": {
+      "sha256": "4ee132f9c973517002aa5ecc7c015f50adbc4d3a496d72e7d772340a53dead7a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "c1526ac4021b469dae82ed67b71247e9446b65d60fe9cfb809259647f270a634"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260517-0020.wav": {
+      "sha256": "4ec0af406499af3e713f352fbd0043964392d891425f1df73e2d0656b5728f15",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1085b4d8c04376e2721faeb038e9c74c313565461fcaf248353d9aeec0ab6e6a"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260517-0023.wav": {
+      "sha256": "e5e67795dc4fb25fc735f7e166e1276c038bbbbc1c076dcce6879072d122e0d1",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f217a9a41507c6459a0407ced420ca62f11b494c37ca958050cbbf43a9715934"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260522-0020.wav": {
+      "sha256": "dd939effeb991451a9c479e1dd36eeadbc58705c5658a3956d35a7c854f5fd7f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1bcb704c89e8e000f81567f133d64449fd9af15bcc98357d917c7a82361889e3"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260522-0023.wav": {
+      "sha256": "4f67c829c169d4969cb75fea42094e497519ebd5be44675c5bda1d8e049adbe4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "8b457a1a8c087568ddfd44a13bbd07ecccfe4740daa0b8b9cbe716fa9dbbe33f"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260525-0024.wav": {
+      "sha256": "dbff7afe98dbdb4468fa60edb53a44915716deff1f7c77fc223c819f099794ef",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "d2d1c6b291e4b3d1c8729f1a34d844430d370cb8d0fc82533d2d74b3e93b9de2"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260525-0019.wav": {
+      "sha256": "d192e678c8567d604d7eca110a419ee957f0a082478cb11f3e820dd8ff9c6bfe",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "39b1665019eb64a7fd81fd0e152b3309a35a675a94f979a4b94e7fa8ab91f72f"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260701-0008.wav": {
+      "sha256": "1258dae2cf724bb69522a7f496f6c432384043eccf4d14138a9d727c1d4e0dd4",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "326371d2ad3fc68aa4787d8f5a1c557e01e7a488b0f1e16b4a6df33d9079f071"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260701-0019.wav": {
+      "sha256": "c845228799e6d35f6e6c718c0baa99e8ed91b21f55086546e270631b307b8880",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1fa920c687aab4657c1dea459e0248cf971b831f423fe3fad307aeca2a57f44b"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260702-0004.wav": {
+      "sha256": "7be1d913bc9f87992221211af35a67dd603a62f97f3c807bf7e2bf6a52611d33",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "35b9df372c733819f0685bf28526dde58ddbe666f8b8f242c939003f2eecce58"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20260702-0031.wav": {
+      "sha256": "7617bf894c05ffdae4291379d671802381c1344c425ef3e1c4c0a9c249d5a15a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "fe95897f45bdb09827e529004e3d5e6988ce313545e17fa0ce57b140050764ae"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0006.wav": {
+      "sha256": "95158de13d68da93652c47f9a314b173b05d956799e219d8befefd9b67f5c140",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "90369f677df35733463649bbf7cfe90a173c1fd6da3fd6247fbb0ccca8ba90ed"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0011.wav": {
+      "sha256": "076b0d6738331e93e514c350afcafedb0102376d0101469d41a8dfb6c7a6dc33",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1d992462b66fe85b04fe8a0f56fa73c83175bc300d5213d7d59492a5c991359f"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0015.wav": {
+      "sha256": "bafe6d4d0423c7544f48af27a65f8e536d7912adae638756f3c7b4f1b5716fa2",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ef85fc2dd36a047401d1b9c123386082e7ffd36473247fc0e78ed68e2c02ba42"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0020.wav": {
+      "sha256": "230ab340ee5cf3bef99d6d7d2a9d80c6dff93f0ec5e9dec19ed2d5fc44172416",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "6ca0d5c98ada8ef56b0bd7f19cf3249a06efeee50a702d357e1ab349349c76ce"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0025.wav": {
+      "sha256": "0110d789a3abafbf82e11782c1d96e983fe391166e062edbd2d475b8d89b3628",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "dc2644527eb7b4d880dca3bd3ae408a9f1f7f544aa347be581ba8a850ac395b6"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0030.wav": {
+      "sha256": "f31c3df6e34222647365ae7a826b49f017e7b4190b95cf63e6aa86617440e601",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "a48d8d5328c35c671947b27e76d1038a5f6f1c7495a572f57a37c5314808bbdc"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0035.wav": {
+      "sha256": "dc799f3516da1d15cd1022a92399ce1aba4d51565432269d1bfc96e37973ed70",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "8767544a5f3e31c82a789b4721da9831e4c69cb25b39cf1bfa106bb1137b1d86"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0039.wav": {
+      "sha256": "a8b9f854a4b097f17731164154324d07d72c8630b505297964159370dbfb7708",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ea2470f42180695fa98b49ec33877d9eb36b7a9b5253466d41cc1e6b53041e03"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0045.wav": {
+      "sha256": "a9f423e2fc8f76992b3d8f35969bcac1bca1d92848029af26bd1e0843c57be0f",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "e0ca0c6971efe1699f3c589b6294fc9c69c34343c469f50c4f920a8630195619"
+    },
+    "research/drone_multicopter_20261213/data/audio/flip-rec-20261013-0050.wav": {
+      "sha256": "313a736de539c680d23dd26157ac09dbb31bee63917ef003d66c912172204a0d",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "1da558f44761929e5cd30d636540ae17def5fbbc1543c00c00adc9a8fd883bca"
+    },
+    "research/non_music_expansion_20261213/audio/3-118657-A-41.wav": {
+      "sha256": "e3ea73b1d6c8390853acf5e390eae7d90b314d749c03cdab3a4560d924687aba",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "f39b183163dbc60dc97b5df619b75acac1404c6e2e10094d263d7e5f07032bf1"
+    },
+    "research/non_music_expansion_20261213/audio/3-165856-A-41.wav": {
+      "sha256": "4382daa9057a7ccd87814f783f8cc72260a243e989cab1680977711cc2117d6b",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "3452c129bf9becc9dfe4bfd5837756e785a687f6353e769e6a06ab9bd9a87123"
+    },
+    "research/non_music_expansion_20261213/audio/5-170338-A-41.wav": {
+      "sha256": "db6e46d327b67ba496c758b58e18dcbef90ab832ed84596985ff84ad5bce8538",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "2fb9ebbb341a6edd30168311a9d54cb9cd9017f295d8eed6d6c27afe9b37b7a7"
+    },
+    "research/non_music_expansion_20261213/audio/4-193480-A-40.wav": {
+      "sha256": "1cf1759e082bf6f1ff9387cefa9cd7050f05154ed8c5e0dc490f43ee9a6dc1b5",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "be08ff33d58a2823f72fb86601b0a62b3ebd58610e4b594be7254cceb84097ab"
+    },
+    "research/non_music_expansion_20261213/audio/5-205898-A-40.wav": {
+      "sha256": "8d688e82f3ff6f075be0479c57c8a5cdffa09c2ed46dd3950f3682208b94dd21",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "d0097a83cf56025991630f4c044a6e6748e17a5ebfcfa615a132f54ed5dce346"
+    },
+    "research/non_music_expansion_20261213/audio/2-141681-A-36.wav": {
+      "sha256": "026fec8e7c4352de859263c9ddd2e1550b43c88508c34df8fb5b36ece4f11c1c",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "fea34d57020908204556929318175fae91833f15c024f6415fe0e844481d01a2"
+    },
+    "research/non_music_expansion_20261213/audio/5-188365-A-36.wav": {
+      "sha256": "b18b10fd9ceb79b47445240e36b77651334a69fee351b9a47896f6cd0fd97ab8",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "dbbc0012c0de55e0d0c070f99aa7e1c10c4f738aa7c6a4d23f28ee99dfb1a8d8"
+    },
+    "research/non_music_expansion_20261213/audio/4-194680-A-36.wav": {
+      "sha256": "7cfaaaa5fd15d746f66a0131d44cbdd6b0f0ddb3690da99b6f8857ea3f69b2b5",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "f18507fed16797a3ee0c4d71ad9c9cf944e0c9a78ffc775fc3c42a3d9fa2f177"
+    },
+    "research/non_music_expansion_20261213/audio/tut2016-a029.wav": {
+      "sha256": "6e308cd9e5fc17144938512882ecda371cd3c15a7d52fc005df76ec53a14e406",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "e5be06e8e9ee817e6693caf3b6ec3f8b486909782b8b792052686b8297407b13"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D1_MATRICE300-0.wav": {
+      "sha256": "89a58bca9f7af220f5e3931b920c6d2a10afb37b0f3ecbf8de507ca71474face",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "b575f82143166108e521fc39577b650158e7ed64f0bace54cb376ab8eea70758"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D1_MATRICE300-1.wav": {
+      "sha256": "580180e7898aa2de0a655b2561dd0a7422a0ae1b8b18df517f3a4001f397de1a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "ef2ddbd5caf9c8e6dae4a02b819db1c8de88b706477fd0e7b851c5bb9ce398f7"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D1_MATRICE300-2.wav": {
+      "sha256": "4a990b4116bc3149ae8fc8d4b7eb7aec6ce34c39d08ae0c2a31b19d6aaf9689a",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "91c779e17e5f8b6d2be183265372f1ebdc4faf4592a685b4ee359e2ee190a303"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D2_MAVIC3-0.wav": {
+      "sha256": "890ec39b7b579032746ef934a41d22b897c4133c66361d3d9deaeb015865f4c9",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "5ccbe5167a9855fd47dbfaa59282b155d80703623bfa4d809e764619c5bdc283"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D2_MAVIC3-1.wav": {
+      "sha256": "f747daac646149292f21cdc83530609b168e81c3101c4d4891637fcbc3e90516",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "0902b3c92e7e7c0ff3cb35960abff891436a88a27e08227a434e4dc797a0533c"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D2_MAVIC3-2.wav": {
+      "sha256": "c6b085f5675a4a197b5d0f6139ccbb841381080fb103ac02e685e344c9efdbed",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "807ede5a2a5ec40539b494e611fe51a2c17d86a6d35ee6bd6969532ed8106874"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D3_MavicAir2S-0.wav": {
+      "sha256": "58363203717860f1a7b606c6f3061c7f3d1f5c78a880b5cb71aa36f4e9cae897",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "dcb82d395ba59e1cf3066eb31aca82443b661ab6c491826ac1ecce57cb07dbc2"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D3_MavicAir2S-1.wav": {
+      "sha256": "add18c8569c16e6ba28c66a6c7b1d0561ea7cea965763f6d114a92c8d74914cf",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "f1f0ec2968b6c3f950acf394ba665e68b172548325d5c49e37fe30923aee4719"
+    },
+    "research/drone_multicopter_v2_20261214/data/15190811/X4_D3_MavicAir2S-2.wav": {
+      "sha256": "e669a04be211ce3acc84dd812fa905c4a10db91357bbc32c36eb5e2596cd3f80",
+      "source_manifest": "research/drone_multicopter_v2_20261214/manifest.json",
+      "normalized_pcm_sha256_1khz": "dd766cbd6b7a90af846eb3ec183c8ea75c074ce639bab86f38a5421f47a35009"
+    },
+    "models/validation/fsd50k/val_audio/423606.wav": {
+      "sha256": "69b8e3e9f7e16ffb9e56ae9c684e833c03d104e3bfd21eb446ab66a01deff692",
+      "source_manifest": "research/drone_v2_review_intake_20261214/development-delta.json",
+      "normalized_pcm_sha256_1khz": "6cd71d2ae837708bbb7ca30ec2f59542055c5908b75d3157ff1de8c219037842"
+    },
+    "models/validation/fsd50k/val_audio/241756.wav": {
+      "sha256": "3abec3674665a36483c419e3961dcead7d4e7a528dd5c5d3e2f69bf192f918ba",
+      "source_manifest": "research/drone_v2_review_intake_20261214/development-delta.json",
+      "normalized_pcm_sha256_1khz": "aebe89d45860c02b39e245b0a2fbf4fe30ced404972a77b07df754f6a24a6760"
+    },
+    "models/validation/fsd50k/val_audio/332850.wav": {
+      "sha256": "78caf1dcf08c58a5b7eab62498c132271154b995e8126babc2d44bdb3f5fc5c0",
+      "source_manifest": "research/drone_v2_review_intake_20261214/development-delta.json",
+      "normalized_pcm_sha256_1khz": "47f6afc9b6ad88d5f7b520d7b3312ad3a3f6c09f574e52dd3b479c35bb4ee838"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/l3hrja-dji-avata-sound-237674_chunk_1.wav": {
+      "sha256": "52f99020bb0d467cf2b03412bb5670a743422ae835eefd5e98500783c3ed0132",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "82391c227c42afd1b5f2acea418e4ff35a95e04e5fa6ba85138613ef2f82834a"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/l3hrja-dji-avata-sound-237674_chunk_8.wav": {
+      "sha256": "a5063a43ec7e8b82952451717de9cd91138d06e846c5e3cd21c0e7e1b491bf1e",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "23cc81a15f38b36a95e7681451db04235ecc9c08e233087bdbe2610b7607eef7"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/l3hrja-dji-avata-sound-237674_chunk_14.wav": {
+      "sha256": "3a7b3a3d825c549aa877dc0a5f9fb02083245984a5a7c7fe1ae7a7b7aa1dab30",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "5553a51971766650d905aabb950125e837d60264f97438b3fb586e8a06b2b203"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/l3hrja-overfly_dji-avata-audio-237675_chunk_1.wav": {
+      "sha256": "5f39a744f62374eed3d4cafc3ab8af548cc1a243f53e530faae4e829ccd6a64e",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "2d1eda4582400b6d6697cebf2b7c3ae0027353cb1c585f96f20fc662085a907f"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/l3hrja-overfly_dji-avata-audio-237675_chunk_7.wav": {
+      "sha256": "cea06b99df2566abb6ae401132283e7e9b68ac92fe7ae4b7e684083c6caeda9a",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "79a1c9d7667c08ab0c057663a647ba8d711f75fb3f10e8c97eb8598c9ddc4b1b"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/l3hrja-overfly_dji-avata-audio-237675_chunk_13.wav": {
+      "sha256": "ed6cf9cc9aa1c7cb520eb69c573afe43503491f2b29339c93ed85921f96913ba",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "05169f5dcbb1fcfebf5df56c80fdaf8499a2723a706e51744ce0c015b3608007"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/soundzee-dji-fpv-370961_chunk_1.wav": {
+      "sha256": "295ec0cdbf3fe64f7f2c33ca751806d72b49953e470b6a363a429860023e96d9",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "2b16ee82074c99d75e42d6e56843b31bd5b794e62e6ede7842e5e57fba052e87"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/soundzee-dji-fpv-370961_chunk_2.wav": {
+      "sha256": "89bb61192228da6f564ec6753efd092bc8e7351ec2a97cffbacee63468f265a6",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "4e9ad321f52d4feb4da91482f2956b0f24e0e235ed80945c23e808549223050c"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/u_fdacz9w8dw-drone-fly-amp-crash-200744_chunk_1.wav": {
+      "sha256": "88d67c080f5503dd3a42575281a566334ac869d8b52632112dcc5bac9e6f7bf9",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "49147bf4af9bddba9614ec03392decc207be99417b90bbf5c5a31761b6ee2739"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/u_fdacz9w8dw-drone-fly-amp-crash-200744_chunk_153.wav": {
+      "sha256": "1ffb07f03b7090ddcc89466214827557e8d3bcdd04618d120d07bb75ba1456da",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "81dbd3b6e7d63be9ea302bf36bcb153289ebafdd2dd21fa356d9b447de61787f"
+    },
+    "research/drone_multicopter_20261213/data/review/examples/u_fdacz9w8dw-drone-fly-amp-crash-200744_chunk_253.wav": {
+      "sha256": "cb10c7536ff9f81dc33c5ee4a990703877106cd999bd6086c48af05254a2850a",
+      "source_manifest": "research/drone_manual_review_20261213/development-manifest.json",
+      "normalized_pcm_sha256_1khz": "fe218220f4da1a1e96b0a0be6b49bba477dbfaf3306abd492eafeae0d3bd705f"
+    },
+    "models/metro_station-paris.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "75d28a33f45fd6eebd862bb25a3738dd83b7aa92ad64c26d5b1879ff2a715b3f",
+      "normalized_pcm_sha256_1khz": "4bcecaaf07845e3c21c54afca21e5d10d7341c748c0500306ab0b81dcb0c6ce8"
+    },
+    "models/speech_whistling2.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "1f9db96a719cbe6dd32073d05173d06e25e71050539552f2ea4a0a26e2197e33",
+      "normalized_pcm_sha256_1khz": "c4e48042142e4422e0b67db20a0d60f232c0708062f20dadf179ebd9a1f109ee"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_001.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "914a4d7baed0c9a94b1b0a9a7908d10336a25e6528ed1595ef139e54445b2e70",
+      "normalized_pcm_sha256_1khz": "0dfcfd37a14207ca6e64da55ba4571ee6ed6a1e9dcef4ad38797e16830473831"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_002.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "21071fa5fd05c5dcb5cb31eebebc66c474c4fa9faa90760529d30f757b73b189",
+      "normalized_pcm_sha256_1khz": "6a7d1fb111aabce48cc0ff4513cd05b49af3aa5929ba5dbd51c7fd8ce8c57251"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_003.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "9187a9d72655e851859e42a9ddf70c537a95bb33b195b5eb5d7f1145913c697c",
+      "normalized_pcm_sha256_1khz": "45514a436a080a6bee7ed8d66f969f58ddfcc5f5da39e69ad97ab96d7dabc1b3"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_004.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "01758b190c0030c6a23d79c3e6231b77c3254c3acbcb7f088c10b99aaae5590c",
+      "normalized_pcm_sha256_1khz": "4fc4fcf7191dfe0fbe5d749caf7b01d757f35ae00d6153a4900b7ff7f5890860"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_005.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "71fa97ee842ebf62b4491ae701ccf29e390321a9ed39a1909c61a7fa98e7665c",
+      "normalized_pcm_sha256_1khz": "18cd4261f58c26a361fb1610dcc61cbb565660e206835ca805c65c970f74359f"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_006.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "1529298d4ac5993ed28cfa9b675dcd386b4a5d865a9aa6dd65fe2acab5ee42ef",
+      "normalized_pcm_sha256_1khz": "8dd0df94e9a069d8a5ea267dd31cc6b4207e17ea6d39d2f78ab1fd299115df99"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_007.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "cec898b83bef195375fa87a7b8dd535d6fec8361aefd6d9b7ef3c350ba940159",
+      "normalized_pcm_sha256_1khz": "2b411a610e053d9b5f2285cd9bdc63c0feb68da28f0bbc5ab2975c157ac8ff9b"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_008.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "387ad903802a944685029d8c968263e975f9eae4ff8d2f64d621fc93d9447752",
+      "normalized_pcm_sha256_1khz": "882c8126fd0782faa04e15346c652893aac53540eb9656c7dd8d478f46fb3764"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_009.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "9fab047f1949ec0abcc7c620a38ff4fd88dd9c963462605b8deaa337d5a8a537",
+      "normalized_pcm_sha256_1khz": "1a7be83ea0f51194471982d4b95b259e67c15a6f76a1df6b9f72d67daf2aeecc"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_010.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "a698b5dae07b80b7b9494e7fed8a057ab441859452c385879621d57da5e4cb6b",
+      "normalized_pcm_sha256_1khz": "0c6f66e94002256cf1efd071a740f0610e59ccae71c5eda97beeb8c256fb7c1e"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_011.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "045bb33ce8421ec1523d5a01634e4dbf95ddea3aaa0f3ac6df4249c8a94ce8d6",
+      "normalized_pcm_sha256_1khz": "8085f3501dcacdef27a7fe06f010c5d473439ca585b4e92e16992bfee686d30c"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_012.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "83f8b59e2eb3f7250f33bbffb5dbbc60c40a9b540d91392ceb1e91755ef27487",
+      "normalized_pcm_sha256_1khz": "c8014552ec640d1b0a7d0d42f3f5fe2e14a0e2f7983687d5e06fb2ffaa923f0c"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_013.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "621b732bb3d347f1553f0c4b934dd6b39790718daea9e50a398902e608c37f82",
+      "normalized_pcm_sha256_1khz": "c8408cec286d9abc403b372456ee0363d9f1a94b57400524faed4239273cc8cf"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_014.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "fc9c6a7d225031869b86ca69018fde9be955c6fdafec30aae1d1c6268c3506fc",
+      "normalized_pcm_sha256_1khz": "dd208bd24cf5da93391db2dd5f0ea057de7108ee4a7ac09dc95e989bdd2c8b4f"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_015.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "3267fc9ebac0f91143a412af8db37b75a5343f2acf322f60702438b4f760dbd4",
+      "normalized_pcm_sha256_1khz": "90565ed3805faf7d376e9f6325b3eefdad5a005c3efd22d73522e3c9655837fa"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_016.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "2b0974282267b84e096827e1415129ae3febf57d27d3be429e7c2b9a32daa7f7",
+      "normalized_pcm_sha256_1khz": "83b93e3276650592a84c6c5b0b7866cf1813651fefda762c04f9320b9bbb917f"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_017.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "2906892b754ea26c0058f637b2352e326fbcbd3eae4c75824686a2c1c96b3137",
+      "normalized_pcm_sha256_1khz": "409f4c740cabcec6053468185c7ae13b6d6181932144002105809221f9426d56"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_018.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "96a5c832e340ba0be14f7d9aa946fbff4f361b2ffea9c3134b207994e0bb935e",
+      "normalized_pcm_sha256_1khz": "85709255c153ef100171842ace7f43764f1848059efdbbec827ee371924dd52e"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_019.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "a698b5dae07b80b7b9494e7fed8a057ab441859452c385879621d57da5e4cb6b",
+      "normalized_pcm_sha256_1khz": "0c6f66e94002256cf1efd071a740f0610e59ccae71c5eda97beeb8c256fb7c1e"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_020.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "6fd6257cef1713d2df58f9e5989debbd31ce183149d4b1ce3eedfc8267ecedd4",
+      "normalized_pcm_sha256_1khz": "d2eeb1f8ed1c0ceccbbb6fe9ebfb47a529d61dbbf2558eb9ffc1169dfebe3c10"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_021.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "88e87c317bdb8898c943e5e752434364b5d37bd46c1a42efb25166e294754049",
+      "normalized_pcm_sha256_1khz": "efc62a6173ebae153fdebdebc09a4a84078b5677eb30cf3e72587ebe9702a661"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_022.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "2d6684d58ef0084cdab580c750c407e855a411a46d8a15ffd24155e9905107cc",
+      "normalized_pcm_sha256_1khz": "11f286ba8b6379eb73d47ef1ad2ef52795e2cf76894bb7909eefbe5d9222d0f1"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_023.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "12802ad4e66f310691b69b4897de5992dd03d7350da0f118bbd5d0a9388ade26",
+      "normalized_pcm_sha256_1khz": "2dcb25036fe1fed59a1e34702634c363ee1e9c12b79dde41506e8d8016c92c98"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_024.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "3dc907e6a0efabc6ea02e82613a0dff6bb1bdc37c18caadaf2443efdc7d1129a",
+      "normalized_pcm_sha256_1khz": "8fb4c5e9c60476da2e0ab5f0c6fb44c7d46906294d70945239bc9850ecf3b0cd"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_025.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "d0f0c1380dd1daa3e4c93e62060a881a77526a035c5f97c524f1710734a49a2a",
+      "normalized_pcm_sha256_1khz": "b7a8131b3f4ac6665ed5cbd3d93703c220eca846920372fa6f001270992bfcb8"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_026.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "967cded9a514d0a5c37e5175d23a372a23b0451130010290ecb8f5fe89399ffd",
+      "normalized_pcm_sha256_1khz": "545e4b8488465cd2b3a489cf71c42f5732e8990d01af2fb41f0175fb4648d473"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_027.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "35f13896ee3f6709ca38248e55ead6596bda24ec717c69bcb2864c075d9de419",
+      "normalized_pcm_sha256_1khz": "b0221c2ffd9eee3428394e9a05e61fc026898fcd4f46c689ad213aca0ae7ba31"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_028.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "f4f799e994606e57646fea6003aaeb8f9f39145dad76f0ce0dc23fc6a8c1e0fd",
+      "normalized_pcm_sha256_1khz": "2a620dabdf2fa03490992d3de2afe99cf77d64d60234a5a62d5c4e393c855575"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_029.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "9861b9edd777862519f86f9e62687ec55ead2a46d53b55b442c958500ee1b342",
+      "normalized_pcm_sha256_1khz": "207b3bd766d66c9dcce96a5917599d17a3c102ddecf9d988f48852b665262bd8"
+    },
+    "research/yamnet_extended/datasets/processed/BACKGROUND_030.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "c9c39490d86263cf4fc6a24b9e5bc32aac683fc078ba70808f43495da5ca405f",
+      "normalized_pcm_sha256_1khz": "e13c07be2996973ed1f8ffaf9619f83c4c252eca4443c1017c81c3bede4665db"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_001.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "bcb89799898e0b7222b6d7d74c767f7e576e175bf00517fcf951aebc7c3a4f03",
+      "normalized_pcm_sha256_1khz": "00a410e81ad3c1866a915656fcde8df491f3da2cafe302b303a07c134817557d"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_002.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "90e981741b95f66e86151c02ace152bd9c1af61f26db4cfe0df7da69da16d017",
+      "normalized_pcm_sha256_1khz": "37260e19bab10650385ccf0de70e013ff93978f84fe53577c800f01f1f6eb5af"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_003.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "35d3215c138d8757c1aa5a956d102ec42d2afba715460565e5149fd27bff2871",
+      "normalized_pcm_sha256_1khz": "f9e4868225a5a45b7a6ee66f49ea6a0f8b97a231e16d0f4765d64f00a6d5afb9"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_004.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "7654de9c5a33cf169e8bf4470bc5fb8a17958f267699e1fb194ec9b426470ab7",
+      "normalized_pcm_sha256_1khz": "d1aac57ff9bd2d89cbae0f257847bc72e8590b9a55724a2f76f35cd21f6c6ddd"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_005.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "d4d0144c7391d2b2edaa4613879a5f3b5a9caabdd6f4f588d2f6681b2b26a016",
+      "normalized_pcm_sha256_1khz": "d311289b006156f6cb7f726c6454d83a83910a99692310e771bdb9ae4e48d451"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_006.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "5a2234059bf7ffb952ef78518727f60860d6ba4bb57e2506f38fe2b1c6e9e00f",
+      "normalized_pcm_sha256_1khz": "a61145af6e34a3f46eec8c76878ba15f4d5d7f09629eaf2c409d28a8d691f872"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_007.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "18703b89567557b301ea6a4b04647b9a179a3d43e33e3428964d2a217225d199",
+      "normalized_pcm_sha256_1khz": "54792c7ece69dbefca7a92cc81ff4192de02b1e7a1c3645f3c36ac2c0ee8fd05"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_008.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "64bbbae8b32d62d73f9ed780caafde878fad48792a0952a88aef191cb357d46c",
+      "normalized_pcm_sha256_1khz": "6ba3fba15c670713491d2c312c8a195d2dec2eb6df3bd134efc2f93b95c83b8c"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_009.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "b7ca6479e1e2becd5a0efb74f5ba12af7f465b06eeb6ce149550974c5af43489",
+      "normalized_pcm_sha256_1khz": "11f92f94fa0b2b03ce87dd49330e6ed805ef6c9a0b0857ddeea8361446a74084"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_010.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "5ceb8a763044763ffe130cd2d0d98572dcc4e3d0add5e453463ff7b850dbb571",
+      "normalized_pcm_sha256_1khz": "5e1fc70ddad2b7e882141fc1f2290d43294ad6236e77a8cefafc5b2666186761"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_011.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "a88dd52eb0b086f46fe541b74ac29b46a9915c330a1996eb9eb64990934fc9b0",
+      "normalized_pcm_sha256_1khz": "1b66cfba77721e51a335033c915d91ff0cac6b42ffc1a410d95cd24a32cae98f"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_012.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "55cb6d8b0d5e2b6ab23fb27d2312ff6793b064bc86f9e1bf96746bf6c2230f93",
+      "normalized_pcm_sha256_1khz": "b9385f8781772143e8edacf382c3bddaaf3f609f8dee1d553d215739018da658"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_013.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "22ec71c33a335b2893201ede32d953335b7b92fac9c53cac059fc7475b0c8d06",
+      "normalized_pcm_sha256_1khz": "20cdca55f54aacb269e8a64cb836c2657e7ea68bb37f4dfb5ec353759ba4b82d"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_014.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "6026c8615af583a54b25c2d7deb997c94dff89169f02e3e8b5de3260560901fc",
+      "normalized_pcm_sha256_1khz": "71c51724ce3aebccb481308d99168caafd29a92cecd8365a0c30ed39111f8069"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_015.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "68f31d0a6f4c40bf85d5db7247c7250ca3f147309b085dd7c68278f5bfae2b40",
+      "normalized_pcm_sha256_1khz": "1c8980f9472763da477080ae288c69d67ffacd9888963796194d05aa9cc9201b"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_016.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "473caf671493cb4af0ee52c25fa8f029332740747d0d93668ecfadd316c49901",
+      "normalized_pcm_sha256_1khz": "beca2a3744e68b4b06f18f126dc1e5f254c06b985f19d7be2c84d7aeeefe1759"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_017.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "18613b49b91dd15b101f7ed3147e2a20698dc373bef360ce1993e52843ea27e2",
+      "normalized_pcm_sha256_1khz": "09006f4ddea7a84102dc74c0ffddecfe3ff47a646e9fe44e2826c3388ffef9a8"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_018.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "9c1d1e8432b0c4a6f3096b2487eba263cb8380c6ed5b216a48211065ed1e16e4",
+      "normalized_pcm_sha256_1khz": "773da42ee37d948e2495e03907c5a2a0aeaef20ed0eca704ce358a3a038d8bd9"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_019.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "223898097a12be4400c317976f31b523946131a8f6016c36166c0690c36e884f",
+      "normalized_pcm_sha256_1khz": "402c032066f90733dcf0808969cf42054ea2e230229244ea89a8e89d4275f2cf"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_020.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "7f26d19d81fd04d6e77d5e7fbda511bb46323d9d6d30ee1501b9bf2a309c3aa2",
+      "normalized_pcm_sha256_1khz": "49a053ccbaea209e6d83cea5917374180bed502384902d6ca78ad26fd9b115fa"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_021.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "353cb55a45056aabacd53f0f130f5b9c11a4a98c5fc17a79281e5a34ca7a671f",
+      "normalized_pcm_sha256_1khz": "71d3626983a30bf6d7f8833de9606ae2af6a9d4c4c1f16775eecda70c1956b46"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_022.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "a1d3d0ad23b2a28201539ad42b5f69a6af8b237286ff2e3cbde2685d119de64c",
+      "normalized_pcm_sha256_1khz": "8350cb35a19f3eefdfe6b7d550c1655533540fe151ce62549cd0c80c270e9b4e"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_023.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "d043e87913c215776148d03148aeab85e8a93154941b85e4faf1b5e9f015e8ea",
+      "normalized_pcm_sha256_1khz": "daf3780cc1f49cb9d4d0e7cf9b795f45264011d96ac660986554f7fed9e27283"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_024.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "a2a3eeeeac4ccc325adad1f142f83712b34891a2b4817d726cccd9a9551b1ef4",
+      "normalized_pcm_sha256_1khz": "326d0b3ee719c3a1005f2f23ee2a8ca858b843fb118f477b7c925dc5ab33fa95"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_025.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "94378af13bc9b3c49b56ab59e812e18fe545dab38ec6db3c3cfbd616a3d1f210",
+      "normalized_pcm_sha256_1khz": "0903dc48778561afbcd27b1c95cfe5c663d57a5e85d83b41022bb5810181378f"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_026.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "d6540af23dcf6079adbea37382b796869fa5d1ef0b0d080a3c566d80dd06d789",
+      "normalized_pcm_sha256_1khz": "9ecdc3756bf4ce942e905fde49f87b0fec544c97b78d9d361d1f3e64dca692ab"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_027.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "110f9e84121c186cf62771fde1e4b320c5206fc8d69ec4639d2a4d4210355479",
+      "normalized_pcm_sha256_1khz": "98fd52a3e2417fc0de5a5790accb8118943447fb11fecaf3f5459a246aba5053"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_028.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "6d658e44539bdd1763aad4acee9b84d9530755acb13d0ae218f1a509433a67a4",
+      "normalized_pcm_sha256_1khz": "f3974d095c3a19d54cb02c1c6de401842721bfeaaf440f555ad15c2feca511eb"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_029.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "10a7cbd950c7c16059bbf21ba1c6adef6fa04507fe08d399fedf3eabb3f2a958",
+      "normalized_pcm_sha256_1khz": "b83896bb63284de86318c21c17065fd7fd496b0cc01f7c2145cd307c41ef5934"
+    },
+    "research/yamnet_extended/datasets/processed/DRONE_030.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "64938ec64921e09c1ac314e69c1567e313c837f45a7e352f7b6d24c875dce058",
+      "normalized_pcm_sha256_1khz": "6ef69f59e4250a53e7cf4c96102978807bf6b13d681ff651039c78ee0d5711f5"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_001.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "c5262377a364796bb67d829f712d5cedef31e242b5613f3789386ea03789e947",
+      "normalized_pcm_sha256_1khz": "d9797a85ecad9084dd5d1e81a8d490a386bee3815c709946bac9161530690a27"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_002.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "e7396bf725beebe385b51ff653dc306d6c3793b983a8a95c006c9a5fa6464c0e",
+      "normalized_pcm_sha256_1khz": "97e3891e44f88a33ea2db9e6b11dd56a0b841751a9b86b317031c41bfb587db4"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_003.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "33a6fe5285f799d25a3222b7e7e155271dde39b433d220e2e8201942e7f3eb4f",
+      "normalized_pcm_sha256_1khz": "3cb0f4653bf31f190966ddce4fe77f5c1f64570b9e78b0aeb79ecea82681483d"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_004.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "5f22610d2f48b5f68bf9ed7afba18051318390ed6bbef2ac4af662959e8a2c8c",
+      "normalized_pcm_sha256_1khz": "3e9a901b3e507dce523affc920840b32520528fe1e0e3b79ce7f3659a7ee8a79"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_005.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "56487371e5ce70e3549129c7189976c51797bbd42aabfdbd95d44756b40716b0",
+      "normalized_pcm_sha256_1khz": "008a6e3db2aafe2d774d1d02931123ae41b1cc12ebd819b064b5e408101e1142"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_006.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "0dd4b01da3e7f35703967e9813342c721d569f0116a23b787f08b9ece12b9f07",
+      "normalized_pcm_sha256_1khz": "565a000e10e9c0b2414e251b7db7b7de358772e755e58ab5fa53eb1f7d29c7ea"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_007.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "7b85c765f6efe9d625f3925a05f6e145edab4bd8f4d8b1724ac8a080207c14ce",
+      "normalized_pcm_sha256_1khz": "45641985e508389b939a05797dda396c7782be6a1d0d4edd00d284cabecb0af3"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_008.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "473f5c48d9d4a4de1065cf8dfa96060be1b7e0d7100f1584aca1ca6e6d2f3da1",
+      "normalized_pcm_sha256_1khz": "60578c9ed7067759145344d37cba7ecf43437022aa3e2636a7b682dc04b1aa62"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_009.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "dd7470ac5a6d391410ff4510867578103b8cc8707455245ad8b8358a7c0eb9ed",
+      "normalized_pcm_sha256_1khz": "92c169fbbbb2c24498e867c2a9f66b56ffe71d7191e13a416573c3bf1c77335f"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_010.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "ca0717b4bb84c7ea9a808417572db460d9b9747f273ba41e4807d4f8ecfc6b38",
+      "normalized_pcm_sha256_1khz": "a52edd6f0dd62d8e5f86f9117b8926f8be4f91a0299857fb7300394af1900f60"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_011.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "3e285ec6b926ef2ffa3bf87896bf32d56df616530740e8448164a608ee9baabf",
+      "normalized_pcm_sha256_1khz": "2f077c04b802952e191dc9a11388545d25b90005b065015605c5f690791e55d3"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_012.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "1ac8813c4daa4b962818209675b6724973fa2792e0b3b3e4047302c6d36d282c",
+      "normalized_pcm_sha256_1khz": "3ce53793a8e5b041b3ebfa956e5245854d192b08adc00bbf96fe3c0de01ef7ce"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_013.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "1ed2a6765885c28bfc4a567f20ed54df264f503f4a239b00974ce9c0cfd690b8",
+      "normalized_pcm_sha256_1khz": "09e3956cf6138166964ad83d583e5d7d9c0ebc0f73b7cc4dd610c8f5004f8d7e"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_014.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "4abaa63859a0bc4a29f44b852b95292425e801e7ec9c381936c64dd2629e524c",
+      "normalized_pcm_sha256_1khz": "0ee62fc195f35fd82440a14e63a69958dbe7b60422ad2dce8fc7b6a5662bf656"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_015.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "db08458f5ed91f6155987c517377090a244304878fbe63d1cb8fa9354da4d7e5",
+      "normalized_pcm_sha256_1khz": "5bb62d1b5c36403f0fd09b8a11048a7eb2234e59b1f6981f7c4da0eb0c5f8a68"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_016.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "9d9c16a0423a3b346981990f9201e855525dec74a3e3b72292b9c1a05a4778e1",
+      "normalized_pcm_sha256_1khz": "fbaf4c549916df2942137686795e4fd87492823e37675f58c4bf17e7368f5e59"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_017.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "cc5f134a2391fa907005019616d75110841526ce0821ba4bedd304302bc9c6e0",
+      "normalized_pcm_sha256_1khz": "341b4e2619fdce72b1ea203e41ed0fe2ab0ab7f45f6206731db53d7dd80f2f5b"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_018.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "56af79dd442fed6fd3bd7cdbb767ff6e1d96d2ce83ec2e482b1f7514e7ccee10",
+      "normalized_pcm_sha256_1khz": "5ba035e07120e8a6e80f7ae9f110cf0c64466a7cf79ae3935ea73fccbea6abd7"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_019.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "0b42ae491f15bd0be3886a150b2bda0b840c31bcdd068f4af0773f329fcf4ffc",
+      "normalized_pcm_sha256_1khz": "16a0b32bf5e4ce8eee45bf92f106d5026c4c83149783409955882113e9ab695a"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_020.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "a0bf387d394bd28e258ed26e11b7766b3ff639ec428d898acccc0f619236136b",
+      "normalized_pcm_sha256_1khz": "f0287b618ac99765e783bf9b8fdea3e3021c9f3813cc58d8714604245d16c238"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_021.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "4ea29618e7b94cebc18c18c14a388199472b0882f1f2190788f8a2a3deccc8a0",
+      "normalized_pcm_sha256_1khz": "2bf3812aaf083a8be912ead18ebae8fa8a95bc3a82dbdfa441f1f673c7d0b772"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_022.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "bca1716c61193e651950b647875457f0240b0714bbcd6521d7788f3385c69cfe",
+      "normalized_pcm_sha256_1khz": "915570baedc4e9cae53abf0aa2128ee09f208871a37729e8a5f5c2685482e409"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_023.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "4b2691099833b53b2308b544414faa0e95b602760ee19557dac7e75fa7421a8d",
+      "normalized_pcm_sha256_1khz": "9f4e2e2fc8a22d293d2f150c7f0126c05b1a9501767e1e6b27f869369a038ed5"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_024.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "342af5d2d2cd8732fd55c60a5e36132d53e5ba626f5b8eecd98f3a67f568ac46",
+      "normalized_pcm_sha256_1khz": "6a8f365276c20a899e21f5f39da3531e807a0060e8d2eb5fddb1caea5bd6845f"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_025.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "1adac9aef9ee92f995a84466543befdeb5b29708a22291be345d0a63451eaa14",
+      "normalized_pcm_sha256_1khz": "bc531d1f19eaf15f965bc35c295c171f772c8ea50bc6c2827f97848c380338c2"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_026.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "319c52f5e1af422b433e765fbe8812661722d3b3f98119aa2aec144ce82106b4",
+      "normalized_pcm_sha256_1khz": "3ff25917773bb80a3e776358569f865eb75740bf57ad56e9255b4d78b7e50711"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_027.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "269ed64302dae0fa51988ec29370705df8869fbf1d7e75b075e8939d22a09978",
+      "normalized_pcm_sha256_1khz": "2e0f40d42ed498715fef014a733ac547d0810bffe4ccc94b11eb3976ba4505e7"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_028.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "319221c1c34c1746b76c21384367b223b99d5618a55c219f1657e810e37b9fb1",
+      "normalized_pcm_sha256_1khz": "19f952d65b8c660a17b1c5461920dcc7a0fd157bcc9fd06e9109e83ab2c384a0"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_029.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "fb410c6aeb31134c104f45d8ae2ccce4ce96557bf18a98a75c764b4efa9de572",
+      "normalized_pcm_sha256_1khz": "65be40f54e1f8cabdb402645989253bd8874017d94689b3426fa21d80ba226d6"
+    },
+    "research/yamnet_extended/datasets/processed/HELICOPTER_030.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "379f06f1d41b7a60b88a4231f18d84ec4168823e7766a4c1c5ff9eed76148713",
+      "normalized_pcm_sha256_1khz": "a9518d69ca5ac2b9ad60a3329b3406024955671ff51ef4ad907d5ad691859c50"
+    },
+    "reports/yamnet_extended/offline_comparison/-1LQP2wemiQ.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "65b5e6645ad009da17ccb44b22d7d02e223eb32ec4cbb717f1426d6f09af31ba",
+      "normalized_pcm_sha256_1khz": "1944b56b3846c34001e7bca4ac7540e52a406b4ac2dacebe94390fead1456706"
+    },
+    "reports/yamnet_extended/offline_comparison/-1nilez17Dg.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "feb869af664223689c3105430e07d053ba92fb285ae71967af31ed370ea74037",
+      "normalized_pcm_sha256_1khz": "d2277f804c2e2e6f7d3f1dd7780f63f33101749f0a4ed36897a33bd3ea049a21"
+    },
+    "reports/yamnet_extended/offline_comparison/-1OlgJWehn8.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "414aa95964c9d842454cd1b947fb937eafe186c20c107a96ad40427969fab17e",
+      "normalized_pcm_sha256_1khz": "624c920a159cb712683ccde63d890cdf35c60f0a229d881cac47f09161000fc1"
+    },
+    "reports/yamnet_extended/offline_comparison/-1PZQg5Gi8A.wav": {
+      "source_manifest": "Known baseline control audio whitelist",
+      "sha256": "bcbea5e52c2afc93af87ad6165ef6d0731c416e02c97088f5b6baac4c10e998f",
+      "normalized_pcm_sha256_1khz": "cdd6ee660a057dca0edcf8baf7f64d806526d029594127937ccd02a9549d7df6"
+    },
+    "reports/baseline-real-audio-20261212/youtube/diesel/decoded.wav": {
+      "source_manifest": "Known YouTube development control",
+      "sha256": "bfc231c3a47fe4465688cf9a3a69d3da0e48addd0d7aa1b4e414dc308adc6ce9",
+      "normalized_pcm_sha256_1khz": "f92d927a59a5b9c01828e3060add4ddf13b1d3b61e371e4320eff4218baf5a2c"
+    },
+    "reports/baseline-real-audio-20261212/youtube/drone/decoded.wav": {
+      "source_manifest": "Known YouTube development control",
+      "sha256": "93e0d92413e73e5b0ff3a44cf1506b419c2688da232b0271e3345f17e7dd24f0",
+      "normalized_pcm_sha256_1khz": "27b8a9306cf16f03a8e10e8be67b10efaeb7267d81cf5b88749a858b492f8157"
+    },
+    "reports/baseline-real-audio-20261212/youtube/nature/decoded.wav": {
+      "source_manifest": "Known YouTube development control",
+      "sha256": "59b4580b6c35320cd6b7db993baad8aa8c486d9de1b31e4000aaf4ea1b9dca4a",
+      "normalized_pcm_sha256_1khz": "9de5ed12d3c3d0c01d92e3f55bc383293c89f9566dd1afd35da531575ba05c0f"
+    },
+    "reports/baseline-real-audio-20261212/youtube/speech/decoded.wav": {
+      "source_manifest": "Known YouTube development control",
+      "sha256": "490c1d072245cc686b9ebfa45cce26139095b3449b06461bfb97235ba8f559f1",
+      "normalized_pcm_sha256_1khz": "1a98f6bc92b987042b6c0a1f95e5743ac2122e6fe45a6521623686516ba094a8"
+    },
+    "reports/yamnet_extended/youtube-DUTQkbuzxtk/decoded.wav": {
+      "source_manifest": "Known YouTube development control",
+      "sha256": "b500c2649c7f00bc314ea677ea6c115b1d8fff2f7f945986a047705b9a98e032",
+      "normalized_pcm_sha256_1khz": "36f44268c44e175644fd596601bcf01bff0833f7680401a244a9874e7ae672c6"
+    }
+  },
+  "input_manifests": {
+    "research/drone_multicopter_v2_20261214/manifest.json": "0eaa10207a30bfe29cd44f1957172aca8a82355b70a4e68a47349821b5fe00b8",
+    "research/drone_v2_review_intake_20261214/development-delta.json": "106ea893217ef56511ed4b80019125c91c03d3ae553f2a9a2eacf7e7a110a3d1",
+    "research/drone_manual_review_20261213/development-manifest.json": "1b9c5add7d6ab4aaaf0416265c4cf8416b233f85b6da8c9aff2295f0193b1740"
+  },
+  "final_holdout_files_opened": false,
+  "scope": "Explicit prior Drone development/training and baseline-control whitelist only"
+}

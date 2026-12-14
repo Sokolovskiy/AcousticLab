@@ -1,0 +1,23 @@
+{
+  "source_url": "https://zenodo.org/records/15190811/files/X4_D7_Mavic2Pro.zip?download=1",
+  "source_archive_size": 623581244,
+  "source_archive_md5": "md5:9b9109bb3aba105a23f07d8340c18d86",
+  "session_id": "poland15190811:2023-04-16-Debogorze",
+  "aircraft": "DJI Mavic 2 Pro",
+  "evidence": "Primary documentation Table 1 dates and locations; filename altitude/distance fields",
+  "selection": "First recording at lexicographic first/last distinct geometry, no speech sequence",
+  "entries": [
+    {
+      "member": "X4_D7_Mavic2Pro/OLYMPUSLS11/x4_d7_mavic2pro_10m_0m_230416_0021.WAV",
+      "bytes": 6759424,
+      "compressed_bytes": 6293207,
+      "crc32": 1011131191
+    },
+    {
+      "member": "X4_D7_Mavic2Pro/OLYMPUSLS11/x4_d7_mavic2pro_8m_8m_230416_0071.WAV",
+      "bytes": 8756224,
+      "compressed_bytes": 7871730,
+      "crc32": 429871970
+    }
+  ]
+}

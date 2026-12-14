@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "closed-test.manifest.json": "7a5640c551e3f42fa4668416e53a41aff89089cb58bd5f0235e158de5226f220",
+    "svanstrom-acquisition.json": "d43449c53e3abeb2c67541aad42bcad5cf2d1aa5ab2dbc556ca23514e03a26bd",
+    "new-session-acquisition.json": "bd39bbe071a833f3bd4b1f44da76046583b48021b7d1c4768ec36825232c99ad",
+    "fpv-acquisition.json": "b9e2dfb1bebdde9ddcddfb753f83ae8e677d0dc81f373de19f8bd4781f232da5",
+    "duplicate-audit.json": "7bd8254b89395adcab77b411302b0e960944c0c02cbf6e6a43fbf7391b613c34",
+    "development-exclusion-index.json": "311b922786bd3bdf2ec0ac9f25d7d6b36bf9f56688707391300d362700e5b7d6"
+  },
+  "audio_sha256": {
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D7_Mavic2Pro-0.wav": "e5387a38daf0bf3e8b2a0b3a9298736b46cbfea9c806fcedb947887ac776023e",
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D7_Mavic2Pro-1.wav": "c3b4934ef5efa70338ac1528fd6627b031c913a9fcda89fe4d09fb2b47c47e6b",
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D10_Mavic2Zoom-0.wav": "c9a32e17db07493269590c95a529bd7114b49f1fbc8352287f0a3136c393d610",
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D10_Mavic2Zoom-1.wav": "0bbf923ed7379e48ef2b71e9ebbe24df606f58f7f92c41a4b798596aa7ea86ff"
+  },
+  "code_sha256": {
+    "acquire.py": "348d0c44ad6838d02af1884c8835facb9e5f3ced005e7f783023d654c05731fa",
+    "acquire_sessions.py": "8d218fb63ad8e29cced4fd37800af24d951549528d240efd256e5394ef6f4372",
+    "inspect_sources.py": "9254b93affd48c827234a68eea21091e4deeee509f88b033a7f86c1265871abc",
+    "prepare.py": "61a8b4d6aa0cf920e36ea7c2fe35adb5fcc654ae14fda2360c27e8b920ddb64e",
+    "ranges.py": "baf2618136ddf09e39e7e8db69eed7d649996b477eeb999474c041d219cb9f92"
+  },
+  "require_frozen_model_and_validation_threshold_before_first_evaluation": true,
+  "test_evaluations": 0,
+  "source_selection_before_model_inference": true,
+  "existing_final_holdout_accessed": false
+}

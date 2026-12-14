@@ -1,0 +1,26 @@
+{
+  "recordings": 4,
+  "groups": 2,
+  "labels": {
+    "1": 4
+  },
+  "seconds": 120.0,
+  "window_eligible_records": 4,
+  "window_eligible_seconds_by_label": {
+    "0": 0,
+    "1": 120.0
+  },
+  "group_records": {
+    "poland15190811:2023-04-16-Debogorze": 2,
+    "poland15190811:2023-04-17-Debogorze": 2
+  },
+  "blocked_groups": [
+    "svanstrom:entire-acquisition-campaign"
+  ],
+  "fpv_licensed_records": 4,
+  "fpv_source_groups": 2,
+  "fpv_seconds": 80.20585416666667,
+  "model_evaluations": 0,
+  "existing_final_holdout_accessed": false,
+  "ready_for_one_time_window_evaluation": false
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "electric-multicopter-human-review-v1",
+  "parents": {
+    "research/drone_source_expansion_20261214/fpv-acquisition.json": "b9e2dfb1bebdde9ddcddfb753f83ae8e677d0dc81f373de19f8bd4781f232da5",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287"
+  },
+  "files": {
+    "class-mapping.json": "e35d3dcb8f723b80de363fdc1d11af73f1fce91afd5f745b5a90a286d218a4c7",
+    "development-manifest.json": "d1a4df4349fa5aa9c30b6be50b9eb7ca9978b0a272d2748439ca8684e6f72ede",
+    "validation-manifest.json": "83f5550ec5b0a1981d7cb2f6d9324670e5dfee220d3f1d8b3ceed409a50b7295"
+  },
+  "records": 4,
+  "negatives": 0,
+  "fpv": 4
+}

@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "closed-test-v2.manifest.json": "9c6d055c4ed95abec509698132071bd702d68407abb2a6d890e04f831d9b1b66",
+    "closed-test.lock.json": "62eff06e0113894506cf0492b2bcdada1f4260656958658b0dbd078a4bde104a",
+    "noise-acquisition.json": "b89c431ca7a67d6df740448efe2ba9c2d7139b6e8a66cb2ca3fde2aac983c902",
+    "noise-v2-duplicate-audit.json": "b3c1a7fddd7fd8591fb45c7e491da58a8f4f0c7fed838d19453e1fbe4f6d1369",
+    "noise-v2-development-exclusion-index.json": "311b922786bd3bdf2ec0ac9f25d7d6b36bf9f56688707391300d362700e5b7d6"
+  },
+  "audio_sha256": {
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D7_Mavic2Pro-0.wav": "e5387a38daf0bf3e8b2a0b3a9298736b46cbfea9c806fcedb947887ac776023e",
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D7_Mavic2Pro-1.wav": "c3b4934ef5efa70338ac1528fd6627b031c913a9fcda89fe4d09fb2b47c47e6b",
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D10_Mavic2Zoom-0.wav": "c9a32e17db07493269590c95a529bd7114b49f1fbc8352287f0a3136c393d610",
+    "research/drone_source_expansion_20261214/data/new-sessions/X4_D10_Mavic2Zoom-1.wav": "0bbf923ed7379e48ef2b71e9ebbe24df606f58f7f92c41a4b798596aa7ea86ff",
+    "research/drone_source_expansion_20261214/data/glasgow/room-noise-first300s.wav": "b0677497392c25dadae0829c544859fdea1a6dbe396b6341fdba1cb81c567d0e"
+  },
+  "code_sha256": {
+    "acquire.py": "348d0c44ad6838d02af1884c8835facb9e5f3ced005e7f783023d654c05731fa",
+    "acquire_noise.py": "d1b8c0e8116c1cf4371a9f007e1712839b20b6fb69ef2868ceb47814112a7fbb",
+    "acquire_sessions.py": "8d218fb63ad8e29cced4fd37800af24d951549528d240efd256e5394ef6f4372",
+    "inspect_sources.py": "70b72b1d4f12338f4dac3b6e952efef320f7ba4f0da8fee5f5b00d9657af5d63",
+    "prepare.py": "1c8aff632374271c68360c640c199ba241ee651a7f5d64059c3a37144914bdff",
+    "ranges.py": "baf2618136ddf09e39e7e8db69eed7d649996b477eeb999474c041d219cb9f92",
+    "seal_supplement.py": "c8f87adb3576c8f4b959e8bca72575d2a3b1d5f42baba0ebe5f553c7a11e9c91"
+  },
+  "require_frozen_model_and_validation_threshold_before_first_evaluation": true,
+  "allowed_usage": [
+    "integrity verification",
+    "one-time final evaluation after model/threshold/code freeze"
+  ],
+  "forbidden_usage": [
+    "training",
+    "calibration",
+    "threshold selection",
+    "architecture selection",
+    "counterexample mining"
+  ],
+  "test_evaluations": 0,
+  "source_selection_before_model_inference": true,
+  "existing_final_holdout_accessed": false
+}

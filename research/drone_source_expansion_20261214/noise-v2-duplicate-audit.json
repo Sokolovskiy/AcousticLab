@@ -1,0 +1,11 @@
+{
+  "reference_files": 321,
+  "candidate_files": 5,
+  "matches": [],
+  "cross_group_suspicions": [],
+  "algorithm": "Exact SHA-256 plus 2-5 s first/middle/last candidate templates; NCC>=0.995 at 1 kHz, existing-data hits confirmed NCC>=0.98 at 8 kHz",
+  "limitation": "Heuristic approximate scan cannot prove absence of all time-stretched, edited or untraceable reuploads",
+  "performed_before_test_seal": true,
+  "model_inference": false,
+  "final_holdout_accessed": false
+}

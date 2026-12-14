@@ -1,0 +1,26 @@
+[
+  {
+    "id": "glasgow1348:room-noise-first300s",
+    "path": "research/drone_source_expansion_20261214/data/glasgow/room-noise-first300s.wav",
+    "sha256": "b0677497392c25dadae0829c544859fdea1a6dbe396b6341fdba1cb81c567d0e",
+    "duration": 300.0,
+    "sample_rate": 44100,
+    "channels": 1,
+    "source_url": "https://researchdata.gla.ac.uk/1348/",
+    "license": "CC-BY-4.0",
+    "label": 0,
+    "group_id": "glasgow1348:single-room-noise-session-2022",
+    "original_path": "research/drone_source_expansion_20261214/data/glasgow/original-room-noise.WAV",
+    "original_sha256": "a5058fbe1f6dd37093dae4604ad209204e1c4f02261de1bef235be399dd7f62a",
+    "original_duration": 3628.0243990929707,
+    "archive_path": "research/drone_source_expansion_20261214/data/glasgow/ACSAC_2022_Drone_Authentication.7z",
+    "archive_sha256": "703caf877e35ef2a636be8598895f54c60279d63cf32cb1eebb09d2b59958ef5",
+    "member": "noise/_uav_2022noise_n_noise_1m_.WAV",
+    "source_start": 0.0,
+    "source_end": 300.0,
+    "channel": 0,
+    "evidence": "Primary paper separately records real indoor room noise as the non-drone class; exact original WAV checksum matches author-published manifest",
+    "previous_use": "None found in repository; duplicate audit pending",
+    "recording_limitation": "One continuous indoor room recording, not many independent negative sessions"
+  }
+]

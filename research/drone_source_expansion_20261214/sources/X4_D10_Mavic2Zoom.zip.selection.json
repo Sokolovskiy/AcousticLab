@@ -1,0 +1,23 @@
+{
+  "source_url": "https://zenodo.org/records/15190811/files/X4_D10_Mavic2Zoom.zip?download=1",
+  "source_archive_size": 649514546,
+  "source_archive_md5": "md5:041482df3959f37db5ebb57a08fe2c3f",
+  "session_id": "poland15190811:2023-04-17-Debogorze",
+  "aircraft": "DJI Mavic 2 Zoom",
+  "evidence": "Primary documentation Table 1 dates and locations; filename altitude/distance fields",
+  "selection": "First recording at lexicographic first/last distinct geometry, no speech sequence",
+  "entries": [
+    {
+      "member": "X4_D10_Mavic2Zoom/OLYMPUSLS11/x4_d10_mavic2zoom_10m_0m_230417_0021.WAV",
+      "bytes": 6513664,
+      "compressed_bytes": 5930187,
+      "crc32": 1618518937
+    },
+    {
+      "member": "X4_D10_Mavic2Zoom/OLYMPUSLS11/x4_d10_mavic2zoom_8m_8m_230417_0071.WAV",
+      "bytes": 5536768,
+      "compressed_bytes": 4890487,
+      "crc32": 1025692727
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "recordings": 5,
+  "groups": 3,
+  "labels": {
+    "1": 4,
+    "0": 1
+  },
+  "group_records": {
+    "poland15190811:2023-04-16-Debogorze": 2,
+    "poland15190811:2023-04-17-Debogorze": 2,
+    "glasgow1348:single-room-noise-session-2022": 1
+  },
+  "source_seconds_by_label": {
+    "0": 300.0,
+    "1": 120.0
+  },
+  "independent_negative_groups": 1,
+  "independent_positive_groups": 2,
+  "negative_contexts": [
+    "Single indoor room-noise session"
+  ],
+  "statistical_limitation": "One negative group and two positive groups; narrow conditions, large uncertainty, no broad false-alarm claim",
+  "model_evaluations": 0,
+  "existing_final_holdout_accessed": false
+}
