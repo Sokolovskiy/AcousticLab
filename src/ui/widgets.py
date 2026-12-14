@@ -7,7 +7,6 @@ import pyqtgraph as pg
 from src.dsp import levels, spectrum, spectrogram
 from src.config import Settings
 from src.live_thresholds import LiveThresholdPolicy
-from src.temporal_summary import TemporalSummary
 
 
 def label(text, size=12, color=None, bold=False):
@@ -149,16 +148,7 @@ class ModelPanel(W.QFrame):
         self.meta.setMaximumWidth(240)
         body.addWidget(self.meta, 2)
         results = W.QVBoxLayout()
-        results.addWidget(label("За останні 3 с · експериментально", 12, "#a3b7cf"))
-        self.stable = label("Накопичення прогнозів…", 24, color, True)
-        self.stable.setWordWrap(True)
-        results.addWidget(self.stable)
-        self.summary_note = label("Згладжування може затримувати реакцію та приглушувати короткі події. "
-                                  "Чинні пороги не валідовані для середніх score.", 11, "#a3b7cf")
-        self.summary_note.setWordWrap(True)
-        results.addWidget(self.summary_note)
-        self.top1 = label("Awaiting audio", 15, color, True)
-        results.addWidget(label("Поточний прогноз", 11, "#a3b7cf"))
+        self.top1 = label("Awaiting audio", 24, color, True)
         results.addWidget(self.top1)
         mode = W.QHBoxLayout()
         mode.addWidget(label("Show", 11, "#91a7c0"))
@@ -191,7 +181,6 @@ class ModelPanel(W.QFrame):
         results.addWidget(self.timing)
         body.addLayout(results, 5)
         layout.addLayout(body)
-        self.summary = None
         self.adapter = self.prediction = None
         self.processing_generation = 0
         self.completed_times = []
@@ -204,8 +193,6 @@ class ModelPanel(W.QFrame):
 
     def set_adapter(self, adapter):
         self.adapter = adapter
-        self.summary = TemporalSummary(adapter.labels)
-        self.stable.setText("Накопичення прогнозів…")
         self.model_title.setText("▱  " + adapter.name)
         m = adapter.metadata
         params = f'{m["parameters"]:,}' if m.get("parameters") else "see model report"
@@ -222,7 +209,6 @@ class ModelPanel(W.QFrame):
         self.threshold_note.setText(self.detection_policy.configured_note(adapter))
 
     def set_prediction(self, prediction):
-        self.summary.add(prediction)
         self.prediction = prediction
         self.completed_times = (self.completed_times + [prediction.completed])[-10:]
         self.state.setText("● ACTIVE")
@@ -230,10 +216,6 @@ class ModelPanel(W.QFrame):
 
     def clear_prediction(self, state, message, detail=""):
         self.prediction = None
-        if self.summary is not None:
-            self.summary.clear()
-        self.stable.setText("Накопичення прогнозів…")
-        self.stable.setToolTip("")
         self.completed_times = []
         self.state.setText(state)
         self.top1.setText(message)
@@ -248,18 +230,6 @@ class ModelPanel(W.QFrame):
             return
         p, a = self.prediction, self.adapter
         decision = self.detection_policy.decide(a, p.window)
-        summary = self.summary.result(decision.thresholds)
-        suffix = " · попередній" if summary.preliminary else ""
-        if summary.count < 2:
-            text = "Накопичення прогнозів…"
-        elif summary.index is None:
-            text = "Недостатньо підтвердження"
-        else:
-            text = f"{a.labels[summary.index].name} · score {summary.means[summary.index]:.3f}"
-        self.stable.setText(text + suffix)
-        self.stable.setToolTip(f"Прогнозів: {summary.count}" +
-            (f" · {a.labels[summary.index].mid} · підтверджень: {summary.support[summary.index]}"
-             if summary.index is not None else ""))
         detected = decision.accepted(p.scores)
         ranked = p.top(len(a.labels))
         accepted = ranked[detected[ranked]]

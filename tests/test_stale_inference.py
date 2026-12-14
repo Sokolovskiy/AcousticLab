@@ -46,8 +46,7 @@ def table_values(table):
 def snapshot(window):
     return (tuple(id(p) for p in window.latest),
         tuple(tuple(id(p) for p in trace) for trace in window.traces),
-        tuple((id(p.prediction), p.state.text(), p.top1.text(), p.timing.text(), p.stable.text(),
-               tuple((end, scores.tobytes()) for end, scores in p.summary.entries),
+        tuple((id(p.prediction), p.state.text(), p.top1.text(), p.timing.text(),
                tuple(p.completed_times), table_values(p.results)) for p in window.panels),
         table_values(window.class_table), window._logged_thresholds,
         tuple(None if im.image is None else im.image.tobytes() for im in window.mel_images),

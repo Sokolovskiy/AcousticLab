@@ -433,9 +433,6 @@ class MainWindow(W.QMainWindow):
     def refresh_devices(self):
         if self.engine:
             return
-        for panel in self.panels:
-            if panel.summary is not None:
-                panel.clear_prediction("READY", "Awaiting audio")
         self.devices.clear()
         mode = self.source_combo.currentIndex()
         self.devices.setEnabled(mode != 2)
@@ -570,22 +567,11 @@ class MainWindow(W.QMainWindow):
     def pause(self):
         if isinstance(self.source, FileSource):
             self.source.paused = not self.source.paused
-            for i, panel in enumerate(self.panels):
-                if self.engine:
-                    worker = self.engine.workers[i]
-                    worker.enabled = panel.enable.isChecked() and not self.source.paused
-                    panel.processing_generation = worker.generation
-            # A seek to the current position starts a new contiguous audio epoch on resume.
-            if self.source.paused:
-                self.source.seek(self.source.position)
-            self.clear_current_results("PAUSED" if self.source.paused else "BUFFERING",
-                                       "Paused" if self.source.paused else "Buffering audio…", "")
             self.journal.write("file_pause", capture_id=self.capture_id, paused=self.source.paused)
             self.pause_button.setText("Play" if self.source.paused else "Pause")
 
     def seek_file(self):
         if isinstance(self.source, FileSource):
-            self.clear_current_results("BUFFERING", "Buffering audio…", "")
             self.source.seek(self.seek.value() / 10000 * self.source.duration)
             self.journal.write("file_seek", capture_id=self.capture_id,
                                position_seconds=self.seek.value() / 10000 * self.source.duration)
@@ -597,13 +583,12 @@ class MainWindow(W.QMainWindow):
         panel.processing_generation += 1
         if self.engine:
             worker = self.engine.workers[index]
-            worker.enabled = enabled and not (isinstance(self.source, FileSource) and self.source.paused)
+            worker.enabled = enabled
             panel.processing_generation = worker.generation
-        panel.clear_prediction("READY" if enabled else "DISABLED", "Awaiting audio" if enabled else "Disabled")
         self.panels[index].state.setText("● READY" if enabled and self.adapters else "DISABLED")
 
     def clear_current_results(self, state, message, detail):
-        self.latest = [None for _ in self.panels]
+        self.latest = [None]
         for panel in self.panels:
             panel.clear_prediction(state if panel.enable.isChecked() else "DISABLED",
                                    message if panel.enable.isChecked() else "Disabled", detail)
@@ -640,14 +625,12 @@ class MainWindow(W.QMainWindow):
         panel = self.panels[index]
         if not panel.enable.isChecked() or prediction.generation != panel.processing_generation:
             return
-        if isinstance(self.source, FileSource) and (self.source.paused or prediction.window.epoch != self.source.epoch):
+        if isinstance(self.source, FileSource) and prediction.window.epoch != self.source.epoch:
             return
         if isinstance(self.source, CaptureSource) and self.engine is not None:
             state, epoch = self.engine.source_activity()
             if state != "live" or prediction.window.epoch != epoch:
                 return
-        if not panel.summary.accepts(prediction):
-            return
         self.update_capture_display(time.monotonic())
         decision = self.panels[index].detection_policy.decide(self.adapters[index], prediction.window)
         effective = (prediction.window.rate, round(prediction.window.end - prediction.window.start, 9),
