@@ -7,6 +7,7 @@
 #include "esp_timer.h"
 #include "esp_system.h"
 #include "esp_flash.h"
+#include "esp_task_wdt.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "tensorflow/lite/micro/micro_interpreter.h"
@@ -22,6 +23,9 @@ extern const uint8_t input_end[] asm("_binary_inputs_bin_end");
 #endif
 #ifndef BENCH_ARENA_INTERNAL
 #define BENCH_ARENA_INTERNAL 0
+#endif
+#ifndef BENCH_ITERATIONS
+#define BENCH_ITERATIONS 10
 #endif
 
 static constexpr uint32_t internal_caps = MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT;
@@ -44,16 +48,24 @@ static void memory(const char* stage) {
 }
 
 extern "C" void app_main() {
+    const int64_t init_begin = esp_timer_get_time();
+#ifdef BENCH_STAGE1
+    // Subscribe the benchmark task; reset only between completed invocations.
+    ESP_ERROR_CHECK(esp_task_wdt_add(nullptr));
+    struct WatchdogSubscription {
+        ~WatchdogSubscription() { ESP_ERROR_CHECK(esp_task_wdt_delete(nullptr)); }
+    } watchdog_subscription;
+#endif
     // Start local heap low-water monitoring before interpreter construction.
     ESP_ERROR_CHECK(heap_caps_monitor_local_minimum_free_size_start());
     uint32_t flash_bytes = 0;
     ESP_ERROR_CHECK(esp_flash_get_size(nullptr, &flash_bytes));
     printf("BENCH {\"event\":\"start\",\"model\":\"%s\",\"model_sha256\":\"%s\","
            "\"inputs_sha256\":\"%s\",\"idf\":\"%s\",\"psram_total\":%u,"
-           "\"flash_total\":%u,\"model_bytes\":%u,\"arena_capacity\":%u,\"arena_internal\":%d}\n",
+           "\"flash_total\":%u,\"model_bytes\":%u,\"arena_capacity\":%u,\"arena_internal\":%d,\"reset_reason\":%d}\n",
            BENCH_NAME, BENCH_MODEL_SHA, BENCH_INPUT_SHA, esp_get_idf_version(),
            unsigned(esp_psram_get_size()), unsigned(flash_bytes), unsigned(model_end-model_data),
-           unsigned(BENCH_ARENA_BYTES), BENCH_ARENA_INTERNAL);
+           unsigned(BENCH_ARENA_BYTES), BENCH_ARENA_INTERNAL, int(esp_reset_reason()));
     memory("baseline");
     if (flash_bytes != 16*1024*1024 || esp_psram_get_size() != 8*1024*1024) {
         printf("BENCH {\"event\":\"failure\",\"stage\":\"platform_capacity\"}\n");
@@ -66,6 +78,13 @@ extern "C" void app_main() {
         memory("failed");
         return;
     }
+#ifdef BENCH_STAGE1
+    // Declared before the interpreter so the arena outlives it on every exit.
+    struct ArenaOwner {
+        uint8_t* data;
+        ~ArenaOwner() { heap_caps_free(data); }
+    } arena_owner{arena};
+#endif
     const auto* model = tflite::GetModel(model_data);
     if (model->version() != TFLITE_SCHEMA_VERSION) {
         printf("BENCH {\"event\":\"failure\",\"stage\":\"schema\"}\n");
@@ -90,6 +109,25 @@ extern "C" void app_main() {
     }
     auto* input = interpreter.input(0);
     auto* output = interpreter.output(0);
+#ifdef BENCH_STAGE1
+    if (input->type != kTfLiteInt16 || output->type != kTfLiteInt16 ||
+        input->dims->size != 3 || input->dims->data[0] != 1 ||
+        input->dims->data[1] != 96 || input->dims->data[2] != 64 ||
+        output->dims->size != 2 || output->dims->data[0] != 1 || output->dims->data[1] != 522 ||
+        input->params.scale != BENCH_INPUT_SCALE || input->params.zero_point != BENCH_INPUT_ZERO ||
+        output->params.scale != BENCH_OUTPUT_SCALE || output->params.zero_point != BENCH_OUTPUT_ZERO) {
+        printf("BENCH {\"event\":\"failure\",\"stage\":\"tensor_contract\"}\n");
+        return;
+    }
+    printf("BENCH {\"event\":\"contract\",\"input_scale\":%.12g,\"input_zero\":%d,"
+           "\"output_scale\":%.12g,\"output_zero\":%d,\"init_us\":%lld}\n",
+           double(input->params.scale), int(input->params.zero_point),
+           double(output->params.scale), int(output->params.zero_point),
+           static_cast<long long>(esp_timer_get_time()-init_begin));
+    ESP_ERROR_CHECK(esp_task_wdt_reset());
+#else
+    (void)init_begin;
+#endif
     printf("BENCH {\"event\":\"allocated\",\"arena_used\":%u,\"input_type\":%d,\"output_type\":%d}\n",
            unsigned(interpreter.arena_used_bytes()), input->type, output->type);
     if (input->bytes != BENCH_INPUT_BYTES || output->bytes != BENCH_OUTPUT_BYTES ||
@@ -106,13 +144,21 @@ extern "C" void app_main() {
             memory("failed");
             return;
         }
-        for (int iteration=0; iteration<10; ++iteration) {
+#ifdef BENCH_STAGE1
+        ESP_ERROR_CHECK(esp_task_wdt_reset());
+        vTaskDelay(1);
+#endif
+        for (int iteration=0; iteration<BENCH_ITERATIONS; ++iteration) {
             const int64_t begin = esp_timer_get_time();
             const auto status = interpreter.Invoke();
             const int64_t elapsed = esp_timer_get_time()-begin;
             printf("BENCH {\"event\":\"invoke\",\"sample\":%d,\"iteration\":%d,\"us\":%lld,\"ok\":%s}\n",
                    sample, iteration, static_cast<long long>(elapsed), status == kTfLiteOk ? "true" : "false");
             if (status != kTfLiteOk) return;
+#ifdef BENCH_STAGE1
+            ESP_ERROR_CHECK(esp_task_wdt_reset());
+            vTaskDelay(1);
+#endif
         }
         // Raw little-endian tensor bytes allow independent desktop comparison.
         printf("BENCH {\"event\":\"output\",\"sample\":%d,\"hex\":\"", sample);

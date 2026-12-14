@@ -5,7 +5,7 @@ import hashlib
 import json
 import numpy as np
 
-def analyze(prepared, model, logfile):
+def analyze(prepared, model, logfile, iterations=10):
     manifest = json.loads((prepared / 'manifest.json').read_text(encoding='utf-8'))
     spec = manifest['models'][model]
     events = []
@@ -62,7 +62,7 @@ def analyze(prepared, model, logfile):
         max_lsb=float(np.abs(raw.astype(np.float64)-reference.astype(np.float64)).max()) if integer else None,
         top1_agreement=float(np.mean(actual.argmax(-1)==expected.argmax(-1))))
     timings = [e for e in events if e['event'] == 'invoke']
-    assert sorted((e['sample'], e['iteration']) for e in timings) == [(s,i) for s in range(n) for i in range(10)]
+    assert sorted((e['sample'], e['iteration']) for e in timings) == [(s,i) for s in range(n) for i in range(iterations)]
     us = np.array([e['us'] for e in timings])
     assert (us > 0).all()
     result['latency'] = dict(calls=len(us), unit='us', mean=float(us.mean()),

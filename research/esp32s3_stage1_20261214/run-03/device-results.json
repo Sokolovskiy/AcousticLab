@@ -1,0 +1,178 @@
+{
+  "model": "Extended_INT16x8",
+  "log_sha256": "d6b5171bf27a1492c31d7aa5303391bfd6cbee7a06a510d961c59c022fb64ba5",
+  "start": {
+    "event": "start",
+    "model": "Extended_INT16x8",
+    "model_sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+    "inputs_sha256": "9ddbfdca13667e56148cd28adfc2a30b4b4928da1108b36cf96a428f23cba7e4",
+    "idf": "v6.1",
+    "psram_total": 8388608,
+    "flash_total": 16777216,
+    "model_bytes": 4183152,
+    "arena_capacity": 6291456,
+    "arena_internal": 0,
+    "reset_reason": 1
+  },
+  "failures": [],
+  "complete": true,
+  "numerical": {
+    "bit_exact": false,
+    "max_abs": 0.914031982421875,
+    "mean_abs": 0.007781758314500519,
+    "rmse": 0.04085121007534269,
+    "max_lsb": 29951.0,
+    "top1_agreement": 0.3333333333333333
+  },
+  "latency": {
+    "calls": 18,
+    "unit": "us",
+    "mean": 43539977.222222224,
+    "median": 43540112.0,
+    "p95": 43540197.2,
+    "min": 43539469,
+    "max": 43540204
+  },
+  "memory_events": [
+    {
+      "event": "memory",
+      "stage": "baseline",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 8386280,
+      "psram_min_free": 8386280,
+      "psram_largest": 8257536,
+      "stack_min_free_bytes": 14952
+    },
+    {
+      "event": "memory",
+      "stage": "allocated",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 14760
+    },
+    {
+      "event": "memory",
+      "stage": "invoked",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 13816
+    },
+    {
+      "event": "memory",
+      "stage": "invoked",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 13816
+    },
+    {
+      "event": "memory",
+      "stage": "invoked",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 13816
+    },
+    {
+      "event": "memory",
+      "stage": "invoked",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 13784
+    },
+    {
+      "event": "memory",
+      "stage": "invoked",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 13784
+    },
+    {
+      "event": "memory",
+      "stage": "invoked",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 13784
+    },
+    {
+      "event": "memory",
+      "stage": "complete",
+      "internal_total": 447243,
+      "internal_free": 384371,
+      "internal_min_free": 384371,
+      "internal_largest": 286720,
+      "psram_total": 8388608,
+      "psram_free": 2094820,
+      "psram_min_free": 2094820,
+      "psram_largest": 2064384,
+      "stack_min_free_bytes": 13784
+    }
+  ],
+  "heap_peak_delta_bytes": {
+    "internal": 0,
+    "psram": 6291460
+  },
+  "heap_peak_used_bytes": {
+    "internal": 62872,
+    "psram": 6293788
+  },
+  "allocated": [
+    {
+      "event": "allocated",
+      "arena_used": 388044,
+      "input_type": 7,
+      "output_type": 7
+    }
+  ],
+  "init_us": 110702,
+  "reset_reason": 1,
+  "memory_drift_bytes": {
+    "internal": 0,
+    "psram": 0
+  },
+  "leak_interpretation": "Short-run heap drift only; absence of long-term leaks is not established"
+}

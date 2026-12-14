@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "tensorflow": "2.15.1",
+  "num_threads": 1,
+  "default_delegates": false,
+  "model_sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+  "inputs_sha256": "9ddbfdca13667e56148cd28adfc2a30b4b4928da1108b36cf96a428f23cba7e4",
+  "invocations": [
+    {
+      "sample": 0,
+      "iteration": 0,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 0,
+      "iteration": 1,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 0,
+      "iteration": 2,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 0,
+      "iteration": 3,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 1,
+      "iteration": 0,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 1,
+      "iteration": 1,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 1,
+      "iteration": 2,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 1,
+      "iteration": 3,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 2,
+      "iteration": 0,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 2,
+      "iteration": 1,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 2,
+      "iteration": 2,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 2,
+      "iteration": 3,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 3,
+      "iteration": 0,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 3,
+      "iteration": 1,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 3,
+      "iteration": 2,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 3,
+      "iteration": 3,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 4,
+      "iteration": 0,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 4,
+      "iteration": 1,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 4,
+      "iteration": 2,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 4,
+      "iteration": 3,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 5,
+      "iteration": 0,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 5,
+      "iteration": 1,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 5,
+      "iteration": 2,
+      "bit_exact_to_frozen_reference": true
+    },
+    {
+      "sample": 5,
+      "iteration": 3,
+      "bit_exact_to_frozen_reference": true
+    }
+  ],
+  "hardware_claim": false
+}

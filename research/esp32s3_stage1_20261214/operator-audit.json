@@ -1,0 +1,429 @@
+{
+  "component": "espressif/esp-tflite-micro",
+  "version": "1.4.4",
+  "files": [
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\CMakeLists.txt",
+      "sha256": "1266076912e3a5226902894a7016ca0b31d7015b85c90fe2315e745a1121a91a",
+      "evidence": [
+        {
+          "line": 59,
+          "text": "set(esp_nn_kernel_names add batch_matmul conv depthwise_conv fully_connected"
+        },
+        {
+          "line": 61,
+          "text": "FILE(GLOB esp_nn_kernels \"${tfmicro_kernels_dir}/esp_nn/*.cc\")"
+        },
+        {
+          "line": 62,
+          "text": "foreach(k ${esp_nn_kernel_names})"
+        },
+        {
+          "line": 64,
+          "text": "list(REMOVE_ITEM esp_nn_kernels \"${tfmicro_kernels_dir}/esp_nn/${k}.cc\")"
+        },
+        {
+          "line": 74,
+          "text": "\"${esp_nn_kernels}\""
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\Kconfig",
+      "sha256": "46c277890d428cba57efb90257d2a647e07769b16af87baecf2bad7d2041b167",
+      "evidence": []
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\idf_component.yml",
+      "sha256": "93a7e3d1c0aec5226da70a1253ef42cec4f6361b1b54484e5b93f2f11d20b7f0",
+      "evidence": []
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\shape.cc",
+      "sha256": "b34786ecc353ea10b06a686c9ed6cd51ae09218016b778fdacdd0573115f6006",
+      "evidence": []
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\strided_slice.cc",
+      "sha256": "06ca32baf0557b45825fdb8fdc9305071914dda67d5a07e2d7271d82d2f1288d",
+      "evidence": [
+        {
+          "line": 42,
+          "text": "reference_ops::StridedSlice(op_params,"
+        },
+        {
+          "line": 49,
+          "text": "reference_ops::StridedSlice(op_params,"
+        },
+        {
+          "line": 55,
+          "text": "case kTfLiteInt16:"
+        },
+        {
+          "line": 56,
+          "text": "reference_ops::StridedSlice("
+        },
+        {
+          "line": 63,
+          "text": "reference_ops::StridedSlice("
+        },
+        {
+          "line": 70,
+          "text": "reference_ops::StridedSlice(op_params,"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\pack.cc",
+      "sha256": "d6af0691b869cea481ce6e465a8c1adcb5f94ff6c83f5718d0d094db162f3ed6",
+      "evidence": [
+        {
+          "line": 88,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 96,
+          "text": "case kTfLiteInt64: {"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\reshape.cc",
+      "sha256": "e2f96f3db4f2c3e4e2acf75a86ba6bd4cf83ea8b675aa6b69b2207b18fe50c64",
+      "evidence": []
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\reduce_common.cc",
+      "sha256": "ce7469e84d9a508c1aa38964539d43d5fe99375a3f346a2f2d43133b0da9e54c",
+      "evidence": [
+        {
+          "line": 94,
+          "text": "bool result = reference_ops::QuantizedMeanOrSumExtraArgs<T, int32_t>("
+        },
+        {
+          "line": 172,
+          "text": "reference_ops::ReduceGeneric<float>("
+        },
+        {
+          "line": 187,
+          "text": "reference_ops::ReduceGeneric<int8_t>("
+        },
+        {
+          "line": 243,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 252,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 339,
+          "text": "reference_ops::Mean(op_params, tflite::micro::GetTensorShape(input),"
+        },
+        {
+          "line": 346,
+          "text": "reference_ops::Mean("
+        },
+        {
+          "line": 360,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 406,
+          "text": "reference_ops::ReduceGeneric<float>("
+        },
+        {
+          "line": 422,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 457,
+          "text": "reference_ops::ReduceGeneric<bool>("
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\conv_common.cc",
+      "sha256": "1990a8af4ca34872ff272c5e317d8a744e56f498be2c3eeb51645d031d2e493d",
+      "evidence": [
+        {
+          "line": 159,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8) ||"
+        },
+        {
+          "line": 181,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\depthwise_conv_common.cc",
+      "sha256": "df6e22e3634c2f003622b3997fb27e96b1b2a9a7026e156a6a054d9ed25ee4c2",
+      "evidence": [
+        {
+          "line": 198,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8),"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\fully_connected_common.cc",
+      "sha256": "a3a611828f46a87da9471c51e7a4388f582a19a3e38b9a4023d8ddd36caa94a8",
+      "evidence": [
+        {
+          "line": 101,
+          "text": "(input->type == kTfLiteInt16 && filter->type != kTfLiteInt4));"
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\logistic_common.cc",
+      "sha256": "ffc15b9e9fa4d7f52d037c2209f3b08ea33f1185be66457d2d934edb3a049542",
+      "evidence": [
+        {
+          "line": 62,
+          "text": "} else if (input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 161,
+          "text": "reference_ops::Logistic(tflite::micro::GetTensorShape(input),"
+        },
+        {
+          "line": 171,
+          "text": "reference_integer_ops::Logistic("
+        },
+        {
+          "line": 181,
+          "text": "reference_integer_ops::Logistic("
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\conv.cc",
+      "sha256": "e19587fee6769262e3dbbf666da379e102d86ee909092d803a123578c7d9804f",
+      "evidence": [
+        {
+          "line": 87,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8) ||"
+        },
+        {
+          "line": 109,
+          "text": "if (input->type == kTfLiteInt8 || input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 159,
+          "text": "int scratch_buf_size = esp_nn_get_conv_scratch_size("
+        },
+        {
+          "line": 235,
+          "text": "esp_nn_set_conv_scratch_buf(scratch_buf);"
+        },
+        {
+          "line": 265,
+          "text": "esp_nn_conv_s8(&input_dims, input_data + i_batch * input_size,"
+        },
+        {
+          "line": 272,
+          "text": "reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 309,
+          "text": "tflite::micro::reference_ops::Conv("
+        },
+        {
+          "line": 322,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 324,
+          "text": "reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 336,
+          "text": "} else if (bias->type == kTfLiteInt64) {"
+        },
+        {
+          "line": 337,
+          "text": "reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 365,
+          "text": "reference_integer_ops::ConvPerChannel("
+        },
+        {
+          "line": 383,
+          "text": "reference_integer_ops::ConvPerChannel("
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\depthwise_conv.cc",
+      "sha256": "5986498b81691d3987691efe931af60d9f686c748e3986c3179b361a3c9587da",
+      "evidence": [
+        {
+          "line": 114,
+          "text": "esp_nn_set_depthwise_conv_scratch_buf(scratch_buf);"
+        },
+        {
+          "line": 141,
+          "text": "esp_nn_depthwise_conv_s8(&input_dims, input_data + i_batch * input_size,"
+        },
+        {
+          "line": 148,
+          "text": "reference_integer_ops::DepthwiseConvPerChannel("
+        },
+        {
+          "line": 250,
+          "text": "(input->type == kTfLiteInt16 && filter->type == kTfLiteInt8),"
+        },
+        {
+          "line": 288,
+          "text": "int scratch_buf_size = esp_nn_get_depthwise_conv_scratch_size("
+        },
+        {
+          "line": 328,
+          "text": "tflite::micro::reference_ops::DepthwiseConv("
+        },
+        {
+          "line": 349,
+          "text": "reference_integer_ops::DepthwiseConvPerChannel("
+        },
+        {
+          "line": 367,
+          "text": "reference_integer_ops::DepthwiseConvPerChannel("
+        },
+        {
+          "line": 390,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 393,
+          "text": "reference_integer_ops::DepthwiseConvPerChannel("
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\fully_connected.cc",
+      "sha256": "c2d228c3f988b1bdc9dc0d65cfed967cdad84b59afec38dabcd10c845673c9ec",
+      "evidence": [
+        {
+          "line": 72,
+          "text": "(input->type == kTfLiteInt16 && filter->type != kTfLiteInt8)) {"
+        },
+        {
+          "line": 124,
+          "text": "tflite::micro::reference_ops::FullyConnected("
+        },
+        {
+          "line": 146,
+          "text": "tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 175,
+          "text": "tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 208,
+          "text": "esp_nn_fully_connected_per_ch_s8_batch(input_data, -data.input_zero_point,"
+        },
+        {
+          "line": 218,
+          "text": "esp_nn_fully_connected_per_ch_s8(input_data, -data.input_zero_point,"
+        },
+        {
+          "line": 231,
+          "text": "tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 261,
+          "text": "tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 282,
+          "text": "esp_nn_fully_connected_s8(input_data, -data.input_zero_point,"
+        },
+        {
+          "line": 294,
+          "text": "tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 317,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 328,
+          "text": "? tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 341,
+          "text": ": tflite::micro::reference_integer_ops::FullyConnected("
+        },
+        {
+          "line": 353,
+          "text": "? tflite::micro::reference_integer_ops::FullyConnectedPerChannel("
+        },
+        {
+          "line": 366,
+          "text": ": tflite::micro::reference_integer_ops::FullyConnected("
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\reduce.cc",
+      "sha256": "27eda4a65cfd77656e46b9c42a1613b8a28695fcef90318bbb2dcb07efc7dd86",
+      "evidence": [
+        {
+          "line": 64,
+          "text": "// reference_ops::QuantizedMeanOrSum, so results stay bit-exact."
+        },
+        {
+          "line": 119,
+          "text": "// reference_ops::QuantizedMeanOrSum does for the mean."
+        }
+      ]
+    },
+    {
+      "path": "research\\esp32s3_benchmark_20261212\\firmware\\managed_components\\espressif__esp-tflite-micro\\tensorflow\\lite\\micro\\kernels\\esp_nn\\logistic.cc",
+      "sha256": "c5f63dbc3da76e6ae8379bb927f7fb5037a506ccf8533d93501a359c3f4fc86f",
+      "evidence": [
+        {
+          "line": 20,
+          "text": "#include \"tensorflow/lite/micro/kernels/esp_nn/esp_nn_dual_core.h\""
+        },
+        {
+          "line": 67,
+          "text": "reference_ops::Logistic(tflite::micro::GetTensorShape(input),"
+        },
+        {
+          "line": 79,
+          "text": "} else if (input->type == kTfLiteInt16) {"
+        },
+        {
+          "line": 81,
+          "text": "case kTfLiteInt16: {"
+        },
+        {
+          "line": 82,
+          "text": "reference_integer_ops::Logistic("
+        },
+        {
+          "line": 143,
+          "text": "if (esp_nn_dual_core_run(LutJob::Run, &wjob)) {"
+        },
+        {
+          "line": 147,
+          "text": "esp_nn_dual_core_wait();"
+        },
+        {
+          "line": 159,
+          "text": "reference_integer_ops::Logistic("
+        },
+        {
+          "line": 199,
+          "text": "reference_integer_ops::Logistic(d->base.input_zero_point,"
+        }
+      ]
+    }
+  ],
+  "interpretation": "Source dispatch audit; no per-operator on-device profiler is installed"
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "initial_head": "14a8c8543d5b095b2679320e7b0f8a3ad0bac996",
+  "initial_worktree_clean": true,
+  "stage1_collector_tests": {"passed": 7, "failed": 0},
+  "legacy_collector_tests": {"passed": 6, "failed": 0},
+  "python_syntax_checks": "PASS",
+  "desktop_builtin_replays": {"invocations": 24, "bit_exact_to_frozen_reference": true},
+  "desktop_reference_replays": {"invocations": 24, "bit_exact_to_frozen_reference": true},
+  "esp_idf_build": {"run": "run-03", "exit": 0},
+  "elf_model_and_inputs_sha256": "PASS",
+  "physical_flash_write_verification": "PASS",
+  "physical_capture": {"complete": true, "boots": 1, "samples": 6, "timed_invocations": 18, "warmup_invocations": 6},
+  "watchdog_resets_observed": 0,
+  "heap_drift_bytes": {"internal": 0, "psram": 0},
+  "numerical_equivalence": {
+    "status": "NOT_CONFIRMED",
+    "bit_exact": false,
+    "max_lsb": 29951,
+    "max_absolute_error": 0.914031982421875,
+    "top1_agreement": "2/6",
+    "classification_thresholds_changed": false,
+    "runtime_root_cause": "unresolved"
+  },
+  "evidence_sha256_verification": {"passed": 102, "failed": 0, "excluded_artifacts": 31},
+  "git_diff_check": "PASS",
+  "git_cached_diff_check": "PASS",
+  "git_cached_scope_review": "Only shared benchmark changes and the new Stage 1 research directory",
+  "crlf_handling": {
+    "scope": "New Stage 1 directory only, via .gitattributes",
+    "reason": "Preserve exact measured Windows bytes and SHA-256 while recognizing CR as a line terminator",
+    "ordinary_trailing_space_probe": "Correctly rejected by git diff --no-index --check; exit 1",
+    "whitespace_checks_disabled": false
+  },
+  "final_holdout_used": false,
+  "model_weights_architecture_or_configuration_changed": false,
+  "desktop_application_changed": false,
+  "push_performed": false,
+  "changed_files": "CHANGED_FILES.txt",
+  "post_commit_status": "Verified separately in the final chat response"
+}

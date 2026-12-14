@@ -1,0 +1,478 @@
+{
+  "models": {
+    "Extended_INT16x8": {
+      "source": "research/extended_formats_20261212/runs/extended-04/Extended-INT16x8.tflite",
+      "version": "Formats 2026-12-12 / extended-04",
+      "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+      "model_bytes": 4183152,
+      "graph": {
+        "subgraphs": 1,
+        "counts": {
+          "SHAPE": 1,
+          "STRIDED_SLICE": 1,
+          "PACK": 1,
+          "RESHAPE": 1,
+          "CONV_2D": 14,
+          "DEPTHWISE_CONV_2D": 13,
+          "MEAN": 1,
+          "FULLY_CONNECTED": 1,
+          "LOGISTIC": 1
+        },
+        "signatures": [
+          {
+            "subgraph": 0,
+            "name": "SHAPE",
+            "version": 1,
+            "inputs": [
+              "INT16"
+            ],
+            "outputs": [
+              "INT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "STRIDED_SLICE",
+            "version": 2,
+            "inputs": [
+              "INT32",
+              "INT32",
+              "INT32",
+              "INT32"
+            ],
+            "outputs": [
+              "INT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "PACK",
+            "version": 2,
+            "inputs": [
+              "INT32",
+              "INT32",
+              "INT32",
+              "INT32"
+            ],
+            "outputs": [
+              "INT32"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "RESHAPE",
+            "version": 1,
+            "inputs": [
+              "INT16",
+              "INT32"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT16",
+              "INT8",
+              "INT64"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "DEPTHWISE_CONV_2D",
+            "version": 3,
+            "inputs": [
+              "INT16",
+              "INT8",
+              "INT64"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "MEAN",
+            "version": 2,
+            "inputs": [
+              "INT16",
+              "INT32"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "FULLY_CONNECTED",
+            "version": 4,
+            "inputs": [
+              "INT16",
+              "INT8",
+              "INT64"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          },
+          {
+            "subgraph": 0,
+            "name": "LOGISTIC",
+            "version": 2,
+            "inputs": [
+              "INT16"
+            ],
+            "outputs": [
+              "INT16"
+            ]
+          }
+        ]
+      },
+      "input": {
+        "shape": [
+          1,
+          96,
+          64
+        ],
+        "dtype": "int16",
+        "scale": 0.00021081439626868814,
+        "zero": 0
+      },
+      "output": {
+        "shape": [
+          1,
+          522
+        ],
+        "dtype": "int16",
+        "scale": 3.0517578125e-05,
+        "zero": 0
+      },
+      "inputs_sha256": "9ddbfdca13667e56148cd28adfc2a30b4b4928da1108b36cf96a428f23cba7e4",
+      "desktop_outputs_sha256": "f81c0d3cb96ff73d8286621bd3adbb7f154faef6b17d3821dc66c3029418a8e0"
+    }
+  },
+  "samples": [
+    {
+      "category": "door_wood_knock",
+      "source": {
+        "filename": "5-218980-A-30.wav",
+        "fold": "5",
+        "target": "30",
+        "category": "door_wood_knock",
+        "esc10": "False",
+        "src_file": "218980",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-218980-A-30.wav",
+        "sha256": "c917686cc7048be91d4dec61539344094a01233e649989264187388c9e95f82f",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-218980-A-30.wav"
+      },
+      "path": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-218980-A-30.wav",
+      "window_seconds": 0.975,
+      "patch_index": 0,
+      "desktop_top5": [
+        {
+          "index": "168",
+          "mid": "/m/01sm1g",
+          "display_name": "Wood block",
+          "score": 0.335906982421875
+        },
+        {
+          "index": "156",
+          "mid": "/m/0l14md",
+          "display_name": "Percussion",
+          "score": 0.317169189453125
+        },
+        {
+          "index": "521",
+          "mid": "custom:drone",
+          "display_name": "Drone",
+          "score": 0.29901123046875
+        },
+        {
+          "index": "133",
+          "mid": "/m/04szw",
+          "display_name": "Musical instrument",
+          "score": 0.186981201171875
+        },
+        {
+          "index": "159",
+          "mid": "/m/026t6",
+          "display_name": "Drum",
+          "score": 0.128173828125
+        }
+      ]
+    },
+    {
+      "category": "keyboard_typing",
+      "source": {
+        "filename": "5-205090-A-32.wav",
+        "fold": "5",
+        "target": "32",
+        "category": "keyboard_typing",
+        "esc10": "False",
+        "src_file": "205090",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-205090-A-32.wav",
+        "sha256": "5a8f193f14fa649248b1d645ce6dae97f5c105015b3351ffaf86406e998c36d3",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-205090-A-32.wav"
+      },
+      "path": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-205090-A-32.wav",
+      "window_seconds": 0.975,
+      "patch_index": 0,
+      "desktop_top5": [
+        {
+          "index": "521",
+          "mid": "custom:drone",
+          "display_name": "Drone",
+          "score": 0.36993408203125
+        },
+        {
+          "index": "293",
+          "mid": "/m/07pzfmf",
+          "display_name": "Crackle",
+          "score": 0.159576416015625
+        },
+        {
+          "index": "500",
+          "mid": "/t/dd00125",
+          "display_name": "Inside, small room",
+          "score": 0.1539306640625
+        },
+        {
+          "index": "292",
+          "mid": "/m/02_41",
+          "display_name": "Fire",
+          "score": 0.13800048828125
+        },
+        {
+          "index": "434",
+          "mid": "/m/07qs1cx",
+          "display_name": "Crack",
+          "score": 0.1212158203125
+        }
+      ]
+    },
+    {
+      "category": "vacuum_cleaner",
+      "source": {
+        "filename": "5-182007-A-36.wav",
+        "fold": "5",
+        "target": "36",
+        "category": "vacuum_cleaner",
+        "esc10": "False",
+        "src_file": "182007",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-182007-A-36.wav",
+        "sha256": "3da75e2e43452c3d1bc595b46a51e7a04bc6be977fc5b11e7adaa5e8e5877b0f",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-182007-A-36.wav"
+      },
+      "path": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-182007-A-36.wav",
+      "window_seconds": 0.975,
+      "patch_index": 0,
+      "desktop_top5": [
+        {
+          "index": "521",
+          "mid": "custom:drone",
+          "display_name": "Drone",
+          "score": 0.927978515625
+        },
+        {
+          "index": "331",
+          "mid": "/m/04229",
+          "display_name": "Jet engine",
+          "score": 0.9140625
+        },
+        {
+          "index": "329",
+          "mid": "/m/0k5j",
+          "display_name": "Aircraft",
+          "score": 0.27294921875
+        },
+        {
+          "index": "334",
+          "mid": "/m/0cmf2",
+          "display_name": "Fixed-wing aircraft, airplane",
+          "score": 0.14581298828125
+        },
+        {
+          "index": "337",
+          "mid": "/m/02mk9",
+          "display_name": "Engine",
+          "score": 0.11456298828125
+        }
+      ]
+    },
+    {
+      "category": "pouring_water",
+      "source": {
+        "filename": "5-205589-A-17.wav",
+        "fold": "5",
+        "target": "17",
+        "category": "pouring_water",
+        "esc10": "False",
+        "src_file": "205589",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-205589-A-17.wav",
+        "sha256": "cdaf920749710c45af9e15dfc9dc87be1b330e4b3299b1cdebb9165b442912a5",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-205589-A-17.wav"
+      },
+      "path": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-205589-A-17.wav",
+      "window_seconds": 0.975,
+      "patch_index": 0,
+      "desktop_top5": [
+        {
+          "index": "442",
+          "mid": "/m/07r5v4s",
+          "display_name": "Drip",
+          "score": 0.80645751953125
+        },
+        {
+          "index": "521",
+          "mid": "custom:drone",
+          "display_name": "Drone",
+          "score": 0.526611328125
+        },
+        {
+          "index": "282",
+          "mid": "/m/0838f",
+          "display_name": "Water",
+          "score": 0.494659423828125
+        },
+        {
+          "index": "438",
+          "mid": "/m/04k94",
+          "display_name": "Liquid",
+          "score": 0.45220947265625
+        },
+        {
+          "index": "364",
+          "mid": "/m/02jz0l",
+          "display_name": "Water tap, faucet",
+          "score": 0.1968994140625
+        }
+      ]
+    },
+    {
+      "category": "coughing",
+      "source": {
+        "filename": "5-178997-A-24.wav",
+        "fold": "5",
+        "target": "24",
+        "category": "coughing",
+        "esc10": "False",
+        "src_file": "178997",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-178997-A-24.wav",
+        "sha256": "c7aba9fe825d201275860a99588bf8ee1cf26c2d6232f9d89eb52e47cab19221",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-178997-A-24.wav"
+      },
+      "path": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-178997-A-24.wav",
+      "window_seconds": 0.975,
+      "patch_index": 0,
+      "desktop_top5": [
+        {
+          "index": "67",
+          "mid": "/m/0jbk",
+          "display_name": "Animal",
+          "score": 0.13800048828125
+        },
+        {
+          "index": "0",
+          "mid": "/m/09x0r",
+          "display_name": "Speech",
+          "score": 0.098388671875
+        },
+        {
+          "index": "68",
+          "mid": "/m/068hy",
+          "display_name": "Domestic animals, pets",
+          "score": 0.06268310546875
+        },
+        {
+          "index": "521",
+          "mid": "custom:drone",
+          "display_name": "Drone",
+          "score": 0.061431884765625
+        },
+        {
+          "index": "13",
+          "mid": "/m/01j3sz",
+          "display_name": "Laughter",
+          "score": 0.05230712890625
+        }
+      ]
+    },
+    {
+      "category": "water_drops",
+      "source": {
+        "filename": "5-241846-A-15.wav",
+        "fold": "5",
+        "target": "15",
+        "category": "water_drops",
+        "esc10": "False",
+        "src_file": "241846",
+        "take": "A",
+        "path": "C:\\Projects\\AcousticLab\\research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-241846-A-15.wav",
+        "sha256": "3e9224dba6e244668d5a597c89337a2417680c04ccc8c69132d16457fc9a462d",
+        "url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-241846-A-15.wav"
+      },
+      "path": "research\\quantization_formats_20261212\\runs\\household-fold5-01\\audio\\5-241846-A-15.wav",
+      "window_seconds": 0.975,
+      "patch_index": 0,
+      "desktop_top5": [
+        {
+          "index": "442",
+          "mid": "/m/07r5v4s",
+          "display_name": "Drip",
+          "score": 0.7054443359375
+        },
+        {
+          "index": "282",
+          "mid": "/m/0838f",
+          "display_name": "Water",
+          "score": 0.484039306640625
+        },
+        {
+          "index": "521",
+          "mid": "custom:drone",
+          "display_name": "Drone",
+          "score": 0.44171142578125
+        },
+        {
+          "index": "438",
+          "mid": "/m/04k94",
+          "display_name": "Liquid",
+          "score": 0.345489501953125
+        },
+        {
+          "index": "364",
+          "mid": "/m/02jz0l",
+          "display_name": "Water tap, faucet",
+          "score": 0.25634765625
+        }
+      ]
+    }
+  ],
+  "hardware_measured": false,
+  "frontend": "src.models.yamnet.patches (unchanged)",
+  "python": "3.11.9",
+  "tensorflow": "2.15.1",
+  "numpy": "1.26.4",
+  "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+  "attribution": "ESC-50, CC BY-NC 3.0; see source rows and original dataset attribution",
+  "final_holdout_used": false,
+  "fp32_comparison": {
+    "max_abs": 0.06977301836013794,
+    "mean_abs": 0.00041948643575025766,
+    "top1_agreement": 1.0,
+    "fp32_source": "research/yamnet_extended/models/yamnet_extended_fp32.tflite",
+    "fp32_sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "interpretation": "Desktop format comparison only; no label accuracy or device claim"
+  }
+}

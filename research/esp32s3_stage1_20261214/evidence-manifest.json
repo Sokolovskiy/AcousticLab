@@ -1,0 +1,340 @@
+{
+  "initial_head": "14a8c8543d5b095b2679320e7b0f8a3ad0bac996",
+  "branch": "main",
+  "idf_commit": "fff9895c82d744c7237be8847347bdd1b07c6643",
+  "environment": {
+    "idf": "6.1.0",
+    "build_python": "3.14.6",
+    "desktop_python": "3.11.9",
+    "tensorflow": "2.15.1",
+    "numpy": "1.26.4",
+    "compiler": "xtensa-esp-elf GCC 15.2.0 esp-15.2.0_20251204",
+    "cmake": "4.0.3",
+    "tflm": "espressif/esp-tflite-micro 1.4.4",
+    "esp_nn": "1.6.0",
+    "esptool": "5.6.0"
+  },
+  "source_sha256": {
+    "research/esp32s3_stage1_20261214/audit.py": "b043b64fc1ac7ed1639796dba4876d6431ee98a7f48a1ff54c828ebef2070b19",
+    "research/esp32s3_stage1_20261214/capture.py": "a91851065402997e64ea87335bfbf3cefb8164ac90236cb789aa4ffed3ce8abb",
+    "research/esp32s3_stage1_20261214/collect.py": "0b45eac754623cc349c485b1796965f1de025f491354c37ef051dca5af35f82d",
+    "research/esp32s3_stage1_20261214/freeze.py": "ca98f834abf797ca899d6e1110ad978a1640bc59a40c619a56d10fbd94802354",
+    "research/esp32s3_stage1_20261214/prepare.py": "3df5026ecc038422eb934f6a93ef3269d372e5c203b21614d15c15abfabf0f7d",
+    "research/esp32s3_stage1_20261214/test_collect.py": "5b794dd0ade6c710365857af62c23c6ca502016f8df056b9bac411dc42f8175b",
+    "research/esp32s3_stage1_20261214/validate_desktop.py": "c6b3ca8e8fdf4a90d6d07abbe0f154916e0635a2d0d94183339a197746bdc992",
+    "research/esp32s3_stage1_20261214/write_report.py": "218f57d56194089c053b7500e3291fac5bd98c2a6432e6a898225b47fdb2020f",
+    "research/esp32s3_stage1_20261214/build.ps1": "c2d4375901a79344a3a228999af71d5603745fb9eff2c979c5bd57425ffb5785",
+    "research/esp32s3_stage1_20261214/sdkconfig.defaults": "675f7e428a9fcdd915eef5ac5a19e71faaffa5f7ffb1578b081c8bbde5871ba6",
+    "requirements-lock.txt": "43a6aad4aa148d942d82de23c052640439cdd7352ec7228df4e913ee85bd129d",
+    "models/registry.json": "5fdc6b406215e800c88aa2b2813cb1438df172dedda22e4f1c23fc9035ce3da4",
+    "src/dsp.py": "ed3746aee764223f677106a28c525341de7bb27cd69aa16563dd9273c10bbd2c",
+    "src/models/yamnet.py": "1e14d6fd2b69d9b6fc20a28083ecf95c44a60154ed4b91f1dacd520793ca6341",
+    "vendor/yamnet/features.py": "e6cd53f81d072c7c43be4c7fff2b9dd0c5ccc7d64f2fbcfc85b44013d6d2ed5e",
+    "vendor/yamnet/params.py": "925bb1e62461016031f98aea09aeac28975dd516f5747513767de5d1b06b6145",
+    "research/esp32s3_benchmark_20261212/prepare.py": "768f7e1a40075a200ee51dc88a854663111869af70dc2309a213bd127ff59baa",
+    "research/esp32s3_benchmark_20261212/collect.py": "30f3fe53081b751ec3f1c82efd6c9054cb4457d61166bbda9a9d1474fe88980f",
+    "research/esp32s3_benchmark_20261212/verify_elf.py": "c56e63571b35ee46d2dcd9ad6944fabac05078208ec8a9237629a6afda93c932",
+    "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+    "research/quantization_formats_20261212/runs/household-fold5-01/plan.json": "f18a9e24cf232ea582416b75233f9317007705b18cec256979d61fe62611f280",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "research/esp32s3_benchmark_20261212/firmware/CMakeLists.txt": "f728cc51827a7e8f8810d84c3ad35d52647a398c4dec391fbb8d60382221e8e5",
+    "research/esp32s3_benchmark_20261212/firmware/partitions.csv": "256d4bdb64dfc0aea19156fff3c6794e2c85a5f60390ac05fea2c388d4289feb",
+    "research/esp32s3_benchmark_20261212/firmware/main/CMakeLists.txt": "3f2e5f49c12294825087df5e82abc8420984f09c75c0b5f6464d39253139f0d3",
+    "research/esp32s3_benchmark_20261212/firmware/main/benchmark.cc": "93800ab1367faee88e5bb5476ecf38920c61f21b895982c8238c31ab0f927100",
+    "research/esp32s3_benchmark_20261212/firmware/main/idf_component.yml": "8fd455966c606c9fe6065354780e38b85e61338127a52199ff74fd8af8eaaf4d",
+    "research/esp32s3_benchmark_20261212/firmware/main/assets.S.in": "da43e4035530200d75723733e0a93ad6b1ea52ba0fd7bac51dbd775a5faf393e",
+    "research/esp32s3_stage1_20261214/run-03/sdkconfig": "9a5e61757cf940e315fb22388ac1d6391c7ecd07f875c269d939af18d09ba55d",
+    "research/esp32s3_stage1_20261214/run-03/dependencies.lock": "94408766888b99a205eef63e9441ce9ab5282d9255c0ceb7364a328261cdde50",
+    "research/esp32s3_stage1_20261214/run-03/build-python-lock.txt": "f055c1a96a2852de88e3cee77067af9f6f5c8e2f18c39040f5a2804ef1d9a259",
+    "research/esp32s3_stage1_20261214/run-03/desktop-python-lock.txt": "3b09e23228ef89ae6c730a68ec1fb0e8f70641148524fd4843e2534f80adc4a5",
+    "research/esp32s3_stage1_20261214/run-03/device.txt": "d6b5171bf27a1492c31d7aa5303391bfd6cbee7a06a510d961c59c022fb64ba5",
+    "research/esp32s3_stage1_20261214/run-03/device-results.json": "bda896c4e6e4c7918adf22bab708948efee47305bb6d9d16158d30bc3afb92ab",
+    "research/esp32s3_stage1_20261214/run-03/embedded-integrity.json": "e995d2b222d6f175c5e8d05d0dc829d51244d3155006428d9c6f9d6f4ce15e08",
+    "research/esp32s3_stage1_20261214/run-03/size.json": "b042d63da7791792f48b22207c58c7dccf89a71b2095e30fe12f717978b0d2b5",
+    "research/esp32s3_stage1_20261214/run-03/build-summary.json": "47b3535e5d07cc5100217312bf91ff76dce506a027a5e38ab3f239e64d3b373f",
+    "research/esp32s3_stage1_20261214/desktop-revalidation.json": "273fd677253c1d70eba60391b2bb3e8ffcdac3cad22d736d615bb683b14e83cf",
+    "research/esp32s3_stage1_20261214/desktop-reference-revalidation.json": "80efbf6e98208bf69a251741af594f27df3de8c02ab0a1875d408279b311660d",
+    "research/esp32s3_stage1_20261214/README.uk.md": "1d7992ae08cefd355a0f9bb64fcd1fb4ef26fe0f800d35c8b0441b22acc77f62",
+    "research/esp32s3_stage1_20261214/REPORT.uk.md": "ea8ebeb2c90c300f8b85b50ff8a4c5ced548f303b53c3ab5e216efd19cc3fce3",
+    "research/esp32s3_stage1_20261214/prepared-05/manifest.json": "3946fed07e07fd0e69be9454cfb19282762a1bbd346ec0fc40215915c71d1363",
+    "research/esp32s3_stage1_20261214/prepared-05/Extended_INT16x8/bench_data.h": "d935488858e1839ba5cb692e5e3f8a2a22781a6a9e035a27c3e65e0718e11efa",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/CMakeLists.txt": "1266076912e3a5226902894a7016ca0b31d7015b85c90fe2315e745a1121a91a",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/Kconfig": "46c277890d428cba57efb90257d2a647e07769b16af87baecf2bad7d2041b167",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/idf_component.yml": "93a7e3d1c0aec5226da70a1253ef42cec4f6361b1b54484e5b93f2f11d20b7f0",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/shape.cc": "b34786ecc353ea10b06a686c9ed6cd51ae09218016b778fdacdd0573115f6006",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/strided_slice.cc": "06ca32baf0557b45825fdb8fdc9305071914dda67d5a07e2d7271d82d2f1288d",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/pack.cc": "d6af0691b869cea481ce6e465a8c1adcb5f94ff6c83f5718d0d094db162f3ed6",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/reshape.cc": "e2f96f3db4f2c3e4e2acf75a86ba6bd4cf83ea8b675aa6b69b2207b18fe50c64",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/reduce_common.cc": "ce7469e84d9a508c1aa38964539d43d5fe99375a3f346a2f2d43133b0da9e54c",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/conv_common.cc": "1990a8af4ca34872ff272c5e317d8a744e56f498be2c3eeb51645d031d2e493d",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/depthwise_conv_common.cc": "df6e22e3634c2f003622b3997fb27e96b1b2a9a7026e156a6a054d9ed25ee4c2",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/fully_connected_common.cc": "a3a611828f46a87da9471c51e7a4388f582a19a3e38b9a4023d8ddd36caa94a8",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/logistic_common.cc": "ffc15b9e9fa4d7f52d037c2209f3b08ea33f1185be66457d2d934edb3a049542",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/conv.cc": "e19587fee6769262e3dbbf666da379e102d86ee909092d803a123578c7d9804f",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/depthwise_conv.cc": "5986498b81691d3987691efe931af60d9f686c748e3986c3179b361a3c9587da",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/fully_connected.cc": "c2d228c3f988b1bdc9dc0d65cfed967cdad84b59afec38dabcd10c845673c9ec",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/reduce.cc": "27eda4a65cfd77656e46b9c42a1613b8a28695fcef90318bbb2dcb07efc7dd86",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/esp_nn/logistic.cc": "c5f63dbc3da76e6ae8379bb927f7fb5037a506ccf8533d93501a359c3f4fc86f",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/add.h": "a047c256e389c6073b465e832fdf66d2e0059b2c3714d2ae738a5ccd54e2c61d",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/conv.h": "94fd76303db2a5a22a77a7056a205b8ff02496d5efe996439c4f556c4843719a",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/depthwise_conv.h": "4815c894972b47486be827bc448c74c98c8f5bfe065b16dbde23ecb56ad60a87",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/fully_connected.h": "6798155928a03398c5748ada5fedba614d0f3b35a239b027de5a89601894d8a4",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/l2normalization.h": "a7c27dd1e6990f9e8ac46af14a6845e593a004e3ae90349f2ff3977ba44befef",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/logistic.h": "afdb4adc9723017da2baa55828948efa7779ff5f71a6bef226b3ba1daf5dd2ae",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/mean.h": "c14f65a1ce5c61ba87bd8c40c4a7a51e518a73b419729751fe8fade558b07e6d",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/mul.h": "f7a32b54df44f35cad4af3fe55c02e55e8c0bb3c022d5e7661279d7f766dcabe",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/pooling.h": "c7fe4656d2991d8912ec1b2754b034c63f68c45fed79b00e44a761ac8d88e3af",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/tanh.h": "9372db064ab5130f12d62638d055f4cef4d220aac4ccf40471d6053eec162fbb",
+    "research/esp32s3_benchmark_20261212/firmware/managed_components/espressif__esp-tflite-micro/tensorflow/lite/micro/kernels/internal/reference/integer_ops/transpose_conv.h": "143aa13c33226db5da16b901a6ddc35424d2cee89c4bed12a4e2a9a985cd2835"
+  },
+  "excluded_artifacts": [
+    {
+      "path": "research/extended_formats_20261212/runs/extended-04/Extended-INT16x8.tflite",
+      "bytes": 4183152,
+      "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+      "purpose": "Exact immutable model used for Stage 1 or desktop FP32 reference",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes at recorded source path or an independently verified archive; retraining/re-export does not guarantee identity"
+    },
+    {
+      "path": "research/yamnet_extended/models/yamnet_extended_fp32.tflite",
+      "bytes": 14938916,
+      "sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+      "purpose": "Exact immutable model used for Stage 1 or desktop FP32 reference",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes at recorded source path or an independently verified archive; retraining/re-export does not guarantee identity"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/prepared-05/Extended_INT16x8/model.tflite",
+      "bytes": 4183152,
+      "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+      "purpose": "Exact immutable model used for Stage 1 or desktop FP32 reference",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes at recorded source path or an independently verified archive; retraining/re-export does not guarantee identity"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/prepared-05/Extended_INT16x8/inputs.bin",
+      "bytes": 73728,
+      "sha256": "9ddbfdca13667e56148cd28adfc2a30b4b4928da1108b36cf96a428f23cba7e4",
+      "purpose": "Frozen quantized device inputs or raw desktop expected outputs",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Run prepare.py into a new directory using the exact model, WAV, frontend and dependency versions; verify recorded SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/prepared-05/Extended_INT16x8/desktop-outputs.npy",
+      "bytes": 6392,
+      "sha256": "f81c0d3cb96ff73d8286621bd3adbb7f154faef6b17d3821dc66c3029418a8e0",
+      "purpose": "Frozen quantized device inputs or raw desktop expected outputs",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Run prepare.py into a new directory using the exact model, WAV, frontend and dependency versions; verify recorded SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-01/preexisting-flash.bin",
+      "bytes": 16777216,
+      "sha256": "bfb9e51e2c50c9753ebb1aa92ad88e136f2421c69d62af45584b9766d09b8419",
+      "purpose": "Original 16 MiB board firmware/data before this task",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes and SHA; historical board contents cannot be regenerated; restore at flash offset 0"
+    },
+    {
+      "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-218980-A-30.wav",
+      "bytes": 441044,
+      "sha256": "c917686cc7048be91d4dec61539344094a01233e649989264187388c9e95f82f",
+      "purpose": "Pinned ESC-50 source audio, CC BY-NC 3.0, for prepared tensors",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Use the exact URL and SHA in prepared manifest if still available; verify attribution and SHA before use"
+    },
+    {
+      "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-205090-A-32.wav",
+      "bytes": 441044,
+      "sha256": "5a8f193f14fa649248b1d645ce6dae97f5c105015b3351ffaf86406e998c36d3",
+      "purpose": "Pinned ESC-50 source audio, CC BY-NC 3.0, for prepared tensors",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Use the exact URL and SHA in prepared manifest if still available; verify attribution and SHA before use"
+    },
+    {
+      "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-182007-A-36.wav",
+      "bytes": 441044,
+      "sha256": "3da75e2e43452c3d1bc595b46a51e7a04bc6be977fc5b11e7adaa5e8e5877b0f",
+      "purpose": "Pinned ESC-50 source audio, CC BY-NC 3.0, for prepared tensors",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Use the exact URL and SHA in prepared manifest if still available; verify attribution and SHA before use"
+    },
+    {
+      "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-205589-A-17.wav",
+      "bytes": 441044,
+      "sha256": "cdaf920749710c45af9e15dfc9dc87be1b330e4b3299b1cdebb9165b442912a5",
+      "purpose": "Pinned ESC-50 source audio, CC BY-NC 3.0, for prepared tensors",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Use the exact URL and SHA in prepared manifest if still available; verify attribution and SHA before use"
+    },
+    {
+      "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-178997-A-24.wav",
+      "bytes": 441044,
+      "sha256": "c7aba9fe825d201275860a99588bf8ee1cf26c2d6232f9d89eb52e47cab19221",
+      "purpose": "Pinned ESC-50 source audio, CC BY-NC 3.0, for prepared tensors",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Use the exact URL and SHA in prepared manifest if still available; verify attribution and SHA before use"
+    },
+    {
+      "path": "research/quantization_formats_20261212/runs/household-fold5-01/audio/5-241846-A-15.wav",
+      "bytes": 441044,
+      "sha256": "3e9224dba6e244668d5a597c89337a2417680c04ccc8c69132d16457fc9a462d",
+      "purpose": "Pinned ESC-50 source audio, CC BY-NC 3.0, for prepared tensors",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Use the exact URL and SHA in prepared manifest if still available; verify attribution and SHA before use"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-03/acousticlab_benchmark.bin",
+      "bytes": 4561248,
+      "sha256": "040997e3819d849c63d224bf09f126a72c620d615b48bc14e01eb61e38b51f22",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-03/acousticlab_benchmark.elf",
+      "bytes": 16775696,
+      "sha256": "d520342d6f939beb28e32476fdce0c8c4dba432a298dd47240b1bf858499898d",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-03/acousticlab_benchmark.map",
+      "bytes": 3893132,
+      "sha256": "5a9b1ab7ca7bee6e1e7bfe7b43e880da6572ccebee900e828c367191063cf3ca",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-03/bootloader.bin",
+      "bytes": 21120,
+      "sha256": "6a5dea80a8686437e1d31efe8964bf4ea14f31ba4eb8c222cc1edf108a9c8bb5",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-03/partition-table.bin",
+      "bytes": 3072,
+      "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-02/acousticlab_benchmark.bin",
+      "bytes": 4561248,
+      "sha256": "5c65fe7ed6c302fce4e666fc82960a47c35fb3e6bc6f2c9ebd415a0f5c6941ba",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-02/acousticlab_benchmark.elf",
+      "bytes": 16775696,
+      "sha256": "51b8a4f3d6fe4ebd272d6adbd8135d297d051c84805177326957aa5589dd3b1a",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-02/acousticlab_benchmark.map",
+      "bytes": 3893132,
+      "sha256": "5a9b1ab7ca7bee6e1e7bfe7b43e880da6572ccebee900e828c367191063cf3ca",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-02/bootloader.bin",
+      "bytes": 21120,
+      "sha256": "6a5dea80a8686437e1d31efe8964bf4ea14f31ba4eb8c222cc1edf108a9c8bb5",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-02/partition-table.bin",
+      "bytes": 3072,
+      "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+      "purpose": "Built ESP32-S3 firmware or ELF/MAP memory and payload audit evidence",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes; rebuild with recorded IDF/component/toolchain/configuration and validate model/input payload hashes; build timestamps may change binary SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/prepared-04/Extended_INT16x8/model.tflite",
+      "bytes": 4183152,
+      "sha256": "07e9925e43217215a64ef629431ad0e87b5ae86a834b4d2251b77b8ffc442c80",
+      "purpose": "Exact immutable model used for Stage 1 or desktop FP32 reference",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact bytes at recorded source path or an independently verified archive; retraining/re-export does not guarantee identity"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/prepared-04/Extended_INT16x8/inputs.bin",
+      "bytes": 73728,
+      "sha256": "9ddbfdca13667e56148cd28adfc2a30b4b4928da1108b36cf96a428f23cba7e4",
+      "purpose": "Frozen quantized device inputs or raw desktop expected outputs",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Run prepare.py into a new directory using the exact model, WAV, frontend and dependency versions; verify recorded SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/prepared-04/Extended_INT16x8/desktop-outputs.npy",
+      "bytes": 6392,
+      "sha256": "f81c0d3cb96ff73d8286621bd3adbb7f154faef6b17d3821dc66c3029418a8e0",
+      "purpose": "Frozen quantized device inputs or raw desktop expected outputs",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Run prepare.py into a new directory using the exact model, WAV, frontend and dependency versions; verify recorded SHA"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-03/build.log",
+      "bytes": 18856,
+      "sha256": "e09e49b10a9d659cd33e3b1b9b2057e29e65c55fa5df6d9e7766dba3c8187e64",
+      "purpose": "Historical build, flash verification or pre-flash backup diagnostic log",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact local log; rerunning commands creates a new observation, not the historical evidence"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-03/flash.log",
+      "bytes": 20025,
+      "sha256": "42847a0c12f5b57f52913552b5a19af8da6f314b7eb4897dd43adddfcdc7a515",
+      "purpose": "Historical build, flash verification or pre-flash backup diagnostic log",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact local log; rerunning commands creates a new observation, not the historical evidence"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-01/backup.log",
+      "bytes": 353633,
+      "sha256": "95f48abefcd356b5c5e46b62bb70140c3958098e23342a1ffbcac9f664eae40b",
+      "purpose": "Historical build, flash verification or pre-flash backup diagnostic log",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact local log; rerunning commands creates a new observation, not the historical evidence"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-01/build.log",
+      "bytes": 152314,
+      "sha256": "cd8f039400e0bb28a14fb0bdf20a54dfb3460bd8354bfd4017ed030bd6196e80",
+      "purpose": "Historical build, flash verification or pre-flash backup diagnostic log",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact local log; rerunning commands creates a new observation, not the historical evidence"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-02/build.log",
+      "bytes": 146366,
+      "sha256": "57ceec0a8f2a43164619c2b5cc132a0eccb3b0b1c7316ae87ac6beaa96df2c8f",
+      "purpose": "Historical build, flash verification or pre-flash backup diagnostic log",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact local log; rerunning commands creates a new observation, not the historical evidence"
+    },
+    {
+      "path": "research/esp32s3_stage1_20261214/run-02/flash.log",
+      "bytes": 20317,
+      "sha256": "2b812422dc4c0c81f12bc446dec8c739ea48acef72306863b2db61d4cadd9eb2",
+      "purpose": "Historical build, flash verification or pre-flash backup diagnostic log",
+      "backup_status": "Local only; independent external backup not confirmed",
+      "recovery": "Retain exact local log; rerunning commands creates a new observation, not the historical evidence"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "build_exit": 0,
+  "hardware_measured": false,
+  "command": [
+    "python",
+    "C:\\esp\\v6.1\\esp-idf/tools/idf.py",
+    "-C",
+    "C:/Projects/AcousticLab/research/esp32s3_benchmark_20261212/firmware",
+    "-B",
+    "C:/Projects/AcousticLab/research/esp32s3_stage1_20261214/run-02/build",
+    "-DIDF_TARGET=esp32s3",
+    "-DSDKCONFIG=C:/Projects/AcousticLab/research/esp32s3_stage1_20261214/run-03/sdkconfig",
+    "-DSDKCONFIG_DEFAULTS=C:/Projects/AcousticLab/research/esp32s3_stage1_20261214/sdkconfig.defaults",
+    "-DBENCH_DATA=C:/Projects/AcousticLab/research/esp32s3_stage1_20261214/prepared-05/Extended_INT16x8",
+    "-DBENCH_STAGE1=ON",
+    "-DBENCH_ARENA_BYTES=6291456",
+    "-DBENCH_ARENA_INTERNAL=0",
+    "build"
+  ],
+  "app_bytes": 4561248,
+  "app_sha256": "040997e3819d849c63d224bf09f126a72c620d615b48bc14e01eb61e38b51f22"
+}
