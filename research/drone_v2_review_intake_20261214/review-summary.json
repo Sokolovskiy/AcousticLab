@@ -1,0 +1,20 @@
+{
+  "records": 4,
+  "drone_states": {
+    "Negative": 3,
+    "Positive": 1
+  },
+  "family_audibility": {
+    "Unknown": 4
+  },
+  "positive_seconds": 50.5,
+  "negative_seconds": 23.4337641723356,
+  "positive_intervals": 4,
+  "quarantined": 1,
+  "development_delta_records": 3,
+  "human_verified_diesel_family_records": 0,
+  "speech_state": "Unknown",
+  "models_trained": false,
+  "model_promotion": false,
+  "existing_final_holdout_accessed": false
+}

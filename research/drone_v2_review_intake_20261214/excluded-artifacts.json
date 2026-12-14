@@ -1,0 +1,50 @@
+[
+  {
+    "path": "research\\drone_v2_review_intake_20261214\\private\\source-review.json",
+    "bytes": 45612,
+    "sha256": "78dfec7bfd5e69510d80e2e433f91273302f02dfe742156880b282b291247837",
+    "purpose": "Exact private human evidence",
+    "restore": "Exact source review snapshot required",
+    "backup_status": "Independent backup not confirmed"
+  },
+  {
+    "path": "models\\validation\\fsd50k\\val_audio\\423606.wav",
+    "bytes": 190040,
+    "sha256": "69b8e3e9f7e16ffb9e56ae9c684e833c03d104e3bfd21eb446ab66a01deff692",
+    "purpose": "Reviewed immutable audio",
+    "restore": "Parent v2 source paths and artifact inventory; verify SHA-256",
+    "backup_status": "Independent backup not confirmed"
+  },
+  {
+    "path": "models\\validation\\fsd50k\\val_audio\\241756.wav",
+    "bytes": 331710,
+    "sha256": "3abec3674665a36483c419e3961dcead7d4e7a528dd5c5d3e2f69bf192f918ba",
+    "purpose": "Reviewed immutable audio",
+    "restore": "Parent v2 source paths and artifact inventory; verify SHA-256",
+    "backup_status": "Independent backup not confirmed"
+  },
+  {
+    "path": "models\\validation\\fsd50k\\val_audio\\332850.wav",
+    "bytes": 1545342,
+    "sha256": "78caf1dcf08c58a5b7eab62498c132271154b995e8126babc2d44bdb3f5fc5c0",
+    "purpose": "Reviewed immutable audio",
+    "restore": "Parent v2 source paths and artifact inventory; verify SHA-256",
+    "backup_status": "Independent backup not confirmed"
+  },
+  {
+    "path": "research\\drone_multicopter_v2_20261214\\private\\QO91wfmHPMo.wav",
+    "bytes": 24371292,
+    "sha256": "b73e45d0b9051468e407d402e4322492f030221ac663429e7dc5f23f9ae491cc",
+    "purpose": "Reviewed immutable audio",
+    "restore": "Parent v2 source paths and artifact inventory; verify SHA-256",
+    "backup_status": "Independent backup not confirmed"
+  },
+  {
+    "path": "research/drone_v2_review_intake_20261214/private/development-delta-before-identity-normalization.json",
+    "bytes": 36847,
+    "sha256": "9b33ab5d83710214de05128a3c335d80b26ca295242ea1be2031f42e72008337",
+    "purpose": "Intermediate intake identity normalization evidence",
+    "restore": "Retain exact local bytes; final canonical identities are in development-delta.json",
+    "backup_status": "Independent backup not confirmed"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "source_review_sha256": "78dfec7bfd5e69510d80e2e433f91273302f02dfe742156880b282b291247837",
+  "source_manifest_sha256": "c426b731447435e2c714fd19fb4b423d263bd7e0991e875cc1cc4dab96c56e1a",
+  "class_map_sha256": "3963db77d84ec7d3172339705491b214757e0965dca76b4eb4d99791e7914d72",
+  "parent_sha_manifest_sha256": "bd44ec3c12a1c2ab9e906d43f073a206c556bb519b8cd93b5796347c375fd87c",
+  "code_sha256": {
+    "finish.py": "2766959a9a9df5c1c51e832ec67fc77301cc9f3b3066bb0db6de29dce7eb7abc",
+    "intake.py": "46a14e72819e0973ce35421854001a063cf8988f198716436471988df57f4b9b",
+    "test_v2_intake.py": "90c6cba9f0fd38856bbff6eccb674b1a3c701119026b5d1ea0d18ab651368891"
+  },
+  "imported_code_sha256": {
+    "research/drone_review_intake_20261213/intake.py": "0fc8c634e4d9fd618305960b2de029cd7cf23525029cb6d3140618e3d43bdd92",
+    "research/drone_manual_review_20261213/review.py": "7cc644d5b5c5a1ce34013d8ee586f986acb46163b8fc9791b4eafc05da1e702f",
+    "research/drone_multicopter_v2_20261214/prepare.py": "a57a01f3cc47bb63271e0196f0ea8e0369a145c7c47284d5f0b20364b75d4b06",
+    "research/drone_only_v3/prepare_public_data.py": "74f0ce3220fe04233ef659464e5c6f181c49a45312bdc6ab81903e3474a5ba17"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "head": "ec9792f8b3f8b8f098531c0559fae27ee6c4ad90",
+  "initial_worktree_clean": true,
+  "protected": {
+    "models/registry.json": "5fdc6b406215e800c88aa2b2813cb1438df172dedda22e4f1c23fc9035ce3da4",
+    "research/yamnet_extended/models/yamnet_extended_fp32.tflite": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "research/drone_multicopter_v2_20261214/manifest.json": "0eaa10207a30bfe29cd44f1957172aca8a82355b70a4e68a47349821b5fe00b8",
+    "research/drone_multicopter_v2_20261214/runs/pilot-03/results.json": "f8ce6f6fed45ce16bfc90ceba0f447af07c1545d82262ec4524051ffe2492864"
+  },
+  "parent_sha_manifest_sha256": "bd44ec3c12a1c2ab9e906d43f073a206c556bb519b8cd93b5796347c375fd87c",
+  "source_review_sha256": "78dfec7bfd5e69510d80e2e433f91273302f02dfe742156880b282b291247837"
+}
