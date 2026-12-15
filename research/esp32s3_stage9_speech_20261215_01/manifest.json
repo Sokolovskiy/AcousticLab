@@ -1,0 +1,87 @@
+{
+  "files": {
+    ".gitignore": {
+      "bytes": 15,
+      "sha256": "2144006e25a3cc233959f666174596d9a322efca1ce17178ff16da47d6f71c2b"
+    },
+    "analysis/audio.png": {
+      "bytes": 986938,
+      "sha256": "4cd839bd34e332a8c9772df33c70509660dc3208eff03783ced399ef5b60641a"
+    },
+    "analysis/metrics.json": {
+      "bytes": 2311,
+      "sha256": "8c60f162bd71ec70bb9edfe4ac868588cfeb64fb895c561f27b20748fe03cff6"
+    },
+    "analysis/mono.pcm16.wav": {
+      "bytes": 320044,
+      "sha256": "7ca7c6aeda25e3bd469fa96b0ad40209dbdf2d6dc0de0645c76f9c646697dd51"
+    },
+    "analysis-pip-lock.txt": {
+      "bytes": 1431,
+      "sha256": "79b364700a4389047ccb672abf0bd4905d9dad7572b183fa4db3c75cf6fcdca3"
+    },
+    "capture-pip-lock.txt": {
+      "bytes": 1215,
+      "sha256": "06135b1964911838f7688884a10f0be2c331110f50b0cca0d777c8123be770e1"
+    },
+    "capture.json": {
+      "bytes": 10106,
+      "sha256": "524054cbad8e275dc260e26b887dfa79a7c7e5677c027ab6c905e5393128f5a9"
+    },
+    "REPORT.uk.md": {
+      "bytes": 5343,
+      "sha256": "9c164769746643f2fee974a2a7e20389ac10d8e7c1b97f234e7960051d78f0c7"
+    },
+    "stereo.s32le": {
+      "bytes": 1280000,
+      "sha256": "c8053fffd34a04cfb1cbd1f5f01245cd85dea284cd3d5b6131698118449522f7"
+    },
+    "stream.uart": {
+      "bytes": 1300032,
+      "sha256": "fca90cae6d7257721b69b00bf5f765281e844250edf2661228caf5822cab76ff"
+    },
+    "verification.json": {
+      "bytes": 946,
+      "sha256": "c32df555dd1f4399159a32168f5d9187d3cad7fd7a2fb5310b18bb143e6b231b"
+    },
+    "verify.py": {
+      "bytes": 4666,
+      "sha256": "5396580e58125438171b6437a1eb2bc02f9efb8efb26abda5102b33290e65459"
+    }
+  },
+  "sources": {
+    "research/esp32s3_stage9_20261215/capture.py": {
+      "bytes": 6290,
+      "sha256": "f002dd11554c6007da7bb3b2d279354af8df79dbb2fdf9b0c85a58c2540f9ff9"
+    },
+    "research/esp32s3_stage9_20261215/analyze.py": {
+      "bytes": 5126,
+      "sha256": "f858946c1003d84302b0c4668d24348161993f85023ca29bea1ae30163a997e1"
+    },
+    "research/esp32s3_stage9_20261215/test_capture.py": {
+      "bytes": 2925,
+      "sha256": "12acb4c1c71ca30d3a0a56ad5b7fb92ea11f6665cb4251e0cf38f63f71f8a780"
+    },
+    "research/esp32s3_stage9_20261215/test_evidence.py": {
+      "bytes": 4152,
+      "sha256": "ee02d739fd651a66b68947489a25f7937c1b9fd1c1d81fe94e2e09bde5b21da4"
+    }
+  },
+  "excluded_artifacts": {
+    "stream.uart": {
+      "purpose": "Original CRC-protected UART evidence",
+      "recovery": "Exact bytes require copying this local artifact; a new recording is not equivalent",
+      "backup_status": "Independent backup not confirmed"
+    },
+    "stereo.s32le": {
+      "purpose": "Original stereo DMA slots",
+      "recovery": "Exact bytes require copying this local artifact; a new recording is not equivalent",
+      "backup_status": "Independent backup not confirmed"
+    },
+    "analysis/mono.pcm16.wav": {
+      "purpose": "Unamplified mono PCM16 listening export; reproducible from raw slots",
+      "recovery": "Exact bytes require copying this local artifact; a new recording is not equivalent",
+      "backup_status": "Independent backup not confirmed"
+    }
+  }
+}
