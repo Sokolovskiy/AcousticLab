@@ -1,0 +1,173 @@
+{
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "excluded_from_git": false
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 25,
+      "sha256": "d521eff3f08d76fc7150af23cd04879308f23a0cd97d328b9a92e0d375f0312e",
+      "excluded_from_git": false
+    },
+    {
+      "path": "analysis-02/environment.json",
+      "bytes": 189,
+      "sha256": "97b8be81a832eaf42476707b669b2c12b4623298168d70c129003a1f850a3a34",
+      "excluded_from_git": false
+    },
+    {
+      "path": "analysis-02/metrics.json",
+      "bytes": 4305,
+      "sha256": "8d0bd7c2e251627b28568f6f63143141a7ef163b94518f3194d1e22db64719cd",
+      "excluded_from_git": false
+    },
+    {
+      "path": "analysis-02/mono.pcm24le",
+      "bytes": 480000,
+      "sha256": "91ba27851f0c4c729533d7d4352699889a04f8cdf0b63d259b986172955fdd26",
+      "excluded_from_git": true,
+      "purpose": "Original UART/slot evidence or exact unamplified left PCM24 extraction",
+      "restore": "Preserve these exact local bytes and verify SHA-256; a new recording is not equivalent. PCM24 extraction can be recreated from the original slots with analyze_tone.py.",
+      "backup_status": "Local workstation only; independent backup not confirmed",
+      "distribution": "Not reviewed; do not publish audio as part of this commit"
+    },
+    {
+      "path": "analysis-02/signal.png",
+      "bytes": 229345,
+      "sha256": "4a81a8623f7cadbd3f70b085ba074c5f78e57c2337f42d953a160f064af4b560",
+      "excluded_from_git": false
+    },
+    {
+      "path": "analysis-pip-freeze.txt",
+      "bytes": 1431,
+      "sha256": "79b364700a4389047ccb672abf0bd4905d9dad7572b183fa4db3c75cf6fcdca3",
+      "excluded_from_git": false
+    },
+    {
+      "path": "analyze_tone.py",
+      "bytes": 7820,
+      "sha256": "0ff23a7a958f5a2cd0b5cdd45cad4702348ebb7e6a43ba923705141830e3a216",
+      "excluded_from_git": false
+    },
+    {
+      "path": "capture-pip-freeze.txt",
+      "bytes": 1215,
+      "sha256": "06135b1964911838f7688884a10f0be2c331110f50b0cca0d777c8123be770e1",
+      "excluded_from_git": false
+    },
+    {
+      "path": "capture-python.txt",
+      "bytes": 14,
+      "sha256": "917601090ffb73a030e3eaa8b7a01c41400cad4b61366b4218d7756a5733b66c",
+      "excluded_from_git": false
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 1227,
+      "sha256": "4209b3dfa0928474856bc14892bab309c34177e358363d803bbdf42aecc014a8",
+      "excluded_from_git": false
+    },
+    {
+      "path": "REPORT.uk.md",
+      "bytes": 12956,
+      "sha256": "82d9a06c4b6d33f1a6c64890dd6740cf658c79c46bdef3513f9dcf190f3d1224",
+      "excluded_from_git": false
+    },
+    {
+      "path": "seal.py",
+      "bytes": 2540,
+      "sha256": "1acaafe30ce9674ffc6543562fde2e8f733047b861759adf7a1d7853e35a777e",
+      "excluded_from_git": false
+    },
+    {
+      "path": "test_tone.py",
+      "bytes": 3419,
+      "sha256": "1bb3a51c85d2f77a8111ff0f9b22fc8f696d622be0950d862cb91045cb40f8b9",
+      "excluded_from_git": false
+    },
+    {
+      "path": "tone-1000hz-10s-01/capture.json",
+      "bytes": 10091,
+      "sha256": "5dc32351dfe36ede68eb1b2ac3d53864c9c35c8c05ff39e4ca833435ca556811",
+      "excluded_from_git": false
+    },
+    {
+      "path": "tone-1000hz-10s-01/stereo.s32le",
+      "bytes": 1280000,
+      "sha256": "54404269e427237b479422b1ddbb94d0927c1a65a251a61baf831dcc8f80e736",
+      "excluded_from_git": true,
+      "purpose": "Original UART/slot evidence or exact unamplified left PCM24 extraction",
+      "restore": "Preserve these exact local bytes and verify SHA-256; a new recording is not equivalent. PCM24 extraction can be recreated from the original slots with analyze_tone.py.",
+      "backup_status": "Local workstation only; independent backup not confirmed",
+      "distribution": "Not reviewed; do not publish audio as part of this commit"
+    },
+    {
+      "path": "tone-1000hz-10s-01/stream.uart",
+      "bytes": 1300032,
+      "sha256": "c7e9b9adac00c9e353d33b8caa4f49b84cd285ce3b4f1ed365e79c074f9e9fb0",
+      "excluded_from_git": true,
+      "purpose": "Original UART/slot evidence or exact unamplified left PCM24 extraction",
+      "restore": "Preserve these exact local bytes and verify SHA-256; a new recording is not equivalent. PCM24 extraction can be recreated from the original slots with analyze_tone.py.",
+      "backup_status": "Local workstation only; independent backup not confirmed",
+      "distribution": "Not reviewed; do not publish audio as part of this commit"
+    },
+    {
+      "path": "tone-1000hz-10s-02/capture.json",
+      "bytes": 10091,
+      "sha256": "6ef378d4136fce21096884b4cc85e30ae01690407c0e282936722fa64a2dc720",
+      "excluded_from_git": false
+    },
+    {
+      "path": "tone-1000hz-10s-02/stereo.s32le",
+      "bytes": 1280000,
+      "sha256": "523a272330dec35c081f2df176d8dee14b2b382b122ed33ee2e6ae1b6928b160",
+      "excluded_from_git": true,
+      "purpose": "Original UART/slot evidence or exact unamplified left PCM24 extraction",
+      "restore": "Preserve these exact local bytes and verify SHA-256; a new recording is not equivalent. PCM24 extraction can be recreated from the original slots with analyze_tone.py.",
+      "backup_status": "Local workstation only; independent backup not confirmed",
+      "distribution": "Not reviewed; do not publish audio as part of this commit"
+    },
+    {
+      "path": "tone-1000hz-10s-02/stream.uart",
+      "bytes": 1300032,
+      "sha256": "c313c8c2db83be9569893ad56c8c7a5d3fb7086cd438f1f04600efdc9eb3735e",
+      "excluded_from_git": true,
+      "purpose": "Original UART/slot evidence or exact unamplified left PCM24 extraction",
+      "restore": "Preserve these exact local bytes and verify SHA-256; a new recording is not equivalent. PCM24 extraction can be recreated from the original slots with analyze_tone.py.",
+      "backup_status": "Local workstation only; independent backup not confirmed",
+      "distribution": "Not reviewed; do not publish audio as part of this commit"
+    },
+    {
+      "path": "validate.py",
+      "bytes": 1289,
+      "sha256": "e2466ead151f350393f6c839c52e8bb906697b6fc19b4489ccf296cae86d50fe",
+      "excluded_from_git": false
+    }
+  ],
+  "upstream_dependencies": [
+    {
+      "path": "research/esp32s3_stage9_20261215/capture.py",
+      "sha256": "f002dd11554c6007da7bb3b2d279354af8df79dbb2fdf9b0c85a58c2540f9ff9"
+    },
+    {
+      "path": "research/esp32s3_stage9_20261215/analyze.py",
+      "sha256": "f858946c1003d84302b0c4668d24348161993f85023ca29bea1ae30163a997e1"
+    },
+    {
+      "path": "research/esp32s3_stage9_20261215/firmware/main/main.c",
+      "sha256": "e2fb3efbf5a71d3dea90a2954fae4225f8f3b0d15c8deb3a6247b4cba9863dec"
+    },
+    {
+      "path": "research/esp32s3_stage9_20261215/sdkconfig",
+      "sha256": "4308fb0fdfeb9f9cb28dd01efcd6cbfc7063ed90c9bd568c7f375fc67d3b39a0"
+    },
+    {
+      "path": "research/esp32s3_stage9_20261215/final-device-state.json",
+      "sha256": "1507baf88e0bb2088a29844899a0be81f252fc75a64d8e66ce5cde49804d2957"
+    }
+  ],
+  "scope": "All research files except this self-referential manifest, Python caches and validation logs. Test logs are retained separately to avoid a test-log/hash cycle."
+}

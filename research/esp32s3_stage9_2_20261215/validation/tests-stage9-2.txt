@@ -1,0 +1,13 @@
+test_actual_capture_and_exact_pcm24_export (test_tone.ToneTests.test_actual_capture_and_exact_pcm24_export) ... ok
+test_corruption_and_truncation_rejected (test_tone.ToneTests.test_corruption_and_truncation_rejected) ... ok
+test_known_tone_dc_and_harmonic_power (test_tone.ToneTests.test_known_tone_dc_and_harmonic_power) ... ok
+test_manifest_hashes (test_tone.ToneTests.test_manifest_hashes) ... ok
+test_off_bin_frequency (test_tone.ToneTests.test_off_bin_frequency) ... ok
+test_rails_and_rejection (test_tone.ToneTests.test_rails_and_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.252s
+
+OK
+
+exit_code=0

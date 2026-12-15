@@ -1,0 +1,26 @@
+{
+  "initial_head": "8c3a56a39fa7360df4e560cc8dc4a56edddcade3",
+  "initial_worktree": "clean",
+  "capture_script": "research/esp32s3_stage9_20261215/capture.py",
+  "capture_python": "C:/Espressif/tools/python/v6.1/venv/Scripts/python.exe",
+  "analysis_python": "C:/Projects/AcousticLab/.venv/Scripts/python.exe",
+  "duration_seconds_nominal": 10,
+  "sample_rate_hz_nominal": 16000,
+  "port": "COM42",
+  "attempts": [
+    {"path": "tone-1000hz-10s-01", "use_in_analysis": false, "reason": "User rejected recording because of extraneous sounds"},
+    {"path": "tone-1000hz-10s-02", "use_in_analysis": true, "conditions": "User confirmed 1000 Hz tone enabled before capture; later confirmed minor extraneous sounds in background"}
+  ],
+  "source_player": null,
+  "source_frequency_independently_measured": false,
+  "distance_m": null,
+  "spl_calibrated": false,
+  "sample_clock_independently_measured": false,
+  "gain_applied": false,
+  "firmware_flashed": false,
+  "flash_readback_this_stage": false,
+  "neural_network_run": false,
+  "capture_resets_device": true,
+  "final_device_state": "Stage 9 terminal packet received; firmware protocol returns to wait for START",
+  "backup": "Local only, independent backup unconfirmed"
+}

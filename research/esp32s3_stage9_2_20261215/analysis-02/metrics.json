@@ -1,0 +1,158 @@
+{
+  "samples": 160000,
+  "nominal_rate_hz": 16000,
+  "nominal_duration_s": 10.0,
+  "fft_bin_spacing_hz": 0.1,
+  "peak_bin_hz": 1000.0,
+  "fundamental_log_parabolic_hz": 999.9837150070189,
+  "dc_offset_counts": 1975.4105875,
+  "dc_offset_fs": 0.0002354872927069664,
+  "rms_fs": 0.0012228852340919923,
+  "ac_rms_fs": 0.0011999975128031601,
+  "minimum_counts": -21907,
+  "maximum_counts": 86506,
+  "peak_fs": 0.010312318801879883,
+  "peak_dbfs": -39.732873387575026,
+  "rail_samples": 0,
+  "near_rail_99_percent_samples": 0,
+  "zero_samples": 10,
+  "adjacent_equal_pairs": 42,
+  "longest_constant_run": 2,
+  "unique_sample_values": 27919,
+  "per_second": [
+    {
+      "second": 0,
+      "rms_fs": 0.0035228122733275296,
+      "dominant_bin_hz": 1.0
+    },
+    {
+      "second": 1,
+      "rms_fs": 0.0005293550312924989,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 2,
+      "rms_fs": 0.00046431107541105096,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 3,
+      "rms_fs": 0.0004840660317324576,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 4,
+      "rms_fs": 0.0005297426966462703,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 5,
+      "rms_fs": 0.000585762816475164,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 6,
+      "rms_fs": 0.0005495393928907059,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 7,
+      "rms_fs": 0.0004917134885569442,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 8,
+      "rms_fs": 0.0005686698754502808,
+      "dominant_bin_hz": 1000.0
+    },
+    {
+      "second": 9,
+      "rms_fs": 0.0005685496190191238,
+      "dominant_bin_hz": 1000.0
+    }
+  ],
+  "harmonics": [
+    {
+      "order": 1,
+      "center_hz": 999.9837150070189,
+      "peak_bin_hz": 1000.0,
+      "band_rms_fs": 0.00042619204839179924,
+      "band_power_fs2": 1.8163966211239775e-07,
+      "band_db_relative_fundamental": 0.0
+    },
+    {
+      "order": 2,
+      "center_hz": 1999.9674300140377,
+      "peak_bin_hz": 2000.0,
+      "band_rms_fs": 2.0726906534285235e-05,
+      "band_power_fs2": 4.29604654480996e-10,
+      "band_db_relative_fundamental": -26.26141707342343
+    },
+    {
+      "order": 3,
+      "center_hz": 2999.9511450210566,
+      "peak_bin_hz": 3000.0,
+      "band_rms_fs": 9.947555636115075e-06,
+      "band_power_fs2": 9.895386313360481e-11,
+      "band_db_relative_fundamental": -32.63777931732192
+    },
+    {
+      "order": 4,
+      "center_hz": 3999.9348600280755,
+      "peak_bin_hz": 4000.0,
+      "band_rms_fs": 1.865774794622136e-05,
+      "band_power_fs2": 3.481115584247274e-10,
+      "band_db_relative_fundamental": -27.174922418524908
+    },
+    {
+      "order": 5,
+      "center_hz": 4999.918575035094,
+      "peak_bin_hz": 5000.0,
+      "band_rms_fs": 1.4639610832115652e-05,
+      "band_power_fs2": 2.1431820531579795e-10,
+      "band_db_relative_fundamental": -29.281516214847713
+    },
+    {
+      "order": 6,
+      "center_hz": 5999.902290042113,
+      "peak_bin_hz": 6000.0,
+      "band_rms_fs": 1.1023453714463528e-05,
+      "band_power_fs2": 1.2151653179491975e-10,
+      "band_db_relative_fundamental": -31.745753195249286
+    },
+    {
+      "order": 7,
+      "center_hz": 6999.886005049132,
+      "peak_bin_hz": 7000.0,
+      "band_rms_fs": 1.07334108561398e-05,
+      "band_power_fs2": 1.1520610860669973e-10,
+      "band_db_relative_fundamental": -31.977351779322944
+    }
+  ],
+  "harmonic_band_ratio_percent": 8.54961230055125,
+  "harmonic_band_half_width_hz": 2,
+  "method": "Full-record Hann FFT after mean subtraction; integrated one-sided power in +/-2 Hz harmonic bands; log-parabolic peak estimate; no gain, filtering or resampling",
+  "transport": {
+    "crc_errors": 0,
+    "missing_blocks": 0,
+    "queue_overflows": 0,
+    "read_errors": 0,
+    "packets": 625,
+    "frames": 160000,
+    "complete": true,
+    "truncated": false,
+    "sequence_errors": 0,
+    "framing_errors": 0,
+    "elapsed_us": 10010433,
+    "stop_reason": 0,
+    "transport_ok": true
+  },
+  "slots": {
+    "right_nonzero_words": 0,
+    "left_low_byte_zero_fraction": 0.500075,
+    "left_low_seven_bits_zero_fraction": 1.0
+  },
+  "first_second_dc_fs": 0.0023035480454564094,
+  "seconds_1_to_10_dc_fs": 5.70276462369495e-06,
+  "seconds_1_to_10_rms_fs": 0.0005316929611570104
+}
