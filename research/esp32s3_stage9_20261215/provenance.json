@@ -1,0 +1,36 @@
+{
+  "initial_head": "dd42cd7bdcf8f927821d948e3943ce28377c05fa",
+  "initial_branch": "main",
+  "initial_tree_clean": true,
+  "stage8_final_commit": "dd42cd7bdcf8f927821d948e3943ce28377c05fa research: benchmark YAMNet audio frontend on ESP32-S3",
+  "idf_path": "C:\\esp\\v6.1\\esp-idf",
+  "idf_commit": "fff9895c82d744c7237be8847347bdd1b07c6643",
+  "idf_status": "?? tools/requirements/requirements.merged.txt",
+  "python_capture": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "python_analysis": "Python 3.11.9",
+  "board": "ESP32-S3-WROOM-1 N16R8; physically connected COM42 CH343",
+  "headers": {
+    "components/esp_driver_i2s/include/driver/i2s_std.h": "31a7ed10024a519cbe870e2aaf531767aad2a3be7d0e34488e73adad7e6086be",
+    "components/esp_driver_i2s/include/driver/i2s_common.h": "7f360db47c8c90540cab794ce8e9a3fea7178fdcf8f0f7912f1ff22cb4d3297b",
+    "components/esp_hal_i2s/esp32s3/include/hal/i2s_ll.h": "d44d6f87e93f95db5b5834317985c389b4f096e3202c6de67c8613b1325f9585",
+    "components/esp_rom/include/esp_rom_crc.h": "bd91ce2ccc86f340f73b91d953635a8ea9e6c999a2658328066ec8c0c8d93f5c"
+  },
+  "pins": {
+    "bclk": 4,
+    "ws": 5,
+    "din": 6,
+    "lr": "GND",
+    "vdd": "3V3"
+  },
+  "controlled_acoustic_tests": "Deferred by user; only uncontrolled automatic captures authorized now",
+  "restrictions": {
+    "production_models_changed": false,
+    "stage8_frontend_integrated": false,
+    "lora": false,
+    "agc": false,
+    "noise_suppression": false,
+    "gain": false,
+    "final_holdout_used": false
+  },
+  "deviation": "Initial inherited regression runner inadvertently completed Stage 6 desktop FP64 network forward test; logged, runner replaced with model-free selection; no model/configuration changes"
+}

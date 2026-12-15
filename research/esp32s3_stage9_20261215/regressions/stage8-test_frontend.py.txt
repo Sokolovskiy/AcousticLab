@@ -1,0 +1,21 @@
+2026-12-15 17:20:14.152648: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+test_canonical_padding_and_shapes (test_frontend.FrontendTests.test_canonical_padding_and_shapes) ... 2026-12-15 17:20:29.735619: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+ok
+test_capture_rejects_incomplete_and_corrupt (test_frontend.FrontendTests.test_capture_rejects_incomplete_and_corrupt) ... ok
+test_complete_physical_capture (test_frontend.FrontendTests.test_complete_physical_capture) ... ok
+test_device_input_and_window_exact (test_frontend.FrontendTests.test_device_input_and_window_exact) ... ok
+test_error_propagation (test_frontend.FrontendTests.test_error_propagation) ... ok
+test_full_flash_restored (test_frontend.FrontendTests.test_full_flash_restored) ... ok
+test_no_centered_framing (test_frontend.FrontendTests.test_no_centered_framing) ... ok
+test_pcm_determinism_and_bounds (test_frontend.FrontendTests.test_pcm_determinism_and_bounds) ... ok
+test_relative_error_zero_policy (test_frontend.FrontendTests.test_relative_error_zero_policy) ... ok
+test_silence_floor (test_frontend.FrontendTests.test_silence_floor) ... ok
+test_summary_reproduces_errors (test_frontend.FrontendTests.test_summary_reproduces_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.123s
+
+OK

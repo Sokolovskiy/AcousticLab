@@ -1,0 +1,14 @@
+test_duplicate_invocation (test_analyze.CaptureTests.test_duplicate_invocation) ... ok
+test_missing_completion (test_analyze.CaptureTests.test_missing_completion) ... ok
+test_numerical_mismatch_is_reported (test_analyze.CaptureTests.test_numerical_mismatch_is_reported) ... ok
+test_panic (test_analyze.CaptureTests.test_panic) ... ok
+test_payload_mismatch (test_analyze.CaptureTests.test_payload_mismatch) ... ok
+test_stale_input (test_analyze.CaptureTests.test_stale_input) ... ok
+test_statistics (test_analyze.CaptureTests.test_statistics) ... ok
+test_wrong_board (test_analyze.CaptureTests.test_wrong_board) ... ok
+test_wrong_output_size (test_analyze.CaptureTests.test_wrong_output_size) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.010s
+
+OK

@@ -1,0 +1,21 @@
+{
+  "initial_head": "dd42cd7bdcf8f927821d948e3943ce28377c05fa",
+  "initial_tree_clean": true,
+  "build": {"exit_code": 0, "log": "build.txt", "shell": "PowerShell 7", "python_utf8": true},
+  "backup_read": {"exit_code": 0, "bytes": 16777216, "log": "backup-read.txt"},
+  "backup_verify": {"exit_code": 0, "log": "backup-verify.txt"},
+  "flash": {"exit_code": 0, "script": "hardware.py flash", "verified_sections": 3},
+  "captures": [
+    {"directory": "automatic-10s-01", "exit_code": 0, "frames": 160000},
+    {"directory": "automatic-30s-01", "exit_code": 0, "frames": 480000},
+    {"directory": "automatic-stop-01", "exit_code": 0, "frames": 28160, "intentional_stop": true}
+  ],
+  "final_flash_read_verify": {"exit_code": 0, "bytes": 16777216, "all_sections_byte_exact": true},
+  "stage8_integrity": {"exit_code": 0, "verified_files": 196},
+  "final_stage9_tests": {"exit_code": 0, "tests": 14, "log": "stage9-final-tests.txt"},
+  "regressions": {"tests": 108, "all_exit_codes_zero": true, "details": "regressions/checks.json"},
+  "deviation": "Inherited initial runner completed six Stage 6 tests including one desktop neural network forward. Runner interruption did not stop the already spawned suite. Original log retained; corrected runner excludes Stage 6 and reran model-free selection. No models or model configurations modified.",
+  "manual_tests": "Deferred by user; room quiet, speech, claps, 1 kHz tone pending",
+  "final_holdout_used": false,
+  "push_performed": false
+}

@@ -1,0 +1,610 @@
+[
+  {
+    "path": "research/esp32s3_stage9_20261215/analysis-10s-attempt1.txt.raw",
+    "bytes": 2320,
+    "sha256": "ddd3a6f55d50a1c6b16074dc552e420c61873707847231517e1de1b67209d92d",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/analysis-10s.txt.raw",
+    "bytes": 2407,
+    "sha256": "d508ca26f2b13c98bf43b498152a74dcfedb451b5134c5d877c7d965814cf6d9",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/analysis-30s.txt.raw",
+    "bytes": 2585,
+    "sha256": "e2b49281b63683f2deaaf732c6f3ae4f3d45696bbdf57c848534a73e719036e0",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/analysis-pip-lock.txt.raw",
+    "bytes": 1510,
+    "sha256": "3b09e23228ef89ae6c730a68ec1fb0e8f70641148524fd4843e2534f80adc4a5",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/analysis-stop.txt.raw",
+    "bytes": 2702,
+    "sha256": "177bca65d3abb7f0d274b5e07dadbb1e551629de4d501baa6603e88b964793d0",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/analysis/metrics.json.raw",
+    "bytes": 2407,
+    "sha256": "d508ca26f2b13c98bf43b498152a74dcfedb451b5134c5d877c7d965814cf6d9",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/analysis/mono.pcm16.wav",
+    "bytes": 320044,
+    "sha256": "eb32c8aae28ccd49fc87124831427baea610fe8d68fda41e514b0e27a55643fc",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/analysis-attempt1/metrics.json.raw",
+    "bytes": 2320,
+    "sha256": "ddd3a6f55d50a1c6b16074dc552e420c61873707847231517e1de1b67209d92d",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/analysis-attempt1/mono.pcm16.wav",
+    "bytes": 320044,
+    "sha256": "eb32c8aae28ccd49fc87124831427baea610fe8d68fda41e514b0e27a55643fc",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/capture.json.raw",
+    "bytes": 10119,
+    "sha256": "5c97ed2ab437562a1dccfd9faf4a12e3be27782ca6ef0e5cee25130239133ec4",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/stereo.s32le",
+    "bytes": 1280000,
+    "sha256": "f843426d7c3b4c72c2b5da5d038343f0017a04bb85a3a94e04882dcdb60a41df",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/stream.uart",
+    "bytes": 1300032,
+    "sha256": "adc4809e077007b4f8c906fc448c7a767ddb52ba6bf5373b65aafd79175ac753",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/analysis/metrics.json.raw",
+    "bytes": 2585,
+    "sha256": "e2b49281b63683f2deaaf732c6f3ae4f3d45696bbdf57c848534a73e719036e0",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/analysis/mono.pcm16.wav",
+    "bytes": 960044,
+    "sha256": "d4188a6253b2be1c9e3f6e8acf9c4280d94758afa3929a482b6c95ee88944700",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/capture.json.raw",
+    "bytes": 10120,
+    "sha256": "c04f33e37d14148b3ad140d9e3143d64e16c081c34befd209521b6e46a6a7515",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/stereo.s32le",
+    "bytes": 3840000,
+    "sha256": "66cdf5fe1140f21b73b9813ca867e078d05454573aeea0029897d0a60cb4947f",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/stream.uart",
+    "bytes": 3900032,
+    "sha256": "1fec96908a141ff204d70117ea1579d8f772af5df622e063b69f2c32ac8f7770",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/analysis/metrics.json.raw",
+    "bytes": 2702,
+    "sha256": "177bca65d3abb7f0d274b5e07dadbb1e551629de4d501baa6603e88b964793d0",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/analysis/mono.pcm16.wav",
+    "bytes": 56364,
+    "sha256": "6e481f8b5f685929a251f297c6bbcf30118a530c0900022dadf68c52ae2525e0",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/capture.json.raw",
+    "bytes": 10146,
+    "sha256": "e4acea93ade73ca1c2a148b8bbb839a2c96b28edd609940eb7a3cda3b82fbb50",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/stereo.s32le",
+    "bytes": 225280,
+    "sha256": "09993617fb424e1dfdd8172f4a896e0a79d7f9d2048b942ac6f97701c8538121",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/stream.uart",
+    "bytes": 228832,
+    "sha256": "ca2c133688bc6acb8e8c7775d792f2029b88272078301576c0ef2fd22cb9a65d",
+    "purpose": "Original physical audio/transport evidence or unamplified WAV export",
+    "restore": "Keep exact local bytes; a new recording cannot reproduce this evidence. WAV can be rederived from exact original slots and saved conversion code.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/backup-manifest.json.raw",
+    "bytes": 108,
+    "sha256": "eac9d3cf790c5537cebef87005160e4dd7b62069f80201ed798646bf7c797c0d",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/backup-read.txt.raw",
+    "bytes": 353506,
+    "sha256": "1230c0a5bf3de8f8671d7d59339086c2155892d11ee6175e6e0f92c7b8fd7ce5",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/backup-verify.txt.raw",
+    "bytes": 654,
+    "sha256": "7a80db8ac212b808a5d7e6b32bff3371187a6a4bd7b48741ae8d0305c6787b0c",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/acousticlab_stage9.bin",
+    "bytes": 194944,
+    "sha256": "0eaa6cc9960b47ecf731faa5a0f8bc2699e1cdceb6cc52669997bb3893dc92ce",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/acousticlab_stage9.elf",
+    "bytes": 4008508,
+    "sha256": "f5a464583347dd61e2c58af85fea40eb6947a409953c9c2294ac4998b0885757",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/acousticlab_stage9.map",
+    "bytes": 3718368,
+    "sha256": "6b002ab70160d8fd8287ba5e3002d6daff8ddf40bf45bcbf11d3b30ebe601ee8",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/bootloader/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "9c4cad7fcc21d77bd8a1f032dc5983d52afd6e613eedbf6848e9cc711e998d49",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/compile_commands.json",
+    "bytes": 6340921,
+    "sha256": "21fc5a47cc23270cc543b6d583320dda7b64939f09fdae7b20b8a9ec952ca8bd",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/config/sdkconfig.json",
+    "bytes": 59455,
+    "sha256": "01ce5b65a7ef222488b9ec715b1778e10832c6e01c9c6e4a1025d2a983c99619",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/flasher_args.json",
+    "bytes": 953,
+    "sha256": "3bd624b87d73475f8b7352ad930ccdd5fe343a1a342846312f15e4c4c30b90de",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/partition_table/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build/project_description.json",
+    "bytes": 243727,
+    "sha256": "309c275ca1a1d4a2f52ad87c4ad039fccac915a71a85abe777a52439e6d73640",
+    "purpose": "Pinned firmware build evidence",
+    "restore": "Rebuild from saved source/config with pinned ESP-IDF and dependency locks; timestamps/paths may affect exact binary identity.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build-attempt1.txt.raw",
+    "bytes": 2696,
+    "sha256": "7a6eaacc9ac4e862914636824a2fe3b9cdfa588873fa19d69c41330d5d29ab7d",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/build.txt.raw",
+    "bytes": 141946,
+    "sha256": "0cafaffd0bb93e6f3da929c27943f1527a8b60d211720d23d892086168cb9d1e",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/capture-10s.txt.raw",
+    "bytes": 10119,
+    "sha256": "5c97ed2ab437562a1dccfd9faf4a12e3be27782ca6ef0e5cee25130239133ec4",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/capture-30s.txt.raw",
+    "bytes": 10120,
+    "sha256": "c04f33e37d14148b3ad140d9e3143d64e16c081c34befd209521b6e46a6a7515",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/capture-stop.txt.raw",
+    "bytes": 10146,
+    "sha256": "e4acea93ade73ca1c2a148b8bbb839a2c96b28edd609940eb7a3cda3b82fbb50",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/final-device-state.json.raw",
+    "bytes": 938,
+    "sha256": "1137fe307da6c9d35be903b5bb6a61e77ff43278990c95f5b25e585ef151659e",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/final-read.txt.raw",
+    "bytes": 353534,
+    "sha256": "cd2ab845a768d89a47b82b6d10b2f44742dd0bcda41a8aa4b48fc37d687ece40",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/final-verify.txt.raw",
+    "bytes": 679,
+    "sha256": "c242c6ff42b5ce1737593871bb344b0620737af14dba87a8008ad1f80eebf52f",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/flash-verify-0x0.txt.raw",
+    "bytes": 683,
+    "sha256": "8d34888983292e785fc71a10918590719edaf086b4378a354288ce9b89aa0aef",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/flash-verify-0x10000.txt.raw",
+    "bytes": 681,
+    "sha256": "1ab46b63de55ebeee993c1632ae19f588fbc28b65f710e37d78f67c7424ce00b",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/flash-verify-0x8000.txt.raw",
+    "bytes": 690,
+    "sha256": "516c29af6133d0acac7d7819f7ecf204522625b06dac8a599b2e8995bf6dfd35",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/flash.txt.raw",
+    "bytes": 2299,
+    "sha256": "3963b442581ff2485cceeeb12e3d58b5d0b3365ef1561c2cc5625abe8f793f27",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/idf-pip-lock.txt.raw",
+    "bytes": 1278,
+    "sha256": "f055c1a96a2852de88e3cee77067af9f6f5c8e2f18c39040f5a2804ef1d9a259",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/post-stage9-flash.bin",
+    "bytes": 16777216,
+    "sha256": "f2082815d600334f499db7bcc39b9e934a44fb52ecc05b900926d4dc41862244",
+    "purpose": "Complete pre/post Stage 9 physical Flash state, required for recovery",
+    "restore": "Preserve exact bytes; source rebuild cannot recover the full historical Flash. Recovery instructions in README.uk.md.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/pre-flash-backup-verify.txt.raw",
+    "bytes": 677,
+    "sha256": "e80b11602e436af28f068c43b8ef4d84c5a8d6128d66f0a56a056b3f8b56baa8",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/pre-stage9-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Complete pre/post Stage 9 physical Flash state, required for recovery",
+    "restore": "Preserve exact bytes; source rebuild cannot recover the full historical Flash. Recovery instructions in README.uk.md.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/provenance.json.raw",
+    "bytes": 1803,
+    "sha256": "aa7b8b5e84b011a267a0c379597b3382364eaeaf08daaf047a7bf0011ab0ad5c",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/checks.json.raw",
+    "bytes": 3547,
+    "sha256": "0a910d687f25f8c63d966a63475924195040e875089afe82eee2ab605b26387f",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/repository-model-free.txt.raw",
+    "bytes": 102,
+    "sha256": "a63ab7b1112fe4f98f08540f4a6a1dc42b64ed60fffa05beaae20fae169b889a",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage1-test_collect.py.txt.raw",
+    "bytes": 624,
+    "sha256": "2bd8830119edcaec51bfb8d84e81f091f03d989515909fb794ba1d0f3c592fda",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage2-test_collect.py.txt.raw",
+    "bytes": 693,
+    "sha256": "04653dd2f8279b73c852c8628fec62818a31ca4e24b91240dcffe898e9305185",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage3-test_analyze.py.txt.raw",
+    "bytes": 811,
+    "sha256": "2a24736784c37c3d7e13afa87bb8f24f74ca5d90b97d6c066ddc4acd84700c13",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage4-test_benchmark.py.txt.raw",
+    "bytes": 730,
+    "sha256": "9ade4a3a008021837416439ba01c3a501ebbebe8b92d19f205d0af73ecec2c5a",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage5-test_audit.py.txt.raw",
+    "bytes": 873,
+    "sha256": "b6485e45f404a9692355a07597b77d2ee2b870af497b707b40e1d4648dd6c191",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage7-integrity.txt.raw",
+    "bytes": 99,
+    "sha256": "9eab40c2975fed4d858f3ec8dd42625dca475c6540adb887c958ba43bb9c0f53",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage7-test_artifacts.py.txt.raw",
+    "bytes": 2395,
+    "sha256": "273d7e5577520e7fe52db06e4c39fbbe963e5463c63aa0f6a3ac2a853c88b5ad",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage7-test_quality.py.txt.raw",
+    "bytes": 775,
+    "sha256": "b4d77ee58a8f917d69eb164a62d826045a0c2ecfd0c811b1f2e6bd77e62ced29",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/regressions/stage8-test_frontend.py.txt.raw",
+    "bytes": 2051,
+    "sha256": "2bec3a475e9f4465caf76644b2e01c7b874665b8885fab4194299ec87dccbdfe",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/REPORT.uk.md.raw",
+    "bytes": 11261,
+    "sha256": "2735f3e0ae4cebe475881c2fe89cf674a293f69b12810ec02d60529e705dd036",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/repository-model-free.txt.raw",
+    "bytes": 102,
+    "sha256": "a0af4144a9a439b0a130a3a7d0508558c144eb9b7d01aad5a653c1f1960bdf8d",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/sdkconfig.raw",
+    "bytes": 96877,
+    "sha256": "038d7052932ca297595c29f482d1592c14b2f0c0cffc3e9a6fda67535fe6bb38",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage1-test_collect.py.txt.raw",
+    "bytes": 624,
+    "sha256": "c71eb3f3c709810f50797cf5cf2a19de1380a0e4fec2e62252cc18bb429d8455",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage2-test_collect.py.txt.raw",
+    "bytes": 693,
+    "sha256": "f817997a1afbdad63b5d3b8ecb64f6c2198c4c8e15f98230abdeba33112713ea",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage3-test_analyze.py.txt.raw",
+    "bytes": 811,
+    "sha256": "65f3421b9a28bd54ac81be137fd82e529cb23273e79b14c3008dc827001a57fc",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage4-test_benchmark.py.txt.raw",
+    "bytes": 730,
+    "sha256": "c6475e96421536ac07ba1aa230dc55f5807f21c87372ce0f0cb3819c3369e902",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage5-test_audit.py.txt.raw",
+    "bytes": 873,
+    "sha256": "123c769f1be4dbcef3dd1f6c4ab50758530fea3be9566223ddc3ffe4b1ea0927",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage6-test_evaluation.py.txt.raw",
+    "bytes": 1019,
+    "sha256": "46d8c28d983850aaf43856fe59a603151e6a0b39391d193e19c854df0cca2a11",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage7-integrity.txt.raw",
+    "bytes": 99,
+    "sha256": "9eab40c2975fed4d858f3ec8dd42625dca475c6540adb887c958ba43bb9c0f53",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage8-integrity.txt.raw",
+    "bytes": 61,
+    "sha256": "007e24a02e48a7eba2eeabdf2ca160b953063c7a860a96f80ffaa021e0ab8241",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/stage9-final-tests.txt.raw",
+    "bytes": 1608,
+    "sha256": "6027c32bb2c5ccb105aebf20989893bb7b6e4cbe1d98a91854073284db97ecdb",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/summary.json.raw",
+    "bytes": 9059,
+    "sha256": "0a9fda96bd3e83bb79d07fc93dd598313460ff693e8f6df637fb8b409b4ba0bb",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/unit-tests.txt.raw",
+    "bytes": 953,
+    "sha256": "753f518d9f67af7af413d8014927ea9f8a5b8ac014d40a2fcf8f0b099932a233",
+    "purpose": "Exact original generated text before line ending/trailing whitespace normalization for Git",
+    "restore": "Keep exact bytes; normalized readable counterpart retained in Git. Physical logs cannot be regenerated identically.",
+    "backup_status": "Local only; independent external backup not confirmed"
+  }
+]

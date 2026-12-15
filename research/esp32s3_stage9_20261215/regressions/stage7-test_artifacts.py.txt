@@ -1,0 +1,22 @@
+test_all_audio_bytes_and_annotations (test_artifacts.ArtifactTests.test_all_audio_bytes_and_annotations) ... ok
+test_ci_metadata_and_support (test_artifacts.ArtifactTests.test_ci_metadata_and_support) ... ok
+test_fp32_matches_canonical_waveform_model (test_artifacts.ArtifactTests.test_fp32_matches_canonical_waveform_model) ... 2026-12-15 17:19:44.211291: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\backend.py:1398: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-12-15 17:20:02.060269: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\layers\normalization\batch_normalization.py:979: The name tf.nn.fused_batch_norm is deprecated. Please use tf.compat.v1.nn.fused_batch_norm instead.
+
+ok
+test_original_sources_stay_together (test_artifacts.ArtifactTests.test_original_sources_stay_together) ... ok
+test_predictions_and_point_metrics_recompute (test_artifacts.ArtifactTests.test_predictions_and_point_metrics_recompute) ... ok
+test_quality_matches_independent_sklearn_implementation (test_artifacts.ArtifactTests.test_quality_matches_independent_sklearn_implementation) ... ok
+test_stage6_evidence_and_arrays_unchanged (test_artifacts.ArtifactTests.test_stage6_evidence_and_arrays_unchanged) ... ok
+test_unknown_and_exact_projection (test_artifacts.ArtifactTests.test_unknown_and_exact_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 34.487s
+
+OK

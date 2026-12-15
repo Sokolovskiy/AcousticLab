@@ -1,0 +1,28 @@
+{
+  "firmware": "Stage 9 INMP441 capture; idle until START command",
+  "flash": {
+    "bytes": 16777216,
+    "sha256": "f2082815d600334f499db7bcc39b9e934a44fb52ecc05b900926d4dc41862244"
+  },
+  "all_flashed_sections_byte_exact": true,
+  "sections": {
+    "bootloader/bootloader.bin": {
+      "bytes": 21120,
+      "sha256": "9c4cad7fcc21d77bd8a1f032dc5983d52afd6e613eedbf6848e9cc711e998d49"
+    },
+    "partition_table/partition-table.bin": {
+      "bytes": 3072,
+      "sha256": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820"
+    },
+    "acousticlab_stage9.bin": {
+      "bytes": 194944,
+      "sha256": "0eaa6cc9960b47ecf731faa5a0f8bc2699e1cdceb6cc52669997bb3893dc92ce"
+    }
+  },
+  "previous_firmware_restored": false,
+  "recovery_backup": "pre-stage9-flash.bin",
+  "backup": {
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d"
+  }
+}

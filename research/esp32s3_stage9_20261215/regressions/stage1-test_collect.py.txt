@@ -1,0 +1,12 @@
+test_complete (test_collect.Stage1Tests.test_complete) ... ok
+test_duplicate_boot (test_collect.Stage1Tests.test_duplicate_boot) ... ok
+test_missing_timing (test_collect.Stage1Tests.test_missing_timing) ... ok
+test_truncated (test_collect.Stage1Tests.test_truncated) ... ok
+test_watchdog_after_complete (test_collect.Stage1Tests.test_watchdog_after_complete) ... ok
+test_wrong_quantization (test_collect.Stage1Tests.test_wrong_quantization) ... ok
+test_wrong_type (test_collect.Stage1Tests.test_wrong_type) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.232s
+
+OK

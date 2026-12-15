@@ -1,0 +1,13 @@
+test_divergence (test_collect.CollectorTests.test_divergence) ... ok
+test_duplicate_node (test_collect.CollectorTests.test_duplicate_node) ... ok
+test_failure (test_collect.CollectorTests.test_failure) ... ok
+test_missing_completion (test_collect.CollectorTests.test_missing_completion) ... ok
+test_missing_output (test_collect.CollectorTests.test_missing_output) ... ok
+test_payload_mismatch (test_collect.CollectorTests.test_payload_mismatch) ... ok
+test_profile (test_collect.CollectorTests.test_profile) ... ok
+test_two_boots (test_collect.CollectorTests.test_two_boots) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
