@@ -1,0 +1,98 @@
+{
+  "tests": [
+    {
+      "suite": "repository",
+      "command": ".venv/Scripts/python.exe -m pytest tests -q",
+      "log": "repository-tests.raw",
+      "review_log": "repository-tests.txt",
+      "exit_code": 0,
+      "passed": 146
+    },
+    {
+      "suite": "Stage 4",
+      "command": ".venv/Scripts/python.exe -m unittest discover -s research/esp32s3_stage4_20261215 -p test_benchmark.py -v",
+      "log": "stage4-tests.raw",
+      "review_log": "stage4-tests.txt",
+      "exit_code": 0,
+      "passed": 7
+    },
+    {
+      "suite": "Stage 5",
+      "command": "research/esp32s3_stage3_20261214/deps/python/Scripts/python.exe -m unittest discover -s research/esp32s3_stage5_20261215 -p test_audit.py -v",
+      "log": "stage5-tests.raw",
+      "review_log": "stage5-tests.txt",
+      "exit_code": 0,
+      "passed": 8
+    },
+    {
+      "suite": "Stage 6",
+      "command": "research/esp32s3_stage3_20261214/deps/python/Scripts/python.exe -m unittest discover -s research/esp32s3_stage6_20261215 -p test_evaluation.py -v",
+      "log": "stage6-tests.raw",
+      "review_log": "stage6-tests.txt",
+      "exit_code": 0,
+      "passed": 6
+    },
+    {
+      "suite": "Stage 7 metrics",
+      "command": ".venv/Scripts/python.exe -m unittest discover -s research/esp32s3_stage7_20261215 -p test_quality.py -v",
+      "log": "stage7-tests-sklearn.raw",
+      "review_log": "stage7-tests-sklearn.txt",
+      "exit_code": 0,
+      "passed": 6
+    },
+    {
+      "suite": "Stage 7 artifacts",
+      "command": ".venv/Scripts/python.exe -X utf8 -m unittest discover -s research/esp32s3_stage7_20261215 -p test_artifacts.py -v",
+      "log": "artifact-tests.raw",
+      "review_log": "artifact-tests.txt",
+      "exit_code": 0,
+      "passed": 8
+    }
+  ],
+  "final_runs": {
+    "preparation-compiled": {
+      "exit_code": 0,
+      "log": "preparation-compiled.raw"
+    },
+    "creator-audit": {
+      "exit_code": 0,
+      "log": "creator-audit.raw"
+    },
+    "pcm-audit": {
+      "exit_code": 0,
+      "log": "pcm-audit.raw"
+    },
+    "w8a16-inference": {
+      "exit_code": 0,
+      "log": "w8a16-inference.raw"
+    },
+    "w16a16-inference": {
+      "exit_code": 0,
+      "log": "w16a16-inference.raw"
+    },
+    "summary-run": {
+      "exit_code": 0,
+      "log": "summary-run.raw"
+    }
+  },
+  "preparation_attempts": [
+    {
+      "log": "preparation.raw",
+      "exit_code": 1,
+      "reason": "Initial nominal 10-second bounds rejected the genuine 11-second clip; switched to decoded duration validation"
+    },
+    {
+      "log": "preparation-retry.raw",
+      "exit_code": 1,
+      "reason": "Stopped incomplete preparation to add explicit per-file license/creator filtering"
+    },
+    {
+      "log": "preparation-final.raw",
+      "exit_code": 1,
+      "reason": "Stopped incomplete eager preparation to use the identical Keras graph through tf.function; equivalence validated"
+    }
+  ],
+  "model_changes": false,
+  "test_bypass": false,
+  "repository_warnings": 66
+}

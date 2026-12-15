@@ -1,0 +1,12 @@
+{
+  "changed_review_logs": [
+    "creator-audit.txt",
+    "pcm-audit.txt",
+    "preparation-retry.txt",
+    "stage6-tests.txt",
+    "summary-run.txt"
+  ],
+  "reason": "git diff --cached --check identified blank EOF lines; raw logs and original metadata preserved",
+  "metric_values_changed": false,
+  "backup_directory": "research/esp32s3_stage7_20261215/data/pre-whitespace-finalization"
+}

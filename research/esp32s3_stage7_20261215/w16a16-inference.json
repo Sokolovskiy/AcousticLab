@@ -1,0 +1,11 @@
+{
+  "format": "w16a16",
+  "patches": 10920,
+  "input_clipped": 0,
+  "input_elements": 67092480,
+  "output_scale": 6.103515625e-05,
+  "output_sha256": "b88996feb5b1281f47d7ba02c0a2f1526b90616498beaa936bf08c4ba8396efa",
+  "model_sha256": "09590e8f024d69cf13ef76e779f1e91a3902f916b89664b17e32ed19cd9f7075",
+  "audit_sha256": "a689c2cfe9927010fd85c4796d81476d5771bca8c254acf60aa12df8e04dfcdd",
+  "method": "Stage 6 FP64 desktop reference; no new hardware measurements"
+}

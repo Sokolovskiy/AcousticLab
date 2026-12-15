@@ -1,0 +1,13 @@
+test_all_tensors_match_wide_reference (test_audit.AuditTests.test_all_tensors_match_wide_reference) ... ok
+test_complete_neutral_captures (test_audit.AuditTests.test_complete_neutral_captures) ... ok
+test_duplicate_completion_rejected (test_audit.AuditTests.test_duplicate_completion_rejected) ... ok
+test_frozen_baseline (test_audit.AuditTests.test_frozen_baseline) ... ok
+test_incomplete_capture_rejected (test_audit.AuditTests.test_incomplete_capture_rejected) ... ok
+test_independent_control (test_audit.AuditTests.test_independent_control) ... ok
+test_scalar_integer_witnesses (test_audit.AuditTests.test_scalar_integer_witnesses) ... ok
+test_serial_noise_preserved_outside_records (test_audit.AuditTests.test_serial_noise_preserved_outside_records) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.124s
+
+OK

@@ -1,0 +1,87 @@
+{
+  "artifact-tests.raw": {
+    "raw_sha256": "b347a75f5c75f28f1d8d2f1451b2e73efa8afc4712c833303d0f2287c78037a8",
+    "normalized_sha256": "517bf59cf5e2f13db8a47715eec81fe3310bc1665bd011d8b14185831294d738",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "creator-audit.raw": {
+    "raw_sha256": "752d4a95437513b19e1509148ff25ddf8e252946507d612605b19356d6834e0e",
+    "normalized_sha256": "d9a54db2b96ffeb513ffbebd410a8fb8bfada77e0d71af4d00f8d044f92ffb14",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "pcm-audit.raw": {
+    "raw_sha256": "dac87a90de2285ebeb04c6c65557c8fc255d5b5136e4bdd9d9f9cee13425895c",
+    "normalized_sha256": "d8d1389ce9997f891104c4e8eacdf9387498dcc07e5bf5b2505898ec28543dfa",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "preparation-compiled.raw": {
+    "raw_sha256": "a881164775a1593afa585144d72dd1263fed6f216af6e8185aac47b7a0818bcd",
+    "normalized_sha256": "d015b2955380ca192da00c5206ca8224af542f4947a449bc43c7cea587faf561",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "preparation-final.raw": {
+    "raw_sha256": "ddfa4e5527b61ef0be50c99c1f866248dc32c25dd571a169b597e7ec56c799a1",
+    "normalized_sha256": "8e3a04c1821ab2650ba42eb3cddaef01a157a13b7390c996ba806635fdcbbc1d",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "preparation-retry.raw": {
+    "raw_sha256": "a9b4641fccf3487af26ee97e73f259a3704b837e42eb9da2bcb99b0b197bb87e",
+    "normalized_sha256": "7cc81f61bd9e49b71df7bef59fd5d80f7b53d1025ee96dbed8ad027d4e4feec3",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "preparation.raw": {
+    "raw_sha256": "9c0aa8db15dd9c79adfae25c288af3b6bf51dbcd1067305601f5200861c4f20b",
+    "normalized_sha256": "4c8b706adfd30c5fe9687989edae51f97637f4b533e13184a6f9f0c5ef9c658d",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "repository-tests.raw": {
+    "raw_sha256": "71946214b23a2dcfdc9208cfed18432c842d29749503f40df764bd755eee7d1a",
+    "normalized_sha256": "c91ce2ad4775b11b66ee68a080206eacd87e3aee9c4a613e4278601e08c0da0d",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "stage4-tests.raw": {
+    "raw_sha256": "af80ecf8b9f8e22e5909381b975e377da4f3eee4fcd337a67d0238bf15f48c25",
+    "normalized_sha256": "2a67ffdb9356202a656ee7e824e1c4f60984f5fd1d5348a5011dbf1b5f5ce737",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "stage5-tests.raw": {
+    "raw_sha256": "9320d9d9968ecc452aa70acae2b48443be8988597f0dfe24afebf108e222fc79",
+    "normalized_sha256": "25a271374bde71eccb494ad049acac1982899226b5e53ef6af34769ee05c7f29",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "stage6-tests.raw": {
+    "raw_sha256": "05dcaa409cd4ff47bbfde688226d8132b0607763609d4de2870af04b24150eae",
+    "normalized_sha256": "91ffdb6776b63a98edc22d2a2a4698a23f3a5e5ff703e9b3f6e3d28fdbf7f1e2",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "stage7-tests-final.raw": {
+    "raw_sha256": "29360a321a69a0e401185a03216fd8fe0a2726b2f03238bf8662dae2d137620a",
+    "normalized_sha256": "f4784bfecbd039d632224178c4f3cd253359d7890f064b8b9b3ae3e37b5f5f78",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "stage7-tests-sklearn.raw": {
+    "raw_sha256": "84c894e0d2ad488d6e54ddca0b7ad038af9a979e2d19725c0bd402695a013c46",
+    "normalized_sha256": "eca67179cc075f6c5bcce2b13b1a2174a6a5ce27c2d6c50899f606d07f2a53f9",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "stage7-tests.raw": {
+    "raw_sha256": "25f334d0f0374b90e4b3c701c868cdf1d6895d60af565973b44815816abbe592",
+    "normalized_sha256": "3f3760db66aae682441babc095071e59759a05073232166208e72f540ff93d1e",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "summary-run.raw": {
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "w16a16-inference.raw": {
+    "raw_sha256": "0076378aaf008325b7ea52a9c3d97fb8c19610295dd4a6e5fa69b61d634d1391",
+    "normalized_sha256": "f0b1800ce9ece8a7593a1b6b43f73a1c825adb35e21c4e674c92996e7dbeb1ed",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  },
+  "w8a16-inference.raw": {
+    "raw_sha256": "0b72b83a6be451135231dd2853d1c81f45578bd05eb23375e7c2e65d38426284",
+    "normalized_sha256": "3bbe668e7400bf0220533ba074ff462213ceed0df497044dfbb88a28e60e4423",
+    "transformation": "UTF-8 BOM removed; CRLF to LF; trailing whitespace removed; trailing blank lines removed; empty output stays empty"
+  }
+}

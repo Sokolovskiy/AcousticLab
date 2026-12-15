@@ -1,0 +1,34 @@
+2026-12-15 15:22:48.710272: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Extracted 695
+Tables [WindowsPath('C:/Projects/AcousticLab/research/esp32s3_stage7_20261215/data/license_public_eval.tsv'), WindowsPath('C:/Projects/AcousticLab/research/esp32s3_stage7_20261215/data/metadata/eval/._public.tsv'), WindowsPath('C:/Projects/AcousticLab/research/esp32s3_stage7_20261215/data/metadata/eval/public.tsv')]
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\backend.py:1398: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-12-15 15:23:10.617869: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\layers\normalization\batch_normalization.py:979: The name tf.nn.fused_batch_norm is deprecated. Please use tf.compat.v1.nn.fused_batch_norm instead.
+
+Prepared 25 clips 475 patches
+Prepared 50 clips 944 patches
+Prepared 75 clips 1417 patches
+Prepared 100 clips 1892 patches
+Prepared 125 clips 2357 patches
+Prepared 150 clips 2814 patches
+Prepared 175 clips 3277 patches
+Prepared 200 clips 3750 patches
+Prepared 225 clips 4225 patches
+Prepared 250 clips 4696 patches
+Prepared 275 clips 5171 patches
+Prepared 300 clips 5640 patches
+Prepared 325 clips 6103 patches
+Prepared 350 clips 6578 patches
+Prepared 375 clips 7053 patches
+Prepared 400 clips 7526 patches
+Prepared 425 clips 7991 patches
+Prepared 450 clips 8466 patches
+Prepared 475 clips 8935 patches
+Prepared 500 clips 9404 patches
+Prepared 525 clips 9879 patches
+Prepared 550 clips 10354 patches
+Prepared 575 clips 10825 patches

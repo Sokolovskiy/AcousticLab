@@ -1,0 +1,577 @@
+{
+  "historical_inventories": 59,
+  "identity_tokens": 1757,
+  "hash_tokens": 19411,
+  "candidate_clips": 692,
+  "rejected": [
+    {
+      "filename": "-6Vtt4ubkC8_78_88.wav",
+      "source_id": "-6Vtt4ubkC8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "0uxmjq4KU9U_0_10.wav",
+      "source_id": "0uxmjq4KU9U",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "12Dnv8nDcdc_300_310.wav",
+      "source_id": "12Dnv8nDcdc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "13OkKMqxWjU_60_70.wav",
+      "source_id": "13OkKMqxWjU",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "1Q75gU6FXIw_190_200.wav",
+      "source_id": "1Q75gU6FXIw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "2ci7A2dEb3k_0_10.wav",
+      "source_id": "2ci7A2dEb3k",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "3BJGUZnSlfw_0_10.wav",
+      "source_id": "3BJGUZnSlfw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "3biuAIzVauw_375_385.wav",
+      "source_id": "3biuAIzVauw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "4Ue4_WhD6Mg_10_20.wav",
+      "source_id": "4Ue4_WhD6Mg",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "5zF2tJIkqdU_30_40.wav",
+      "source_id": "5zF2tJIkqdU",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "7LthJS6PuPI_550_560.wav",
+      "source_id": "7LthJS6PuPI",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "7Ngf_EYN1Aw_24_34.wav",
+      "source_id": "7Ngf_EYN1Aw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "7YB8tx4ug1E_0_10.wav",
+      "source_id": "7YB8tx4ug1E",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "7tt7NBIVeMY_141_151.wav",
+      "source_id": "7tt7NBIVeMY",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "8RObHsG-C1M_0_10.wav",
+      "source_id": "8RObHsG-C1M",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "92DnfXg9Y6k_1200_1210.wav",
+      "source_id": "92DnfXg9Y6k",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "9FuBQiBH2mg_0_10.wav",
+      "source_id": "9FuBQiBH2mg",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "9ukvwp1Z1WQ_0_10.wav",
+      "source_id": "9ukvwp1Z1WQ",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "9xcpJJiNtX4_1470_1480.wav",
+      "source_id": "9xcpJJiNtX4",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "A4ajRYMfoTw_0_10.wav",
+      "source_id": "A4ajRYMfoTw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "A5bC6KJD6l8_0_10.wav",
+      "source_id": "A5bC6KJD6l8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "ANFAQvPgg-8_0_10.wav",
+      "source_id": "ANFAQvPgg-8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AW9ZKFZKhDE_49_59.wav",
+      "source_id": "AW9ZKFZKhDE",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AYcRe4sIABM_328_338.wav",
+      "source_id": "AYcRe4sIABM",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "A_Ove_2c-UQ_37_47.wav",
+      "source_id": "A_Ove_2c-UQ",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AaWeLSe3rd0_636_646.wav",
+      "source_id": "AaWeLSe3rd0",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AaeemnJDijQ_250_260.wav",
+      "source_id": "AaeemnJDijQ",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AeCMD0ldMBQ_0_10.wav",
+      "source_id": "AeCMD0ldMBQ",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AnFaTuhLHKw_0_10.wav",
+      "source_id": "AnFaTuhLHKw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AtZDE37weFM_443_453.wav",
+      "source_id": "AtZDE37weFM",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "AvljQ2XyOOE_0_9.wav",
+      "source_id": "AvljQ2XyOOE",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "B4gnwvuWaZ4_40_50.wav",
+      "source_id": "B4gnwvuWaZ4",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "Bglx4lKPQRw_1020_1030.wav",
+      "source_id": "Bglx4lKPQRw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "CEdJH2tBDfo_25_35.wav",
+      "source_id": "CEdJH2tBDfo",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "CMqILvK7m0M_0_10.wav",
+      "source_id": "CMqILvK7m0M",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "CRPMU1WG36Q_0_10.wav",
+      "source_id": "CRPMU1WG36Q",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "D8N1fJ81wE4_156_166.wav",
+      "source_id": "D8N1fJ81wE4",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "DSi8R5IdmoQ_2290_2300.wav",
+      "source_id": "DSi8R5IdmoQ",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "Df7veBP0Wu4_28_38.wav",
+      "source_id": "Df7veBP0Wu4",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "E-z3SON0wXs_110_120.wav",
+      "source_id": "E-z3SON0wXs",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "EsRJ9-4deo8_20_30.wav",
+      "source_id": "EsRJ9-4deo8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "F0IyisQUTnE_934_944.wav",
+      "source_id": "F0IyisQUTnE",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "FW1DWiIHmAE_0_10.wav",
+      "source_id": "FW1DWiIHmAE",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "FX1emZuec5w_7_17.wav",
+      "source_id": "FX1emZuec5w",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "GiItnQaLIug_1279_1289.wav",
+      "source_id": "GiItnQaLIug",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "I0FoWHYWHdQ_109_119.wav",
+      "source_id": "I0FoWHYWHdQ",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "I0FoWHYWHdQ_187_197.wav",
+      "source_id": "I0FoWHYWHdQ",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "IZ9UM4zuOC0_60_70.wav",
+      "source_id": "IZ9UM4zuOC0",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "JT34KB_DYk8_86_96.wav",
+      "source_id": "JT34KB_DYk8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "KDzI6pGdsY4_278_288.wav",
+      "source_id": "KDzI6pGdsY4",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "KilQtE5Nl90_0_10.wav",
+      "source_id": "KilQtE5Nl90",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "L3SIlxdLGxI_65_75.wav",
+      "source_id": "L3SIlxdLGxI",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "L5jZgm0Xd2w_269_279.wav",
+      "source_id": "L5jZgm0Xd2w",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "LJGvq0kuV1g_0_10.wav",
+      "source_id": "LJGvq0kuV1g",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "MsU_XyZisio_0_10.wav",
+      "source_id": "MsU_XyZisio",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "Nz-IhS2NT4k_7_17.wav",
+      "source_id": "Nz-IhS2NT4k",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "O0rsix08f50_0_10.wav",
+      "source_id": "O0rsix08f50",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "O2sD-eQuPo0_5_15.wav",
+      "source_id": "O2sD-eQuPo0",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "OPLnUvSY-XY_0_10.wav",
+      "source_id": "OPLnUvSY-XY",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "PJSgFoZokpk_20_30.wav",
+      "source_id": "PJSgFoZokpk",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "P_dXuddk3fE_67_77.wav",
+      "source_id": "P_dXuddk3fE",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "QnPcEZ6Vpr8_262_272.wav",
+      "source_id": "QnPcEZ6Vpr8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "Qo_LHgcj0ao_23_33.wav",
+      "source_id": "Qo_LHgcj0ao",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "Qo_LHgcj0ao_34_44.wav",
+      "source_id": "Qo_LHgcj0ao",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "R13dyHEg1bM_400_410.wav",
+      "source_id": "R13dyHEg1bM",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "RKSMnHtVL1k_0_9.wav",
+      "source_id": "RKSMnHtVL1k",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "RVBXpQz_vQg_0_10.wav",
+      "source_id": "RVBXpQz_vQg",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "RWYy5pu4G8I_155_165.wav",
+      "source_id": "RWYy5pu4G8I",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "SytvyeqzeqY_700_710.wav",
+      "source_id": "SytvyeqzeqY",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "TqMRd9pxWao_169_179.wav",
+      "source_id": "TqMRd9pxWao",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "UMca9w8s60Y_9_19.wav",
+      "source_id": "UMca9w8s60Y",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "Vh7YjTK2DMc_10_20.wav",
+      "source_id": "Vh7YjTK2DMc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "VkWwVGOS1X4_0_10.wav",
+      "source_id": "VkWwVGOS1X4",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "WR0E974KiC4_18_28.wav",
+      "source_id": "WR0E974KiC4",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "WihQCnmBSJo_0_10.wav",
+      "source_id": "WihQCnmBSJo",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "Xvc3QcFr9X8_96_106.wav",
+      "source_id": "Xvc3QcFr9X8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "YeEcxJ5a0uY_0_10.wav",
+      "source_id": "YeEcxJ5a0uY",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "aLEle1O8hZY_23_33.wav",
+      "source_id": "aLEle1O8hZY",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "aYZXb_sJn3s_0_10.wav",
+      "source_id": "aYZXb_sJn3s",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "bc8GRwZYepo_0_10.wav",
+      "source_id": "bc8GRwZYepo",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "buqt6_CjtuI_0_10.wav",
+      "source_id": "buqt6_CjtuI",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "czyGmRXJ184_1070_1080.wav",
+      "source_id": "czyGmRXJ184",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "dERGNR5XkuM_198_208.wav",
+      "source_id": "dERGNR5XkuM",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "dysBsinlxm8_136_146.wav",
+      "source_id": "dysBsinlxm8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "eExY5ysxeCc_0_10.wav",
+      "source_id": "eExY5ysxeCc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "eLQHmLaMOOI_0_10.wav",
+      "source_id": "eLQHmLaMOOI",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "ffTF9ZOjAxU_180_190.wav",
+      "source_id": "ffTF9ZOjAxU",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "ftsYcYnaOSc_0_5.wav",
+      "source_id": "ftsYcYnaOSc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "g10lA7bbS2s_0_10.wav",
+      "source_id": "g10lA7bbS2s",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "iStSYb2NjhE_844_854.wav",
+      "source_id": "iStSYb2NjhE",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "jWCzR87yUC8_0_10.wav",
+      "source_id": "jWCzR87yUC8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "jbstZWZDQvU_0_10.wav",
+      "source_id": "jbstZWZDQvU",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "lv14REvqCxY_422_432.wav",
+      "source_id": "lv14REvqCxY",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "mCQp3NzQ_TM_95_105.wav",
+      "source_id": "mCQp3NzQ_TM",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "myRr2k_ktMU_0_8.wav",
+      "source_id": "myRr2k_ktMU",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "nPS9ED01s3I_0_10.wav",
+      "source_id": "nPS9ED01s3I",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "p33b4XR8cO8_0_10.wav",
+      "source_id": "p33b4XR8cO8",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "qMJkDB06pjo_157_167.wav",
+      "source_id": "qMJkDB06pjo",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "qr6UADCy2Ek_0_10.wav",
+      "source_id": "qr6UADCy2Ek",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "rVzDnzjvivA_0_10.wav",
+      "source_id": "rVzDnzjvivA",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "sdHVFACi42A_16_27.wav",
+      "source_id": "sdHVFACi42A",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "tWSiJKKZhNc_1070_1080.wav",
+      "source_id": "tWSiJKKZhNc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "vjhnVB5GnUw_104_114.wav",
+      "source_id": "vjhnVB5GnUw",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "wV4tlDTHbKs_310_320.wav",
+      "source_id": "wV4tlDTHbKs",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "wsDu3AsZBDA_0_10.wav",
+      "source_id": "wsDu3AsZBDA",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "xIZpF7kMWkY_40_50.wav",
+      "source_id": "xIZpF7kMWkY",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "y6IX4j4R_Fk_744_754.wav",
+      "source_id": "y6IX4j4R_Fk",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "yTBKtPhoDzc_235_245.wav",
+      "source_id": "yTBKtPhoDzc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "yTTiQEZzNBc_0_5.wav",
+      "source_id": "yTTiQEZzNBc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "z3U0udLH974_0_10.wav",
+      "source_id": "z3U0udLH974",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "zD6DnESj7Cc_1182_1192.wav",
+      "source_id": "zD6DnESj7Cc",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    },
+    {
+      "filename": "zlKUSQuXYRU_130_140.wav",
+      "source_id": "zlKUSQuXYRU",
+      "reason": "missing explicit per-file CC-BY license or creator metadata"
+    }
+  ],
+  "accepted_clips": 580,
+  "accepted_video_groups": 567,
+  "accepted_creator_groups": 411,
+  "checked": [
+    "video ID",
+    "file SHA-256",
+    "published decoded PCM hashes where available"
+  ],
+  "limitations": "No proof against reuploads, shared creators/sessions, unseen historical data or YAMNet pretraining. Final Holdout files not opened."
+}

@@ -1,0 +1,238 @@
+{
+  "models/manifest.json": {
+    "sha256": "2f1f5269c1cfbea228fe35eb75876ed3ed3e03d3f135d32d1d759b75d1eb0bf6",
+    "bytes": 1490
+  },
+  "models/validation/audioset-strong-live/source-manifest.json": {
+    "sha256": "1d83d8627ee16bf2501778ee8116150b4d5d293480712508405580d5f54889df",
+    "bytes": 1575
+  },
+  "models/validation/calibration-fold2/subset-manifest.json": {
+    "sha256": "f8dc07cba0b2aa8ca56aa7e47573bf467506f0338b0ad5971cfd1a201550f488",
+    "bytes": 62415
+  },
+  "models/validation/development-fold1/subset-manifest.json": {
+    "sha256": "ccd3f35612fc65e3fdae924a5857c84a9045a0d88b898d21f7ab71d38473ca13",
+    "bytes": 31361
+  },
+  "models/validation/esc50/subset-manifest.json": {
+    "sha256": "5ceda400a65288a20c5bf2f76fbf47654e653b39ea9a095d72400a6a24eeecda",
+    "bytes": 30777
+  },
+  "models/yamnet-live-improved-int8/bundle-manifest.json": {
+    "sha256": "1d7389560d54b34b16cf2872b7a37fb8076907cceb094ede021f67bfb6118d5a",
+    "bytes": 838
+  },
+  "reports/yamnet-int8-diagnostic-20261212/diagnostic-manifest.json": {
+    "sha256": "65b7feec5ceb47575fc966b9c5ba1cf3d3f5822c5c3a3ce09fdf9f0d596d597c",
+    "bytes": 2109
+  },
+  "research/classification_error_audit/run-04/evidence-manifest.json": {
+    "sha256": "003c1042904e503c11114cefdb260846fe507f00960127452714fc8d47248a85",
+    "bytes": 6393
+  },
+  "research/classification_error_audit/run-05/evidence-manifest.json": {
+    "sha256": "b0c96910eced4e54bdaac9705127d11bc95140d54d2f735bca1cbb98cf9a32d4",
+    "bytes": 6749
+  },
+  "research/drone_false_alarms_20261214/manifest.json": {
+    "sha256": "bf0dd5bf4564e9808ebf9169ae5358b5d64f9bba82e66cc701898ad33fdff3f9",
+    "bytes": 494835
+  },
+  "research/drone_manual_review_20261213/development-manifest.json": {
+    "sha256": "1b9c5add7d6ab4aaaf0416265c4cf8416b233f85b6da8c9aff2295f0193b1740",
+    "bytes": 243319
+  },
+  "research/drone_manual_review_20261213/validation-manifest.json": {
+    "sha256": "bdc3916734eb325a82ea24a8bb104ceeb1fe1ae7e2b29e1ee9bf55c3fcd46387",
+    "bytes": 207
+  },
+  "research/drone_multicopter_20261213/manifest.json": {
+    "sha256": "633058097b7f30107d3bc6abf5e0b720f0e2a83a7ed91c39c3f646002ef2bd9d",
+    "bytes": 284385
+  },
+  "research/drone_multicopter_v2_20261214/manifest.json": {
+    "sha256": "0eaa10207a30bfe29cd44f1957172aca8a82355b70a4e68a47349821b5fe00b8",
+    "bytes": 439489
+  },
+  "research/drone_multicopter_v2_20261214/review/development-manifest.json": {
+    "sha256": "c426b731447435e2c714fd19fb4b423d263bd7e0991e875cc1cc4dab96c56e1a",
+    "bytes": 51573
+  },
+  "research/drone_multicopter_v2_20261214/review/validation-manifest.json": {
+    "sha256": "1c638082fcaa928a3e0d4a004a31e49a3774b9b56e934068a218b318b6586225",
+    "bytes": 114
+  },
+  "research/drone_only_v3/runs/public-20261212/manifest.json": {
+    "sha256": "af54e03276d468bef189af862ca89e3728ee5041a5d7caf2badaf37a7ba90ef0",
+    "bytes": 175157
+  },
+  "research/drone_source_expansion_20261214/closed-test-v2.manifest.json": {
+    "sha256": "9c6d055c4ed95abec509698132071bd702d68407abb2a6d890e04f831d9b1b66",
+    "bytes": 11774
+  },
+  "research/drone_source_expansion_20261214/closed-test.manifest.json": {
+    "sha256": "7a5640c551e3f42fa4668416e53a41aff89089cb58bd5f0235e158de5226f220",
+    "bytes": 9054
+  },
+  "research/drone_source_expansion_20261214/fpv-development.manifest.json": {
+    "sha256": "513472dd2ff639672f166e21c3097dbf44adf761d26e6588aaeae8a00d0697aa",
+    "bytes": 7278
+  },
+  "research/drone_source_expansion_20261214/review/development-manifest.json": {
+    "sha256": "d1a4df4349fa5aa9c30b6be50b9eb7ca9978b0a272d2748439ca8684e6f72ede",
+    "bytes": 48081
+  },
+  "research/drone_source_expansion_20261214/review/validation-manifest.json": {
+    "sha256": "83f5550ec5b0a1981d7cb2f6d9324670e5dfee220d3f1d8b3ceed409a50b7295",
+    "bytes": 167
+  },
+  "research/esp32s3_benchmark_20261212/prepared-02/manifest.json": {
+    "sha256": "2da2c01e87c95042c8c8620a7f5d59f9c188b1874c00b901d21feffb04079756",
+    "bytes": 19813
+  },
+  "research/esp32s3_stage1_20261214/evidence-manifest.json": {
+    "sha256": "341cdeb6ca25b799adbd646877883a0a7a5b6a2f332b62384fcdc146abebf568",
+    "bytes": 28526
+  },
+  "research/esp32s3_stage1_20261214/prepared-04/manifest.json": {
+    "sha256": "42e624058a37d076a0403711f99cd6e863e20c6486a34fceafc15709ea3f7ea6",
+    "bytes": 14374
+  },
+  "research/esp32s3_stage1_20261214/prepared-05/manifest.json": {
+    "sha256": "3946fed07e07fd0e69be9454cfb19282762a1bbd346ec0fc40215915c71d1363",
+    "bytes": 14394
+  },
+  "research/esp32s3_stage2_20261214/evidence-manifest.json": {
+    "sha256": "244be0039d820eeb345f1a741cadcedb3e67dc954b40fe784ed080f4ce10f05e",
+    "bytes": 342898
+  },
+  "research/esp32s3_stage2_20261214/run-05/transcript-manifest.json": {
+    "sha256": "2c5fda2335cb8a4cefd3e4a0df753a37a195db58d962a1ac6bb395378efd3fa0",
+    "bytes": 513
+  },
+  "research/esp32s3_stage2_20261214/run-10/transcript-manifest.json": {
+    "sha256": "ba2b1350f196a3e90eb203deaabbd949f7994b9a9ec1a1b89e521b97b2b2f31c",
+    "bytes": 513
+  },
+  "research/esp32s3_stage2_20261214/source-review/manifest.json": {
+    "sha256": "b957d6e854dc5482c233561728d69282f0bd80e6b3e9c39696619543264b4991",
+    "bytes": 22210
+  },
+  "research/esp32s3_stage3_20261214/component-source-manifest.json": {
+    "sha256": "dcb989fbd35eae11e1d2668ea226e161a2baeb18987415330271c48e7fd197b6",
+    "bytes": 142221
+  },
+  "research/esp32s3_stage3_20261214/evidence-manifest.json": {
+    "sha256": "4b2c4a292c6f7f4276607fa320f2449e52be8371874813424e5f7a2dcbd93846",
+    "bytes": 20753
+  },
+  "research/esp32s3_stage3_20261214/source-manifest.json": {
+    "sha256": "064ee34bd948dce0ccb32a89ef24cf628f7ad7bcea9a9b9fbd5d57b5562fc292",
+    "bytes": 11650
+  },
+  "research/esp32s3_stage4_20261215/data-manifest.json": {
+    "sha256": "e468ac31b610ea73c66608f50fea8e2fdc18d9e027793e69cc98a6c1425cc43c",
+    "bytes": 1868328
+  },
+  "research/esp32s3_stage4_20261215/evidence-manifest.json": {
+    "sha256": "b057ebdebbba15ebb94ebe4b604d1caaaa2ad7033ea67fff93b4b1636da95b4f",
+    "bytes": 17876
+  },
+  "research/esp32s3_stage4_20261215/source-manifest.json": {
+    "sha256": "35b8c95e04a7a07d13f0ae15fec6a1028dd5bf569fd5b04d8e4fb890b9aced61",
+    "bytes": 1856
+  },
+  "research/esp32s3_stage5_20261215/attempts/pre-whitespace-freeze/evidence-manifest.json": {
+    "sha256": "0f099adf1fcf2c9baa4d51216d3a00ef824e9969e07b6a3a86ec51c7a462ffc4",
+    "bytes": 16171
+  },
+  "research/esp32s3_stage5_20261215/evidence-manifest.json": {
+    "sha256": "dca24e206406473604244f3dd8f55c33ff69b33e0281b4da6c9dfa70f6b7491f",
+    "bytes": 16822
+  },
+  "research/esp32s3_stage6_20261215/evidence-manifest.json": {
+    "sha256": "e08540462f5724fd764d0ccd9b7442a3fae8f2ed22e24993749a36dea96d7f80",
+    "bytes": 2320
+  },
+  "research/esp32s3_stage6_20261215/input-manifests.json": {
+    "sha256": "790a19a57163cb8a2894727563cc4f08baf424865ffbdaed5a4ac759592aaebf",
+    "bytes": 1469
+  },
+  "research/extended_formats_20261212/runs/extended-04/artifact_manifest.json": {
+    "sha256": "7505630c429d22668b2e3c7900817bb64476ed39f38a555eff0813bf05916078",
+    "bytes": 2863
+  },
+  "research/extended_independent_baseline_20261213/dataset-annotation-manifest.json": {
+    "sha256": "beb6684942493f445adc06c334547a169710fdfbb09c8b5d033d56e09fd49c87",
+    "bytes": 488440
+  },
+  "research/extended_independent_baseline_20261213/evaluated-annotation-manifest.json": {
+    "sha256": "25fbe5e8993c43b5a25117cd5f3bcf3f9ecbb0c495efbfc61644c5962519dca5",
+    "bytes": 447391
+  },
+  "research/extended_independent_baseline_20261213/model-manifest.json": {
+    "sha256": "27e031cbf64ae022f04869041ef83519d73f924e731e4b0d508c0ec7bf9e2508",
+    "bytes": 14821
+  },
+  "research/independent_audio_dataset_20261213/development-manifest.json": {
+    "sha256": "07bb42d7367a1d5f087de28fcf93f76e7905df032f837c3c4186baf6b6b39016",
+    "bytes": 1945724
+  },
+  "research/independent_audio_dataset_20261213/historical-sources.json": {
+    "sha256": "2c2a12bc03dfdc61859c89cffba76f2a1ebd1198246f2440b9e8877110e4c8de",
+    "bytes": 5286543
+  },
+  "research/independent_audio_dataset_20261213/validation-manifest.json": {
+    "sha256": "547f6aa8df30cf7c6aecf4d45709d9376f5ea7a93ff0c5a9ba17a3f232518bf6",
+    "bytes": 954827
+  },
+  "research/independent_audio_dataset_expansion_20261213/development-manifest.json": {
+    "sha256": "d23b50849f8bdc881c1ece49367d2d39081853aa4daec0d21a1b5217b396d7cc",
+    "bytes": 3981316
+  },
+  "research/independent_audio_dataset_expansion_20261213/historical-sources.json": {
+    "sha256": "45705e4122149e063ad952a6eaedae7f3d2897377288591d5d1ce1e9c8c3ff6d",
+    "bytes": 14163062
+  },
+  "research/independent_audio_dataset_expansion_20261213/v2/development-manifest.json": {
+    "sha256": "e37474b8dfc9687a0288f04c70667f96bc9d0069c1c146da52e6924601a82234",
+    "bytes": 4860366
+  },
+  "research/independent_audio_dataset_expansion_20261213/v2/historical-inventory-extension.json": {
+    "sha256": "da781504c23f6b87ebba10a0b7a8328e5a8733fcc44610fd75be98d48fb184e4",
+    "bytes": 158539
+  },
+  "research/independent_audio_dataset_expansion_20261213/v2/validation-manifest.json": {
+    "sha256": "e02574bff262a174a6f55f2bb1416aa1fa6386af457f4c37a62134da4aba252a",
+    "bytes": 1901210
+  },
+  "research/independent_audio_dataset_expansion_20261213/validation-manifest.json": {
+    "sha256": "3cca1ae4b3a91578b043fc0b2ff6fad79833d684e3fc70f8dc7423917112408e",
+    "bytes": 1901210
+  },
+  "research/non_music_expansion_20261213/development-manifest.json": {
+    "sha256": "3d8b24213a49013abca8e5f0a856e4d0baa73b960f1a860fd4f76c5981c64e40",
+    "bytes": 6935396
+  },
+  "research/non_music_expansion_20261213/historical-inventory-extension.json": {
+    "sha256": "aa0930231332dec01649af8793199a6f96078614f6f021f417804e16e682cdba",
+    "bytes": 48699
+  },
+  "research/non_music_expansion_20261213/validation-manifest.json": {
+    "sha256": "6b2862aaed515e5a08d76c1ebc5b6c323e570d2c6d45a3ee91de1bb104f8ca5f",
+    "bytes": 3308597
+  },
+  "research/qat_household_20261212/runs/pilot-03/artifact-manifest.json": {
+    "sha256": "12aca747f742dc0529a607bd2c29927c3172831af9859c99cc4f05a6c760624f",
+    "bytes": 1214
+  },
+  "research/quantization_formats_20261212/upstream-tflm/manifest.json": {
+    "sha256": "08078fad16eb48b0a6ea75a85bb7ddb5b955d917a0e6655e676242101b04c542",
+    "bytes": 4626
+  },
+  "research/yamnet_extended/datasets/datasets_manifest.csv": {
+    "sha256": "e41aeb2c7071ff5ee3c807447dcf217e0562760e6e3cde9f542bceeaa9c2fe6f",
+    "bytes": 28959
+  }
+}

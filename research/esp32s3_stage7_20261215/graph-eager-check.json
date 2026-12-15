@@ -1,0 +1,6 @@
+{
+  "mel_max_abs": 0.0,
+  "score_max_abs": 4.76837158203125e-07,
+  "tolerance": 1e-05,
+  "method": "Same immutable Keras model/frontend; tf.function avoids per-window Python overhead"
+}

@@ -1,0 +1,139 @@
+{
+  "created": "2021-02-24T21:00:33.093632+00:00",
+  "modified": "2021-02-26T00:27:30.688026+00:00",
+  "id": 4560759,
+  "conceptrecid": "3571049",
+  "doi": "10.5281/zenodo.4560759",
+  "conceptdoi": "10.5281/zenodo.3571049",
+  "doi_url": "https://doi.org/10.5281/zenodo.4560759",
+  "metadata": {
+    "title": "DESED_public_eval",
+    "doi": "10.5281/zenodo.4560759",
+    "publication_date": "2019-12-09",
+    "description": "<p>Domestic environment sound event detection (DESED) dataset is described:</p>\n\n<p>In this page: <a href=\"https://project.inria.fr/desed/\">https://project.inria.fr/desed/</a><br>\nThis repo: <a href=\"https://github.com/turpaultn/DESED\">https://github.com/turpaultn/DESED</a><br>\nThese papers:&nbsp;<a href=\"https://hal.inria.fr/hal-02160855\">https://hal.inria.fr/hal-02160855</a> and <a href=\"https://hal.inria.fr/hal-02355573v1\">https://hal.inria.fr/hal-02355573v1</a>.</p>\n\n<p>This dataset is the public evaluation (<strong>referred as &quot;youtube&quot; evaluation in papers</strong>)</p>\n\n<p>It is composed of real 10 seconds sound clips taken from Youtube with Creative Commons licenses.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Turpault, Nicolas",
+        "affiliation": "Universit\u00e9 de Lorraine, CNRS, Inria, Loria, F-54000 Nancy, France"
+      },
+      {
+        "name": "Serizel, Romain",
+        "affiliation": "Universit\u00e9 de Lorraine, CNRS, Inria, Loria, F-54000 Nancy, France"
+      },
+      {
+        "name": "Shah, Ankit",
+        "affiliation": "Language Technologies Institute, Carnegie Mellon University, Pittsburgh PA, United States"
+      },
+      {
+        "name": "Salamon, Justin",
+        "affiliation": "Adobe Research, San Francisco CA, United States"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://hal.inria.fr/hal-02160855v2",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-conferencepaper",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://hal.inria.fr/hal-02355573",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-conferencepaper",
+        "scheme": "url"
+      }
+    ],
+    "version": "v0",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "dcase"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 2,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3571049"
+          }
+        }
+      ]
+    }
+  },
+  "title": "DESED_public_eval",
+  "links": {
+    "self": "https://zenodo.org/api/records/4560759",
+    "self_html": "https://zenodo.org/records/4560759",
+    "preview_html": "https://zenodo.org/records/4560759?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.4560759",
+    "self_doi": "https://doi.org/10.5281/zenodo.4560759",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.4560759",
+    "reserve_doi": "https://zenodo.org/api/records/4560759/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3571049",
+    "parent_html": "https://zenodo.org/records/3571049",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3571049",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3571049",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:4560759/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:4560759/sequence/default",
+    "files": "https://zenodo.org/api/records/4560759/files",
+    "media_files": "https://zenodo.org/api/records/4560759/media-files",
+    "latest": "https://zenodo.org/api/records/4560759/versions/latest",
+    "latest_html": "https://zenodo.org/records/4560759/latest",
+    "versions": "https://zenodo.org/api/records/4560759/versions",
+    "draft": "https://zenodo.org/api/records/4560759/draft",
+    "access_links": "https://zenodo.org/api/records/4560759/access/links",
+    "access_grants": "https://zenodo.org/api/records/4560759/access/grants",
+    "access_users": "https://zenodo.org/api/records/4560759/access/users",
+    "access_request": "https://zenodo.org/api/records/4560759/access/request",
+    "access": "https://zenodo.org/api/records/4560759/access",
+    "communities": "https://zenodo.org/api/records/4560759/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/4560759/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/4560759/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/4560759/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/4560759/quota-increase",
+    "requests": "https://zenodo.org/api/records/4560759/requests"
+  },
+  "updated": "2021-02-26T00:27:30.688026+00:00",
+  "recid": "4560759",
+  "revision": 2,
+  "files": [
+    {
+      "id": "520f480d-f5b6-4904-ba18-d49c19dda4a3",
+      "key": "DESED_public_eval.tar.gz",
+      "size": 889698336,
+      "checksum": "md5:c1bf328257523f7e93244f3c1b160eb4",
+      "links": {
+        "self": "https://zenodo.org/api/records/4560759/files/DESED_public_eval.tar.gz/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "62138"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 26829,
+    "unique_downloads": 6468,
+    "views": 9795,
+    "unique_views": 8628,
+    "version_downloads": 22016,
+    "version_unique_downloads": 3596,
+    "version_unique_views": 1977,
+    "version_views": 2152
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,25 @@
+{
+  "exact": {
+    "Speech": 0,
+    "Dog": 69,
+    "Cat": 76,
+    "Blender": 363,
+    "Frying": 361,
+    "Vacuum_cleaner": 371
+  },
+  "names": {
+    "Speech": "Speech",
+    "Dog": "Dog",
+    "Cat": "Cat",
+    "Blender": "Blender",
+    "Frying": "Frying (food)",
+    "Vacuum_cleaner": "Vacuum cleaner"
+  },
+  "excluded": [
+    "Alarm_bell_ringing",
+    "Dishes",
+    "Running_water",
+    "Electric_shaver_toothbrush"
+  ],
+  "policy": "Only six exact target projections have known negatives. All other YAMNet classes are Unknown."
+}

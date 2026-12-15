@@ -1,0 +1,94 @@
+{
+  "research/esp32s3_stage4_20261215/evidence-manifest.json": {
+    "bytes": 17876,
+    "sha256": "b057ebdebbba15ebb94ebe4b604d1caaaa2ad7033ea67fff93b4b1636da95b4f"
+  },
+  "research/esp32s3_stage4_20261215/excluded-artifacts.json": {
+    "bytes": 61379,
+    "sha256": "01b88e8a89d885b865ccf9716af7609496b7ddcf104f5746d38a1961b986afc1"
+  },
+  "research/esp32s3_stage5_20261215/evidence-manifest.json": {
+    "bytes": 16822,
+    "sha256": "dca24e206406473604244f3dd8f55c33ff69b33e0281b4da6c9dfa70f6b7491f"
+  },
+  "research/esp32s3_stage5_20261215/excluded-artifacts.json": {
+    "bytes": 76130,
+    "sha256": "1662e809d32cec701933ca0187763a75d16dfcc99c629faeb89443c71f27519b"
+  },
+  "research/esp32s3_stage6_20261215/evidence-manifest.json": {
+    "bytes": 2320,
+    "sha256": "e08540462f5724fd764d0ccd9b7442a3fae8f2ed22e24993749a36dea96d7f80"
+  },
+  "research/esp32s3_stage6_20261215/excluded-artifacts.json": {
+    "bytes": 4317,
+    "sha256": "580c64e8c069e03ab944505e21537ecf3ae88db76d68b93e9eee67f0c940ba46"
+  },
+  "AGENTS.md": {
+    "bytes": 5972,
+    "sha256": "915d10169c9588e33e11ee8d17037e93527f17bed0aff333bc8fc6e7cc6b23a1"
+  },
+  "requirements-lock.txt": {
+    "bytes": 1324,
+    "sha256": "43a6aad4aa148d942d82de23c052640439cdd7352ec7228df4e913ee85bd129d"
+  },
+  "models/yamnet-reference.h5": {
+    "bytes": 15296092,
+    "sha256": "13c3308955bbfaef262f175ac9c40e47b134573a93984f009220dd7cc12a1744"
+  },
+  "research/esp32s3_stage4_20261215/classes.json": {
+    "bytes": 45189,
+    "sha256": "f280aa0a012878a4fc2b1cc94e33c8d8c5898b713e01f09100d930aa6b63ad2b"
+  },
+  "research/esp32s3_stage4_20261215/fp32-source.json": {
+    "bytes": 753,
+    "sha256": "d3eed83baf6bb295ba2dd7a87634269754021acbed06385bb8098237415a4bf2"
+  },
+  "research/esp32s3_stage4_20261215/audit-w8a16.json": {
+    "bytes": 95213,
+    "sha256": "aa9acc0d99024fbf7577e47bfe31556dee64e6948895fb49a332eb8d1a614311"
+  },
+  "research/esp32s3_stage4_20261215/audit-w16a16.json": {
+    "bytes": 95458,
+    "sha256": "a689c2cfe9927010fd85c4796d81476d5771bca8c254acf60aa12df8e04dfcdd"
+  },
+  "research/esp32s3_stage4_20261215/prepared/yamnet.onnx": {
+    "bytes": 14933561,
+    "sha256": "8d3a6e104f5244b02b2d25f730319ee52662fd9f7612e4d427d2764095277596"
+  },
+  "research/esp32s3_stage5_20261215/common.py": {
+    "bytes": 568,
+    "sha256": "4032a4fbedf2282db6b231eb990ff7b9250b91cb9e5fcbeb978693c038418f8f"
+  },
+  "research/esp32s3_stage5_20261215/prepare.py": {
+    "bytes": 6582,
+    "sha256": "b13ec2a04c90db40ff56c259e76c6f8015c095851cdbf265b82755559d26d041"
+  },
+  "research/esp32s3_stage5_20261215/precision.py": {
+    "bytes": 2417,
+    "sha256": "944949073c1243a04891ba732982bf267d79cd0e2e4d315ba565f08a13cef224"
+  },
+  "research/esp32s3_stage5_20261215/source-review.json": {
+    "bytes": 6452,
+    "sha256": "654f32c21d7bfad399a58b89b53292ecd8d31ac4c923a2420b8323bddf66f2fc"
+  },
+  "research/esp32s3_stage6_20261215/evaluate.py": {
+    "bytes": 7969,
+    "sha256": "1d1473b0c263233f3e52f2f1d872436f445ac151c4a1086e18f7959a96a8fbb8"
+  },
+  "vendor/yamnet/features.py": {
+    "bytes": 7490,
+    "sha256": "e6cd53f81d072c7c43be4c7fff2b9dd0c5ccc7d64f2fbcfc85b44013d6d2ed5e"
+  },
+  "vendor/yamnet/params.py": {
+    "bytes": 1847,
+    "sha256": "925bb1e62461016031f98aea09aeac28975dd516f5747513767de5d1b06b6145"
+  },
+  "vendor/yamnet/yamnet.py": {
+    "bytes": 5696,
+    "sha256": "c8a043b92ded0e1ce5f4ec5c92feb3c503db051024d615b6a305850bae4b7a3e"
+  },
+  "vendor/yamnet/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

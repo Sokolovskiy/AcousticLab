@@ -1,0 +1,10 @@
+test_ap_ties_and_unknown_support (test_quality.QualityTests.test_ap_ties_and_unknown_support) ... ok
+test_cluster_bootstrap_paired_and_reproducible (test_quality.QualityTests.test_cluster_bootstrap_paired_and_reproducible) ... ok
+test_invalid_states_rejected (test_quality.QualityTests.test_invalid_states_rejected) ... ok
+test_numeric_metrics_all_521_outputs (test_quality.QualityTests.test_numeric_metrics_all_521_outputs) ... ok
+test_unknown_is_never_negative (test_quality.QualityTests.test_unknown_is_never_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.122s
+
+OK

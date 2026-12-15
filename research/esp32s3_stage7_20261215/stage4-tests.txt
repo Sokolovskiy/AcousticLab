@@ -1,0 +1,12 @@
+test_complete (test_benchmark.EvidenceTests.test_complete) ... ok
+test_reject_duplicate (test_benchmark.EvidenceTests.test_reject_duplicate) ... ok
+test_reject_incomplete_or_wrong_model (test_benchmark.EvidenceTests.test_reject_incomplete_or_wrong_model) ... ok
+test_reject_short_output (test_benchmark.EvidenceTests.test_reject_short_output) ... ok
+test_reject_stale_input (test_benchmark.EvidenceTests.test_reject_stale_input) ... ok
+test_top5_is_set_overlap (test_benchmark.EvidenceTests.test_top5_is_set_overlap) ... ok
+test_unknown_is_not_negative (test_benchmark.EvidenceTests.test_unknown_is_not_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.024s
+
+OK

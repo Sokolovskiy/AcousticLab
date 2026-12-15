@@ -1,0 +1,26 @@
+{
+  ".gitignore": {
+    "original_sha256": "35fe22e453e9c20ce32bab3625735e6f4b12354e28ef1c6b004e2e09a3c630cb",
+    "normalized_sha256": "77a74fa549d7829614d1654e6c1dea5bde8904b5039bc5e58828d6d765b2a2a9",
+    "original_path": "research/esp32s3_stage7_20261215/data/original-text/.gitignore",
+    "transformation": "CRLF to LF only"
+  },
+  "zenodo-record.json": {
+    "original_sha256": "5e9f53834c18167ec00ea338c42384c987e4edc2e0e249b4a2d14eeb6bfac17f",
+    "normalized_sha256": "524f5075fccd0e7550b544d9baae24b42cd706526b92892aa11be840f970f157",
+    "original_path": "research/esp32s3_stage7_20261215/data/original-text/zenodo-record.json",
+    "transformation": "CRLF to LF only"
+  },
+  "w16a16-inference.json": {
+    "original_sha256": "22f8da329a3a2e26e434c85f0e0dd40ad87dd30e9517dfc2868771690e69043c",
+    "normalized_sha256": "729f1ceabd80fe71d688df48bb383a13699c8557b1b892cca67b82150c91cb99",
+    "original_path": "research/esp32s3_stage7_20261215/data/original-text/w16a16-inference.json",
+    "transformation": "CRLF to LF only"
+  },
+  "w8a16-inference.json": {
+    "original_sha256": "ddc87d40dc3a39ae9d9c3faf0ab1ea16b7a87299fd5753775569aca9e4023254",
+    "normalized_sha256": "acc1f751ed91495c66607ff8608578cca0b3dcd4a4ccd802f410777a040f71fc",
+    "original_path": "research/esp32s3_stage7_20261215/data/original-text/w8a16-inference.json",
+    "transformation": "CRLF to LF only"
+  }
+}
