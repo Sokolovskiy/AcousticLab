@@ -1,0 +1,110 @@
+{
+  "initial_head": "e6e5509ad96c86b866163d18e602ea9cd0263e90",
+  "initial_tree_clean": true,
+  "stage4_final_commit_verified": true,
+  "sources": {
+    "esp-dl": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl",
+      "head": "e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a",
+      "status": "",
+      "untracked_status": "",
+      "untracked_files": {}
+    },
+    "esp-ppq": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq",
+      "head": "8af54796548b9b43c0b55420499ad9a300b1bc8c",
+      "status": "",
+      "untracked_status": "",
+      "untracked_files": {}
+    },
+    "esp-idf": {
+      "path": "C:\\esp\\v6.1\\esp-idf",
+      "head": "fff9895c82d744c7237be8847347bdd1b07c6643",
+      "status": "",
+      "untracked_status": "?? tools/requirements/requirements.merged.txt",
+      "untracked_files": {
+        "tools/requirements/requirements.merged.txt": "b20a72a6c392c557e8fdbb7478fb05cb1f4ca335f5ab88ae9c2248fc860490e2"
+      }
+    }
+  },
+  "reviewed_files": {
+    "esp-ppq/executor/torch.py": {
+      "sha256": "c5a57456b880f93c7454d0010d092778ed242e73c2f34db12244338f30872e15",
+      "installed": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Lib\\site-packages\\esp_ppq\\executor\\torch.py",
+      "checkout": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq\\esp_ppq\\executor\\torch.py"
+    },
+    "esp-ppq/executor/op/torch/default.py": {
+      "sha256": "a06accdfe4c3e82bb8b9cea14aef8ec50a823df91bd9527d46509692ab4e7994",
+      "installed": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Lib\\site-packages\\esp_ppq\\executor\\op\\torch\\default.py",
+      "checkout": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq\\esp_ppq\\executor\\op\\torch\\default.py"
+    },
+    "esp-ppq/executor/op/torch/espdl_lut.py": {
+      "sha256": "cc044cd6982aa3c7bbf8cc7786118085ec1e4fd550f67ebc1ca84b36c5994f46",
+      "installed": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Lib\\site-packages\\esp_ppq\\executor\\op\\torch\\espdl_lut.py",
+      "checkout": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq\\esp_ppq\\executor\\op\\torch\\espdl_lut.py"
+    },
+    "esp-ppq/quantization/qfunction/linear.py": {
+      "sha256": "d712396255d4b9b0e7f4f923c0bb55d0c2fc5c614257d3c3f32e738c6c1cbf7d",
+      "installed": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Lib\\site-packages\\esp_ppq\\quantization\\qfunction\\linear.py",
+      "checkout": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq\\esp_ppq\\quantization\\qfunction\\linear.py"
+    },
+    "esp-ppq/utils/round.py": {
+      "sha256": "caeaf54d5706d7773cbf6b5f401a8953ff1cb78e15af1617563b763aaa0204fe",
+      "installed": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Lib\\site-packages\\esp_ppq\\utils\\round.py",
+      "checkout": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq\\esp_ppq\\utils\\round.py"
+    },
+    "esp-ppq/parser/espdl/export_patterns.py": {
+      "sha256": "7e453e20c6e2521a4901be2565ee9facf7d5d3c0dc3ca64d51ac1910a26bef86",
+      "installed": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Lib\\site-packages\\esp_ppq\\parser\\espdl\\export_patterns.py",
+      "checkout": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq\\esp_ppq\\parser\\espdl\\export_patterns.py"
+    },
+    "esp-dl/dl/model/src/dl_model_base.cpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\model\\src\\dl_model_base.cpp",
+      "sha256": "59e065a554d8dbb8c650604df27d8ce61939c6d39f1ad0a18296cc2d1c74c049"
+    },
+    "esp-dl/dl/base/dl_base_conv.cpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\base\\dl_base_conv.cpp",
+      "sha256": "2c4f0848144f09dbbbffffd7755cde4b4acde4cfafadd116b2c4966920527577"
+    },
+    "esp-dl/dl/tool/include/dl_tool.hpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\tool\\include\\dl_tool.hpp",
+      "sha256": "5789b0304daec86a1c66c83e042df1eed1646bfc09f26d4421a17f7fcbff3c0f"
+    },
+    "esp-dl/dl/tensor/src/dl_tensor_base.cpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\tensor\\src\\dl_tensor_base.cpp",
+      "sha256": "dfc713409e07808facd84fa981c8f949d0948bb8b0261ff189c9be3077d4236e"
+    },
+    "esp-dl/dl/module/src/dl_module_conv.cpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\module\\src\\dl_module_conv.cpp",
+      "sha256": "b220cb5cc3aafac3ec463e23eb3b594b761eb38886c5fc9eefea7f8dfb417dc9"
+    },
+    "esp-dl/dl/base/dl_base_lut.cpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\base\\dl_base_lut.cpp",
+      "sha256": "2b01c0b21baf345e77268993c56b601336d26d32ee2c8bdcf0ac5d516ebe80b7"
+    },
+    "esp-dl/dl/base/dl_base_lut.hpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\base\\dl_base_lut.hpp",
+      "sha256": "d70ea555752d33cfbedb6ceff349a25b73b510f70633313e193981af5a81d77b"
+    },
+    "esp-dl/dl/base/isa/tie728/dl_tie728_lut.S": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\base\\isa\\tie728\\dl_tie728_lut.S",
+      "sha256": "b1a9cee51538ce2ae24fb614902faeef20a208995bf164d5ecd4405c6ea3931d"
+    },
+    "esp-dl/dl/module/include/dl_module_reduce_mean.hpp": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl\\esp-dl\\dl\\module\\include\\dl_module_reduce_mean.hpp",
+      "sha256": "7c339ed5834b8b8cf0d01743f88276dedb5dab0f1e3dbbbaff11a690be25b5ee"
+    }
+  },
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1",
+    "onnx": "1.19.1",
+    "esp-ppq": "1.3.16"
+  },
+  "original_flash_sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+  "stage4_files_reverified": {
+    "evidence-manifest.json": 131,
+    "excluded-artifacts.json": 118
+  }
+}

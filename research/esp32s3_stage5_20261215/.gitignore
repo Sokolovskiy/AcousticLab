@@ -1,0 +1,11 @@
+/prepared/
+/build/
+*.bin
+*.elf
+*.map
+*.raw
+__pycache__/
+sdkconfig.old
+/firmware/managed_components/
+!/*.log
+!/runs/*/*.log

@@ -1,0 +1,13 @@
+{
+  "repository_tests": 146,
+  "stage4_regression_tests": 7,
+  "stage5_regression_tests": 8,
+  "baseline_replay_inferences": 120,
+  "measured_neutral_tensors": 720,
+  "wide_reference_matching_tensors": 720,
+  "stage4_unchanged": true,
+  "final_flash_restored": true,
+  "final_holdout_used": false,
+  "training": false,
+  "production_changes": false
+}

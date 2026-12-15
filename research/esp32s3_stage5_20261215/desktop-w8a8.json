@@ -1,0 +1,370 @@
+{
+  "stage4_desktop_exact": true,
+  "samples": 4,
+  "controls": [
+    "zero",
+    "constant_minus_one",
+    "linear_ramp",
+    "seeded_uniform_noise"
+  ],
+  "seed": 20261215,
+  "model_sha256": "9216bdef31d43afa5af99583d8d03730c4c684096ca4f10ec94779c722fbe729",
+  "inputs_sha256": "c25f0b73d0c152bd04fcbda92853bf01582aff24e044e4f4bec347633870486f",
+  "expected_sha256": "2e9362f34fb3a65e5eb26bbb60a29c57278d8deefaf353271eb64730f4921afa",
+  "layers": [
+    {
+      "name": "/backbone/backbone.1/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.3/Relu_output_0",
+      "shape": [
+        1,
+        32,
+        48,
+        32
+      ],
+      "scale": 0.125
+    },
+    {
+      "name": "/backbone/backbone.5/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.7/Relu_output_0",
+      "shape": [
+        1,
+        32,
+        48,
+        32
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.9/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.11/Relu_output_0",
+      "shape": [
+        1,
+        64,
+        48,
+        32
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.13/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.15/Relu_output_0",
+      "shape": [
+        1,
+        64,
+        24,
+        16
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.17/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.19/Relu_output_0",
+      "shape": [
+        1,
+        128,
+        24,
+        16
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.21/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.23/Relu_output_0",
+      "shape": [
+        1,
+        128,
+        24,
+        16
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.25/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.27/Relu_output_0",
+      "shape": [
+        1,
+        128,
+        24,
+        16
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.29/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.31/Relu_output_0",
+      "shape": [
+        1,
+        128,
+        12,
+        8
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.33/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.35/Relu_output_0",
+      "shape": [
+        1,
+        256,
+        12,
+        8
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.37/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.39/Relu_output_0",
+      "shape": [
+        1,
+        256,
+        12,
+        8
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.41/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.43/Relu_output_0",
+      "shape": [
+        1,
+        256,
+        12,
+        8
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.45/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.47/Relu_output_0",
+      "shape": [
+        1,
+        256,
+        6,
+        4
+      ],
+      "scale": 0.03125
+    },
+    {
+      "name": "/backbone/backbone.49/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.51/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.53/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.55/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.57/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.59/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.03125
+    },
+    {
+      "name": "/backbone/backbone.61/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.63/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.125
+    },
+    {
+      "name": "/backbone/backbone.65/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.67/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.69/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.71/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.73/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.75/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.125
+    },
+    {
+      "name": "/backbone/backbone.77/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.79/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.81/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.83/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/backbone/backbone.85/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.87/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.125
+    },
+    {
+      "name": "/backbone/backbone.89/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.91/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        6,
+        4
+      ],
+      "scale": 0.125
+    },
+    {
+      "name": "/backbone/backbone.93/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.95/Relu_output_0",
+      "shape": [
+        1,
+        512,
+        3,
+        2
+      ],
+      "scale": 0.03125
+    },
+    {
+      "name": "/backbone/backbone.97/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.99/Relu_output_0",
+      "shape": [
+        1,
+        1024,
+        3,
+        2
+      ],
+      "scale": 0.015625
+    },
+    {
+      "name": "/backbone/backbone.101/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.103/Relu_output_0",
+      "shape": [
+        1,
+        1024,
+        3,
+        2
+      ],
+      "scale": 0.015625
+    },
+    {
+      "name": "/backbone/backbone.105/Conv",
+      "type": "Conv",
+      "output": "/backbone/backbone.107/Relu_output_0",
+      "shape": [
+        1,
+        1024,
+        3,
+        2
+      ],
+      "scale": 0.125
+    },
+    {
+      "name": "/ReduceMean",
+      "type": "ReduceMean",
+      "output": "/ReduceMean_output_0",
+      "shape": [
+        1,
+        1024
+      ],
+      "scale": 0.0625
+    },
+    {
+      "name": "/fc/Gemm",
+      "type": "Gemm",
+      "output": "/fc/Gemm_output_0",
+      "shape": [
+        1,
+        521
+      ],
+      "scale": 4.0
+    },
+    {
+      "name": "/Sigmoid",
+      "type": "Sigmoid",
+      "output": "scores",
+      "shape": [
+        1,
+        521
+      ],
+      "scale": 0.0078125
+    }
+  ]
+}

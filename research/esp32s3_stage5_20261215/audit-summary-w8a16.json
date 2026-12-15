@@ -1,0 +1,170 @@
+[
+  {
+    "sample": 0,
+    "modes": {
+      "0": {
+        "first": null,
+        "mismatching_layers": [],
+        "final_max_lsb": 0
+      },
+      "1": {
+        "first": null,
+        "mismatching_layers": [],
+        "final_max_lsb": 0
+      }
+    }
+  },
+  {
+    "sample": 1,
+    "modes": {
+      "0": {
+        "first": null,
+        "mismatching_layers": [],
+        "final_max_lsb": 0
+      },
+      "1": {
+        "first": null,
+        "mismatching_layers": [],
+        "final_max_lsb": 0
+      }
+    }
+  },
+  {
+    "sample": 2,
+    "modes": {
+      "0": {
+        "first": {
+          "event": "tensor",
+          "sample": 2,
+          "isolated": 0,
+          "layer": 5,
+          "count": 2,
+          "max_lsb": 1,
+          "sha256": "5c96a870b7ee784f8ffb3a0c59d76cb8f8033de5132d34ee40c0a5140f327d34",
+          "examples": [
+            [
+              9693,
+              5150,
+              5149
+            ],
+            [
+              24250,
+              6064,
+              6063
+            ]
+          ],
+          "operator": "/backbone/backbone.21/Conv"
+        },
+        "mismatching_layers": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "final_max_lsb": 1176
+      },
+      "1": {
+        "first": {
+          "event": "tensor",
+          "sample": 2,
+          "isolated": 1,
+          "layer": 5,
+          "count": 2,
+          "max_lsb": 1,
+          "sha256": "5c96a870b7ee784f8ffb3a0c59d76cb8f8033de5132d34ee40c0a5140f327d34",
+          "examples": [
+            [
+              9693,
+              5150,
+              5149
+            ],
+            [
+              24250,
+              6064,
+              6063
+            ]
+          ],
+          "operator": "/backbone/backbone.21/Conv"
+        },
+        "mismatching_layers": [
+          5,
+          7
+        ],
+        "final_max_lsb": 0
+      }
+    }
+  },
+  {
+    "sample": 3,
+    "modes": {
+      "0": {
+        "first": {
+          "event": "tensor",
+          "sample": 3,
+          "isolated": 0,
+          "layer": 5,
+          "count": 1,
+          "max_lsb": 1,
+          "sha256": "d5e1821acaef61e38189bbd90082c604380b6b3b10765f28e2f7b5329896400d",
+          "examples": [
+            [
+              34482,
+              1315,
+              1314
+            ]
+          ],
+          "operator": "/backbone/backbone.21/Conv"
+        },
+        "mismatching_layers": [
+          5,
+          6
+        ],
+        "final_max_lsb": 0
+      },
+      "1": {
+        "first": {
+          "event": "tensor",
+          "sample": 3,
+          "isolated": 1,
+          "layer": 5,
+          "count": 1,
+          "max_lsb": 1,
+          "sha256": "d5e1821acaef61e38189bbd90082c604380b6b3b10765f28e2f7b5329896400d",
+          "examples": [
+            [
+              34482,
+              1315,
+              1314
+            ]
+          ],
+          "operator": "/backbone/backbone.21/Conv"
+        },
+        "mismatching_layers": [
+          5
+        ],
+        "final_max_lsb": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,28 @@
+test_all_tensors_match_wide_reference (test_audit.AuditTests.test_all_tensors_match_wide_reference) ... ok
+test_complete_neutral_captures (test_audit.AuditTests.test_complete_neutral_captures) ... ok
+test_duplicate_completion_rejected (test_audit.AuditTests.test_duplicate_completion_rejected) ... ok
+test_frozen_baseline (test_audit.AuditTests.test_frozen_baseline) ... ok
+test_incomplete_capture_rejected (test_audit.AuditTests.test_incomplete_capture_rejected) ... ok
+test_independent_control (test_audit.AuditTests.test_independent_control) ... FAIL
+test_scalar_integer_witnesses (test_audit.AuditTests.test_scalar_integer_witnesses) ... ok
+test_serial_noise_preserved_outside_records (test_audit.AuditTests.test_serial_noise_preserved_outside_records) ... ok
+
+======================================================================
+FAIL: test_independent_control (test_audit.AuditTests.test_independent_control)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Projects\AcousticLab\research\esp32s3_stage5_20261215\test_audit.py", line 45, in test_independent_control
+    self.assertEqual(row['actual'],[row['exact']]*8)
+AssertionError: Lists differ: [8128, 32767, 8128, 8319, 8128, 32767, 8128, 8319] != [8128, 8128, 8128, 8128, 8128, 8128, 8128, 8128]
+
+First differing element 1:
+32767
+8128
+
+- [8128, 32767, 8128, 8319, 8128, 32767, 8128, 8319]
++ [8128, 8128, 8128, 8128, 8128, 8128, 8128, 8128]
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.091s
+
+FAILED (failures=1)

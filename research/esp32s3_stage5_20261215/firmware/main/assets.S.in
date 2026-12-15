@@ -1,0 +1,19 @@
+.section .rodata.audit,"a"
+.balign 16
+.global audit_model
+audit_model:
+.incbin "@AUDIT_MODEL@"
+.global audit_model_end
+audit_model_end:
+.balign 16
+.global audit_inputs
+audit_inputs:
+.incbin "@AUDIT_DATA@/inputs.bin"
+.global audit_inputs_end
+audit_inputs_end:
+.balign 16
+.global audit_expected
+audit_expected:
+.incbin "@AUDIT_DATA@/expected.bin"
+.global audit_expected_end
+audit_expected_end:

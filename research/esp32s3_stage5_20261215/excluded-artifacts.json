@@ -1,0 +1,1226 @@
+[
+  {
+    "path": "research/esp32s3_stage5_20261215/.gitattributes.raw",
+    "bytes": 24,
+    "sha256": "ead461737244b5db79528abcb829f7697406d21e4aa070abd95f9083eb6cdc73",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/.gitignore.raw",
+    "bytes": 123,
+    "sha256": "064624fa33d67e8a21e75cee86cc34f9e296deb00b2a6d96737feff7458a5280",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/analyze-w16a16.log.raw",
+    "bytes": 8951,
+    "sha256": "6b5dfe69bdfa2cbc3c097b6b364c885d4ecdf1f1c24557043cb494f3c6bccec6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/analyze-w8a16.log.raw",
+    "bytes": 3490,
+    "sha256": "e66a4c572d89f8107ece9b859394c47fc9494f8f05b528fdf9434d8245537a6f",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/analyze-w8a8.log.raw",
+    "bytes": 1097,
+    "sha256": "1a51b6ed5ba319ffbecaa823916d5211f5c9f9926e204f40b19e27a2151f034e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/analyze.py.raw",
+    "bytes": 3566,
+    "sha256": "897675510021dbe27f61a805aa9225265dd8ce8e9d25dbc161258cc102a28839",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/ATTRIBUTION.uk.md.raw",
+    "bytes": 1310,
+    "sha256": "b11022a059bbe5262ea43d2248918e2c7d0296e48bf3294923f34e281108e007",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-minimal-fixed.flash.log.raw",
+    "bytes": 2397,
+    "sha256": "349aa9df2ab0206eb548ad2e050f86ea628f9a4358782649be2302e8fffaa3ce",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-minimal-fixed.txt.raw",
+    "bytes": 2222,
+    "sha256": "ba3152c953e59fc33b7b84373fa248ca5a63d44f90ae66308c27849840a1a48c",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-minimal.flash.log.raw",
+    "bytes": 2379,
+    "sha256": "f292c3acc3212a23eca1072b4573c1ff383b9668e0bc6c6fb764047f82018b35",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-minimal.txt.raw",
+    "bytes": 2226,
+    "sha256": "5599d26e6c6228e98522efcc62abba90a0ba2ac52185d522416b259b3942d418",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-summary-w16a16.json.raw",
+    "bytes": 8491,
+    "sha256": "c4349b297c2b0490037d5d3890b465de8766a569d47f87fe6a196d769db1229c",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-summary-w8a16.json.raw",
+    "bytes": 3320,
+    "sha256": "d651baee525505f52a1d0cde4475cd1a319edff39c9befe3b20a690e344b15f5",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-summary-w8a8.json.raw",
+    "bytes": 1035,
+    "sha256": "095218e193cddbd1e4adc733f35b31ea1f694d202124f2f79c6049e9651bc3cb",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-tests-final.txt.raw",
+    "bytes": 873,
+    "sha256": "cca86408e05b28055a0d575340bb68cae1dd6d733b46eafda3c250e8c72798b1",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-tests-verified.txt.raw",
+    "bytes": 873,
+    "sha256": "2a75cb97ca3dd08429e3f5777af562db52057846920feaf2e812cbabe6540603",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-tests.txt.raw",
+    "bytes": 1613,
+    "sha256": "1361ef5f0da8841ec8b3522f68eb1a1103be89ccfe38d4b16b3db2958553525e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-w16a16.flash.log.raw",
+    "bytes": 45725,
+    "sha256": "dd19af2a1b76d2b1c794742038e9b4dc62764ee8dffdba68e3bb6f7be8caeca6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-w16a16.txt.raw",
+    "bytes": 56049,
+    "sha256": "0c76712df47ffeef8a80a2ce5f8b59809dac35dcf7e0ae8023324f7eafcbe809",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-w8a16.flash.log.raw",
+    "bytes": 24329,
+    "sha256": "b803341daa27a116dbde6fa833d537a0aea1a0366c5934ddb7163d1614ac4f62",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-w8a16.txt.raw",
+    "bytes": 46186,
+    "sha256": "92ee2c9f270f9d84f21a4db05bc74ced1e275e045fb0384e704d15dc0c4c707d",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-w8a8.flash.log.raw",
+    "bytes": 21043,
+    "sha256": "a535e739f244c31f92f4c2b00280c2777e303b6436b471a9b6d48ca0e6ad0a00",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/audit-w8a8.txt.raw",
+    "bytes": 43358,
+    "sha256": "93b2256fd7dbf41934d3cc280896069dcbeed760208ae9a098c88b1d8558cf80",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/backup.log.raw",
+    "bytes": 353512,
+    "sha256": "f7367efadbc77ccb7cce062444a794d7f03092e5a401eef4468c48ac87b614ef",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-summary-w16a16.json.raw",
+    "bytes": 95,
+    "sha256": "521a83133d598e51a4683eab6d46da5cefe68fd9984249580a9313e065aa7929",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-summary-w8a16.json.raw",
+    "bytes": 93,
+    "sha256": "64ef5f767937ff8d001892593232aed7d1fe57222f72071d3609e684d369e293",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-summary-w8a8.json.raw",
+    "bytes": 80,
+    "sha256": "3d7586636909f4581551835cfcbccde53ca0632e3a02c4bc55cf22231b8e89c4",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-w16a16.flash.log.raw",
+    "bytes": 38627,
+    "sha256": "806267de9b69613691fc40f18063fd47afc0c37084cbfa3a15a5e2eb0f3ca370",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-w16a16.txt.raw",
+    "bytes": 53473,
+    "sha256": "ffd5f8c7141e6dff547dcb15033405a461d14e8c96770b167c969bf58927bcbe",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-w8a16.flash.log.raw",
+    "bytes": 17384,
+    "sha256": "161155887808b891b57d77f0bfe93259d876ac83dba021a11a40a4344bfb341e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-w8a16.txt.raw",
+    "bytes": 53848,
+    "sha256": "14ca34532a05ebb1c55e013a96612d81da460c71c85204903664aad13ecfbee8",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-w8a8.flash.log.raw",
+    "bytes": 18115,
+    "sha256": "1ec552a79ed0af4725cd8e1fb9ad6c358a95a9d62139bf963ac8afeaacd92ae2",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/baseline-w8a8.txt.raw",
+    "bytes": 50601,
+    "sha256": "0a37579076ace0381c7972af4b12e1fe9203b39aa65c71fb997a8121fd254c2e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/build-minimal.ps1.raw",
+    "bytes": 863,
+    "sha256": "edf9d7c0ff3278af33a827ceb9566098fa8ad3c43bb4ac68d13d4ef15fa27a76",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/build.ps1.raw",
+    "bytes": 1069,
+    "sha256": "b24a4e12533a7f5ad479e70294b6b1acdc0b34db7cfe20fa7120b4f3fb48a2db",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/common.py.raw",
+    "bytes": 568,
+    "sha256": "4032a4fbedf2282db6b231eb990ff7b9250b91cb9e5fcbeb978693c038418f8f",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/desktop-w16a16.json.raw",
+    "bytes": 7302,
+    "sha256": "dc3357bef4a3a1e06e94e50de55b29206e6f332e6296cd6712b6933c4a442226",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/desktop-w8a16.json.raw",
+    "bytes": 7302,
+    "sha256": "c12383f985e2f7e7bfd0078f371b8f21c7fbc177bdf1f4561fb72cb748c6e559",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/desktop-w8a8.json.raw",
+    "bytes": 7114,
+    "sha256": "b8ee89229cda3489fda339d69e27fbe88a52ee70b3f5fb594a8c53fdd5b80ba6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/esp-ppq-pip-lock.txt.raw",
+    "bytes": 1713,
+    "sha256": "ee1504b2f7b501f81411597aa0fa0740d203e5a072d18f15c4f03fdcf2bc8a50",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/final-device-state.json.raw",
+    "bytes": 248,
+    "sha256": "b754752a92e32068b897b401be1fe18b1f07c22666de11afbe4dbec12df2a9a6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/firmware/CMakeLists.txt.raw",
+    "bytes": 239,
+    "sha256": "4848207ca96cc7a12545b5b1dfdbd05191811382f48fb72eed93df8a9512101a",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/firmware/dependencies.lock.raw",
+    "bytes": 985,
+    "sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/firmware/main/assets.S.in.raw",
+    "bytes": 392,
+    "sha256": "e999b0f97b17e169b08403ea8e5eced86e089808ec5a4b01356d6a51feec2d40",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/firmware/main/audit.cc.raw",
+    "bytes": 4137,
+    "sha256": "c25e61d8b07af9dfbc390dd76e162adc3d6adb3da9610d41b6fc6f19c3bf1fb7",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/firmware/main/CMakeLists.txt.raw",
+    "bytes": 686,
+    "sha256": "6aecee4619fd38e6a2a2d4f05483ebfc4d9c8732e55f7cdf3ed07ce623364ffd",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/firmware/main/minimal.cc.raw",
+    "bytes": 3067,
+    "sha256": "c17fc50a70649435e1709a5840931b1b0fc90a2fd54b58c5acb64ea5aa0c83fb",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/firmware/partitions.csv.raw",
+    "bytes": 142,
+    "sha256": "256d4bdb64dfc0aea19156fff3c6794e2c85a5f60390ac05fea2c388d4289feb",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/freeze.py.raw",
+    "bytes": 6070,
+    "sha256": "f4299b9209aef0c84714926322f6c83b9438e9b387ddd4de335f1ada472bbb54",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/hardware.py.raw",
+    "bytes": 2964,
+    "sha256": "f4650d894965be2963200c5cb053d6108964631c8d1ece51f9e7410a724c673b",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/idf-pip-lock.txt.raw",
+    "bytes": 1278,
+    "sha256": "f055c1a96a2852de88e3cee77067af9f6f5c8e2f18c39040f5a2804ef1d9a259",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/minimal-desktop.json.raw",
+    "bytes": 1337,
+    "sha256": "0af6a32ff755cffa4d5fe707932f7c9eb84b847f7a2594cf65b1a7707351efb5",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/minimal_reference.py.raw",
+    "bytes": 1355,
+    "sha256": "10f192ad1a890399c3715d729b154a3f9e1138e7d5293c376e6c822b368d7f58",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/normalize_logs.py.raw",
+    "bytes": 1232,
+    "sha256": "b808c2013e313fcfc90986675bc21a4d817fcf8295d3272ce6cf445c740b9ac8",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/post-restore-final-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/post-restore-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/pre-stage5-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-all-w16a16.json.raw",
+    "bytes": 26003,
+    "sha256": "05837a86750abb051c1aa2dfd521ad1ae7acc155c03ddcc15f07ba5938de0260",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-all-w16a16.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-all-w8a16.json.raw",
+    "bytes": 26003,
+    "sha256": "92ade819a83ba33922bd5d489ab6d3aef6dd89d65c5d6106649514940a7e9bed",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-all-w8a16.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-all-w8a8.json.raw",
+    "bytes": 26003,
+    "sha256": "19791efd22dce507c3dd40a6b366c75b2be6d2cf3423c7387912f0e6e559ac1d",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-all-w8a8.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-w16a16.json.raw",
+    "bytes": 26003,
+    "sha256": "2b235c954913bdb10a2a6fe7ae8335b2f999aa3ccd1151fc26727a7bd9624084",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-w16a16.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-w8a16.json.raw",
+    "bytes": 26003,
+    "sha256": "97a490dff675b54af1f55c2e7bbe4df1399c7f7207c12c3f1e47673cf3bb516e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-w8a16.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-w8a8.json.raw",
+    "bytes": 26003,
+    "sha256": "19791efd22dce507c3dd40a6b366c75b2be6d2cf3423c7387912f0e6e559ac1d",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision-w8a8.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/precision.py.raw",
+    "bytes": 2417,
+    "sha256": "944949073c1243a04891ba732982bf267d79cd0e2e4d315ba565f08a13cef224",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepare.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepare.py.raw",
+    "bytes": 6582,
+    "sha256": "b13ec2a04c90db40ff56c259e76c6f8015c095851cdbf265b82755559d26d041",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w16a16/audit_data.h",
+    "bytes": 1753,
+    "sha256": "8181f70ad7c1d33869d5b69a9d1fab792712170277eb03a337a35e3e88200c89",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w16a16/expected.bin",
+    "bytes": 4956304,
+    "sha256": "d2b2ee7b85e1724b4d98f30b6dd3b7e8a00b9d1fba95b469a0e4dc77e256842a",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w16a16/inputs.bin",
+    "bytes": 49152,
+    "sha256": "b73f6f51b50d741b23977f34e7a5c5bf0df35299b603f7b8c53259b0f6474f9e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w8a16/audit_data.h",
+    "bytes": 1753,
+    "sha256": "89a2b471b4d2093c05b0607178b75fad7807b7fcec1c276a2972583aefb9b4f0",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w8a16/expected.bin",
+    "bytes": 4956304,
+    "sha256": "481e7e22bddd85229a859c7268a8397be8516c77addb3bfd165df50dbacc3cf6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w8a16/inputs.bin",
+    "bytes": 49152,
+    "sha256": "b73f6f51b50d741b23977f34e7a5c5bf0df35299b603f7b8c53259b0f6474f9e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w8a8/audit_data.h",
+    "bytes": 1735,
+    "sha256": "9603bd3b0f4d40092f8824a4a42dcde1b55afcee05f0d342a96c2e899f304490",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w8a8/expected.bin",
+    "bytes": 2478152,
+    "sha256": "2e9362f34fb3a65e5eb26bbb60a29c57278d8deefaf353271eb64730f4921afa",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/prepared/w8a8/inputs.bin",
+    "bytes": 24576,
+    "sha256": "c25f0b73d0c152bd04fcbda92853bf01582aff24e044e4f4bec347633870486f",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/README.uk.md.raw",
+    "bytes": 3626,
+    "sha256": "2ffba9764d393df230580c8b96244d45c936f0a8c33be99b6036a15f34f9add6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/REPORT.uk.md.raw",
+    "bytes": 19893,
+    "sha256": "fd4618cbbf635c4727743cb8221a3184b03fc9265e0124b44b699eb34fc439c5",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/repository-tests.txt.raw",
+    "bytes": 2230,
+    "sha256": "539ce7b177dfdaf559b6ee0ffcc1531e8439f2986a37ce8be180e434b544bc53",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/restore-final-device-state.json.raw",
+    "bytes": 248,
+    "sha256": "b754752a92e32068b897b401be1fe18b1f07c22666de11afbe4dbec12df2a9a6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/restore-final-read.log.raw",
+    "bytes": 353540,
+    "sha256": "6529d09e519fc64cbde8fda88869dd46575cd6f2a40a948d965b27d9e3ae2025",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/restore-final-verify.log.raw",
+    "bytes": 678,
+    "sha256": "842bc98a76343e64828bcfa728849862a9cb84f798b6d35fc57f16d98badd2aa",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/restore-final.log.raw",
+    "bytes": 20584,
+    "sha256": "6adcef710f8cf6aebc6361d6f125599dd967f51c9b2aeffdce7a5a9e50b38543",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/restore-read.log.raw",
+    "bytes": 353537,
+    "sha256": "bd6005934e7feda3922fdd6df1c2fd94d72c655fc42167ec504bfe7581104aaa",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/restore-verify.log.raw",
+    "bytes": 677,
+    "sha256": "042b5d577a709c6f99c0edf3efdd118f1fa260ccecc6b3be11a0170c9ca72964",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/restore.log.raw",
+    "bytes": 20584,
+    "sha256": "fedbf294e19d9de3cd22ef29fa26b50eee581c798269a8ef9faa87aad641374a",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal/acousticlab_stage5.bin",
+    "bytes": 502384,
+    "sha256": "1cb5ddbfeb5ae0f7c3af451d4304f29b9c530963a1dc22e89e7aea594a56ecc9",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal/acousticlab_stage5.elf",
+    "bytes": 6234844,
+    "sha256": "f36a73f69e8ae8151d1835387278f6affcdddb3c7bae487d23d215a6b07ab898",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal/acousticlab_stage5.map",
+    "bytes": 4582361,
+    "sha256": "099d1f1d804f44f0b2e639d9db3e5d735f761f6d8174b9e27eca6f088e1f29e4",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "3b9535034e030256f07ba35f144bd2bcf15e05fb94597a41718cbd355162ed43",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal/build.log.raw",
+    "bytes": 12782,
+    "sha256": "cbea710040403755bdf23db1c6967b089382e1e0553ff969b613709f388d1d78",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal/sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal-fixed/acousticlab_stage5.bin",
+    "bytes": 503216,
+    "sha256": "ee2806c6b6244ddb53536c59030938f791480fa0a82c7f6043043e525d4db1a7",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal-fixed/acousticlab_stage5.elf",
+    "bytes": 6235136,
+    "sha256": "a3c0231206361f756c73069b2df2be8a027444f9517aaa27d99027c7910775ce",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal-fixed/acousticlab_stage5.map",
+    "bytes": 4582716,
+    "sha256": "849abe174a7191f02c724fba65c2ef1c293329d7a1d7ebc9ccd619ac430bf6a1",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal-fixed/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "3b9535034e030256f07ba35f144bd2bcf15e05fb94597a41718cbd355162ed43",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal-fixed/build.log.raw",
+    "bytes": 4200,
+    "sha256": "d50c7077e036812ece8343cfc48524b8e7533c7e732d5b2ae52bf4a1dedc4378",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal-fixed/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/minimal-fixed/sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/acousticlab_stage5.bin",
+    "bytes": 13774048,
+    "sha256": "7b8f49fbc6e0712599db8b6d2c46047b491ed71c0be78751c2bcddf6bdd30dab",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/acousticlab_stage5.elf",
+    "bytes": 36009220,
+    "sha256": "a3f9cc18cd473a46a1c38f7fd653bf6d03469989f36c978a5786ae2edd18823f",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/acousticlab_stage5.map",
+    "bytes": 6494484,
+    "sha256": "9c2b3fb1b6f7fee7027c5bb7dcb06c60415d330164b5da116639feb193ae43da",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "3b9535034e030256f07ba35f144bd2bcf15e05fb94597a41718cbd355162ed43",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/build.log.raw",
+    "bytes": 11928,
+    "sha256": "b6ed7a3d6611c78b41759ed13a315e804dc4e22e4fd78e5862400851411143ba",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/flasher_args.json.raw",
+    "bytes": 953,
+    "sha256": "d4d07ef26df4a6034e119c4701c2c4d959fcbc16b74f31f3d5e2b2a95a3e92cc",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w16a16/sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/acousticlab_stage5.bin",
+    "bytes": 10100752,
+    "sha256": "1d7c67ba56e8a2faa83d2ea858bf0f547aba2957e4a0bbde6a9e9e96bd1f819a",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/acousticlab_stage5.elf",
+    "bytes": 32339196,
+    "sha256": "625d3601898afb080a95d891585a50c158f9efcf9c485f0dee9aadf45a4a331c",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/acousticlab_stage5.map",
+    "bytes": 6494484,
+    "sha256": "14b4173713ca01fd8a779808f792016b4e4348c90906765026aa0cfd4fa26fb6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "3b9535034e030256f07ba35f144bd2bcf15e05fb94597a41718cbd355162ed43",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/build.log.raw",
+    "bytes": 115600,
+    "sha256": "95e6b6e2185c3b78e6c28b6ebb278d6a9db99ae526717a88c71aeb548ad195b2",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/flasher_args.json.raw",
+    "bytes": 953,
+    "sha256": "d4d07ef26df4a6034e119c4701c2c4d959fcbc16b74f31f3d5e2b2a95a3e92cc",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a16/sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/acousticlab_stage5.bin",
+    "bytes": 7503440,
+    "sha256": "88c799d700b0859523d453f4fc2958cd8ac2d7aa4ff0020c4b547dac29a08fa5",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/acousticlab_stage5.elf",
+    "bytes": 29737988,
+    "sha256": "498591974ba0ba83fb3439f9208747073ff4423fb568f53ca03b79e1fd8b2175",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/acousticlab_stage5.map",
+    "bytes": 6494484,
+    "sha256": "1f9803f206a92c9fe6550f1fb93c6674932b3225d6e7da68aea3f1e27e12675d",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "3b9535034e030256f07ba35f144bd2bcf15e05fb94597a41718cbd355162ed43",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/build.log.raw",
+    "bytes": 11924,
+    "sha256": "75564e82414fe944f1ff12c355ee7aa2d9fd0d70d40c73f2d279cc9cf8ace4a8",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/flasher_args.json.raw",
+    "bytes": 953,
+    "sha256": "d4d07ef26df4a6034e119c4701c2c4d959fcbc16b74f31f3d5e2b2a95a3e92cc",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/runs/w8a8/sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/stage4-integrity.json.raw",
+    "bytes": 70,
+    "sha256": "e97feda6ebc7cdbb31f6b9d0bb0e7d41db1acd3c85423b6bff83a489eb2f81bd",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/stage4-regression-tests.txt.raw",
+    "bytes": 730,
+    "sha256": "8f4e1cbba4b50818b58962debc04d95ab2d91151ea12ea7478a1e6b94174d4c6",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/test_audit.py.raw",
+    "bytes": 3403,
+    "sha256": "5971d785ccf26c53f681d81b5d63c917d28493936764eef39c96c2edf3ea5aa4",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/third-party-licenses/ESP-DL-LICENSE.raw",
+    "bytes": 1095,
+    "sha256": "3513f1605ebcc227f7364956f6c30a303412597e232648cb3090e76697ca5aa3",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/third-party-licenses/ESP-PPQ-LICENSE.raw",
+    "bytes": 11337,
+    "sha256": "1a0cbc70e448eb814f7a8cf580caa13b1519f0091c7d497a71b1974e8af373b0",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/third-party-licenses/YAMNet-LICENSE.raw",
+    "bytes": 11512,
+    "sha256": "5b17814bf0de8cf65069bc6d7cc38cff19fcaa864d243423ad3ef3db01b52385",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-details-w16a16.json.raw",
+    "bytes": 103871,
+    "sha256": "a9f1ff4ea780e06509b9296db49d70a1d149945b5b18ae4a6eafc4fbc6a34983",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-details-w16a16.log.raw",
+    "bytes": 721,
+    "sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-details-w8a16.json.raw",
+    "bytes": 2846,
+    "sha256": "9f7f19e23cc57536335fde240f2f3e2b38e25d43a550e86496a910989426a75f",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-details-w8a16.log.raw",
+    "bytes": 331,
+    "sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-final-w16a16.json.raw",
+    "bytes": 103871,
+    "sha256": "a9f1ff4ea780e06509b9296db49d70a1d149945b5b18ae4a6eafc4fbc6a34983",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-final-w16a16.log.raw",
+    "bytes": 721,
+    "sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-final-w8a16.json.raw",
+    "bytes": 2846,
+    "sha256": "9f7f19e23cc57536335fde240f2f3e2b38e25d43a550e86496a910989426a75f",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-final-w8a16.log.raw",
+    "bytes": 331,
+    "sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-verified-w16a16.json.raw",
+    "bytes": 103871,
+    "sha256": "a9f1ff4ea780e06509b9296db49d70a1d149945b5b18ae4a6eafc4fbc6a34983",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-verified-w16a16.log.raw",
+    "bytes": 721,
+    "sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-verified-w8a16.json.raw",
+    "bytes": 2846,
+    "sha256": "10c6046a3b8e255eb8b083d41a2f9939379c8bd7f3243dba04179504f07e12cb",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-verified-w8a16.log.raw",
+    "bytes": 331,
+    "sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-w16a16.json.raw",
+    "bytes": 103289,
+    "sha256": "c13e6ff3820cb496635dec49946b06237a72df8f8ac67127efcf613e521d6c1e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-w16a16.log.raw",
+    "bytes": 721,
+    "sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-w8a16.json.raw",
+    "bytes": 2738,
+    "sha256": "755a392f37863c1b61978b6427b7bfd7d5f9bb671e37460b8e1273a80b6e317e",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness-w8a16.log.raw",
+    "bytes": 331,
+    "sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage5_20261215/witness.py.raw",
+    "bytes": 4480,
+    "sha256": "451bfe832f4e66207d6517db16fad03265555c0e2f5fec4f1c2aee625353ae16",
+    "purpose": "Stage 5 exact controls, tensor reference, firmware, or original/restored physical Flash",
+    "recovery": "Use pinned Stage 4 bytes and Stage 5 scripts/config/locks. Original Flash requires this exact local backup; verify SHA-256.",
+    "backup": "Local only; independent backup not established"
+  }
+]

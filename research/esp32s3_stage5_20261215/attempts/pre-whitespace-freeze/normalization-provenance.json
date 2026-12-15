@@ -1,0 +1,332 @@
+[
+  {
+    "path": "analyze-w16a16.log",
+    "raw_sha256": "6b5dfe69bdfa2cbc3c097b6b364c885d4ecdf1f1c24557043cb494f3c6bccec6",
+    "normalized_sha256": "c4349b297c2b0490037d5d3890b465de8766a569d47f87fe6a196d769db1229c",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "analyze-w8a16.log",
+    "raw_sha256": "e66a4c572d89f8107ece9b859394c47fc9494f8f05b528fdf9434d8245537a6f",
+    "normalized_sha256": "d651baee525505f52a1d0cde4475cd1a319edff39c9befe3b20a690e344b15f5",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "analyze-w8a8.log",
+    "raw_sha256": "1a51b6ed5ba319ffbecaa823916d5211f5c9f9926e204f40b19e27a2151f034e",
+    "normalized_sha256": "095218e193cddbd1e4adc733f35b31ea1f694d202124f2f79c6049e9651bc3cb",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-minimal-fixed.flash.log",
+    "raw_sha256": "349aa9df2ab0206eb548ad2e050f86ea628f9a4358782649be2302e8fffaa3ce",
+    "normalized_sha256": "a0c22928dfbeeb29d3bb42d45783c92eb287913314009af23bdb827270791795",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-minimal-fixed.txt",
+    "raw_sha256": "ba3152c953e59fc33b7b84373fa248ca5a63d44f90ae66308c27849840a1a48c",
+    "normalized_sha256": "d807395a14de37c4d356526e501bff2f4671a2a697a94c9e189e939dc622b4ce",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-minimal.flash.log",
+    "raw_sha256": "f292c3acc3212a23eca1072b4573c1ff383b9668e0bc6c6fb764047f82018b35",
+    "normalized_sha256": "1f14232b6f6066f472c624eb6072277b1cbba03289319d26a9769f65db7d5e25",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-minimal.txt",
+    "raw_sha256": "5599d26e6c6228e98522efcc62abba90a0ba2ac52185d522416b259b3942d418",
+    "normalized_sha256": "ec0c9c5760f5715d3f57c243b9616a78f15275a03751d1457add175364619cbf",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-tests-final.txt",
+    "raw_sha256": "cca86408e05b28055a0d575340bb68cae1dd6d733b46eafda3c250e8c72798b1",
+    "normalized_sha256": "13e2432d13921d5149e1e47088c77461037a1327f8a4cbfb93c40891e90459c2",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-tests-verified.txt",
+    "raw_sha256": "2a75cb97ca3dd08429e3f5777af562db52057846920feaf2e812cbabe6540603",
+    "normalized_sha256": "df8fe50f72417f05c397435746b7a5a7cdd078975338a1b96743915d3d9b9da0",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-tests.txt",
+    "raw_sha256": "1361ef5f0da8841ec8b3522f68eb1a1103be89ccfe38d4b16b3db2958553525e",
+    "normalized_sha256": "fdcacee4f20d99b9275df8db294ac38c02d13e3123d3cf1f3698e31bfbd66983",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-w16a16.flash.log",
+    "raw_sha256": "dd19af2a1b76d2b1c794742038e9b4dc62764ee8dffdba68e3bb6f7be8caeca6",
+    "normalized_sha256": "2e2e96eb9b51d6f473a4748faeb4f31942ac32d7642e94145a6fd991959a9064",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-w16a16.txt",
+    "raw_sha256": "0c76712df47ffeef8a80a2ce5f8b59809dac35dcf7e0ae8023324f7eafcbe809",
+    "normalized_sha256": "1ffe4796eed6e7643b3adfab2b7011325a8e523c5dcb9040b288058a9954fa41",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-w8a16.flash.log",
+    "raw_sha256": "b803341daa27a116dbde6fa833d537a0aea1a0366c5934ddb7163d1614ac4f62",
+    "normalized_sha256": "e20e78cea6c0a76bbd54e356e69e5dae1a1b20dcb6bbcdf878fec3db7cd6d9a5",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-w8a16.txt",
+    "raw_sha256": "92ee2c9f270f9d84f21a4db05bc74ced1e275e045fb0384e704d15dc0c4c707d",
+    "normalized_sha256": "dcad05da8252d4925bd6a3dcf9dd5c1fd0cc0f99de3a83fbc292d1ff16653964",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-w8a8.flash.log",
+    "raw_sha256": "a535e739f244c31f92f4c2b00280c2777e303b6436b471a9b6d48ca0e6ad0a00",
+    "normalized_sha256": "a2cd63cb4604cb7ccd66704e842a58939c578ac367200f8914ee5a709ae4939b",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "audit-w8a8.txt",
+    "raw_sha256": "93b2256fd7dbf41934d3cc280896069dcbeed760208ae9a098c88b1d8558cf80",
+    "normalized_sha256": "ea5ad51a1769e39fec1daa5f3372744e8d3f929ad2f845eeda5dab7ea038beb2",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "backup.log",
+    "raw_sha256": "f7367efadbc77ccb7cce062444a794d7f03092e5a401eef4468c48ac87b614ef",
+    "normalized_sha256": "ff31fb1d5462e59291875a461b4ab3ece334cacafb4da0fa555fcea497b5a2e8",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "baseline-w16a16.flash.log",
+    "raw_sha256": "806267de9b69613691fc40f18063fd47afc0c37084cbfa3a15a5e2eb0f3ca370",
+    "normalized_sha256": "8d20864a0ceff50f0c2413845e32e7c7e55c7d5edd02389e414aebba1a8b961e",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "baseline-w16a16.txt",
+    "raw_sha256": "ffd5f8c7141e6dff547dcb15033405a461d14e8c96770b167c969bf58927bcbe",
+    "normalized_sha256": "07e1bf505c26bb9bb463e4c4351672dfc783badf3280e354c449823c57847820",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "baseline-w8a16.flash.log",
+    "raw_sha256": "161155887808b891b57d77f0bfe93259d876ac83dba021a11a40a4344bfb341e",
+    "normalized_sha256": "a1fcc4298a3e9ab0a3bdf02ccde4733d7a738b0b1aa5dff7caad49a1c443c602",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "baseline-w8a16.txt",
+    "raw_sha256": "14ca34532a05ebb1c55e013a96612d81da460c71c85204903664aad13ecfbee8",
+    "normalized_sha256": "7c7488f2e8ccd9777c37e5e628647eec0f60cdc65ac6861dfb7094f343c7a5a7",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "baseline-w8a8.flash.log",
+    "raw_sha256": "1ec552a79ed0af4725cd8e1fb9ad6c358a95a9d62139bf963ac8afeaacd92ae2",
+    "normalized_sha256": "05247b11468fa791f44dce6afc3acbbcffbcc0f872bb75a6247ee07e3820f4a3",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "baseline-w8a8.txt",
+    "raw_sha256": "0a37579076ace0381c7972af4b12e1fe9203b39aa65c71fb997a8121fd254c2e",
+    "normalized_sha256": "aa014a16528f51a8c50bdeb4d261a50742a6979e45b5d1ee1026bc88a830d8ee",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "esp-ppq-pip-lock.txt",
+    "raw_sha256": "ee1504b2f7b501f81411597aa0fa0740d203e5a072d18f15c4f03fdcf2bc8a50",
+    "normalized_sha256": "76c893bcb5d2b2e0477608a20cb0d35f3fc5e0ca8130b9e3104cd350e9f59713",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "firmware/CMakeLists.txt",
+    "raw_sha256": "4848207ca96cc7a12545b5b1dfdbd05191811382f48fb72eed93df8a9512101a",
+    "normalized_sha256": "4848207ca96cc7a12545b5b1dfdbd05191811382f48fb72eed93df8a9512101a",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "firmware/main/CMakeLists.txt",
+    "raw_sha256": "6aecee4619fd38e6a2a2d4f05483ebfc4d9c8732e55f7cdf3ed07ce623364ffd",
+    "normalized_sha256": "6aecee4619fd38e6a2a2d4f05483ebfc4d9c8732e55f7cdf3ed07ce623364ffd",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "idf-pip-lock.txt",
+    "raw_sha256": "f055c1a96a2852de88e3cee77067af9f6f5c8e2f18c39040f5a2804ef1d9a259",
+    "normalized_sha256": "06135b1964911838f7688884a10f0be2c331110f50b0cca0d777c8123be770e1",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "precision-all-w16a16.log",
+    "raw_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "29fe11f93a51c8650dad56ccb7767633820782b1d3f178099749f44e1141ef92",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "precision-all-w8a16.log",
+    "raw_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "29fe11f93a51c8650dad56ccb7767633820782b1d3f178099749f44e1141ef92",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "precision-all-w8a8.log",
+    "raw_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "29fe11f93a51c8650dad56ccb7767633820782b1d3f178099749f44e1141ef92",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "precision-w16a16.log",
+    "raw_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "29fe11f93a51c8650dad56ccb7767633820782b1d3f178099749f44e1141ef92",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "precision-w8a16.log",
+    "raw_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "29fe11f93a51c8650dad56ccb7767633820782b1d3f178099749f44e1141ef92",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "precision-w8a8.log",
+    "raw_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "29fe11f93a51c8650dad56ccb7767633820782b1d3f178099749f44e1141ef92",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "prepare.log",
+    "raw_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "29fe11f93a51c8650dad56ccb7767633820782b1d3f178099749f44e1141ef92",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "repository-tests.txt",
+    "raw_sha256": "539ce7b177dfdaf559b6ee0ffcc1531e8439f2986a37ce8be180e434b544bc53",
+    "normalized_sha256": "6ef7cbc76c6858d72e6c19d6e71fe6cd19731800a4aaebfa6b626b72ad002d31",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "restore-final-read.log",
+    "raw_sha256": "6529d09e519fc64cbde8fda88869dd46575cd6f2a40a948d965b27d9e3ae2025",
+    "normalized_sha256": "105920af592618a2f98ae257ed17e29be896593b23efa7eb72b1534f88730e3d",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "restore-final-verify.log",
+    "raw_sha256": "842bc98a76343e64828bcfa728849862a9cb84f798b6d35fc57f16d98badd2aa",
+    "normalized_sha256": "6632e599031cf62cac7687be1b9e539ff89728755a7fd1b94a74c57640e7a091",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "restore-final.log",
+    "raw_sha256": "6adcef710f8cf6aebc6361d6f125599dd967f51c9b2aeffdce7a5a9e50b38543",
+    "normalized_sha256": "6dbc25bbbc3640b49475f8b29ac454ec69e4a241f1a5d3916f65d0104117e357",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "restore-read.log",
+    "raw_sha256": "bd6005934e7feda3922fdd6df1c2fd94d72c655fc42167ec504bfe7581104aaa",
+    "normalized_sha256": "41aeeb25f144a71343ed5dc852372efd7f37222002ac9e4415211cdad57e8ad1",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "restore-verify.log",
+    "raw_sha256": "042b5d577a709c6f99c0edf3efdd118f1fa260ccecc6b3be11a0170c9ca72964",
+    "normalized_sha256": "c69a442ab0cf4dd24c9858f51980dea58490084074873289a04089c89aa9dec0",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "restore.log",
+    "raw_sha256": "fedbf294e19d9de3cd22ef29fa26b50eee581c798269a8ef9faa87aad641374a",
+    "normalized_sha256": "11371eab68b88e68d60ad4ca90289a6fc3063440524241588ef953068b2b7964",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "runs/minimal/build.log",
+    "raw_sha256": "cbea710040403755bdf23db1c6967b089382e1e0553ff969b613709f388d1d78",
+    "normalized_sha256": "ff2547eb280b91a47b1eacad9a1e1fd6c455b98e541d0f2ce9ff0ca6adbc4515",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "runs/minimal-fixed/build.log",
+    "raw_sha256": "d50c7077e036812ece8343cfc48524b8e7533c7e732d5b2ae52bf4a1dedc4378",
+    "normalized_sha256": "b5476c5285d40c7aed7f15f34bd7281d4601d71f8a3fe6b1be4486a48fcec9fb",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "runs/w16a16/build.log",
+    "raw_sha256": "b6ed7a3d6611c78b41759ed13a315e804dc4e22e4fd78e5862400851411143ba",
+    "normalized_sha256": "8414df4db60b4e27c1b324573e967342286548cfddfc6afd745e35ffacb66852",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "runs/w8a16/build.log",
+    "raw_sha256": "95e6b6e2185c3b78e6c28b6ebb278d6a9db99ae526717a88c71aeb548ad195b2",
+    "normalized_sha256": "aa84b23acf70c1d420472359fa7a846568661a86fa8d710ee69f29849e9533a7",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "runs/w8a8/build.log",
+    "raw_sha256": "75564e82414fe944f1ff12c355ee7aa2d9fd0d70d40c73f2d279cc9cf8ace4a8",
+    "normalized_sha256": "24529ef3bc11e021fc57a1a0f41301ed9bd739151af65083097c7111c731d4cb",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "stage4-regression-tests.txt",
+    "raw_sha256": "8f4e1cbba4b50818b58962debc04d95ab2d91151ea12ea7478a1e6b94174d4c6",
+    "normalized_sha256": "1756bde2c5dd76a97f26ee9781498e28ee906e4a64fa78e664fd6d10293f46e7",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-details-w16a16.log",
+    "raw_sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "normalized_sha256": "dacd8363c6816f3604d4859bbf7aac87476335b404ee84fe37079f5df10341df",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-details-w8a16.log",
+    "raw_sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "normalized_sha256": "1e6e88b89d54d0efde4b090d98c10abf0c765e405dbbf0f52db1e3c00d88a505",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-final-w16a16.log",
+    "raw_sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "normalized_sha256": "dacd8363c6816f3604d4859bbf7aac87476335b404ee84fe37079f5df10341df",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-final-w8a16.log",
+    "raw_sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "normalized_sha256": "1e6e88b89d54d0efde4b090d98c10abf0c765e405dbbf0f52db1e3c00d88a505",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-verified-w16a16.log",
+    "raw_sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "normalized_sha256": "dacd8363c6816f3604d4859bbf7aac87476335b404ee84fe37079f5df10341df",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-verified-w8a16.log",
+    "raw_sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "normalized_sha256": "1e6e88b89d54d0efde4b090d98c10abf0c765e405dbbf0f52db1e3c00d88a505",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-w16a16.log",
+    "raw_sha256": "5616ad189dd237d02b8baa8b16c1089bc418cadc64f0b67b22006e3db41ba2af",
+    "normalized_sha256": "dacd8363c6816f3604d4859bbf7aac87476335b404ee84fe37079f5df10341df",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  },
+  {
+    "path": "witness-w8a16.log",
+    "raw_sha256": "b6797e4fa9286b04496de8a71bae2b78ca6d59f1a4ffc1c4df012b26f6445364",
+    "normalized_sha256": "1e6e88b89d54d0efde4b090d98c10abf0c765e405dbbf0f52db1e3c00d88a505",
+    "change": "CRLF/CR to LF; remove trailing ASCII spaces/tabs; preserve all record bytes and non-UTF8 boot bytes"
+  }
+]
