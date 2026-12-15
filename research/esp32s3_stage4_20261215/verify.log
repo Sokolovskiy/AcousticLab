@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Projects\AcousticLab\research\esp32s3_stage4_20261215\verify.py", line 70, in <module>
+    main()
+  File "C:\Projects\AcousticLab\research\esp32s3_stage4_20261215\verify.py", line 34, in main
+    assert binary['operators'] == {'Conv': 27, 'ReduceMean': 1, 'Gemm': 1, 'Sigmoid': 1}, binary['operators']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'Conv': 27, 'ReduceMean': 1, 'Gemm': 1, 'LUT': 1}

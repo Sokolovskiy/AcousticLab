@@ -1,0 +1,28 @@
+
+Traceback (most recent call last):
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+w8a8 45444c320000000060e939000000000020000000000000000000000014001000
+  File "C:\Projects\AcousticLab\research\esp32s3_stage4_20261215\audit_binary.py", line 31, in <module>
+    main()
+  File "C:\Projects\AcousticLab\research\esp32s3_stage4_20261215\audit_binary.py", line 17, in main
+    graph = Model.GetRootAs(data, 0).Graph()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\AcousticLab\research\esp32s3_stage3_20261214\deps\python\Lib\site-packages\esp_ppq\parser\espdl\FlatBuffers\Dl\Model.py", line 96, in Graph
+    o = flatbuffers.number_types.UOffsetTFlags.py_type(self._tab.Offset(18))
+                                                       ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\AcousticLab\.venv\Lib\site-packages\flatbuffers\table.py", line 39, in Offset
+    vtable = self.Pos - self.Get(N.SOffsetTFlags, self.Pos)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\AcousticLab\.venv\Lib\site-packages\flatbuffers\table.py", line 101, in Get
+    return flags.py_type(encode.Get(flags.packer_type, self.Bytes, off))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\AcousticLab\.venv\Lib\site-packages\flatbuffers\encode.py", line 27, in Get
+    return packer_type.unpack_from(memoryview_type(buf), head)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+struct.error: unpack_from requires a buffer of at least 843859017 bytes for unpacking 4 bytes at offset 843859013 (actual buffer size is 3795312)

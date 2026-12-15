@@ -1,0 +1,798 @@
+{
+  "sha256": "09590e8f024d69cf13ef76e779f1e91a3902f916b89664b17e32ed19cd9f7075",
+  "bytes": 7563104,
+  "initializers": [
+    {
+      "name": "Sigmoid_lut_0",
+      "dtype": 5,
+      "shape": [
+        2049
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_884",
+      "dtype": 7,
+      "shape": [
+        64
+      ],
+      "exponents": [
+        -24
+      ]
+    },
+    {
+      "name": "onnx::Conv_905",
+      "dtype": 7,
+      "shape": [
+        256
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "onnx::Conv_916",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "exponents": [
+        -16
+      ]
+    },
+    {
+      "name": "onnx::Conv_922",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "exponents": [
+        -16
+      ]
+    },
+    {
+      "name": "onnx::Conv_950",
+      "dtype": 7,
+      "shape": [
+        1024
+      ],
+      "exponents": [
+        -22
+      ]
+    },
+    {
+      "name": "onnx::Conv_893",
+      "dtype": 7,
+      "shape": [
+        128
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "fc.bias",
+      "dtype": 7,
+      "shape": [
+        521
+      ],
+      "exponents": [
+        -25
+      ]
+    },
+    {
+      "name": "onnx::Conv_898",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        128,
+        256
+      ],
+      "exponents": [
+        -15
+      ]
+    },
+    {
+      "name": "onnx::Conv_944",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -21
+      ]
+    },
+    {
+      "name": "onnx::Conv_896",
+      "dtype": 7,
+      "shape": [
+        128
+      ],
+      "exponents": [
+        -25
+      ]
+    },
+    {
+      "name": "onnx::Conv_932",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -24
+      ]
+    },
+    {
+      "name": "onnx::Conv_902",
+      "dtype": 7,
+      "shape": [
+        256
+      ],
+      "exponents": [
+        -25
+      ]
+    },
+    {
+      "name": "onnx::Conv_949",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        1024,
+        1
+      ],
+      "exponents": [
+        -12
+      ]
+    },
+    {
+      "name": "onnx::Conv_937",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "exponents": [
+        -13
+      ]
+    },
+    {
+      "name": "onnx::Conv_946",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        512,
+        1024
+      ],
+      "exponents": [
+        -12
+      ]
+    },
+    {
+      "name": "onnx::Conv_952",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "exponents": [
+        -11
+      ]
+    },
+    {
+      "name": "onnx::Conv_920",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "onnx::Conv_910",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        256,
+        512
+      ],
+      "exponents": [
+        -15
+      ]
+    },
+    {
+      "name": "onnx::Conv_923",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -27
+      ]
+    },
+    {
+      "name": "onnx::Conv_877",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        32,
+        1
+      ],
+      "exponents": [
+        -13
+      ]
+    },
+    {
+      "name": "onnx::Conv_928",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "exponents": [
+        -16
+      ]
+    },
+    {
+      "name": "onnx::Conv_941",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -25
+      ]
+    },
+    {
+      "name": "onnx::Conv_929",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -25
+      ]
+    },
+    {
+      "name": "onnx::Conv_890",
+      "dtype": 7,
+      "shape": [
+        128
+      ],
+      "exponents": [
+        -25
+      ]
+    },
+    {
+      "name": "onnx::Conv_907",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        256,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_943",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "exponents": [
+        -12
+      ]
+    },
+    {
+      "name": "onnx::Conv_875",
+      "dtype": 7,
+      "shape": [
+        32
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "onnx::Conv_931",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_892",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        128,
+        128
+      ],
+      "exponents": [
+        -15
+      ]
+    },
+    {
+      "name": "onnx::Conv_935",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "onnx::Conv_908",
+      "dtype": 7,
+      "shape": [
+        256
+      ],
+      "exponents": [
+        -25
+      ]
+    },
+    {
+      "name": "onnx::Conv_919",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_940",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "exponents": [
+        -16
+      ]
+    },
+    {
+      "name": "onnx::Conv_880",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        32,
+        64
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_914",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "onnx::Conv_926",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -22
+      ]
+    },
+    {
+      "name": "onnx::Conv_947",
+      "dtype": 7,
+      "shape": [
+        1024
+      ],
+      "exponents": [
+        -22
+      ]
+    },
+    {
+      "name": "onnx::Conv_934",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "exponents": [
+        -17
+      ]
+    },
+    {
+      "name": "onnx::Conv_878",
+      "dtype": 7,
+      "shape": [
+        32
+      ],
+      "exponents": [
+        -24
+      ]
+    },
+    {
+      "name": "onnx::Conv_899",
+      "dtype": 7,
+      "shape": [
+        256
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "fc.weight",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        1024,
+        521
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_911",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -26
+      ]
+    },
+    {
+      "name": "onnx::Conv_895",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        128,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_889",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        128,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_904",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        256,
+        256
+      ],
+      "exponents": [
+        -15
+      ]
+    },
+    {
+      "name": "onnx::Conv_913",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_917",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -27
+      ]
+    },
+    {
+      "name": "onnx::Conv_883",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        64,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_953",
+      "dtype": 7,
+      "shape": [
+        1024
+      ],
+      "exponents": [
+        -23
+      ]
+    },
+    {
+      "name": "onnx::Conv_925",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        512,
+        1
+      ],
+      "exponents": [
+        -11
+      ]
+    },
+    {
+      "name": "onnx::Conv_938",
+      "dtype": 7,
+      "shape": [
+        512
+      ],
+      "exponents": [
+        -22
+      ]
+    },
+    {
+      "name": "onnx::Conv_881",
+      "dtype": 7,
+      "shape": [
+        64
+      ],
+      "exponents": [
+        -24
+      ]
+    },
+    {
+      "name": "onnx::Conv_901",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        256,
+        1
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_874",
+      "dtype": 5,
+      "shape": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_886",
+      "dtype": 5,
+      "shape": [
+        1,
+        1,
+        64,
+        128
+      ],
+      "exponents": [
+        -14
+      ]
+    },
+    {
+      "name": "onnx::Conv_887",
+      "dtype": 7,
+      "shape": [
+        128
+      ],
+      "exponents": [
+        -24
+      ]
+    },
+    {
+      "name": "PPQ_Variable_0",
+      "dtype": 7,
+      "shape": [
+        2
+      ],
+      "exponents": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "/backbone/backbone.1/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.5/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.9/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.13/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.17/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.21/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.25/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.29/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.33/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.37/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.41/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.45/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.49/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.53/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.57/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.61/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.65/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.69/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.73/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.77/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.81/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.85/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.89/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.93/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.97/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.101/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/backbone/backbone.105/Conv",
+      "type": "Conv"
+    },
+    {
+      "name": "/ReduceMean",
+      "type": "ReduceMean"
+    },
+    {
+      "name": "/fc/Gemm",
+      "type": "Gemm"
+    },
+    {
+      "name": "/Sigmoid",
+      "type": "LUT"
+    }
+  ],
+  "operators": {
+    "Conv": 27,
+    "ReduceMean": 1,
+    "Gemm": 1,
+    "LUT": 1
+  }
+}

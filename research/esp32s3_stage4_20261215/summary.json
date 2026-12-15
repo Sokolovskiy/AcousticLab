@@ -1,0 +1,4406 @@
+{
+  "desktop": {
+    "fp32": {
+      "classification": {
+        "clips": 48,
+        "positive_label_clips": 43,
+        "known_entries": 106,
+        "positive_label_hit_at_1": 0.3488372093023256,
+        "positive_label_hit_at_5": 0.6976744186046512,
+        "threshold": 0.5,
+        "masked_tp": 16,
+        "masked_fp": 0,
+        "masked_fn": 53,
+        "masked_precision": 1.0,
+        "masked_recall": 0.2318840579710145,
+        "masked_f1": 0.3764705882352941,
+        "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+      }
+    },
+    "espdl-w8a8": {
+      "comparison": {
+        "mae": 0.0036074126865641956,
+        "rmse": 0.04176117231202026,
+        "maximum_absolute_error": 1.0,
+        "top1_agreement": 0.2222222222222222,
+        "top5_set_agreement": 0.1736111111111111,
+        "top5_exact_set_agreement": 0.0
+      },
+      "classification": {
+        "clips": 48,
+        "positive_label_clips": 43,
+        "known_entries": 106,
+        "positive_label_hit_at_1": 0.23255813953488372,
+        "positive_label_hit_at_5": 0.32558139534883723,
+        "threshold": 0.5,
+        "masked_tp": 6,
+        "masked_fp": 0,
+        "masked_fn": 63,
+        "masked_precision": 1.0,
+        "masked_recall": 0.08695652173913043,
+        "masked_f1": 0.16,
+        "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+      },
+      "saturation": {
+        "input_clipped_fraction": 0.0,
+        "input_boundary_fraction": 0.0,
+        "layer_output_boundary": {
+          "/backbone/backbone.1/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.3/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.5/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 5513
+          },
+          "/backbone/backbone.7/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 819
+          },
+          "/backbone/backbone.9/Conv_output_0": {
+            "elements": 14155776,
+            "boundary": 1045
+          },
+          "/backbone/backbone.11/Relu_output_0": {
+            "elements": 14155776,
+            "boundary": 152
+          },
+          "/backbone/backbone.13/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 423
+          },
+          "/backbone/backbone.15/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 250
+          },
+          "/backbone/backbone.17/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 120
+          },
+          "/backbone/backbone.19/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 37
+          },
+          "/backbone/backbone.21/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 312
+          },
+          "/backbone/backbone.23/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 162
+          },
+          "/backbone/backbone.25/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 20
+          },
+          "/backbone/backbone.27/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 7
+          },
+          "/backbone/backbone.29/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 34
+          },
+          "/backbone/backbone.31/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 32
+          },
+          "/backbone/backbone.33/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 4
+          },
+          "/backbone/backbone.35/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 4
+          },
+          "/backbone/backbone.37/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 34
+          },
+          "/backbone/backbone.39/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 15
+          },
+          "/backbone/backbone.41/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 1
+          },
+          "/backbone/backbone.43/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 1
+          },
+          "/backbone/backbone.45/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 1907
+          },
+          "/backbone/backbone.47/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 1250
+          },
+          "/backbone/backbone.49/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.51/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.53/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 24
+          },
+          "/backbone/backbone.55/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 16
+          },
+          "/backbone/backbone.57/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 654
+          },
+          "/backbone/backbone.59/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 424
+          },
+          "/backbone/backbone.61/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.63/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.65/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 1
+          },
+          "/backbone/backbone.67/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 1
+          },
+          "/backbone/backbone.69/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 192
+          },
+          "/backbone/backbone.71/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 191
+          },
+          "/backbone/backbone.73/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.75/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.77/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 2066
+          },
+          "/backbone/backbone.79/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 2004
+          },
+          "/backbone/backbone.81/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 9559
+          },
+          "/backbone/backbone.83/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 6056
+          },
+          "/backbone/backbone.85/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 2
+          },
+          "/backbone/backbone.87/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 2
+          },
+          "/backbone/backbone.89/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.91/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.93/Conv_output_0": {
+            "elements": 442368,
+            "boundary": 2205
+          },
+          "/backbone/backbone.95/Relu_output_0": {
+            "elements": 442368,
+            "boundary": 420
+          },
+          "/backbone/backbone.97/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 21532
+          },
+          "/backbone/backbone.99/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 799
+          },
+          "/backbone/backbone.101/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 3343
+          },
+          "/backbone/backbone.103/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 3244
+          },
+          "/backbone/backbone.105/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 7
+          },
+          "/backbone/backbone.107/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 5
+          },
+          "/ReduceMean_output_0": {
+            "elements": 147456,
+            "boundary": 50
+          },
+          "/fc/Gemm_output_0": {
+            "elements": 75024,
+            "boundary": 771
+          },
+          "scores": {
+            "elements": 75024,
+            "boundary": 6
+          }
+        },
+        "intermediate_prequant_clipping": "not measured; boundary counts are not clipping estimates"
+      },
+      "parameter_clipping": {
+        "parameters": [
+          {
+            "operation": "/backbone/backbone.1/Conv",
+            "tensor": "onnx::Conv_874",
+            "bits": 8,
+            "elements": 288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.1/Conv",
+            "tensor": "onnx::Conv_875",
+            "bits": 20,
+            "elements": 32,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.5/Conv",
+            "tensor": "onnx::Conv_877",
+            "bits": 8,
+            "elements": 288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.5/Conv",
+            "tensor": "onnx::Conv_878",
+            "bits": 20,
+            "elements": 32,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.9/Conv",
+            "tensor": "onnx::Conv_880",
+            "bits": 8,
+            "elements": 2048,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.9/Conv",
+            "tensor": "onnx::Conv_881",
+            "bits": 20,
+            "elements": 64,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.13/Conv",
+            "tensor": "onnx::Conv_883",
+            "bits": 8,
+            "elements": 576,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.13/Conv",
+            "tensor": "onnx::Conv_884",
+            "bits": 20,
+            "elements": 64,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.17/Conv",
+            "tensor": "onnx::Conv_886",
+            "bits": 8,
+            "elements": 8192,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.17/Conv",
+            "tensor": "onnx::Conv_887",
+            "bits": 20,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.21/Conv",
+            "tensor": "onnx::Conv_889",
+            "bits": 8,
+            "elements": 1152,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.21/Conv",
+            "tensor": "onnx::Conv_890",
+            "bits": 20,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.25/Conv",
+            "tensor": "onnx::Conv_892",
+            "bits": 8,
+            "elements": 16384,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.25/Conv",
+            "tensor": "onnx::Conv_893",
+            "bits": 20,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.29/Conv",
+            "tensor": "onnx::Conv_895",
+            "bits": 8,
+            "elements": 1152,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.29/Conv",
+            "tensor": "onnx::Conv_896",
+            "bits": 20,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.33/Conv",
+            "tensor": "onnx::Conv_898",
+            "bits": 8,
+            "elements": 32768,
+            "clipped": 4,
+            "boundary": 4
+          },
+          {
+            "operation": "/backbone/backbone.33/Conv",
+            "tensor": "onnx::Conv_899",
+            "bits": 20,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.37/Conv",
+            "tensor": "onnx::Conv_901",
+            "bits": 8,
+            "elements": 2304,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.37/Conv",
+            "tensor": "onnx::Conv_902",
+            "bits": 20,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.41/Conv",
+            "tensor": "onnx::Conv_904",
+            "bits": 8,
+            "elements": 65536,
+            "clipped": 2,
+            "boundary": 2
+          },
+          {
+            "operation": "/backbone/backbone.41/Conv",
+            "tensor": "onnx::Conv_905",
+            "bits": 20,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.45/Conv",
+            "tensor": "onnx::Conv_907",
+            "bits": 8,
+            "elements": 2304,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.45/Conv",
+            "tensor": "onnx::Conv_908",
+            "bits": 20,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.49/Conv",
+            "tensor": "onnx::Conv_910",
+            "bits": 8,
+            "elements": 131072,
+            "clipped": 1,
+            "boundary": 1
+          },
+          {
+            "operation": "/backbone/backbone.49/Conv",
+            "tensor": "onnx::Conv_911",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.53/Conv",
+            "tensor": "onnx::Conv_913",
+            "bits": 8,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.53/Conv",
+            "tensor": "onnx::Conv_914",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.57/Conv",
+            "tensor": "onnx::Conv_916",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.57/Conv",
+            "tensor": "onnx::Conv_917",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.61/Conv",
+            "tensor": "onnx::Conv_919",
+            "bits": 8,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.61/Conv",
+            "tensor": "onnx::Conv_920",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.65/Conv",
+            "tensor": "onnx::Conv_922",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.65/Conv",
+            "tensor": "onnx::Conv_923",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.69/Conv",
+            "tensor": "onnx::Conv_925",
+            "bits": 8,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.69/Conv",
+            "tensor": "onnx::Conv_926",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.73/Conv",
+            "tensor": "onnx::Conv_928",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 1,
+            "boundary": 1
+          },
+          {
+            "operation": "/backbone/backbone.73/Conv",
+            "tensor": "onnx::Conv_929",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.77/Conv",
+            "tensor": "onnx::Conv_931",
+            "bits": 8,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.77/Conv",
+            "tensor": "onnx::Conv_932",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.81/Conv",
+            "tensor": "onnx::Conv_934",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 5,
+            "boundary": 6
+          },
+          {
+            "operation": "/backbone/backbone.81/Conv",
+            "tensor": "onnx::Conv_935",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.85/Conv",
+            "tensor": "onnx::Conv_937",
+            "bits": 8,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.85/Conv",
+            "tensor": "onnx::Conv_938",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.89/Conv",
+            "tensor": "onnx::Conv_940",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 1,
+            "boundary": 1
+          },
+          {
+            "operation": "/backbone/backbone.89/Conv",
+            "tensor": "onnx::Conv_941",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.93/Conv",
+            "tensor": "onnx::Conv_943",
+            "bits": 8,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.93/Conv",
+            "tensor": "onnx::Conv_944",
+            "bits": 20,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.97/Conv",
+            "tensor": "onnx::Conv_946",
+            "bits": 8,
+            "elements": 524288,
+            "clipped": 15,
+            "boundary": 16
+          },
+          {
+            "operation": "/backbone/backbone.97/Conv",
+            "tensor": "onnx::Conv_947",
+            "bits": 20,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.101/Conv",
+            "tensor": "onnx::Conv_949",
+            "bits": 8,
+            "elements": 9216,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.101/Conv",
+            "tensor": "onnx::Conv_950",
+            "bits": 20,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.105/Conv",
+            "tensor": "onnx::Conv_952",
+            "bits": 8,
+            "elements": 1048576,
+            "clipped": 77,
+            "boundary": 79
+          },
+          {
+            "operation": "/backbone/backbone.105/Conv",
+            "tensor": "onnx::Conv_953",
+            "bits": 20,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/fc/Gemm",
+            "tensor": "fc.weight",
+            "bits": 8,
+            "elements": 533504,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/fc/Gemm",
+            "tensor": "fc.bias",
+            "bits": 20,
+            "elements": 521,
+            "clipped": 0,
+            "boundary": 0
+          }
+        ],
+        "elements": 3729481,
+        "clipped": 106,
+        "boundary": 110
+      },
+      "score_boundary_0_1_fraction": 0.9936420345489443,
+      "score_outside_0_1_fraction": 0.0
+    },
+    "espdl-w8a16": {
+      "comparison": {
+        "mae": 0.001008325005847138,
+        "rmse": 0.009667668801500037,
+        "maximum_absolute_error": 0.5327676236629486,
+        "top1_agreement": 0.8263888888888888,
+        "top5_set_agreement": 0.8236111111111111,
+        "top5_exact_set_agreement": 0.4027777777777778
+      },
+      "classification": {
+        "clips": 48,
+        "positive_label_clips": 43,
+        "known_entries": 106,
+        "positive_label_hit_at_1": 0.32558139534883723,
+        "positive_label_hit_at_5": 0.7209302325581395,
+        "threshold": 0.5,
+        "masked_tp": 15,
+        "masked_fp": 0,
+        "masked_fn": 54,
+        "masked_precision": 1.0,
+        "masked_recall": 0.21739130434782608,
+        "masked_f1": 0.35714285714285715,
+        "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+      },
+      "saturation": {
+        "input_clipped_fraction": 0.0,
+        "input_boundary_fraction": 0.0,
+        "layer_output_boundary": {
+          "/backbone/backbone.1/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.3/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.5/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.7/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.9/Conv_output_0": {
+            "elements": 14155776,
+            "boundary": 0
+          },
+          "/backbone/backbone.11/Relu_output_0": {
+            "elements": 14155776,
+            "boundary": 0
+          },
+          "/backbone/backbone.13/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.15/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.17/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.19/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.21/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.23/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.25/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.27/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.29/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.31/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.33/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.35/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.37/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.39/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.41/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.43/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.45/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.47/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.49/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.51/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.53/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.55/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.57/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.59/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.61/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.63/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.65/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.67/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.69/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.71/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.73/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.75/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.77/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.79/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.81/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.83/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.85/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.87/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.89/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.91/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.93/Conv_output_0": {
+            "elements": 442368,
+            "boundary": 0
+          },
+          "/backbone/backbone.95/Relu_output_0": {
+            "elements": 442368,
+            "boundary": 0
+          },
+          "/backbone/backbone.97/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.99/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.101/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 4
+          },
+          "/backbone/backbone.103/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 2
+          },
+          "/backbone/backbone.105/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 940
+          },
+          "/backbone/backbone.107/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/ReduceMean_output_0": {
+            "elements": 147456,
+            "boundary": 0
+          },
+          "/fc/Gemm_output_0": {
+            "elements": 75024,
+            "boundary": 0
+          },
+          "scores": {
+            "elements": 75024,
+            "boundary": 0
+          }
+        },
+        "intermediate_prequant_clipping": "not measured; boundary counts are not clipping estimates"
+      },
+      "parameter_clipping": {
+        "parameters": [
+          {
+            "operation": "/backbone/backbone.1/Conv",
+            "tensor": "onnx::Conv_874",
+            "bits": 8,
+            "elements": 288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.1/Conv",
+            "tensor": "onnx::Conv_875",
+            "bits": 40,
+            "elements": 32,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.5/Conv",
+            "tensor": "onnx::Conv_877",
+            "bits": 16,
+            "elements": 288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.5/Conv",
+            "tensor": "onnx::Conv_878",
+            "bits": 40,
+            "elements": 32,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.9/Conv",
+            "tensor": "onnx::Conv_880",
+            "bits": 8,
+            "elements": 2048,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.9/Conv",
+            "tensor": "onnx::Conv_881",
+            "bits": 40,
+            "elements": 64,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.13/Conv",
+            "tensor": "onnx::Conv_883",
+            "bits": 16,
+            "elements": 576,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.13/Conv",
+            "tensor": "onnx::Conv_884",
+            "bits": 40,
+            "elements": 64,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.17/Conv",
+            "tensor": "onnx::Conv_886",
+            "bits": 8,
+            "elements": 8192,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.17/Conv",
+            "tensor": "onnx::Conv_887",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.21/Conv",
+            "tensor": "onnx::Conv_889",
+            "bits": 16,
+            "elements": 1152,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.21/Conv",
+            "tensor": "onnx::Conv_890",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.25/Conv",
+            "tensor": "onnx::Conv_892",
+            "bits": 8,
+            "elements": 16384,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.25/Conv",
+            "tensor": "onnx::Conv_893",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.29/Conv",
+            "tensor": "onnx::Conv_895",
+            "bits": 16,
+            "elements": 1152,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.29/Conv",
+            "tensor": "onnx::Conv_896",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.33/Conv",
+            "tensor": "onnx::Conv_898",
+            "bits": 8,
+            "elements": 32768,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.33/Conv",
+            "tensor": "onnx::Conv_899",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.37/Conv",
+            "tensor": "onnx::Conv_901",
+            "bits": 16,
+            "elements": 2304,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.37/Conv",
+            "tensor": "onnx::Conv_902",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.41/Conv",
+            "tensor": "onnx::Conv_904",
+            "bits": 8,
+            "elements": 65536,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.41/Conv",
+            "tensor": "onnx::Conv_905",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.45/Conv",
+            "tensor": "onnx::Conv_907",
+            "bits": 16,
+            "elements": 2304,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.45/Conv",
+            "tensor": "onnx::Conv_908",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.49/Conv",
+            "tensor": "onnx::Conv_910",
+            "bits": 8,
+            "elements": 131072,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.49/Conv",
+            "tensor": "onnx::Conv_911",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.53/Conv",
+            "tensor": "onnx::Conv_913",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.53/Conv",
+            "tensor": "onnx::Conv_914",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.57/Conv",
+            "tensor": "onnx::Conv_916",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.57/Conv",
+            "tensor": "onnx::Conv_917",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.61/Conv",
+            "tensor": "onnx::Conv_919",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.61/Conv",
+            "tensor": "onnx::Conv_920",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.65/Conv",
+            "tensor": "onnx::Conv_922",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.65/Conv",
+            "tensor": "onnx::Conv_923",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.69/Conv",
+            "tensor": "onnx::Conv_925",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.69/Conv",
+            "tensor": "onnx::Conv_926",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.73/Conv",
+            "tensor": "onnx::Conv_928",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.73/Conv",
+            "tensor": "onnx::Conv_929",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.77/Conv",
+            "tensor": "onnx::Conv_931",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.77/Conv",
+            "tensor": "onnx::Conv_932",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.81/Conv",
+            "tensor": "onnx::Conv_934",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.81/Conv",
+            "tensor": "onnx::Conv_935",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.85/Conv",
+            "tensor": "onnx::Conv_937",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.85/Conv",
+            "tensor": "onnx::Conv_938",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.89/Conv",
+            "tensor": "onnx::Conv_940",
+            "bits": 8,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.89/Conv",
+            "tensor": "onnx::Conv_941",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.93/Conv",
+            "tensor": "onnx::Conv_943",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.93/Conv",
+            "tensor": "onnx::Conv_944",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.97/Conv",
+            "tensor": "onnx::Conv_946",
+            "bits": 8,
+            "elements": 524288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.97/Conv",
+            "tensor": "onnx::Conv_947",
+            "bits": 40,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.101/Conv",
+            "tensor": "onnx::Conv_949",
+            "bits": 16,
+            "elements": 9216,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.101/Conv",
+            "tensor": "onnx::Conv_950",
+            "bits": 40,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.105/Conv",
+            "tensor": "onnx::Conv_952",
+            "bits": 8,
+            "elements": 1048576,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.105/Conv",
+            "tensor": "onnx::Conv_953",
+            "bits": 40,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/fc/Gemm",
+            "tensor": "fc.weight",
+            "bits": 8,
+            "elements": 533504,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/fc/Gemm",
+            "tensor": "fc.bias",
+            "bits": 40,
+            "elements": 521,
+            "clipped": 0,
+            "boundary": 0
+          }
+        ],
+        "elements": 3729481,
+        "clipped": 0,
+        "boundary": 0
+      },
+      "score_boundary_0_1_fraction": 0.7795772019620388,
+      "score_outside_0_1_fraction": 0.0
+    },
+    "espdl-w16a16": {
+      "comparison": {
+        "mae": 0.00047320503469074716,
+        "rmse": 0.004546847461476686,
+        "maximum_absolute_error": 0.1274135708808899,
+        "top1_agreement": 0.8958333333333334,
+        "top5_set_agreement": 0.8777777777777778,
+        "top5_exact_set_agreement": 0.5555555555555556
+      },
+      "classification": {
+        "clips": 48,
+        "positive_label_clips": 43,
+        "known_entries": 106,
+        "positive_label_hit_at_1": 0.32558139534883723,
+        "positive_label_hit_at_5": 0.6511627906976745,
+        "threshold": 0.5,
+        "masked_tp": 18,
+        "masked_fp": 0,
+        "masked_fn": 51,
+        "masked_precision": 1.0,
+        "masked_recall": 0.2608695652173913,
+        "masked_f1": 0.41379310344827586,
+        "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+      },
+      "saturation": {
+        "input_clipped_fraction": 0.0,
+        "input_boundary_fraction": 0.0,
+        "layer_output_boundary": {
+          "/backbone/backbone.1/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.3/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.5/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.7/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.9/Conv_output_0": {
+            "elements": 14155776,
+            "boundary": 0
+          },
+          "/backbone/backbone.11/Relu_output_0": {
+            "elements": 14155776,
+            "boundary": 0
+          },
+          "/backbone/backbone.13/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.15/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.17/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.19/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.21/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.23/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.25/Conv_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.27/Relu_output_0": {
+            "elements": 7077888,
+            "boundary": 0
+          },
+          "/backbone/backbone.29/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.31/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.33/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.35/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.37/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.39/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.41/Conv_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.43/Relu_output_0": {
+            "elements": 3538944,
+            "boundary": 0
+          },
+          "/backbone/backbone.45/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.47/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.49/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.51/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.53/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.55/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.57/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.59/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.61/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.63/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.65/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.67/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.69/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.71/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.73/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.75/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.77/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.79/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.81/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.83/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.85/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.87/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.89/Conv_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.91/Relu_output_0": {
+            "elements": 1769472,
+            "boundary": 0
+          },
+          "/backbone/backbone.93/Conv_output_0": {
+            "elements": 442368,
+            "boundary": 0
+          },
+          "/backbone/backbone.95/Relu_output_0": {
+            "elements": 442368,
+            "boundary": 0
+          },
+          "/backbone/backbone.97/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.99/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/backbone/backbone.101/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 4
+          },
+          "/backbone/backbone.103/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 2
+          },
+          "/backbone/backbone.105/Conv_output_0": {
+            "elements": 884736,
+            "boundary": 907
+          },
+          "/backbone/backbone.107/Relu_output_0": {
+            "elements": 884736,
+            "boundary": 0
+          },
+          "/ReduceMean_output_0": {
+            "elements": 147456,
+            "boundary": 0
+          },
+          "/fc/Gemm_output_0": {
+            "elements": 75024,
+            "boundary": 0
+          },
+          "scores": {
+            "elements": 75024,
+            "boundary": 0
+          }
+        },
+        "intermediate_prequant_clipping": "not measured; boundary counts are not clipping estimates"
+      },
+      "parameter_clipping": {
+        "parameters": [
+          {
+            "operation": "/backbone/backbone.1/Conv",
+            "tensor": "onnx::Conv_874",
+            "bits": 16,
+            "elements": 288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.1/Conv",
+            "tensor": "onnx::Conv_875",
+            "bits": 40,
+            "elements": 32,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.5/Conv",
+            "tensor": "onnx::Conv_877",
+            "bits": 16,
+            "elements": 288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.5/Conv",
+            "tensor": "onnx::Conv_878",
+            "bits": 40,
+            "elements": 32,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.9/Conv",
+            "tensor": "onnx::Conv_880",
+            "bits": 16,
+            "elements": 2048,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.9/Conv",
+            "tensor": "onnx::Conv_881",
+            "bits": 40,
+            "elements": 64,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.13/Conv",
+            "tensor": "onnx::Conv_883",
+            "bits": 16,
+            "elements": 576,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.13/Conv",
+            "tensor": "onnx::Conv_884",
+            "bits": 40,
+            "elements": 64,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.17/Conv",
+            "tensor": "onnx::Conv_886",
+            "bits": 16,
+            "elements": 8192,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.17/Conv",
+            "tensor": "onnx::Conv_887",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.21/Conv",
+            "tensor": "onnx::Conv_889",
+            "bits": 16,
+            "elements": 1152,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.21/Conv",
+            "tensor": "onnx::Conv_890",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.25/Conv",
+            "tensor": "onnx::Conv_892",
+            "bits": 16,
+            "elements": 16384,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.25/Conv",
+            "tensor": "onnx::Conv_893",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.29/Conv",
+            "tensor": "onnx::Conv_895",
+            "bits": 16,
+            "elements": 1152,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.29/Conv",
+            "tensor": "onnx::Conv_896",
+            "bits": 40,
+            "elements": 128,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.33/Conv",
+            "tensor": "onnx::Conv_898",
+            "bits": 16,
+            "elements": 32768,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.33/Conv",
+            "tensor": "onnx::Conv_899",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.37/Conv",
+            "tensor": "onnx::Conv_901",
+            "bits": 16,
+            "elements": 2304,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.37/Conv",
+            "tensor": "onnx::Conv_902",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.41/Conv",
+            "tensor": "onnx::Conv_904",
+            "bits": 16,
+            "elements": 65536,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.41/Conv",
+            "tensor": "onnx::Conv_905",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.45/Conv",
+            "tensor": "onnx::Conv_907",
+            "bits": 16,
+            "elements": 2304,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.45/Conv",
+            "tensor": "onnx::Conv_908",
+            "bits": 40,
+            "elements": 256,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.49/Conv",
+            "tensor": "onnx::Conv_910",
+            "bits": 16,
+            "elements": 131072,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.49/Conv",
+            "tensor": "onnx::Conv_911",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.53/Conv",
+            "tensor": "onnx::Conv_913",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.53/Conv",
+            "tensor": "onnx::Conv_914",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.57/Conv",
+            "tensor": "onnx::Conv_916",
+            "bits": 16,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.57/Conv",
+            "tensor": "onnx::Conv_917",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.61/Conv",
+            "tensor": "onnx::Conv_919",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.61/Conv",
+            "tensor": "onnx::Conv_920",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.65/Conv",
+            "tensor": "onnx::Conv_922",
+            "bits": 16,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.65/Conv",
+            "tensor": "onnx::Conv_923",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.69/Conv",
+            "tensor": "onnx::Conv_925",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.69/Conv",
+            "tensor": "onnx::Conv_926",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.73/Conv",
+            "tensor": "onnx::Conv_928",
+            "bits": 16,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.73/Conv",
+            "tensor": "onnx::Conv_929",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.77/Conv",
+            "tensor": "onnx::Conv_931",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.77/Conv",
+            "tensor": "onnx::Conv_932",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.81/Conv",
+            "tensor": "onnx::Conv_934",
+            "bits": 16,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.81/Conv",
+            "tensor": "onnx::Conv_935",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.85/Conv",
+            "tensor": "onnx::Conv_937",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.85/Conv",
+            "tensor": "onnx::Conv_938",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.89/Conv",
+            "tensor": "onnx::Conv_940",
+            "bits": 16,
+            "elements": 262144,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.89/Conv",
+            "tensor": "onnx::Conv_941",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.93/Conv",
+            "tensor": "onnx::Conv_943",
+            "bits": 16,
+            "elements": 4608,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.93/Conv",
+            "tensor": "onnx::Conv_944",
+            "bits": 40,
+            "elements": 512,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.97/Conv",
+            "tensor": "onnx::Conv_946",
+            "bits": 16,
+            "elements": 524288,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.97/Conv",
+            "tensor": "onnx::Conv_947",
+            "bits": 40,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.101/Conv",
+            "tensor": "onnx::Conv_949",
+            "bits": 16,
+            "elements": 9216,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.101/Conv",
+            "tensor": "onnx::Conv_950",
+            "bits": 40,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.105/Conv",
+            "tensor": "onnx::Conv_952",
+            "bits": 16,
+            "elements": 1048576,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/backbone/backbone.105/Conv",
+            "tensor": "onnx::Conv_953",
+            "bits": 40,
+            "elements": 1024,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/fc/Gemm",
+            "tensor": "fc.weight",
+            "bits": 16,
+            "elements": 533504,
+            "clipped": 0,
+            "boundary": 0
+          },
+          {
+            "operation": "/fc/Gemm",
+            "tensor": "fc.bias",
+            "bits": 40,
+            "elements": 521,
+            "clipped": 0,
+            "boundary": 0
+          }
+        ],
+        "elements": 3729481,
+        "clipped": 0,
+        "boundary": 0
+      },
+      "score_boundary_0_1_fraction": 0.7931728513542333,
+      "score_outside_0_1_fraction": 0.0
+    }
+  },
+  "hardware": {
+    "espdl-w8a8": {
+      "model_bytes": 3795312,
+      "firmware": {
+        "variant": "espdl-w8a8",
+        "runtime": "espdl",
+        "app_bytes": 5051248,
+        "app_sha256": "fba87cb658d05dbbd11010485f9335697c93cdedd128a3a4f0296846788ee438",
+        "build_exit": 0
+      },
+      "boots": [
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 41366,
+            "input_exponent": -4,
+            "output_exponent": -7,
+            "input_width": 1,
+            "output_width": 1
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 6144,
+            "output_bytes": 521,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8278516,
+              "psram_min": 8278516
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8232500,
+              "psram_min": 8232500
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1075
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "Sigmoid",
+              "latency": 105
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 3964
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 809
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 68311
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 2400
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 2001
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 918
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 3378
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 298
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 3894
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 630
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 14608
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 296
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 9399
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 1182
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 607
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 18596
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 18595
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 609
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 18601
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 602
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 18600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 599
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 18600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 3267
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 418
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 34230
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 34214
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 281406
+            }
+          ]
+        },
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 41366,
+            "input_exponent": -4,
+            "output_exponent": -7,
+            "input_width": 1,
+            "output_width": 1
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 6144,
+            "output_bytes": 521,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8278516,
+              "psram_min": 8278516
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8232500,
+              "psram_min": 8232500
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1075
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "Sigmoid",
+              "latency": 105
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 3964
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 809
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 68311
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 2400
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 2001
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 918
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 3379
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 298
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 3894
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 630
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 14607
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 296
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 9399
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 1182
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 607
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 18596
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 18595
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 609
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 18601
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 602
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 18600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 599
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 18600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 3267
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 418
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 34230
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 34214
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 281406
+            }
+          ]
+        },
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 41366,
+            "input_exponent": -4,
+            "output_exponent": -7,
+            "input_width": 1,
+            "output_width": 1
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 6144,
+            "output_bytes": 521,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8278516,
+              "psram_min": 8278516
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8232500,
+              "psram_min": 8232500
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1075
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "Sigmoid",
+              "latency": 105
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 3964
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 809
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 68311
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 2400
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 2001
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 918
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 3379
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 298
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 3894
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 629
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 14607
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 296
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 9399
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 1182
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 607
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 18596
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 18594
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 609
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 18601
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 602
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 18600
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 599
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 18599
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 3267
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 418
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 34230
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 34214
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 281403
+            }
+          ]
+        }
+      ],
+      "timed_inferences": 120,
+      "inference_us": {
+        "min": 280996,
+        "mean": 281155.7083333333,
+        "median": 281192.5,
+        "p95": 281201.15,
+        "max": 281206
+      },
+      "maximum_desktop_device_lsb": 0,
+      "energy": "not measured: no measurement equipment established",
+      "desktop_device_bit_exact": true,
+      "repeatable_across_resets": true,
+      "device_desktop_comparison": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "maximum_absolute_error": 0.0,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "top5_exact_set_agreement": 1.0
+      },
+      "device_fp32_comparison": {
+        "mae": 0.004244038766703865,
+        "rmse": 0.047538990299465164,
+        "maximum_absolute_error": 0.9786818623542786,
+        "top1_agreement": 0.125,
+        "top5_set_agreement": 0.15,
+        "top5_exact_set_agreement": 0.0
+      },
+      "static_sram_bytes": 87795,
+      "realtime_500ms_hop": true
+    },
+    "espdl-w8a16": {
+      "model_bytes": 3889808,
+      "firmware": {
+        "variant": "espdl-w8a16",
+        "runtime": "espdl",
+        "app_bytes": 5194896,
+        "app_sha256": "6316783f12c40b0879b2bffdd080b28593317d8d827fce2687990bb82c9431a5",
+        "build_exit": 0
+      },
+      "boots": [
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 46058,
+            "input_exponent": -12,
+            "output_exponent": -14,
+            "input_width": 2,
+            "output_width": 2
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 12288,
+            "output_bytes": 1042,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8081908,
+              "psram_min": 8081908
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 7990068,
+              "psram_min": 7990068
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1334
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "LUT",
+              "latency": 118
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 8775
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 1584
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 73046
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 4531
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 6923
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 3579
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 13122
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 2735
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 7120
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 1198
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 19730
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 566
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 11962
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 2914
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 1164
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 23553
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 23585
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 1164
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 23585
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 1162
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 23587
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 23591
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 9619
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 797
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 36587
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 34687
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 364650
+            }
+          ]
+        },
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 46058,
+            "input_exponent": -12,
+            "output_exponent": -14,
+            "input_width": 2,
+            "output_width": 2
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 12288,
+            "output_bytes": 1042,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8081908,
+              "psram_min": 8081908
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 7990068,
+              "psram_min": 7990068
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1334
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "LUT",
+              "latency": 118
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 8775
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 1584
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 73046
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 4531
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 6923
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 3579
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 13122
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 2735
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 7120
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 1198
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 19730
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 566
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 11962
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 2914
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 1164
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 23553
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 1167
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 23585
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 1164
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 23585
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 1162
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 23587
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 23591
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 9619
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 798
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 36587
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 34687
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 364652
+            }
+          ]
+        },
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 46058,
+            "input_exponent": -12,
+            "output_exponent": -14,
+            "input_width": 2,
+            "output_width": 2
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 12288,
+            "output_bytes": 1042,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8081908,
+              "psram_min": 8081908
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 7990068,
+              "psram_min": 7990068
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1334
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "LUT",
+              "latency": 118
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 8775
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 1584
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 73046
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 4531
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 6923
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 3579
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 13122
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 2735
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 7120
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 1198
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 19730
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 566
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 11962
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 2914
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 1164
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 23553
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 1167
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 23585
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 1164
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 23585
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 1162
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 23587
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 23591
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 9619
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 798
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 36587
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 34687
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 364652
+            }
+          ]
+        }
+      ],
+      "timed_inferences": 120,
+      "inference_us": {
+        "min": 364293,
+        "mean": 364398.60833333334,
+        "median": 364417.0,
+        "p95": 364444.8,
+        "max": 364464
+      },
+      "maximum_desktop_device_lsb": 1176,
+      "energy": "not measured: no measurement equipment established",
+      "desktop_device_bit_exact": false,
+      "repeatable_across_resets": true,
+      "device_desktop_comparison": {
+        "mae": 2.9316790502039348e-05,
+        "rmse": 0.0012163505641457509,
+        "maximum_absolute_error": 0.07177734375,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "top5_exact_set_agreement": 1.0
+      },
+      "device_fp32_comparison": {
+        "mae": 0.0007636259337144658,
+        "rmse": 0.00637999672585937,
+        "maximum_absolute_error": 0.16350847482681274,
+        "top1_agreement": 0.875,
+        "top5_set_agreement": 0.775,
+        "top5_exact_set_agreement": 0.125
+      },
+      "static_sram_bytes": 87795,
+      "realtime_500ms_hop": true
+    },
+    "espdl-w16a16": {
+      "model_bytes": 7563104,
+      "firmware": {
+        "variant": "espdl-w16a16",
+        "runtime": "espdl",
+        "app_bytes": 8868192,
+        "app_sha256": "794824d9280d113a7c7e01a8d7e5516a3efaa30ec10b16619e7f2e4467935ce1",
+        "build_exit": 0
+      },
+      "boots": [
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 47360,
+            "input_exponent": -12,
+            "output_exponent": -14,
+            "input_width": 2,
+            "output_width": 2
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 12288,
+            "output_bytes": 1042,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8081908,
+              "psram_min": 8081908
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 7990068,
+              "psram_min": 7990068
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1330
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "LUT",
+              "latency": 115
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 5754
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 1587
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 136898
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 4483
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 8466
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 3530
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 31450
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 2604
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 15088
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 1199
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 29496
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 568
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 18922
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 2907
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 1165
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 37543
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 37492
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 37492
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 1170
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 37491
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 1164
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 37543
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 10524
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 803
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 68585
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 68126
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 605827
+            }
+          ]
+        },
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 47360,
+            "input_exponent": -12,
+            "output_exponent": -14,
+            "input_width": 2,
+            "output_width": 2
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 12288,
+            "output_bytes": 1042,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8081908,
+              "psram_min": 8081908
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 7990068,
+              "psram_min": 7990068
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1330
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "LUT",
+              "latency": 115
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 5752
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 1587
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 136898
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 4484
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 8467
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 3530
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 31452
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 2605
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 15085
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 1199
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 29496
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 568
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 18923
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 2910
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 37544
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 1165
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 37489
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 1165
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 37491
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 1172
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 37489
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 1165
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 37544
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 10524
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 803
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 68579
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 68126
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 605823
+            }
+          ]
+        },
+        {
+          "allocated": {
+            "event": "allocated",
+            "init_us": 47360,
+            "input_exponent": -12,
+            "output_exponent": -14,
+            "input_width": 2,
+            "output_width": 2
+          },
+          "buffers": {
+            "event": "buffers",
+            "input_bytes": 12288,
+            "output_bytes": 1042,
+            "input_external": false,
+            "output_external": false
+          },
+          "memory": [
+            {
+              "event": "memory",
+              "stage": "baseline",
+              "internal_free": 360595,
+              "internal_largest": 262144,
+              "internal_min": 328564,
+              "psram_free": 8386308,
+              "psram_min": 8386308
+            },
+            {
+              "event": "memory",
+              "stage": "initialized",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 8081908,
+              "psram_min": 8081908
+            },
+            {
+              "event": "memory",
+              "stage": "complete",
+              "internal_free": 211951,
+              "internal_largest": 124928,
+              "internal_min": 167064,
+              "psram_free": 7990068,
+              "psram_min": 7990068
+            }
+          ],
+          "profile": [
+            {
+              "event": "profile",
+              "name": "/ReduceMean",
+              "type": "ReduceMean",
+              "latency": 1330
+            },
+            {
+              "event": "profile",
+              "name": "/Sigmoid",
+              "type": "LUT",
+              "latency": 116
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.1/Conv",
+              "type": "Conv",
+              "latency": 5754
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.101/Conv",
+              "type": "Conv",
+              "latency": 1587
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.105/Conv",
+              "type": "Conv",
+              "latency": 136899
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.13/Conv",
+              "type": "Conv",
+              "latency": 4483
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.17/Conv",
+              "type": "Conv",
+              "latency": 8466
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.21/Conv",
+              "type": "Conv",
+              "latency": 3530
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.25/Conv",
+              "type": "Conv",
+              "latency": 31451
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.29/Conv",
+              "type": "Conv",
+              "latency": 2605
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.33/Conv",
+              "type": "Conv",
+              "latency": 15088
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.37/Conv",
+              "type": "Conv",
+              "latency": 1199
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.41/Conv",
+              "type": "Conv",
+              "latency": 29496
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.45/Conv",
+              "type": "Conv",
+              "latency": 567
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.49/Conv",
+              "type": "Conv",
+              "latency": 18922
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.5/Conv",
+              "type": "Conv",
+              "latency": 2907
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.53/Conv",
+              "type": "Conv",
+              "latency": 1165
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.57/Conv",
+              "type": "Conv",
+              "latency": 37543
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.61/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.65/Conv",
+              "type": "Conv",
+              "latency": 37491
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.69/Conv",
+              "type": "Conv",
+              "latency": 1166
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.73/Conv",
+              "type": "Conv",
+              "latency": 37492
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.77/Conv",
+              "type": "Conv",
+              "latency": 1170
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.81/Conv",
+              "type": "Conv",
+              "latency": 37491
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.85/Conv",
+              "type": "Conv",
+              "latency": 1165
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.89/Conv",
+              "type": "Conv",
+              "latency": 37543
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.9/Conv",
+              "type": "Conv",
+              "latency": 10524
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.93/Conv",
+              "type": "Conv",
+              "latency": 802
+            },
+            {
+              "event": "profile",
+              "name": "/backbone/backbone.97/Conv",
+              "type": "Conv",
+              "latency": 68585
+            },
+            {
+              "event": "profile",
+              "name": "/fc/Gemm",
+              "type": "Gemm",
+              "latency": 68126
+            },
+            {
+              "event": "profile",
+              "name": "total",
+              "type": "",
+              "latency": 605829
+            }
+          ]
+        }
+      ],
+      "timed_inferences": 120,
+      "inference_us": {
+        "min": 605328,
+        "mean": 605514.0416666666,
+        "median": 605540.0,
+        "p95": 605594.0,
+        "max": 605598
+      },
+      "maximum_desktop_device_lsb": 185,
+      "energy": "not measured: no measurement equipment established",
+      "desktop_device_bit_exact": false,
+      "repeatable_across_resets": true,
+      "device_desktop_comparison": {
+        "mae": 9.254850947696736e-06,
+        "rmse": 0.00026782737254793575,
+        "maximum_absolute_error": 0.01129150390625,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "top5_exact_set_agreement": 1.0
+      },
+      "device_fp32_comparison": {
+        "mae": 0.000515438666477259,
+        "rmse": 0.005252497827778559,
+        "maximum_absolute_error": 0.1274135708808899,
+        "top1_agreement": 0.875,
+        "top5_set_agreement": 0.925,
+        "top5_exact_set_agreement": 0.625
+      },
+      "static_sram_bytes": 87795,
+      "realtime_500ms_hop": false
+    }
+  }
+}

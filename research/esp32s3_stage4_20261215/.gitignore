@@ -1,0 +1,11 @@
+/prepared/
+/attempts/
+/runs/*/build/
+*.bin
+*.elf
+*.map
+*.raw
+__pycache__/
+/runs/*/sdkconfig.old
+!/*.log
+!/runs/*/*.log

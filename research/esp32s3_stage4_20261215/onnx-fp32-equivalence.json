@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "samples": 336,
+  "max_absolute_error": 2.562999725341797e-06,
+  "rmse": 4.3709796671009826e-08,
+  "onnx_sha256": "8d3a6e104f5244b02b2d25f730319ee52662fd9f7612e4d427d2764095277596",
+  "operators": {
+    "Conv": 27,
+    "Relu": 27,
+    "ReduceMean": 1,
+    "Gemm": 1,
+    "Sigmoid": 1
+  },
+  "input_shape": [
+    1,
+    1,
+    96,
+    64
+  ],
+  "output_shape": [
+    1,
+    521
+  ],
+  "outputs": [
+    "scores"
+  ]
+}

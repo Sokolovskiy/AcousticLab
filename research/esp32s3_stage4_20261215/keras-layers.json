@@ -1,0 +1,964 @@
+[
+  {
+    "name": "layer1/conv",
+    "type": "Conv2D",
+    "keys": [
+      "w2_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        1,
+        32
+      ]
+    ]
+  },
+  {
+    "name": "layer1/conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w3_0",
+      "w3_1",
+      "w3_2"
+    ],
+    "shapes": [
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ]
+    ]
+  },
+  {
+    "name": "layer2/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w5_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        32,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer2/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w6_0",
+      "w6_1",
+      "w6_2"
+    ],
+    "shapes": [
+      [
+        32
+      ],
+      [
+        32
+      ],
+      [
+        32
+      ]
+    ]
+  },
+  {
+    "name": "layer2/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w8_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        32,
+        64
+      ]
+    ]
+  },
+  {
+    "name": "layer2/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w9_0",
+      "w9_1",
+      "w9_2"
+    ],
+    "shapes": [
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ]
+    ]
+  },
+  {
+    "name": "layer3/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w11_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        64,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer3/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w12_0",
+      "w12_1",
+      "w12_2"
+    ],
+    "shapes": [
+      [
+        64
+      ],
+      [
+        64
+      ],
+      [
+        64
+      ]
+    ]
+  },
+  {
+    "name": "layer3/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w14_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        64,
+        128
+      ]
+    ]
+  },
+  {
+    "name": "layer3/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w15_0",
+      "w15_1",
+      "w15_2"
+    ],
+    "shapes": [
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ]
+    ]
+  },
+  {
+    "name": "layer4/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w17_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        128,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer4/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w18_0",
+      "w18_1",
+      "w18_2"
+    ],
+    "shapes": [
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ]
+    ]
+  },
+  {
+    "name": "layer4/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w20_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        128,
+        128
+      ]
+    ]
+  },
+  {
+    "name": "layer4/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w21_0",
+      "w21_1",
+      "w21_2"
+    ],
+    "shapes": [
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ]
+    ]
+  },
+  {
+    "name": "layer5/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w23_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        128,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer5/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w24_0",
+      "w24_1",
+      "w24_2"
+    ],
+    "shapes": [
+      [
+        128
+      ],
+      [
+        128
+      ],
+      [
+        128
+      ]
+    ]
+  },
+  {
+    "name": "layer5/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w26_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        128,
+        256
+      ]
+    ]
+  },
+  {
+    "name": "layer5/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w27_0",
+      "w27_1",
+      "w27_2"
+    ],
+    "shapes": [
+      [
+        256
+      ],
+      [
+        256
+      ],
+      [
+        256
+      ]
+    ]
+  },
+  {
+    "name": "layer6/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w29_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        256,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer6/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w30_0",
+      "w30_1",
+      "w30_2"
+    ],
+    "shapes": [
+      [
+        256
+      ],
+      [
+        256
+      ],
+      [
+        256
+      ]
+    ]
+  },
+  {
+    "name": "layer6/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w32_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        256,
+        256
+      ]
+    ]
+  },
+  {
+    "name": "layer6/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w33_0",
+      "w33_1",
+      "w33_2"
+    ],
+    "shapes": [
+      [
+        256
+      ],
+      [
+        256
+      ],
+      [
+        256
+      ]
+    ]
+  },
+  {
+    "name": "layer7/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w35_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        256,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer7/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w36_0",
+      "w36_1",
+      "w36_2"
+    ],
+    "shapes": [
+      [
+        256
+      ],
+      [
+        256
+      ],
+      [
+        256
+      ]
+    ]
+  },
+  {
+    "name": "layer7/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w38_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        256,
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer7/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w39_0",
+      "w39_1",
+      "w39_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer8/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w41_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        512,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer8/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w42_0",
+      "w42_1",
+      "w42_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer8/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w44_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        512,
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer8/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w45_0",
+      "w45_1",
+      "w45_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer9/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w47_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        512,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer9/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w48_0",
+      "w48_1",
+      "w48_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer9/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w50_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        512,
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer9/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w51_0",
+      "w51_1",
+      "w51_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer10/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w53_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        512,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer10/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w54_0",
+      "w54_1",
+      "w54_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer10/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w56_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        512,
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer10/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w57_0",
+      "w57_1",
+      "w57_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer11/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w59_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        512,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer11/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w60_0",
+      "w60_1",
+      "w60_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer11/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w62_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        512,
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer11/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w63_0",
+      "w63_1",
+      "w63_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer12/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w65_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        512,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer12/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w66_0",
+      "w66_1",
+      "w66_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer12/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w68_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        512,
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer12/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w69_0",
+      "w69_1",
+      "w69_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer13/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w71_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        512,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer13/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w72_0",
+      "w72_1",
+      "w72_2"
+    ],
+    "shapes": [
+      [
+        512
+      ],
+      [
+        512
+      ],
+      [
+        512
+      ]
+    ]
+  },
+  {
+    "name": "layer13/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w74_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        512,
+        1024
+      ]
+    ]
+  },
+  {
+    "name": "layer13/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w75_0",
+      "w75_1",
+      "w75_2"
+    ],
+    "shapes": [
+      [
+        1024
+      ],
+      [
+        1024
+      ],
+      [
+        1024
+      ]
+    ]
+  },
+  {
+    "name": "layer14/depthwise_conv",
+    "type": "DepthwiseConv2D",
+    "keys": [
+      "w77_0"
+    ],
+    "shapes": [
+      [
+        3,
+        3,
+        1024,
+        1
+      ]
+    ]
+  },
+  {
+    "name": "layer14/depthwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w78_0",
+      "w78_1",
+      "w78_2"
+    ],
+    "shapes": [
+      [
+        1024
+      ],
+      [
+        1024
+      ],
+      [
+        1024
+      ]
+    ]
+  },
+  {
+    "name": "layer14/pointwise_conv",
+    "type": "Conv2D",
+    "keys": [
+      "w80_0"
+    ],
+    "shapes": [
+      [
+        1,
+        1,
+        1024,
+        1024
+      ]
+    ]
+  },
+  {
+    "name": "layer14/pointwise_conv/bn",
+    "type": "BatchNormalization",
+    "keys": [
+      "w81_0",
+      "w81_1",
+      "w81_2"
+    ],
+    "shapes": [
+      [
+        1024
+      ],
+      [
+        1024
+      ],
+      [
+        1024
+      ]
+    ]
+  },
+  {
+    "name": "dense_1",
+    "type": "Dense",
+    "keys": [
+      "w84_0",
+      "w84_1"
+    ],
+    "shapes": [
+      [
+        1024,
+        521
+      ],
+      [
+        521
+      ]
+    ]
+  }
+]

@@ -1,0 +1,455 @@
+{
+  "parameters": [
+    {
+      "operation": "/backbone/backbone.1/Conv",
+      "tensor": "onnx::Conv_874",
+      "bits": 8,
+      "elements": 288,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.1/Conv",
+      "tensor": "onnx::Conv_875",
+      "bits": 20,
+      "elements": 32,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.5/Conv",
+      "tensor": "onnx::Conv_877",
+      "bits": 8,
+      "elements": 288,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.5/Conv",
+      "tensor": "onnx::Conv_878",
+      "bits": 20,
+      "elements": 32,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.9/Conv",
+      "tensor": "onnx::Conv_880",
+      "bits": 8,
+      "elements": 2048,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.9/Conv",
+      "tensor": "onnx::Conv_881",
+      "bits": 20,
+      "elements": 64,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.13/Conv",
+      "tensor": "onnx::Conv_883",
+      "bits": 8,
+      "elements": 576,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.13/Conv",
+      "tensor": "onnx::Conv_884",
+      "bits": 20,
+      "elements": 64,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.17/Conv",
+      "tensor": "onnx::Conv_886",
+      "bits": 8,
+      "elements": 8192,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.17/Conv",
+      "tensor": "onnx::Conv_887",
+      "bits": 20,
+      "elements": 128,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.21/Conv",
+      "tensor": "onnx::Conv_889",
+      "bits": 8,
+      "elements": 1152,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.21/Conv",
+      "tensor": "onnx::Conv_890",
+      "bits": 20,
+      "elements": 128,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.25/Conv",
+      "tensor": "onnx::Conv_892",
+      "bits": 8,
+      "elements": 16384,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.25/Conv",
+      "tensor": "onnx::Conv_893",
+      "bits": 20,
+      "elements": 128,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.29/Conv",
+      "tensor": "onnx::Conv_895",
+      "bits": 8,
+      "elements": 1152,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.29/Conv",
+      "tensor": "onnx::Conv_896",
+      "bits": 20,
+      "elements": 128,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.33/Conv",
+      "tensor": "onnx::Conv_898",
+      "bits": 8,
+      "elements": 32768,
+      "clipped": 4,
+      "boundary": 4
+    },
+    {
+      "operation": "/backbone/backbone.33/Conv",
+      "tensor": "onnx::Conv_899",
+      "bits": 20,
+      "elements": 256,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.37/Conv",
+      "tensor": "onnx::Conv_901",
+      "bits": 8,
+      "elements": 2304,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.37/Conv",
+      "tensor": "onnx::Conv_902",
+      "bits": 20,
+      "elements": 256,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.41/Conv",
+      "tensor": "onnx::Conv_904",
+      "bits": 8,
+      "elements": 65536,
+      "clipped": 2,
+      "boundary": 2
+    },
+    {
+      "operation": "/backbone/backbone.41/Conv",
+      "tensor": "onnx::Conv_905",
+      "bits": 20,
+      "elements": 256,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.45/Conv",
+      "tensor": "onnx::Conv_907",
+      "bits": 8,
+      "elements": 2304,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.45/Conv",
+      "tensor": "onnx::Conv_908",
+      "bits": 20,
+      "elements": 256,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.49/Conv",
+      "tensor": "onnx::Conv_910",
+      "bits": 8,
+      "elements": 131072,
+      "clipped": 1,
+      "boundary": 1
+    },
+    {
+      "operation": "/backbone/backbone.49/Conv",
+      "tensor": "onnx::Conv_911",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.53/Conv",
+      "tensor": "onnx::Conv_913",
+      "bits": 8,
+      "elements": 4608,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.53/Conv",
+      "tensor": "onnx::Conv_914",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.57/Conv",
+      "tensor": "onnx::Conv_916",
+      "bits": 8,
+      "elements": 262144,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.57/Conv",
+      "tensor": "onnx::Conv_917",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.61/Conv",
+      "tensor": "onnx::Conv_919",
+      "bits": 8,
+      "elements": 4608,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.61/Conv",
+      "tensor": "onnx::Conv_920",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.65/Conv",
+      "tensor": "onnx::Conv_922",
+      "bits": 8,
+      "elements": 262144,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.65/Conv",
+      "tensor": "onnx::Conv_923",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.69/Conv",
+      "tensor": "onnx::Conv_925",
+      "bits": 8,
+      "elements": 4608,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.69/Conv",
+      "tensor": "onnx::Conv_926",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.73/Conv",
+      "tensor": "onnx::Conv_928",
+      "bits": 8,
+      "elements": 262144,
+      "clipped": 1,
+      "boundary": 1
+    },
+    {
+      "operation": "/backbone/backbone.73/Conv",
+      "tensor": "onnx::Conv_929",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.77/Conv",
+      "tensor": "onnx::Conv_931",
+      "bits": 8,
+      "elements": 4608,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.77/Conv",
+      "tensor": "onnx::Conv_932",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.81/Conv",
+      "tensor": "onnx::Conv_934",
+      "bits": 8,
+      "elements": 262144,
+      "clipped": 5,
+      "boundary": 6
+    },
+    {
+      "operation": "/backbone/backbone.81/Conv",
+      "tensor": "onnx::Conv_935",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.85/Conv",
+      "tensor": "onnx::Conv_937",
+      "bits": 8,
+      "elements": 4608,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.85/Conv",
+      "tensor": "onnx::Conv_938",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.89/Conv",
+      "tensor": "onnx::Conv_940",
+      "bits": 8,
+      "elements": 262144,
+      "clipped": 1,
+      "boundary": 1
+    },
+    {
+      "operation": "/backbone/backbone.89/Conv",
+      "tensor": "onnx::Conv_941",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.93/Conv",
+      "tensor": "onnx::Conv_943",
+      "bits": 8,
+      "elements": 4608,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.93/Conv",
+      "tensor": "onnx::Conv_944",
+      "bits": 20,
+      "elements": 512,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.97/Conv",
+      "tensor": "onnx::Conv_946",
+      "bits": 8,
+      "elements": 524288,
+      "clipped": 15,
+      "boundary": 16
+    },
+    {
+      "operation": "/backbone/backbone.97/Conv",
+      "tensor": "onnx::Conv_947",
+      "bits": 20,
+      "elements": 1024,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.101/Conv",
+      "tensor": "onnx::Conv_949",
+      "bits": 8,
+      "elements": 9216,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.101/Conv",
+      "tensor": "onnx::Conv_950",
+      "bits": 20,
+      "elements": 1024,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/backbone/backbone.105/Conv",
+      "tensor": "onnx::Conv_952",
+      "bits": 8,
+      "elements": 1048576,
+      "clipped": 77,
+      "boundary": 79
+    },
+    {
+      "operation": "/backbone/backbone.105/Conv",
+      "tensor": "onnx::Conv_953",
+      "bits": 20,
+      "elements": 1024,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/fc/Gemm",
+      "tensor": "fc.weight",
+      "bits": 8,
+      "elements": 533504,
+      "clipped": 0,
+      "boundary": 0
+    },
+    {
+      "operation": "/fc/Gemm",
+      "tensor": "fc.bias",
+      "bits": 20,
+      "elements": 521,
+      "clipped": 0,
+      "boundary": 0
+    }
+  ],
+  "elements": 3729481,
+  "clipped": 106,
+  "boundary": 110
+}

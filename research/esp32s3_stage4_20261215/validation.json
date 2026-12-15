@@ -1,0 +1,26 @@
+{
+  "repository_tests": {
+    "passed": 146,
+    "warnings": 66,
+    "exit_code": 0,
+    "log": "repository-tests.txt"
+  },
+  "collector_tests": {
+    "passed": 7,
+    "exit_code": 0,
+    "log": "collector-tests-final.txt"
+  },
+  "fp32_equivalence_passed": true,
+  "serialized_graph_audit_passed": true,
+  "elf_payload_checks_passed": true,
+  "all_9_captures_complete": true,
+  "timed_inference_count": 360,
+  "numerical_qualification": {
+    "w8a8": "bit-exact desktop/device; severe degradation to FP32",
+    "w8a16": "not bit-exact: max 1176 LSB",
+    "w16a16": "not bit-exact: max 185 LSB"
+  },
+  "final_holdout_used": false,
+  "production_changes": false,
+  "push_performed": false
+}

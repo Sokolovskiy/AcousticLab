@@ -1,0 +1,9 @@
+{
+  "samples": 336,
+  "max_absolute_error": 2.1457672119140625e-06,
+  "rmse": 3.345827437328808e-08,
+  "atol": 2e-05,
+  "rtol": 0.0002,
+  "passed": true,
+  "keras_to_torch": "All 27 Conv, 27 BatchNorm, 27 ReLU, global mean, Dense 1024x521, Sigmoid; TensorFlow SAME padding retained"
+}

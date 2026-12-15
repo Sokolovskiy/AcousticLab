@@ -1,0 +1,70 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xde4
+load:0x403cb700,len:0x2f58
+entry 0x403c8904
+I (24) boot: ESP-IDF v6.1 2nd stage bootloader
+I (25) boot: compile time Dec 15 2026 11:09:31
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (27) boot: efuse block revision: v1.4
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 16MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00ff0000
+I (76) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=3c100020 size=767b94h (7764884) map
+I (1502) esp_image: segment 1: paddr=00777bbc vaddr=3fc92500 size=0323ch ( 12860) load
+I (1505) esp_image: segment 2: paddr=0077ae00 vaddr=40374000 size=05218h ( 21016) load
+I (1511) esp_image: segment 3: paddr=00780020 vaddr=42000020 size=fbe28h (1031720) map
+I (1702) esp_image: segment 4: paddr=0087be50 vaddr=40379218 size=092c0h ( 37568) load
+I (1711) esp_image: segment 5: paddr=00885118 vaddr=50000000 size=00024h (    36) load
+I (1718) boot: Loaded app from partition at offset 0x10000
+I (1718) boot: Disabling RNG early entropy source...
+BENCH {"event":"start","name":"espdl-w16a16","model_sha256":"09590e8f024d69cf13ef76e779f1e91a3902f916b89664b17e32ed19cd9f7075","inputs_sha256":"771250189cd29910ea05ecf73a59ff74733cda37d5c45805a8de944b74903737","flash_bytes":16777216,"psram_bytes":8388608,"cpu_mhz":240}
+BENCH {"event":"memory","stage":"baseline","internal_free":360595,"internal_largest":262144,"internal_min":328564,"psram_free":8386308,"psram_min":8386308}
+BENCH {"event":"allocated","init_us":47360,"input_exponent":-12,"output_exponent":-14,"input_width":2,"output_width":2}
+BENCH {"event":"buffers","input_bytes":12288,"output_bytes":1042,"input_external":false,"output_external":false}
+BENCH {"event":"memory","stage":"initialized","internal_free":211951,"internal_largest":124928,"internal_min":167064,"psram_free":8081908,"psram_min":8081908}
+BENCH {"event":"memory","stage":"complete","internal_free":211951,"internal_largest":124928,"internal_min":167064,"psram_free":7990068,"psram_min":7990068}
+BENCH {"event":"profile","name":"/ReduceMean","type":"ReduceMean","latency":1330}
+BENCH {"event":"profile","name":"/Sigmoid","type":"LUT","latency":115}
+BENCH {"event":"profile","name":"/backbone/backbone.1/Conv","type":"Conv","latency":5752}
+BENCH {"event":"profile","name":"/backbone/backbone.101/Conv","type":"Conv","latency":1587}
+BENCH {"event":"profile","name":"/backbone/backbone.105/Conv","type":"Conv","latency":136898}
+BENCH {"event":"profile","name":"/backbone/backbone.13/Conv","type":"Conv","latency":4484}
+BENCH {"event":"profile","name":"/backbone/backbone.17/Conv","type":"Conv","latency":8467}
+BENCH {"event":"profile","name":"/backbone/backbone.21/Conv","type":"Conv","latency":3530}
+BENCH {"event":"profile","name":"/backbone/backbone.25/Conv","type":"Conv","latency":31452}
+BENCH {"event":"profile","name":"/backbone/backbone.29/Conv","type":"Conv","latency":2605}
+BENCH {"event":"profile","name":"/backbone/backbone.33/Conv","type":"Conv","latency":15085}
+BENCH {"event":"profile","name":"/backbone/backbone.37/Conv","type":"Conv","latency":1199}
+BENCH {"event":"profile","name":"/backbone/backbone.41/Conv","type":"Conv","latency":29496}
+BENCH {"event":"profile","name":"/backbone/backbone.45/Conv","type":"Conv","latency":568}
+BENCH {"event":"profile","name":"/backbone/backbone.49/Conv","type":"Conv","latency":18923}
+BENCH {"event":"profile","name":"/backbone/backbone.5/Conv","type":"Conv","latency":2910}
+BENCH {"event":"profile","name":"/backbone/backbone.53/Conv","type":"Conv","latency":1166}
+BENCH {"event":"profile","name":"/backbone/backbone.57/Conv","type":"Conv","latency":37544}
+BENCH {"event":"profile","name":"/backbone/backbone.61/Conv","type":"Conv","latency":1165}
+BENCH {"event":"profile","name":"/backbone/backbone.65/Conv","type":"Conv","latency":37489}
+BENCH {"event":"profile","name":"/backbone/backbone.69/Conv","type":"Conv","latency":1165}
+BENCH {"event":"profile","name":"/backbone/backbone.73/Conv","type":"Conv","latency":37491}
+BENCH {"event":"profile","name":"/backbone/backbone.77/Conv","type":"Conv","latency":1172}
+BENCH {"event":"profile","name":"/backbone/backbone.81/Conv","type":"Conv","latency":37489}
+BENCH {"event":"profile","name":"/backbone/backbone.85/Conv","type":"Conv","latency":1165}
+BENCH {"event":"profile","name":"/backbone/backbone.89/Conv","type":"Conv","latency":37544}
+BENCH {"event":"profile","name":"/backbone/backbone.9/Conv","type":"Conv","latency":10524}
+BENCH {"event":"profile","name":"/backbone/backbone.93/Conv","type":"Conv","latency":803}
+BENCH {"event":"profile","name":"/backbone/backbone.97/Conv","type":"Conv","latency":68579}
+BENCH {"event":"profile","name":"/fc/Gemm","type":"Gemm","latency":68126}
+BENCH {"event":"profile","name":"total","type":"","latency":605823}
+BENCH {"event":"complete","samples":8,"iterations":5}

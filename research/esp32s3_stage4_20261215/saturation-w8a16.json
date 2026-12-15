@@ -1,0 +1,235 @@
+{
+  "input_clipped_fraction": 0.0,
+  "input_boundary_fraction": 0.0,
+  "layer_output_boundary": {
+    "/backbone/backbone.1/Conv_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.3/Relu_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.5/Conv_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.7/Relu_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.9/Conv_output_0": {
+      "elements": 14155776,
+      "boundary": 0
+    },
+    "/backbone/backbone.11/Relu_output_0": {
+      "elements": 14155776,
+      "boundary": 0
+    },
+    "/backbone/backbone.13/Conv_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.15/Relu_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.17/Conv_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.19/Relu_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.21/Conv_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.23/Relu_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.25/Conv_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.27/Relu_output_0": {
+      "elements": 7077888,
+      "boundary": 0
+    },
+    "/backbone/backbone.29/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.31/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.33/Conv_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.35/Relu_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.37/Conv_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.39/Relu_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.41/Conv_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.43/Relu_output_0": {
+      "elements": 3538944,
+      "boundary": 0
+    },
+    "/backbone/backbone.45/Conv_output_0": {
+      "elements": 884736,
+      "boundary": 0
+    },
+    "/backbone/backbone.47/Relu_output_0": {
+      "elements": 884736,
+      "boundary": 0
+    },
+    "/backbone/backbone.49/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.51/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.53/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.55/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.57/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.59/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.61/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.63/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.65/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.67/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.69/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.71/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.73/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.75/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.77/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.79/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.81/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.83/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.85/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.87/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.89/Conv_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.91/Relu_output_0": {
+      "elements": 1769472,
+      "boundary": 0
+    },
+    "/backbone/backbone.93/Conv_output_0": {
+      "elements": 442368,
+      "boundary": 0
+    },
+    "/backbone/backbone.95/Relu_output_0": {
+      "elements": 442368,
+      "boundary": 0
+    },
+    "/backbone/backbone.97/Conv_output_0": {
+      "elements": 884736,
+      "boundary": 0
+    },
+    "/backbone/backbone.99/Relu_output_0": {
+      "elements": 884736,
+      "boundary": 0
+    },
+    "/backbone/backbone.101/Conv_output_0": {
+      "elements": 884736,
+      "boundary": 4
+    },
+    "/backbone/backbone.103/Relu_output_0": {
+      "elements": 884736,
+      "boundary": 2
+    },
+    "/backbone/backbone.105/Conv_output_0": {
+      "elements": 884736,
+      "boundary": 940
+    },
+    "/backbone/backbone.107/Relu_output_0": {
+      "elements": 884736,
+      "boundary": 0
+    },
+    "/ReduceMean_output_0": {
+      "elements": 147456,
+      "boundary": 0
+    },
+    "/fc/Gemm_output_0": {
+      "elements": 75024,
+      "boundary": 0
+    },
+    "scores": {
+      "elements": 75024,
+      "boundary": 0
+    }
+  },
+  "intermediate_prequant_clipping": "not measured; boundary counts are not clipping estimates"
+}

@@ -1,0 +1,54 @@
+{
+  "initial_head": "b54711cdc373bf93c7ad272af0709563fb411633",
+  "initial_branch": "main",
+  "initial_tree_clean": true,
+  "stage3_final_commit_verified": true,
+  "python": "3.11.9",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.32.0",
+    "esp-ppq": "1.3.16"
+  },
+  "sources": {
+    "esp-dl": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl",
+      "head": "e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a",
+      "status": "",
+      "untracked_status": "",
+      "untracked_files": {}
+    },
+    "esp-ppq": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-ppq",
+      "head": "8af54796548b9b43c0b55420499ad9a300b1bc8c",
+      "status": "",
+      "untracked_status": "",
+      "untracked_files": {}
+    },
+    "esp-idf": {
+      "path": "C:\\esp\\v6.1\\esp-idf",
+      "head": "fff9895c82d744c7237be8847347bdd1b07c6643",
+      "status": "",
+      "untracked_status": "?? tools/requirements/requirements.merged.txt",
+      "untracked_files": {
+        "tools/requirements/requirements.merged.txt": "b20a72a6c392c557e8fdbb7478fb05cb1f4ca335f5ab88ae9c2248fc860490e2"
+      }
+    }
+  },
+  "frontend": "Canonical TensorFlow YAMNet log-mel on PC; model input NHWC 1x96x64x1 on MCU",
+  "runtime": {
+    "param_copy": false,
+    "internal_budget_bytes": 131072,
+    "cores": 1,
+    "cpu_mhz": 240,
+    "flash_mhz": 80,
+    "psram_mhz": 80
+  },
+  "official_references": [
+    "https://github.com/tensorflow/models/tree/master/research/audioset/yamnet",
+    "https://storage.googleapis.com/audioset/yamnet.h5",
+    "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/operator_support_state.md",
+    "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html"
+  ]
+}

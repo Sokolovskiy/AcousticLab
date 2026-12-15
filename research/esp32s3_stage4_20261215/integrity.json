@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "espdl-w8a8": {
+      "elf_payloads_verified": true,
+      "per_layer_quantization_verified": true,
+      "complete_521_outputs": true,
+      "no_fp32_graph": true,
+      "desktop_device_bit_exact": true
+    },
+    "espdl-w8a16": {
+      "elf_payloads_verified": true,
+      "per_layer_quantization_verified": true,
+      "complete_521_outputs": true,
+      "no_fp32_graph": true,
+      "desktop_device_bit_exact": false
+    },
+    "espdl-w16a16": {
+      "elf_payloads_verified": true,
+      "per_layer_quantization_verified": true,
+      "complete_521_outputs": true,
+      "no_fp32_graph": true,
+      "desktop_device_bit_exact": false
+    }
+  },
+  "split_groups_disjoint": true,
+  "split_file_hashes_disjoint": true
+}

@@ -1,0 +1,457 @@
+[
+  {
+    "path": "audit-binary-final.log",
+    "original": "audit-binary-final.log.raw",
+    "original_sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "normalized_sha256": "52858950633db4a744fedeead536c699757fa1c020db518de0d2214e8d6fd056",
+    "bench_events_equal": true
+  },
+  {
+    "path": "audit-binary.log",
+    "original": "audit-binary.log.raw",
+    "original_sha256": "d5d1360dcd06ef0a39f748b1576c519d62e2006032e3b74761c8e4af6de26291",
+    "normalized_sha256": "f2bf044d0023c9db86ef6089a1ba3fc891b77bf890efc6dd3468a2e455a3caa4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "backup.log",
+    "original": "backup.log.raw",
+    "original_sha256": "3b29e0e0ace3ff422e51ed3650ddca257cf27a5419ca47f3047d10229865eeb9",
+    "normalized_sha256": "1a57d67d4265b90da21ed4d5b995ebb910e077258ea9e793cdc4f2cf1da00cbb",
+    "bench_events_equal": true
+  },
+  {
+    "path": "board-identification.log",
+    "original": "board-identification.log.raw",
+    "original_sha256": "1f12a268eb296449c97ac41a83fe9e17783e56e2a2bea5bb992198abd1e8c951",
+    "normalized_sha256": "2fe3395cfcf26cbf76bb097a2e41412ecf9a5fce3f3826fdafc0413264926a16",
+    "bench_events_equal": true
+  },
+  {
+    "path": "collector-tests-final.txt",
+    "original": "collector-tests-final.txt.raw",
+    "original_sha256": "877c783e4dd8e99b445ab9658b5e5dcfe05ff454b33a7f50227cab978ca8898d",
+    "normalized_sha256": "4593e327d55743d5ce5d0964041ce5a279b30c01d6c04b7e1e7f75b90bc9ec03",
+    "bench_events_equal": true
+  },
+  {
+    "path": "collector-tests.txt",
+    "original": "collector-tests.txt.raw",
+    "original_sha256": "b62f3f5a6c7eaf576fb07e17122668e0c13d522fff783664b4260f17340a457c",
+    "normalized_sha256": "8c51e70a16b346746077429d611c914d77ccfbf67988fc18fd2b625c87a361bd",
+    "bench_events_equal": true
+  },
+  {
+    "path": "desktop-pip-lock.txt",
+    "original": "desktop-pip-lock.txt.raw",
+    "original_sha256": "3b09e23228ef89ae6c730a68ec1fb0e8f70641148524fd4843e2534f80adc4a5",
+    "normalized_sha256": "79b364700a4389047ccb672abf0bd4905d9dad7572b183fa4db3c75cf6fcdca3",
+    "bench_events_equal": true
+  },
+  {
+    "path": "esp-ppq-pip-lock.txt",
+    "original": "esp-ppq-pip-lock.txt.raw",
+    "original_sha256": "ee1504b2f7b501f81411597aa0fa0740d203e5a072d18f15c4f03fdcf2bc8a50",
+    "normalized_sha256": "76c893bcb5d2b2e0477608a20cb0d35f3fc5e0ca8130b9e3104cd350e9f59713",
+    "bench_events_equal": true
+  },
+  {
+    "path": "export-final-w8a8.log",
+    "original": "export-final-w8a8.log.raw",
+    "original_sha256": "189dec42f013746a884b9b7639c873432f411ac446f7e257f1cad935aea288e1",
+    "normalized_sha256": "d1fbfaf2ba15d5ac02d279c3d74c73eaf37a186ea84847491ff3f5b8e9269cf3",
+    "bench_events_equal": true
+  },
+  {
+    "path": "export-w16a16.log",
+    "original": "export-w16a16.log.raw",
+    "original_sha256": "68aa1f67a5a690e61f0d42a36145ab6d9716884606f526c67fe80436f1bbecff",
+    "normalized_sha256": "6c0a39d4e1624fa5089260b7a453a2ed1d7d93b8d25f79f9a7539078b71220a4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "export-w8a16.log",
+    "original": "export-w8a16.log.raw",
+    "original_sha256": "4292009798e01945ebd046438ccff0fae1bcdd6e95abd67ddaf34076e7143959",
+    "normalized_sha256": "58240fcc92aa07295fb1947d04ed96bbcb9c456d8279428d67650db5d8173dcd",
+    "bench_events_equal": true
+  },
+  {
+    "path": "export-w8a8.log",
+    "original": "export-w8a8.log.raw",
+    "original_sha256": "293458d39603a49552c1e257e99462c9e2b4c1b319a2efd6f30266734761b83c",
+    "normalized_sha256": "407e7d2a968a6a5f77ddd147ad8a9ac4b1a9d2d8484358c3b5e6b832421e4903",
+    "bench_events_equal": true
+  },
+  {
+    "path": "final-device-state.json",
+    "original": "final-device-state.json.raw",
+    "original_sha256": "265f198c5264cbc0539ba9d0c1d2b842956a0869179912a1a1a00bb9f251d04d",
+    "normalized_sha256": "8c05bf993018af994547199a6899c4052eac8046d65b6d39b9fa010031875183",
+    "bench_events_equal": true
+  },
+  {
+    "path": "idf-pip-lock.txt",
+    "original": "idf-pip-lock.txt.raw",
+    "original_sha256": "f055c1a96a2852de88e3cee77067af9f6f5c8e2f18c39040f5a2804ef1d9a259",
+    "normalized_sha256": "06135b1964911838f7688884a10f0be2c331110f50b0cca0d777c8123be770e1",
+    "bench_events_equal": true
+  },
+  {
+    "path": "prepare-fp32.log",
+    "original": "prepare-fp32.log.raw",
+    "original_sha256": "6c596d822c724ba00c0650a855ae1a4163166eecdd5dc2ea8e1431eae3518a62",
+    "normalized_sha256": "ddd0ffe2e72b22421120783e65a371d12c38f8d3d69328e1fa65b0f7b950b0f5",
+    "bench_events_equal": true
+  },
+  {
+    "path": "quantize-w16a16.log",
+    "original": "quantize-w16a16.log.raw",
+    "original_sha256": "288ab886275f4a7a16ad713ccca2de9a4fc9fdb673436bcd6d885150dc78b3b7",
+    "normalized_sha256": "851256c79b7715ffe06fe42c48c423323584aded4f14d66377abd676732be134",
+    "bench_events_equal": true
+  },
+  {
+    "path": "quantize-w8a16.log",
+    "original": "quantize-w8a16.log.raw",
+    "original_sha256": "97d1c064c2e373f240d76d623a70b9926b30a6578618c2c2d76157c0dd1c9f62",
+    "normalized_sha256": "09d17de7e3aa5a4e1d82dd2fd3626802cf2a2b180c310f870477e69372e66d52",
+    "bench_events_equal": true
+  },
+  {
+    "path": "quantize-w8a8.log",
+    "original": "quantize-w8a8.log.raw",
+    "original_sha256": "8f2ab1d3cfd9ddd9e738b4e71ca96e7f433410aaf2e33c197a9229ffd4c3872e",
+    "normalized_sha256": "8db56e67fc38bca761bf2853d2f32aaa451e19c527d1e499cc05953ff630134a",
+    "bench_events_equal": true
+  },
+  {
+    "path": "repository-tests.txt",
+    "original": "repository-tests.txt.raw",
+    "original_sha256": "ed2796cd230668e99add12cbd9a20a51b803b8afc00a3bd6f06ce2a1fa0195a8",
+    "normalized_sha256": "79d4c9b5b90688ee50b58bd093baf223c0cb3dab9e95821e1b3b7ded173018fb",
+    "bench_events_equal": true
+  },
+  {
+    "path": "restore-read.log",
+    "original": "restore-read.log.raw",
+    "original_sha256": "4894d9035dd921923e51546926d1c7a4b95f010e2ec18f19ce25cfcfdd4fbf27",
+    "normalized_sha256": "ee20f2831ac29a98a3fc9c036f0a7fcb6063495368356411b302c3804d881420",
+    "bench_events_equal": true
+  },
+  {
+    "path": "restore-verify.log",
+    "original": "restore-verify.log.raw",
+    "original_sha256": "ff3ce64af67c73548bf8d8bd0cd73516cdaae2558cad03a1534cd10fd351bf8a",
+    "normalized_sha256": "26e62ebb876d55f2b4d8cd3ba2d6532315e918ea53486a0fbecbd93313bbb11b",
+    "bench_events_equal": true
+  },
+  {
+    "path": "restore.log",
+    "original": "restore.log.raw",
+    "original_sha256": "705d8389f053721e8fd20bbc407c6946514bee007c037d160fa98b63adb48ea5",
+    "normalized_sha256": "4dfe4d1536f1e4ed33086a0a681dd780928a2fff23395eed4d18e72c50c9de4a",
+    "bench_events_equal": true
+  },
+  {
+    "path": "verify.log",
+    "original": "verify.log.raw",
+    "original_sha256": "ac3eee6509e5c1504ca9a5cbcfbef686b64c9180f8af816f0dc0152f69ad5dde",
+    "normalized_sha256": "ea2181a43b83487fba81ea2eac6e7a555a5cc9b06aa5ecfe60097e4692731e29",
+    "bench_events_equal": true
+  },
+  {
+    "path": "firmware\\dependencies.lock",
+    "original": "firmware\\dependencies.lock.raw",
+    "original_sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "normalized_sha256": "b9508b7783e86d5465224385f5107a896cb8d7115389d64c466446592e0701c4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\build-summary.json",
+    "original": "runs\\espdl-w16a16\\build-summary.json.raw",
+    "original_sha256": "74d0909afbbb036fb849b754b5e065c990cb5c322b8259a70d1f5d7f5afe0713",
+    "normalized_sha256": "9b82c126f51fe1ecf2a7cf24ca11b8fffa6f3fe694786076880cae3a39725c2e",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\build.log",
+    "original": "runs\\espdl-w16a16\\build.log.raw",
+    "original_sha256": "b6f8c7109cdfe1234af0acc43cd90753548f8acdbd0245d4f17fd253661861c2",
+    "normalized_sha256": "50be12048c56f825c6bc396ec79596e5ffb775554379eef6560348f829e4eb01",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\capture-01.log",
+    "original": "runs\\espdl-w16a16\\capture-01.log.raw",
+    "original_sha256": "b79131e87325375652454ac30c84fba2323c1d04a9578484b31752dc63a9a74a",
+    "normalized_sha256": "9271c440e20d8e7bf9e03b0e251cf0dc3a5e98ab46a42453cc4dab6419905db8",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\capture-02.log",
+    "original": "runs\\espdl-w16a16\\capture-02.log.raw",
+    "original_sha256": "756ae835dfb4fed7a882748eab5db2160d520722322e9bb231a8d4476a0d78b6",
+    "normalized_sha256": "59944b8703818b561673eef6ae096998391aab53cd7dc8d2e2ccc8a77bfda85c",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\capture-03.log",
+    "original": "runs\\espdl-w16a16\\capture-03.log.raw",
+    "original_sha256": "89b94f7be71f9704ac9c6db3092a20df8d3ddabcb75d18127ca6accbf52721e1",
+    "normalized_sha256": "4422d1a28eba4ae5c6152263356b1dea3f5121d3b153e48dab2659a545c99d1b",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\dependencies.lock",
+    "original": "runs\\espdl-w16a16\\dependencies.lock.raw",
+    "original_sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "normalized_sha256": "b9508b7783e86d5465224385f5107a896cb8d7115389d64c466446592e0701c4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\device-01.txt",
+    "original": "runs\\espdl-w16a16\\device-01.txt.raw",
+    "original_sha256": "6ebe9f23118c067a425289d49f98cc78ab32379278fe8bbc116e246dc8a0aaa7",
+    "normalized_sha256": "8db097ff4a53478529e1c641431d982f179231891d9b042e866aa180da0c99a6",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\device-02.txt",
+    "original": "runs\\espdl-w16a16\\device-02.txt.raw",
+    "original_sha256": "3a0fb45a61d6d6720ec5bad5fc4056ef76fcc85d1682745c86d0840c6d7d8514",
+    "normalized_sha256": "575b3cecc100711dcd05983de0b61cd3057416803148859772e18181017d198b",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\device-03.txt",
+    "original": "runs\\espdl-w16a16\\device-03.txt.raw",
+    "original_sha256": "bb2cb2c8f66bb5e7553fc388f5b7aef480a0c9a5e7501c9b469fc61a48902f3d",
+    "normalized_sha256": "4ee5c5cea02a69117a3c0cfc9378912d19e5e4faae5ebcffe270c7fc948f272f",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\flash.log",
+    "original": "runs\\espdl-w16a16\\flash.log.raw",
+    "original_sha256": "8fb8ee9aa32fef072dfb1a3468a13b386d11deef8fbc9ae5b919242b467e05ec",
+    "normalized_sha256": "db944584bca0abe6983042b8010fee79b1b4df38e2be68093b246663ccb620e1",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\flasher_args.json",
+    "original": "runs\\espdl-w16a16\\flasher_args.json.raw",
+    "original_sha256": "ccb01eaa30dfce6cee58453bc4c2a2fac13caa545e02745b23b98b9a5c0bcc2d",
+    "normalized_sha256": "c018dbdbef5ed5c4073f795006a0cd9a429d5decc5e78b904fdaf6404fa8f27e",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\sdkconfig",
+    "original": "runs\\espdl-w16a16\\sdkconfig.raw",
+    "original_sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "normalized_sha256": "6c890cb002ad46c8338738ab5b39e3d6510006448acd140c0bb989d121fb22b0",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w16a16\\size.json",
+    "original": "runs\\espdl-w16a16\\size.json.raw",
+    "original_sha256": "3e85376f6bc90416ab74108da0c8d199c81b863dd1497c653eae25223b2f7adb",
+    "normalized_sha256": "b1cb35d69cc669e98d28b11734ca0a01a7b895bc3b0f532441c53b7afe560f22",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\build-summary.json",
+    "original": "runs\\espdl-w8a16\\build-summary.json.raw",
+    "original_sha256": "cd4a808f624ba6b3201d8e31e6ed3d7fc14b0aab65e1630b7922ace9ab9a6e08",
+    "normalized_sha256": "1839a216641cf8d55dc1b1e9616ba95e6a27eec82796811b9e880cdc74e8799c",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\build.log",
+    "original": "runs\\espdl-w8a16\\build.log.raw",
+    "original_sha256": "08d1a8bccc4a8d62a9752802ec335f19fc2ea95af6118d190ac47d39ecfdf999",
+    "normalized_sha256": "3add2943dcc2a73ae7bc34e3460d0e653986abba4b1b62af5b9d4d5d611f76a0",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\capture-01.log",
+    "original": "runs\\espdl-w8a16\\capture-01.log.raw",
+    "original_sha256": "5baebbea622aace663e9ca6a263b55694b22eb5665463e1f23370323cff15f5b",
+    "normalized_sha256": "b4ecb84d6f2d6cc4f9d2a4784b67c907cbde1ed40fa5dab9fe8a3ead54b219b4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\capture-02.log",
+    "original": "runs\\espdl-w8a16\\capture-02.log.raw",
+    "original_sha256": "bd8efe8082fd970849dd59926e921f3bea3c7eeeb0674d3531c2298140578ffd",
+    "normalized_sha256": "75c012e7353cf8f91012400e64fe89152b0442b38b300632d41ca3f7a765eb5e",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\capture-03.log",
+    "original": "runs\\espdl-w8a16\\capture-03.log.raw",
+    "original_sha256": "bd8efe8082fd970849dd59926e921f3bea3c7eeeb0674d3531c2298140578ffd",
+    "normalized_sha256": "75c012e7353cf8f91012400e64fe89152b0442b38b300632d41ca3f7a765eb5e",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\dependencies.lock",
+    "original": "runs\\espdl-w8a16\\dependencies.lock.raw",
+    "original_sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "normalized_sha256": "b9508b7783e86d5465224385f5107a896cb8d7115389d64c466446592e0701c4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\device-01.txt",
+    "original": "runs\\espdl-w8a16\\device-01.txt.raw",
+    "original_sha256": "7e6629a7b7dabec81bad08331f3ee47894f36c49f1b1c18e072c858d09a9369d",
+    "normalized_sha256": "9cb626cf5c4aef577517222748b3eb411e887d1b7a0183d5275d8383f229fe77",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\device-02.txt",
+    "original": "runs\\espdl-w8a16\\device-02.txt.raw",
+    "original_sha256": "df966159c2e69ea907b247d154eaa916470226c1727fc746baf91c4c696542d7",
+    "normalized_sha256": "2f2304ebf5d8ab3bb73cfa77d286ecefd99f5b86a98dac9f4a5d2be5bcea6df0",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\device-03.txt",
+    "original": "runs\\espdl-w8a16\\device-03.txt.raw",
+    "original_sha256": "df966159c2e69ea907b247d154eaa916470226c1727fc746baf91c4c696542d7",
+    "normalized_sha256": "2f2304ebf5d8ab3bb73cfa77d286ecefd99f5b86a98dac9f4a5d2be5bcea6df0",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\flash.log",
+    "original": "runs\\espdl-w8a16\\flash.log.raw",
+    "original_sha256": "9e2ca9b12ffdff709fbcba5ef4a053497ee9f3ba7a3bd2541079bf9efa49d9f8",
+    "normalized_sha256": "01dc32f35ede46e062065161b5041acd9feeff09fa0b8f7d2d4634125f6dd2ba",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\flasher_args.json",
+    "original": "runs\\espdl-w8a16\\flasher_args.json.raw",
+    "original_sha256": "ccb01eaa30dfce6cee58453bc4c2a2fac13caa545e02745b23b98b9a5c0bcc2d",
+    "normalized_sha256": "c018dbdbef5ed5c4073f795006a0cd9a429d5decc5e78b904fdaf6404fa8f27e",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\sdkconfig",
+    "original": "runs\\espdl-w8a16\\sdkconfig.raw",
+    "original_sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "normalized_sha256": "6c890cb002ad46c8338738ab5b39e3d6510006448acd140c0bb989d121fb22b0",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a16\\size.json",
+    "original": "runs\\espdl-w8a16\\size.json.raw",
+    "original_sha256": "94ad3739941acdb35511b52a694dcdc047195630e2636e2fffb7e3fcebd0b428",
+    "normalized_sha256": "32863ed7a29452186f5db25525b0ae66b86c4338a6ba41f1d170954f07ba197d",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\build-summary.json",
+    "original": "runs\\espdl-w8a8\\build-summary.json.raw",
+    "original_sha256": "8cbd04073a3bcc2109d278d5e81aa9be52c97735e0fb148119115da7b9f849de",
+    "normalized_sha256": "988083b080d26ea3550ef49b7fadfc198d864e261961bf992a07517b0fab94c4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\build.log",
+    "original": "runs\\espdl-w8a8\\build.log.raw",
+    "original_sha256": "31918a28f0a2abaec2202ff63c6698c5f141d180e0499f3f6d32e98c5c0ac776",
+    "normalized_sha256": "36df08763565dfa34f49804ebb98578ac121e67bd99079d07eb987e07d3d0e8c",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\capture-01.log",
+    "original": "runs\\espdl-w8a8\\capture-01.log.raw",
+    "original_sha256": "30694309c0eb808cd17dab6cb2522a5e9f2f8fbb5795ec17012498ddd79c3f6b",
+    "normalized_sha256": "b4fd7a84ce4ceb73b9ab2cc3851beacc43f41157401f7a29a0841d48429c6d80",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\capture-02.log",
+    "original": "runs\\espdl-w8a8\\capture-02.log.raw",
+    "original_sha256": "367c889181a945ee7d193396f08ecd792b3638768c9122e83a359767704f839c",
+    "normalized_sha256": "7cc1cf4f380a01e5b4a20c971ed857a2ff2400124adbeab9a6a90b9f97a3572b",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\capture-03.log",
+    "original": "runs\\espdl-w8a8\\capture-03.log.raw",
+    "original_sha256": "9c39bdc5fb6531902452556a9d167b24ad96cb549b9e7eebdf44c6a92f9d3588",
+    "normalized_sha256": "da6a41c59cdf19a8e8dc3c16dca12463a93dcb8f712a7137fd684b4a27a9bed6",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\dependencies.lock",
+    "original": "runs\\espdl-w8a8\\dependencies.lock.raw",
+    "original_sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "normalized_sha256": "b9508b7783e86d5465224385f5107a896cb8d7115389d64c466446592e0701c4",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\device-01.txt",
+    "original": "runs\\espdl-w8a8\\device-01.txt.raw",
+    "original_sha256": "55b50b8efab3f13f3e8d2cfc4c93b58ca3d241aad4dc63e8ef2823046913f789",
+    "normalized_sha256": "f059975e20703608a177deea514d38575a5944c291260fe15adaa27a58ba4107",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\device-02.txt",
+    "original": "runs\\espdl-w8a8\\device-02.txt.raw",
+    "original_sha256": "b2614029ad7a2c20f4601c556b640fe2170b960b86ed182911c5a136d1026e8a",
+    "normalized_sha256": "ab0301759d7754cc27fe133b6e8fff9d0641152bf4b706a28747d44626eeed2e",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\device-03.txt",
+    "original": "runs\\espdl-w8a8\\device-03.txt.raw",
+    "original_sha256": "0a37579076ace0381c7972af4b12e1fe9203b39aa65c71fb997a8121fd254c2e",
+    "normalized_sha256": "aa014a16528f51a8c50bdeb4d261a50742a6979e45b5d1ee1026bc88a830d8ee",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\flash.log",
+    "original": "runs\\espdl-w8a8\\flash.log.raw",
+    "original_sha256": "2fa6882d5566efcd1a59aa725a75fab79990f692e45a57be52c731ce46c6d1d5",
+    "normalized_sha256": "a65edff4a266e2e8c45bf08671549028a83b1b8f5b54e964ead84682a04a0a0f",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\flasher_args.json",
+    "original": "runs\\espdl-w8a8\\flasher_args.json.raw",
+    "original_sha256": "ccb01eaa30dfce6cee58453bc4c2a2fac13caa545e02745b23b98b9a5c0bcc2d",
+    "normalized_sha256": "c018dbdbef5ed5c4073f795006a0cd9a429d5decc5e78b904fdaf6404fa8f27e",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\sdkconfig",
+    "original": "runs\\espdl-w8a8\\sdkconfig.raw",
+    "original_sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "normalized_sha256": "6c890cb002ad46c8338738ab5b39e3d6510006448acd140c0bb989d121fb22b0",
+    "bench_events_equal": true
+  },
+  {
+    "path": "runs\\espdl-w8a8\\size.json",
+    "original": "runs\\espdl-w8a8\\size.json.raw",
+    "original_sha256": "466003dce0ed00b06065eaf701289b54bde423257621a6fad5b9577ee41f91fd",
+    "normalized_sha256": "30fdfc45254592c479062b3d9677da33d25aa6486edc0cd3b59a44eb47f1174c",
+    "bench_events_equal": true
+  },
+  {
+    "path": "third-party-licenses\\ESP-DL-LICENSE",
+    "original": "third-party-licenses\\ESP-DL-LICENSE.raw",
+    "original_sha256": "e1f5faf085b2292ed14651ef4cfa8709b6752c28001a3b282905c906feaf01e2",
+    "normalized_sha256": "3513f1605ebcc227f7364956f6c30a303412597e232648cb3090e76697ca5aa3",
+    "bench_events_equal": true
+  },
+  {
+    "path": "third-party-licenses\\ESP-PPQ-LICENSE",
+    "original": "third-party-licenses\\ESP-PPQ-LICENSE.raw",
+    "original_sha256": "823072da7fdfbdccac223fd4dc3db2d3f4eb0620f169f09d667314e08685104c",
+    "normalized_sha256": "1a0cbc70e448eb814f7a8cf580caa13b1519f0091c7d497a71b1974e8af373b0",
+    "bench_events_equal": true
+  }
+]

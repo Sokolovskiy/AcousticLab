@@ -1,0 +1,946 @@
+[
+  {
+    "path": "research\\esp32s3_stage4_20261215\\audit-binary-final.log.raw",
+    "bytes": 238,
+    "sha256": "7a379d221961b021d98570a2915d47d33b24284fa318e7d3a17bff8d82bd4281",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\audit-binary.log.raw",
+    "bytes": 1811,
+    "sha256": "d5d1360dcd06ef0a39f748b1576c519d62e2006032e3b74761c8e4af6de26291",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\backup.log.raw",
+    "bytes": 353513,
+    "sha256": "3b29e0e0ace3ff422e51ed3650ddca257cf27a5419ca47f3047d10229865eeb9",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\board-identification.log.raw",
+    "bytes": 606,
+    "sha256": "1f12a268eb296449c97ac41a83fe9e17783e56e2a2bea5bb992198abd1e8c951",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\collector-tests-final.txt.raw",
+    "bytes": 730,
+    "sha256": "877c783e4dd8e99b445ab9658b5e5dcfe05ff454b33a7f50227cab978ca8898d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\collector-tests.txt.raw",
+    "bytes": 730,
+    "sha256": "b62f3f5a6c7eaf576fb07e17122668e0c13d522fff783664b4260f17340a457c",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\desktop-pip-lock.txt.raw",
+    "bytes": 1510,
+    "sha256": "3b09e23228ef89ae6c730a68ec1fb0e8f70641148524fd4843e2534f80adc4a5",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\esp-ppq-pip-lock.txt.raw",
+    "bytes": 1713,
+    "sha256": "ee1504b2f7b501f81411597aa0fa0740d203e5a072d18f15c4f03fdcf2bc8a50",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\export-final-w8a8.log.raw",
+    "bytes": 9787,
+    "sha256": "189dec42f013746a884b9b7639c873432f411ac446f7e257f1cad935aea288e1",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\export-w16a16.log.raw",
+    "bytes": 6073,
+    "sha256": "68aa1f67a5a690e61f0d42a36145ab6d9716884606f526c67fe80436f1bbecff",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\export-w8a16.log.raw",
+    "bytes": 5703,
+    "sha256": "4292009798e01945ebd046438ccff0fae1bcdd6e95abd67ddaf34076e7143959",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\export-w8a8.log.raw",
+    "bytes": 11573,
+    "sha256": "293458d39603a49552c1e257e99462c9e2b4c1b319a2efd6f30266734761b83c",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\final-device-state.json.raw",
+    "bytes": 282,
+    "sha256": "265f198c5264cbc0539ba9d0c1d2b842956a0869179912a1a1a00bb9f251d04d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\idf-pip-lock.txt.raw",
+    "bytes": 1278,
+    "sha256": "f055c1a96a2852de88e3cee77067af9f6f5c8e2f18c39040f5a2804ef1d9a259",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\post-restore-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\pre-stage4-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepare-fp32.log.raw",
+    "bytes": 1305,
+    "sha256": "6c596d822c724ba00c0650a855ae1a4163166eecdd5dc2ea8e1431eae3518a62",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\quantize-w16a16.log.raw",
+    "bytes": 7568,
+    "sha256": "288ab886275f4a7a16ad713ccca2de9a4fc9fdb673436bcd6d885150dc78b3b7",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\quantize-w8a16.log.raw",
+    "bytes": 6564,
+    "sha256": "97d1c064c2e373f240d76d623a70b9926b30a6578618c2c2d76157c0dd1c9f62",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\quantize-w8a8.log.raw",
+    "bytes": 11363,
+    "sha256": "8f2ab1d3cfd9ddd9e738b4e71ca96e7f433410aaf2e33c197a9229ffd4c3872e",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\repository-tests.txt.raw",
+    "bytes": 2230,
+    "sha256": "ed2796cd230668e99add12cbd9a20a51b803b8afc00a3bd6f06ce2a1fa0195a8",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\restore-read.log.raw",
+    "bytes": 353532,
+    "sha256": "4894d9035dd921923e51546926d1c7a4b95f010e2ec18f19ce25cfcfdd4fbf27",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\restore-verify.log.raw",
+    "bytes": 678,
+    "sha256": "ff3ce64af67c73548bf8d8bd0cd73516cdaae2558cad03a1534cd10fd351bf8a",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\restore.log.raw",
+    "bytes": 20585,
+    "sha256": "705d8389f053721e8fd20bbc407c6946514bee007c037d160fa98b63adb48ea5",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\verify.log.raw",
+    "bytes": 511,
+    "sha256": "ac3eee6509e5c1504ca9a5cbcfbef686b64c9180f8af816f0dc0152f69ad5dde",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\initial-audit-w8a8.json",
+    "bytes": 93119,
+    "sha256": "0ed376305e597a0668efe1edbf35352993df9d7174c560d95900c05f60107cd0",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w16a16\\model.info",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w16a16\\model.json",
+    "bytes": 89478,
+    "sha256": "cc28cc6eaeea65a739078bc3bdc979a78a8eeeb1e13e8ad8fb5afdc25709ec57",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w8a16\\model.info",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w8a16\\model.json",
+    "bytes": 89203,
+    "sha256": "340b17179f59f2bc71eea4c0b5b01e10055ea97e12811f3e168ca2066e8f9f4a",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w8a8\\model.espdl",
+    "bytes": 3795264,
+    "sha256": "e9156431a154eb4e3de6d90f92b4fb02c6ca21c453be604e91b86bb1a7ab82c4",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w8a8\\model.info",
+    "bytes": 24183911,
+    "sha256": "e4821f97016f3c670d015113c794eb569e6b4c53eb16e3e7fc17c3459a152e1f",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w8a8\\model.json",
+    "bytes": 88006,
+    "sha256": "0f46bf7f13a05495aebfb27df963251baf8b914897c6fb84a173e78ffa23b46f",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\attempts\\espdl-w8a8-second\\model.espdl",
+    "bytes": 3795312,
+    "sha256": "20abdf6ade251a01be1b40b06b84dc4d8c038e7011859384128c65478eab6166",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\firmware\\dependencies.lock.raw",
+    "bytes": 985,
+    "sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\cal-fp32.npy",
+    "bytes": 400256,
+    "sha256": "450a6bf42f4cfc25f28d2de22a64dc3c6848d21e042414b462b1c6dcaee08ec8",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\calibration.npy",
+    "bytes": 4718720,
+    "sha256": "481a6da31a5ca1bdbc970499bd09a51d0b25040080514bcc7e555f625db74362",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\evaluation.npy",
+    "bytes": 3539072,
+    "sha256": "9bbc7e8d7d1d1670c32502b2c45a6fddffd1febfb80eb19313ccbe096af239bf",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\fp32.npy",
+    "bytes": 300224,
+    "sha256": "85a17baa8249b39b98720e15f31fed5dbc3b6332a5f9dbcd43abb10b5653b505",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\weights.npz",
+    "bytes": 15032094,
+    "sha256": "7898bfb52ca2d80f6edc3ada2b5a8c93a4287496ab307ed65d3bf7ef6aeb655e",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\yamnet.onnx",
+    "bytes": 14933561,
+    "sha256": "8d3a6e104f5244b02b2d25f730319ee52662fd9f7612e4d427d2764095277596",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w16a16\\bench_data.h",
+    "bytes": 397,
+    "sha256": "a60c452b3fb2cffe9d5bc81b72fb64f1cac8c9728ec96bc1a381b2a2f5823f72",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w16a16\\dequantized.npy",
+    "bytes": 300224,
+    "sha256": "a025aafd1226cd7aa56b6985e882e81c25f289151fbb38ce02581bfc5052502a",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w16a16\\inputs.bin",
+    "bytes": 98304,
+    "sha256": "771250189cd29910ea05ecf73a59ff74733cda37d5c45805a8de944b74903737",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w16a16\\inputs.npy",
+    "bytes": 1769600,
+    "sha256": "65c83bb5ab6c34f00bfce44ac2981dc268d02de4a4bed547a12585780f673893",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w16a16\\model.data",
+    "bytes": 7563104,
+    "sha256": "09590e8f024d69cf13ef76e779f1e91a3902f916b89664b17e32ed19cd9f7075",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w16a16\\model.espdl",
+    "bytes": 7563104,
+    "sha256": "09590e8f024d69cf13ef76e779f1e91a3902f916b89664b17e32ed19cd9f7075",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w16a16\\outputs.npy",
+    "bytes": 150176,
+    "sha256": "81b7f56c03f88a6fe1bdf2de43edc74bc666e9998f1dad2285cc699a03b6df17",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a16\\bench_data.h",
+    "bytes": 396,
+    "sha256": "0d9537b55f4fd53ba81b086f7b985df473a58c2ba3c645430b23a8199e937be3",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a16\\dequantized.npy",
+    "bytes": 300224,
+    "sha256": "ff4e65ef8645cbb8413cd1058021231bc707470561534c928a366096b9b358c0",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a16\\inputs.bin",
+    "bytes": 98304,
+    "sha256": "771250189cd29910ea05ecf73a59ff74733cda37d5c45805a8de944b74903737",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a16\\inputs.npy",
+    "bytes": 1769600,
+    "sha256": "65c83bb5ab6c34f00bfce44ac2981dc268d02de4a4bed547a12585780f673893",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a16\\model.data",
+    "bytes": 3889808,
+    "sha256": "4b550d5ff2ffae218eea8ebc107bd8a4a12662147ce7c0d96cdef6973d02ecd0",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a16\\model.espdl",
+    "bytes": 3889808,
+    "sha256": "4b550d5ff2ffae218eea8ebc107bd8a4a12662147ce7c0d96cdef6973d02ecd0",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a16\\outputs.npy",
+    "bytes": 150176,
+    "sha256": "bb678b23a2210c58584a29e3de806c5a476c1b99d3af27ce026966eeb0a8f7ca",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a8\\bench_data.h",
+    "bytes": 393,
+    "sha256": "9dade907212b37b9ceb8dfaba3dbe8bda32e37e826dcc6cd70eb6df9a27f2c29",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a8\\dequantized.npy",
+    "bytes": 300224,
+    "sha256": "5d46693b0ed144f44c99789218de9b1447526b1969ed8633103b999449fe1283",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a8\\inputs.bin",
+    "bytes": 49152,
+    "sha256": "1ed1ea1c8cd4a61c0601ee9d596eb9520f9307a42b349edd441aef6f6c331572",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a8\\inputs.npy",
+    "bytes": 884864,
+    "sha256": "eb7d1c0c81f9ec3f83538b1e313e3c0e7d069dd27f095bd53a07e7620f99de3e",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a8\\model.data",
+    "bytes": 3795312,
+    "sha256": "9216bdef31d43afa5af99583d8d03730c4c684096ca4f10ec94779c722fbe729",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a8\\model.espdl",
+    "bytes": 3795312,
+    "sha256": "9216bdef31d43afa5af99583d8d03730c4c684096ca4f10ec94779c722fbe729",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\prepared\\espdl-w8a8\\outputs.npy",
+    "bytes": 75152,
+    "sha256": "9bc3fdd326b054323c4870b3b5a3364c18d8d3f80d55e816bf1ae5241f797ad5",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\acousticlab_stage4.bin",
+    "bytes": 8868192,
+    "sha256": "794824d9280d113a7c7e01a8d7e5516a3efaa30ec10b16619e7f2e4467935ce1",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\acousticlab_stage4.elf",
+    "bytes": 31104076,
+    "sha256": "0c101bf8119ae42e5737819b0c3e7e0ff79494cedfd8e9e69456228dd959ac71",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\acousticlab_stage4.map",
+    "bytes": 6496996,
+    "sha256": "8c148745a5fd889dd8662e8c06391b733632dcdb37bb9bd66d403428085b0ee2",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\bootloader.bin",
+    "bytes": 21120,
+    "sha256": "cc6f18fbe4ac9c5d764342b22bbebb7535f3cf16933276ddfaaff315f76aaad7",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\build-summary.json.raw",
+    "bytes": 188,
+    "sha256": "74d0909afbbb036fb849b754b5e065c990cb5c322b8259a70d1f5d7f5afe0713",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\build.log.raw",
+    "bytes": 12101,
+    "sha256": "b6f8c7109cdfe1234af0acc43cd90753548f8acdbd0245d4f17fd253661861c2",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\capture-01.log.raw",
+    "bytes": 5455,
+    "sha256": "b79131e87325375652454ac30c84fba2323c1d04a9578484b31752dc63a9a74a",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\capture-02.log.raw",
+    "bytes": 5455,
+    "sha256": "756ae835dfb4fed7a882748eab5db2160d520722322e9bb231a8d4476a0d78b6",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\capture-03.log.raw",
+    "bytes": 5455,
+    "sha256": "89b94f7be71f9704ac9c6db3092a20df8d3ddabcb75d18127ca6accbf52721e1",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\dependencies.lock.raw",
+    "bytes": 985,
+    "sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\device-01.txt.raw",
+    "bytes": 53465,
+    "sha256": "6ebe9f23118c067a425289d49f98cc78ab32379278fe8bbc116e246dc8a0aaa7",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\device-02.txt.raw",
+    "bytes": 53465,
+    "sha256": "3a0fb45a61d6d6720ec5bad5fc4056ef76fcc85d1682745c86d0840c6d7d8514",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\device-03.txt.raw",
+    "bytes": 53465,
+    "sha256": "bb2cb2c8f66bb5e7553fc388f5b7aef480a0c9a5e7501c9b469fc61a48902f3d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\flash.log.raw",
+    "bytes": 38601,
+    "sha256": "8fb8ee9aa32fef072dfb1a3468a13b386d11deef8fbc9ae5b919242b467e05ec",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\flasher_args.json.raw",
+    "bytes": 953,
+    "sha256": "ccb01eaa30dfce6cee58453bc4c2a2fac13caa545e02745b23b98b9a5c0bcc2d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\size.json.raw",
+    "bytes": 1532,
+    "sha256": "3e85376f6bc90416ab74108da0c8d199c81b863dd1497c653eae25223b2f7adb",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\acousticlab_stage4.bin",
+    "bytes": 5194896,
+    "sha256": "6316783f12c40b0879b2bffdd080b28593317d8d827fce2687990bb82c9431a5",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\acousticlab_stage4.elf",
+    "bytes": 27429964,
+    "sha256": "4764ace7637bfdda9250a1657b53f233209ed132cf5d9f54a2197e4189087443",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\acousticlab_stage4.map",
+    "bytes": 6496996,
+    "sha256": "fc96c745c87014cba1f4780e5ad9b410439196e6c91264552fc198da4ae8d46e",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\bootloader.bin",
+    "bytes": 21120,
+    "sha256": "cc6f18fbe4ac9c5d764342b22bbebb7535f3cf16933276ddfaaff315f76aaad7",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\build-summary.json.raw",
+    "bytes": 187,
+    "sha256": "cd4a808f624ba6b3201d8e31e6ed3d7fc14b0aab65e1630b7922ace9ab9a6e08",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\build.log.raw",
+    "bytes": 115970,
+    "sha256": "08d1a8bccc4a8d62a9752802ec335f19fc2ea95af6118d190ac47d39ecfdf999",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\capture-01.log.raw",
+    "bytes": 5448,
+    "sha256": "5baebbea622aace663e9ca6a263b55694b22eb5665463e1f23370323cff15f5b",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\capture-02.log.raw",
+    "bytes": 5448,
+    "sha256": "bd8efe8082fd970849dd59926e921f3bea3c7eeeb0674d3531c2298140578ffd",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\capture-03.log.raw",
+    "bytes": 5448,
+    "sha256": "bd8efe8082fd970849dd59926e921f3bea3c7eeeb0674d3531c2298140578ffd",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\dependencies.lock.raw",
+    "bytes": 985,
+    "sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\device-01.txt.raw",
+    "bytes": 53848,
+    "sha256": "7e6629a7b7dabec81bad08331f3ee47894f36c49f1b1c18e072c858d09a9369d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\device-02.txt.raw",
+    "bytes": 53848,
+    "sha256": "df966159c2e69ea907b247d154eaa916470226c1727fc746baf91c4c696542d7",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\device-03.txt.raw",
+    "bytes": 53848,
+    "sha256": "df966159c2e69ea907b247d154eaa916470226c1727fc746baf91c4c696542d7",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\flash.log.raw",
+    "bytes": 17374,
+    "sha256": "9e2ca9b12ffdff709fbcba5ef4a053497ee9f3ba7a3bd2541079bf9efa49d9f8",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\flasher_args.json.raw",
+    "bytes": 953,
+    "sha256": "ccb01eaa30dfce6cee58453bc4c2a2fac13caa545e02745b23b98b9a5c0bcc2d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\size.json.raw",
+    "bytes": 1532,
+    "sha256": "94ad3739941acdb35511b52a694dcdc047195630e2636e2fffb7e3fcebd0b428",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\acousticlab_stage4.bin",
+    "bytes": 5051248,
+    "sha256": "fba87cb658d05dbbd11010485f9335697c93cdedd128a3a4f0296846788ee438",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\acousticlab_stage4.elf",
+    "bytes": 27286636,
+    "sha256": "422bd7e193a0b352a202c74c388d9bfecbe7ae755545e7c832b8a917b50b63ba",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\acousticlab_stage4.map",
+    "bytes": 6496996,
+    "sha256": "8423a87514a8238a33e546579042e2c387af5fb7a69b44dec382b5b0501ab349",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\bootloader.bin",
+    "bytes": 21120,
+    "sha256": "cc6f18fbe4ac9c5d764342b22bbebb7535f3cf16933276ddfaaff315f76aaad7",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\build-summary.json.raw",
+    "bytes": 186,
+    "sha256": "8cbd04073a3bcc2109d278d5e81aa9be52c97735e0fb148119115da7b9f849de",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\build.log.raw",
+    "bytes": 12099,
+    "sha256": "31918a28f0a2abaec2202ff63c6698c5f141d180e0499f3f6d32e98c5c0ac776",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\capture-01.log.raw",
+    "bytes": 5436,
+    "sha256": "30694309c0eb808cd17dab6cb2522a5e9f2f8fbb5795ec17012498ddd79c3f6b",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\capture-02.log.raw",
+    "bytes": 5436,
+    "sha256": "367c889181a945ee7d193396f08ecd792b3638768c9122e83a359767704f839c",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\capture-03.log.raw",
+    "bytes": 5436,
+    "sha256": "9c39bdc5fb6531902452556a9d167b24ad96cb549b9e7eebdf44c6a92f9d3588",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\dependencies.lock.raw",
+    "bytes": 985,
+    "sha256": "02d6123d43c2629b6843453edb82ed79148fe55d57288d7504004f22b513c3ee",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\device-01.txt.raw",
+    "bytes": 50601,
+    "sha256": "55b50b8efab3f13f3e8d2cfc4c93b58ca3d241aad4dc63e8ef2823046913f789",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\device-02.txt.raw",
+    "bytes": 50601,
+    "sha256": "b2614029ad7a2c20f4601c556b640fe2170b960b86ed182911c5a136d1026e8a",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\device-03.txt.raw",
+    "bytes": 50601,
+    "sha256": "0a37579076ace0381c7972af4b12e1fe9203b39aa65c71fb997a8121fd254c2e",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\flash.log.raw",
+    "bytes": 18108,
+    "sha256": "2fa6882d5566efcd1a59aa725a75fab79990f692e45a57be52c731ce46c6d1d5",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\flasher_args.json.raw",
+    "bytes": 953,
+    "sha256": "ccb01eaa30dfce6cee58453bc4c2a2fac13caa545e02745b23b98b9a5c0bcc2d",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\sdkconfig.raw",
+    "bytes": 59475,
+    "sha256": "7be332ee33993b672d45230a32bf04a0176e2dc5a4eba50edff0e3bc01a98163",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\size.json.raw",
+    "bytes": 1532,
+    "sha256": "466003dce0ed00b06065eaf701289b54bde423257621a6fad5b9577ee41f91fd",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\third-party-licenses\\ESP-DL-LICENSE.raw",
+    "bytes": 1116,
+    "sha256": "e1f5faf085b2292ed14651ef4cfa8709b6752c28001a3b282905c906feaf01e2",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research\\esp32s3_stage4_20261215\\third-party-licenses\\ESP-PPQ-LICENSE.raw",
+    "bytes": 11538,
+    "sha256": "823072da7fdfbdccac223fd4dc3db2d3f4eb0620f169f09d667314e08685104c",
+    "purpose": "Full-size model, exact input/output evidence, abandoned export diagnostic, firmware, or previous board state",
+    "recovery": "Re-run pinned scripts with exact source audio; verify SHA256. Previous Flash/UART raw bytes require this local file.",
+    "backup": "Local only; independent backup not established"
+  }
+]

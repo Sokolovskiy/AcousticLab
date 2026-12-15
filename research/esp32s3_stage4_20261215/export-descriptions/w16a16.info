@@ -1,0 +1,132 @@
+model properties:
+metadata_props:
+
+
+graph main_graph (
+  %mel[INT16, 1x96x64x1], exponents: [-12]
+) initializers (
+  %Sigmoid_lut_0[INT16, 2049]
+  %onnx::Conv_884[INT64, 64]
+  %onnx::Conv_905[INT64, 256]
+  %onnx::Conv_916[INT16, 1x1x512x512]
+  %onnx::Conv_922[INT16, 1x1x512x512]
+  %onnx::Conv_950[INT64, 1024]
+  %onnx::Conv_893[INT64, 128]
+  %fc.bias[INT64, 521]
+  %onnx::Conv_898[INT16, 1x1x128x256]
+  %onnx::Conv_944[INT64, 512]
+  %onnx::Conv_896[INT64, 128]
+  %onnx::Conv_932[INT64, 512]
+  %onnx::Conv_902[INT64, 256]
+  %onnx::Conv_949[INT16, 3x3x1024x1]
+  %onnx::Conv_937[INT16, 3x3x512x1]
+  %onnx::Conv_946[INT16, 1x1x512x1024]
+  %onnx::Conv_952[INT16, 1x1x1024x1024]
+  %onnx::Conv_920[INT64, 512]
+  %onnx::Conv_910[INT16, 1x1x256x512]
+  %onnx::Conv_923[INT64, 512]
+  %onnx::Conv_877[INT16, 3x3x32x1]
+  %onnx::Conv_928[INT16, 1x1x512x512]
+  %onnx::Conv_941[INT64, 512]
+  %onnx::Conv_929[INT64, 512]
+  %onnx::Conv_890[INT64, 128]
+  %onnx::Conv_907[INT16, 3x3x256x1]
+  %onnx::Conv_943[INT16, 3x3x512x1]
+  %onnx::Conv_875[INT64, 32]
+  %onnx::Conv_931[INT16, 3x3x512x1]
+  %onnx::Conv_892[INT16, 1x1x128x128]
+  %onnx::Conv_935[INT64, 512]
+  %onnx::Conv_908[INT64, 256]
+  %onnx::Conv_919[INT16, 3x3x512x1]
+  %onnx::Conv_940[INT16, 1x1x512x512]
+  %onnx::Conv_880[INT16, 1x1x32x64]
+  %onnx::Conv_914[INT64, 512]
+  %onnx::Conv_926[INT64, 512]
+  %onnx::Conv_947[INT64, 1024]
+  %onnx::Conv_934[INT16, 1x1x512x512]
+  %onnx::Conv_878[INT64, 32]
+  %onnx::Conv_899[INT64, 256]
+  %fc.weight[INT16, 1x1x1024x521]
+  %onnx::Conv_911[INT64, 512]
+  %onnx::Conv_895[INT16, 3x3x128x1]
+  %onnx::Conv_889[INT16, 3x3x128x1]
+  %onnx::Conv_904[INT16, 1x1x256x256]
+  %onnx::Conv_913[INT16, 3x3x512x1]
+  %onnx::Conv_917[INT64, 512]
+  %onnx::Conv_883[INT16, 3x3x64x1]
+  %onnx::Conv_953[INT64, 1024]
+  %onnx::Conv_925[INT16, 3x3x512x1]
+  %onnx::Conv_938[INT64, 512]
+  %onnx::Conv_881[INT64, 64]
+  %onnx::Conv_901[INT16, 3x3x256x1]
+  %onnx::Conv_874[INT16, 3x3x1x32]
+  %onnx::Conv_886[INT16, 1x1x64x128]
+  %onnx::Conv_887[INT64, 128]
+  %PPQ_Variable_0[INT64, 2]
+) {
+  %/backbone/backbone.3/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [3, 3], pads = [0, 0, 1, 1], quant_type = 'S16', strides = [2, 2]](%mel, %onnx::Conv_874, %onnx::Conv_875)
+  %/backbone/backbone.7/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 32, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.3/Relu_output_0, %onnx::Conv_877, %onnx::Conv_878)
+  %/backbone/backbone.11/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.7/Relu_output_0, %onnx::Conv_880, %onnx::Conv_881)
+  %/backbone/backbone.15/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 64, kernel_shape = [3, 3], pads = [0, 0, 1, 1], quant_type = 'S16', strides = [2, 2]](%/backbone/backbone.11/Relu_output_0, %onnx::Conv_883, %onnx::Conv_884)
+  %/backbone/backbone.19/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.15/Relu_output_0, %onnx::Conv_886, %onnx::Conv_887)
+  %/backbone/backbone.23/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 128, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.19/Relu_output_0, %onnx::Conv_889, %onnx::Conv_890)
+  %/backbone/backbone.27/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.23/Relu_output_0, %onnx::Conv_892, %onnx::Conv_893)
+  %/backbone/backbone.31/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 128, kernel_shape = [3, 3], pads = [0, 0, 1, 1], quant_type = 'S16', strides = [2, 2]](%/backbone/backbone.27/Relu_output_0, %onnx::Conv_895, %onnx::Conv_896)
+  %/backbone/backbone.35/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.31/Relu_output_0, %onnx::Conv_898, %onnx::Conv_899)
+  %/backbone/backbone.39/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 256, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.35/Relu_output_0, %onnx::Conv_901, %onnx::Conv_902)
+  %/backbone/backbone.43/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.39/Relu_output_0, %onnx::Conv_904, %onnx::Conv_905)
+  %/backbone/backbone.47/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 256, kernel_shape = [3, 3], pads = [0, 0, 1, 1], quant_type = 'S16', strides = [2, 2]](%/backbone/backbone.43/Relu_output_0, %onnx::Conv_907, %onnx::Conv_908)
+  %/backbone/backbone.51/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.47/Relu_output_0, %onnx::Conv_910, %onnx::Conv_911)
+  %/backbone/backbone.55/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 512, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.51/Relu_output_0, %onnx::Conv_913, %onnx::Conv_914)
+  %/backbone/backbone.59/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.55/Relu_output_0, %onnx::Conv_916, %onnx::Conv_917)
+  %/backbone/backbone.63/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 512, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.59/Relu_output_0, %onnx::Conv_919, %onnx::Conv_920)
+  %/backbone/backbone.67/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.63/Relu_output_0, %onnx::Conv_922, %onnx::Conv_923)
+  %/backbone/backbone.71/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 512, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.67/Relu_output_0, %onnx::Conv_925, %onnx::Conv_926)
+  %/backbone/backbone.75/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.71/Relu_output_0, %onnx::Conv_928, %onnx::Conv_929)
+  %/backbone/backbone.79/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 512, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.75/Relu_output_0, %onnx::Conv_931, %onnx::Conv_932)
+  %/backbone/backbone.83/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.79/Relu_output_0, %onnx::Conv_934, %onnx::Conv_935)
+  %/backbone/backbone.87/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 512, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.83/Relu_output_0, %onnx::Conv_937, %onnx::Conv_938)
+  %/backbone/backbone.91/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.87/Relu_output_0, %onnx::Conv_940, %onnx::Conv_941)
+  %/backbone/backbone.95/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 512, kernel_shape = [3, 3], pads = [0, 0, 1, 1], quant_type = 'S16', strides = [2, 2]](%/backbone/backbone.91/Relu_output_0, %onnx::Conv_943, %onnx::Conv_944)
+  %/backbone/backbone.99/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.95/Relu_output_0, %onnx::Conv_946, %onnx::Conv_947)
+  %/backbone/backbone.103/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1024, kernel_shape = [3, 3], pads = [1, 1, 1, 1], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.99/Relu_output_0, %onnx::Conv_949, %onnx::Conv_950)
+  %/backbone/backbone.107/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [1, 1], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [1, 1]](%/backbone/backbone.103/Relu_output_0, %onnx::Conv_952, %onnx::Conv_953)
+  %/ReduceMean_output_0 = ReduceMean[keepdims = 0, quant_type = 'S16'](%/backbone/backbone.107/Relu_output_0, %PPQ_Variable_0)
+  %/fc/Gemm_output_0 = Gemm[activation = 'Linear', alpha = 1, beta = 1, quant_type = 'S16', transB = 0](%/ReduceMean_output_0, %fc.weight, %fc.bias)
+  %scores = LUT[int16_lut_step = 32, lut = 'Sigmoid_lut_0', original_op_type = 'Sigmoid', quant_type = 'S16'](%/fc/Gemm_output_0)
+  return %scores
+}
+
+
+values info:
+%/backbone/backbone.103/Relu_output_0[INT16, 1x3x2x1024], exponents: [-12]
+%/backbone/backbone.43/Relu_output_0[INT16, 1x12x8x256], exponents: [-11]
+%/backbone/backbone.99/Relu_output_0[INT16, 1x3x2x1024], exponents: [-10]
+%/ReduceMean_output_0[INT16, 1x1024], exponents: [-11]
+%/backbone/backbone.19/Relu_output_0[INT16, 1x24x16x128], exponents: [-11]
+%/backbone/backbone.75/Relu_output_0[INT16, 1x6x4x512], exponents: [-10]
+%/backbone/backbone.55/Relu_output_0[INT16, 1x6x4x512], exponents: [-11]
+%/backbone/backbone.87/Relu_output_0[INT16, 1x6x4x512], exponents: [-9]
+%/fc/Gemm_output_0[INT16, 1x521], exponents: [-5]
+%/backbone/backbone.11/Relu_output_0[INT16, 1x48x32x64], exponents: [-10]
+%/backbone/backbone.47/Relu_output_0[INT16, 1x6x4x256], exponents: [-11]
+%/backbone/backbone.67/Relu_output_0[INT16, 1x6x4x512], exponents: [-11]
+%mel[INT16, 1x96x64x1], exponents: [-12]
+%/backbone/backbone.3/Relu_output_0[INT16, 1x48x32x32], exponents: [-11]
+%/backbone/backbone.51/Relu_output_0[INT16, 1x6x4x512], exponents: [-12]
+%/backbone/backbone.59/Relu_output_0[INT16, 1x6x4x512], exponents: [-12]
+%/backbone/backbone.23/Relu_output_0[INT16, 1x24x16x128], exponents: [-11]
+%/backbone/backbone.107/Relu_output_0[INT16, 1x3x2x1024], exponents: [-11]
+%/backbone/backbone.63/Relu_output_0[INT16, 1x6x4x512], exponents: [-11]
+%/backbone/backbone.71/Relu_output_0[INT16, 1x6x4x512], exponents: [-9]
+%/backbone/backbone.95/Relu_output_0[INT16, 1x3x2x512], exponents: [-10]
+%/backbone/backbone.31/Relu_output_0[INT16, 1x12x8x128], exponents: [-11]
+%/backbone/backbone.7/Relu_output_0[INT16, 1x48x32x32], exponents: [-10]
+%/backbone/backbone.15/Relu_output_0[INT16, 1x24x16x64], exponents: [-10]
+%/backbone/backbone.27/Relu_output_0[INT16, 1x24x16x128], exponents: [-11]
+%/backbone/backbone.83/Relu_output_0[INT16, 1x6x4x512], exponents: [-9]
+%/backbone/backbone.91/Relu_output_0[INT16, 1x6x4x512], exponents: [-9]
+%/backbone/backbone.35/Relu_output_0[INT16, 1x12x8x256], exponents: [-11]
+%/backbone/backbone.39/Relu_output_0[INT16, 1x12x8x256], exponents: [-11]
+%/backbone/backbone.79/Relu_output_0[INT16, 1x6x4x512], exponents: [-9]
+%scores[INT16, 1x521], exponents: [-14]

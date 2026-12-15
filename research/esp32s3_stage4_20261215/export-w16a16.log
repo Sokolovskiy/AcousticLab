@@ -1,0 +1,81 @@
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\
+
+
+[11:04:38] ConvTranspose Decomposition Pass Running ... Finished.
+[11:04:38] PPQ Quantization Fusion Pass Running ...       Finished.
+[11:04:38] PPQ Quantize Simplify Pass Running ...         Finished.
+[11:04:38] PPQ Parameter Quantization Pass Running ...    Finished.
+
+Calibration Progress(Phase 1):   0%|          | 0/192 [00:00<?, ?it/s]
+Calibration Progress(Phase 1):   2%|▏         | 3/192 [00:00<00:06, 27.39it/s]
+Calibration Progress(Phase 1):   4%|▎         | 7/192 [00:00<00:06, 29.69it/s]
+Calibration Progress(Phase 1):   5%|▌         | 10/192 [00:00<00:06, 29.23it/s]
+Calibration Progress(Phase 1):   7%|▋         | 14/192 [00:00<00:05, 30.21it/s]
+Calibration Progress(Phase 1):   9%|▉         | 18/192 [00:00<00:05, 30.12it/s]
+Calibration Progress(Phase 1):  11%|█▏        | 22/192 [00:00<00:05, 30.33it/s]
+Calibration Progress(Phase 1):  14%|█▎        | 26/192 [00:00<00:05, 30.99it/s]
+Calibration Progress(Phase 1):  16%|█▌        | 30/192 [00:01<00:05, 29.82it/s]
+Calibration Progress(Phase 1):  18%|█▊        | 34/192 [00:01<00:05, 30.11it/s]
+Calibration Progress(Phase 1):  20%|█▉        | 38/192 [00:01<00:05, 29.36it/s]
+Calibration Progress(Phase 1):  21%|██▏       | 41/192 [00:01<00:05, 28.93it/s]
+Calibration Progress(Phase 1):  23%|██▎       | 44/192 [00:01<00:05, 28.74it/s]
+Calibration Progress(Phase 1):  24%|██▍       | 47/192 [00:01<00:05, 28.69it/s]
+Calibration Progress(Phase 1):  27%|██▋       | 51/192 [00:01<00:04, 29.59it/s]
+Calibration Progress(Phase 1):  28%|██▊       | 54/192 [00:01<00:04, 29.51it/s]
+Calibration Progress(Phase 1):  30%|██▉       | 57/192 [00:01<00:04, 29.57it/s]
+Calibration Progress(Phase 1):  32%|███▏      | 61/192 [00:02<00:04, 30.08it/s]
+Calibration Progress(Phase 1):  34%|███▍      | 65/192 [00:02<00:04, 29.71it/s]
+Calibration Progress(Phase 1):  36%|███▌      | 69/192 [00:02<00:04, 29.96it/s]
+Calibration Progress(Phase 1):  38%|███▊      | 73/192 [00:02<00:03, 30.21it/s]
+Calibration Progress(Phase 1):  40%|████      | 77/192 [00:02<00:03, 30.21it/s]
+Calibration Progress(Phase 1):  42%|████▏     | 81/192 [00:02<00:03, 30.15it/s]
+Calibration Progress(Phase 1):  44%|████▍     | 85/192 [00:02<00:03, 30.76it/s]
+Calibration Progress(Phase 1):  46%|████▋     | 89/192 [00:02<00:03, 31.43it/s]
+Calibration Progress(Phase 1):  48%|████▊     | 93/192 [00:03<00:03, 31.49it/s]
+Calibration Progress(Phase 1):  51%|█████     | 97/192 [00:03<00:03, 30.97it/s]
+Calibration Progress(Phase 1):  53%|█████▎    | 101/192 [00:03<00:02, 31.58it/s]
+Calibration Progress(Phase 1):  55%|█████▍    | 105/192 [00:03<00:02, 30.82it/s]
+Calibration Progress(Phase 1):  57%|█████▋    | 109/192 [00:03<00:02, 30.32it/s]
+Calibration Progress(Phase 1):  59%|█████▉    | 113/192 [00:03<00:02, 30.29it/s]
+Calibration Progress(Phase 1):  61%|██████    | 117/192 [00:03<00:02, 30.42it/s]
+Calibration Progress(Phase 1):  63%|██████▎   | 121/192 [00:04<00:02, 31.17it/s]
+Calibration Progress(Phase 1):  65%|██████▌   | 125/192 [00:04<00:02, 30.84it/s]
+Calibration Progress(Phase 1):  67%|██████▋   | 129/192 [00:04<00:02, 30.34it/s]
+Calibration Progress(Phase 1):  69%|██████▉   | 133/192 [00:04<00:01, 29.81it/s]
+Calibration Progress(Phase 1):  71%|███████   | 136/192 [00:04<00:01, 29.29it/s]
+Calibration Progress(Phase 1):  73%|███████▎  | 140/192 [00:04<00:01, 29.71it/s]
+Calibration Progress(Phase 1):  74%|███████▍  | 143/192 [00:04<00:01, 29.19it/s]
+Calibration Progress(Phase 1):  76%|███████▌  | 146/192 [00:04<00:01, 28.31it/s]
+Calibration Progress(Phase 1):  78%|███████▊  | 149/192 [00:04<00:01, 28.65it/s]
+Calibration Progress(Phase 1):  79%|███████▉  | 152/192 [00:05<00:01, 28.67it/s]
+Calibration Progress(Phase 1):  81%|████████▏ | 156/192 [00:05<00:01, 29.26it/s]
+Calibration Progress(Phase 1):  83%|████████▎ | 160/192 [00:05<00:01, 30.12it/s]
+Calibration Progress(Phase 1):  85%|████████▌ | 164/192 [00:05<00:00, 30.89it/s]
+Calibration Progress(Phase 1):  88%|████████▊ | 168/192 [00:05<00:00, 30.92it/s]
+Calibration Progress(Phase 1):  90%|████████▉ | 172/192 [00:05<00:00, 30.86it/s]
+Calibration Progress(Phase 1):  92%|█████████▏| 176/192 [00:05<00:00, 30.74it/s]
+Calibration Progress(Phase 1):  94%|█████████▍| 180/192 [00:05<00:00, 30.82it/s]
+Calibration Progress(Phase 1):  96%|█████████▌| 184/192 [00:06<00:00, 30.86it/s]
+Calibration Progress(Phase 1):  98%|█████████▊| 188/192 [00:06<00:00, 29.28it/s]
+Calibration Progress(Phase 1):  99%|█████████▉| 191/192 [00:06<00:00, 28.57it/s]
+Calibration Progress(Phase 1): 100%|██████████| 192/192 [00:06<00:00, 29.92it/s]
+[11:04:38] PPQ Runtime Calibration Pass Running ...       Finished.
+[11:04:45] PPQ Quantization Alignment Pass Running ...    Finished.
+[11:04:45] PPQ Passive Parameter Quantization Running ... Finished.
+[11:04:45] ESPDL LUT Fusion Pass Running ...              Finished.
+--------- Network Snapshot ---------
+Num of Op:                    [57]
+Num of Quantized Op:          [57]
+Num of Variable:              [114]
+Num of Quantized Var:         [114]
+------- Quantization Snapshot ------
+Num of Quant Config:          [170]
+ACTIVATED:                    [59]
+OVERLAPPED:                   [83]
+PASSIVE:                      [28]
+Network Quantization Finished.

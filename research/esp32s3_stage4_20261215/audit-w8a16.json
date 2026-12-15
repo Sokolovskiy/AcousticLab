@@ -1,0 +1,3422 @@
+[
+  {
+    "name": "/backbone/backbone.1/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [3, 3], 'pads': [0, 0, 1, 1], 'strides': [2, 2]}",
+    "tensors": [
+      {
+        "name": "mel",
+        "parameter": false,
+        "shape": [
+          1,
+          1,
+          96,
+          64
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261F0B8C10>"
+      },
+      {
+        "name": "onnx::Conv_874",
+        "parameter": true,
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "bits": 8,
+        "scale": 0.015625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261F0B8C10>"
+      },
+      {
+        "name": "onnx::Conv_875",
+        "parameter": true,
+        "shape": [
+          32
+        ],
+        "bits": 40,
+        "scale": 3.814697265625e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261F0B8C10>"
+      },
+      {
+        "name": "/backbone/backbone.1/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261F0B8C10>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.3/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.1/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EE07790>"
+      },
+      {
+        "name": "/backbone/backbone.3/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EE07790>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.5/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 32, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.3/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B8F9190>"
+      },
+      {
+        "name": "onnx::Conv_877",
+        "parameter": true,
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 0.0001220703125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B8F9190>"
+      },
+      {
+        "name": "onnx::Conv_878",
+        "parameter": true,
+        "shape": [
+          32
+        ],
+        "bits": 40,
+        "scale": 5.960464477539063e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B8F9190>"
+      },
+      {
+        "name": "/backbone/backbone.5/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B8F9190>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.7/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.5/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B8FFAD0>"
+      },
+      {
+        "name": "/backbone/backbone.7/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B8FFAD0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.9/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.7/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          32,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D5878D0>"
+      },
+      {
+        "name": "onnx::Conv_880",
+        "parameter": true,
+        "shape": [
+          64,
+          32,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.015625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D5878D0>"
+      },
+      {
+        "name": "onnx::Conv_881",
+        "parameter": true,
+        "shape": [
+          64
+        ],
+        "bits": 40,
+        "scale": 1.52587890625e-05,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D5878D0>"
+      },
+      {
+        "name": "/backbone/backbone.9/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D5878D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.11/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.9/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FBD9110>"
+      },
+      {
+        "name": "/backbone/backbone.11/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FBD9110>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.13/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 64, 'kernel_shape': [3, 3], 'pads': [0, 0, 1, 1], 'strides': [2, 2]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.11/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          48,
+          32
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EA1FC50>"
+      },
+      {
+        "name": "onnx::Conv_883",
+        "parameter": true,
+        "shape": [
+          64,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EA1FC50>"
+      },
+      {
+        "name": "onnx::Conv_884",
+        "parameter": true,
+        "shape": [
+          64
+        ],
+        "bits": 40,
+        "scale": 5.960464477539063e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EA1FC50>"
+      },
+      {
+        "name": "/backbone/backbone.13/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EA1FC50>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.15/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.13/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261ED76110>"
+      },
+      {
+        "name": "/backbone/backbone.15/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261ED76110>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.17/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.15/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          64,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EE077D0>"
+      },
+      {
+        "name": "onnx::Conv_886",
+        "parameter": true,
+        "shape": [
+          128,
+          64,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.015625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EE077D0>"
+      },
+      {
+        "name": "onnx::Conv_887",
+        "parameter": true,
+        "shape": [
+          128
+        ],
+        "bits": 40,
+        "scale": 1.52587890625e-05,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EE077D0>"
+      },
+      {
+        "name": "/backbone/backbone.17/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EE077D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.19/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.17/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FA35A50>"
+      },
+      {
+        "name": "/backbone/backbone.19/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FA35A50>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.21/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 128, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.19/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022619FEB690>"
+      },
+      {
+        "name": "onnx::Conv_889",
+        "parameter": true,
+        "shape": [
+          128,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022619FEB690>"
+      },
+      {
+        "name": "onnx::Conv_890",
+        "parameter": true,
+        "shape": [
+          128
+        ],
+        "bits": 40,
+        "scale": 2.9802322387695312e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022619FEB690>"
+      },
+      {
+        "name": "/backbone/backbone.21/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022619FEB690>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.23/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.21/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261A3C86D0>"
+      },
+      {
+        "name": "/backbone/backbone.23/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261A3C86D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.25/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.23/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FBE11D0>"
+      },
+      {
+        "name": "onnx::Conv_892",
+        "parameter": true,
+        "shape": [
+          128,
+          128,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.0078125,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FBE11D0>"
+      },
+      {
+        "name": "onnx::Conv_893",
+        "parameter": true,
+        "shape": [
+          128
+        ],
+        "bits": 40,
+        "scale": 3.814697265625e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FBE11D0>"
+      },
+      {
+        "name": "/backbone/backbone.25/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FBE11D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.27/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.25/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B9DE8D0>"
+      },
+      {
+        "name": "/backbone/backbone.27/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B9DE8D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.29/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 128, 'kernel_shape': [3, 3], 'pads': [0, 0, 1, 1], 'strides': [2, 2]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.27/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          24,
+          16
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BB50>"
+      },
+      {
+        "name": "onnx::Conv_895",
+        "parameter": true,
+        "shape": [
+          128,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BB50>"
+      },
+      {
+        "name": "onnx::Conv_896",
+        "parameter": true,
+        "shape": [
+          128
+        ],
+        "bits": 40,
+        "scale": 2.9802322387695312e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BB50>"
+      },
+      {
+        "name": "/backbone/backbone.29/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BB50>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.31/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.29/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261F9FF4D0>"
+      },
+      {
+        "name": "/backbone/backbone.31/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261F9FF4D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.33/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.31/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          128,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BED0>"
+      },
+      {
+        "name": "onnx::Conv_898",
+        "parameter": true,
+        "shape": [
+          256,
+          128,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.0078125,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BED0>"
+      },
+      {
+        "name": "onnx::Conv_899",
+        "parameter": true,
+        "shape": [
+          256
+        ],
+        "bits": 40,
+        "scale": 3.814697265625e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BED0>"
+      },
+      {
+        "name": "/backbone/backbone.33/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261FC3BED0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.35/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.33/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D808D10>"
+      },
+      {
+        "name": "/backbone/backbone.35/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D808D10>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.37/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 256, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.35/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A90A90>"
+      },
+      {
+        "name": "onnx::Conv_901",
+        "parameter": true,
+        "shape": [
+          256,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A90A90>"
+      },
+      {
+        "name": "onnx::Conv_902",
+        "parameter": true,
+        "shape": [
+          256
+        ],
+        "bits": 40,
+        "scale": 2.9802322387695312e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A90A90>"
+      },
+      {
+        "name": "/backbone/backbone.37/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A90A90>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.39/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.37/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A90F10>"
+      },
+      {
+        "name": "/backbone/backbone.39/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A90F10>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.41/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.39/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EEAF490>"
+      },
+      {
+        "name": "onnx::Conv_904",
+        "parameter": true,
+        "shape": [
+          256,
+          256,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.0078125,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EEAF490>"
+      },
+      {
+        "name": "onnx::Conv_905",
+        "parameter": true,
+        "shape": [
+          256
+        ],
+        "bits": 40,
+        "scale": 3.814697265625e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EEAF490>"
+      },
+      {
+        "name": "/backbone/backbone.41/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EEAF490>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.43/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.41/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EA1CE90>"
+      },
+      {
+        "name": "/backbone/backbone.43/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EA1CE90>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.45/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 256, 'kernel_shape': [3, 3], 'pads': [0, 0, 1, 1], 'strides': [2, 2]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.43/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          12,
+          8
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261E8BD550>"
+      },
+      {
+        "name": "onnx::Conv_907",
+        "parameter": true,
+        "shape": [
+          256,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261E8BD550>"
+      },
+      {
+        "name": "onnx::Conv_908",
+        "parameter": true,
+        "shape": [
+          256
+        ],
+        "bits": 40,
+        "scale": 2.9802322387695312e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261E8BD550>"
+      },
+      {
+        "name": "/backbone/backbone.45/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261E8BD550>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.47/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.45/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91D50>"
+      },
+      {
+        "name": "/backbone/backbone.47/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91D50>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.49/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.47/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          256,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91E90>"
+      },
+      {
+        "name": "onnx::Conv_910",
+        "parameter": true,
+        "shape": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.0078125,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91E90>"
+      },
+      {
+        "name": "onnx::Conv_911",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 3.814697265625e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91E90>"
+      },
+      {
+        "name": "/backbone/backbone.49/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91E90>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.51/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.49/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A92250>"
+      },
+      {
+        "name": "/backbone/backbone.51/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A92250>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.53/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 512, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.51/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B9347D0>"
+      },
+      {
+        "name": "onnx::Conv_913",
+        "parameter": true,
+        "shape": [
+          512,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B9347D0>"
+      },
+      {
+        "name": "onnx::Conv_914",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 1.4901161193847656e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B9347D0>"
+      },
+      {
+        "name": "/backbone/backbone.53/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B9347D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.55/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.53/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D849250>"
+      },
+      {
+        "name": "/backbone/backbone.55/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261D849250>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.57/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.55/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A92FD0>"
+      },
+      {
+        "name": "onnx::Conv_916",
+        "parameter": true,
+        "shape": [
+          512,
+          512,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.00390625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A92FD0>"
+      },
+      {
+        "name": "onnx::Conv_917",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 1.9073486328125e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A92FD0>"
+      },
+      {
+        "name": "/backbone/backbone.57/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A92FD0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.59/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.57/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A932D0>"
+      },
+      {
+        "name": "/backbone/backbone.59/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A932D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.61/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 512, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.59/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A93850>"
+      },
+      {
+        "name": "onnx::Conv_919",
+        "parameter": true,
+        "shape": [
+          512,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A93850>"
+      },
+      {
+        "name": "onnx::Conv_920",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 1.4901161193847656e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A93850>"
+      },
+      {
+        "name": "/backbone/backbone.61/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A93850>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.63/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.61/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A93B90>"
+      },
+      {
+        "name": "/backbone/backbone.63/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A93B90>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.65/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.63/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91950>"
+      },
+      {
+        "name": "onnx::Conv_922",
+        "parameter": true,
+        "shape": [
+          512,
+          512,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.00390625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91950>"
+      },
+      {
+        "name": "onnx::Conv_923",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 1.9073486328125e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91950>"
+      },
+      {
+        "name": "/backbone/backbone.65/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A91950>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.67/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.65/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A944D0>"
+      },
+      {
+        "name": "/backbone/backbone.67/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A944D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.69/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 512, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.67/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A94B10>"
+      },
+      {
+        "name": "onnx::Conv_925",
+        "parameter": true,
+        "shape": [
+          512,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A94B10>"
+      },
+      {
+        "name": "onnx::Conv_926",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 2.384185791015625e-07,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A94B10>"
+      },
+      {
+        "name": "/backbone/backbone.69/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A94B10>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.71/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.69/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B98B790>"
+      },
+      {
+        "name": "/backbone/backbone.71/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261B98B790>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.73/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.71/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB710>"
+      },
+      {
+        "name": "onnx::Conv_928",
+        "parameter": true,
+        "shape": [
+          512,
+          512,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.0078125,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB710>"
+      },
+      {
+        "name": "onnx::Conv_929",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 1.52587890625e-05,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB710>"
+      },
+      {
+        "name": "/backbone/backbone.73/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB710>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.75/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.73/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A95590>"
+      },
+      {
+        "name": "/backbone/backbone.75/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A95590>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.77/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 512, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.75/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB6D0>"
+      },
+      {
+        "name": "onnx::Conv_931",
+        "parameter": true,
+        "shape": [
+          512,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB6D0>"
+      },
+      {
+        "name": "onnx::Conv_932",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 5.960464477539063e-08,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB6D0>"
+      },
+      {
+        "name": "/backbone/backbone.77/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB6D0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.79/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.77/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A95E10>"
+      },
+      {
+        "name": "/backbone/backbone.79/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A95E10>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.81/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.79/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96350>"
+      },
+      {
+        "name": "onnx::Conv_934",
+        "parameter": true,
+        "shape": [
+          512,
+          512,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96350>"
+      },
+      {
+        "name": "onnx::Conv_935",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 3.814697265625e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96350>"
+      },
+      {
+        "name": "/backbone/backbone.81/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96350>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.83/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.81/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96650>"
+      },
+      {
+        "name": "/backbone/backbone.83/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96650>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.85/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 512, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.83/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96B90>"
+      },
+      {
+        "name": "onnx::Conv_937",
+        "parameter": true,
+        "shape": [
+          512,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 0.0001220703125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96B90>"
+      },
+      {
+        "name": "onnx::Conv_938",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 2.384185791015625e-07,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96B90>"
+      },
+      {
+        "name": "/backbone/backbone.85/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96B90>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.87/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.85/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96E90>"
+      },
+      {
+        "name": "/backbone/backbone.87/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A96E90>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.89/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.87/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97350>"
+      },
+      {
+        "name": "onnx::Conv_940",
+        "parameter": true,
+        "shape": [
+          512,
+          512,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.00390625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97350>"
+      },
+      {
+        "name": "onnx::Conv_941",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 7.62939453125e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97350>"
+      },
+      {
+        "name": "/backbone/backbone.89/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97350>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.91/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.89/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97690>"
+      },
+      {
+        "name": "/backbone/backbone.91/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97690>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.93/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 512, 'kernel_shape': [3, 3], 'pads': [0, 0, 1, 1], 'strides': [2, 2]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.91/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          6,
+          4
+        ],
+        "bits": 16,
+        "scale": 0.001953125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97CD0>"
+      },
+      {
+        "name": "onnx::Conv_943",
+        "parameter": true,
+        "shape": [
+          512,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97CD0>"
+      },
+      {
+        "name": "onnx::Conv_944",
+        "parameter": true,
+        "shape": [
+          512
+        ],
+        "bits": 40,
+        "scale": 4.76837158203125e-07,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97CD0>"
+      },
+      {
+        "name": "/backbone/backbone.93/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A97CD0>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.95/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.93/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A95290>"
+      },
+      {
+        "name": "/backbone/backbone.95/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620A95290>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.97/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.95/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          512,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0610>"
+      },
+      {
+        "name": "onnx::Conv_946",
+        "parameter": true,
+        "shape": [
+          1024,
+          512,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.0625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0610>"
+      },
+      {
+        "name": "onnx::Conv_947",
+        "parameter": true,
+        "shape": [
+          1024
+        ],
+        "bits": 40,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0610>"
+      },
+      {
+        "name": "/backbone/backbone.97/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0610>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.99/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.97/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0950>"
+      },
+      {
+        "name": "/backbone/backbone.99/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0950>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.101/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1024, 'kernel_shape': [3, 3], 'pads': [1, 1, 1, 1], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.99/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.0009765625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0F10>"
+      },
+      {
+        "name": "onnx::Conv_949",
+        "parameter": true,
+        "shape": [
+          1024,
+          1,
+          3,
+          3
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0F10>"
+      },
+      {
+        "name": "onnx::Conv_950",
+        "parameter": true,
+        "shape": [
+          1024
+        ],
+        "bits": 40,
+        "scale": 2.384185791015625e-07,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0F10>"
+      },
+      {
+        "name": "/backbone/backbone.101/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0F10>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.103/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.101/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1210>"
+      },
+      {
+        "name": "/backbone/backbone.103/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1210>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.105/Conv",
+    "type": "Conv",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'dilations': [1, 1], 'group': 1, 'kernel_shape': [1, 1], 'pads': [0, 0, 0, 0], 'strides': [1, 1]}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.103/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.000244140625,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1810>"
+      },
+      {
+        "name": "onnx::Conv_952",
+        "parameter": true,
+        "shape": [
+          1024,
+          1024,
+          1,
+          1
+        ],
+        "bits": 8,
+        "scale": 0.125,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1810>"
+      },
+      {
+        "name": "onnx::Conv_953",
+        "parameter": true,
+        "shape": [
+          1024
+        ],
+        "bits": 40,
+        "scale": 3.0517578125e-05,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1810>"
+      },
+      {
+        "name": "/backbone/backbone.105/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1810>"
+      }
+    ]
+  },
+  {
+    "name": "/backbone/backbone.107/Relu",
+    "type": "Relu",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.105/Conv_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1AD0>"
+      },
+      {
+        "name": "/backbone/backbone.107/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA1AD0>"
+      }
+    ]
+  },
+  {
+    "name": "/ReduceMean",
+    "type": "ReduceMean",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'axes': [2, 3], 'keepdims': 0}",
+    "tensors": [
+      {
+        "name": "/backbone/backbone.107/Relu_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024,
+          3,
+          2
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB750>"
+      },
+      {
+        "name": "/ReduceMean_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x000002261EDAB750>"
+      }
+    ]
+  },
+  {
+    "name": "/fc/Gemm",
+    "type": "Gemm",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'alpha': 1.0, 'beta': 1.0, 'transB': 1}",
+    "tensors": [
+      {
+        "name": "/ReduceMean_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          1024
+        ],
+        "bits": 16,
+        "scale": 0.00048828125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0050>"
+      },
+      {
+        "name": "fc.weight",
+        "parameter": true,
+        "shape": [
+          521,
+          1024
+        ],
+        "bits": 8,
+        "scale": 0.015625,
+        "offset": 0.0,
+        "minimum": -128,
+        "maximum": 127,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0050>"
+      },
+      {
+        "name": "fc.bias",
+        "parameter": true,
+        "shape": [
+          521
+        ],
+        "bits": 40,
+        "scale": 7.62939453125e-06,
+        "offset": 0.0,
+        "minimum": -549755813888,
+        "maximum": 549755813887,
+        "state": "QuantizationStates.PASSIVE",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0050>"
+      },
+      {
+        "name": "/fc/Gemm_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          521
+        ],
+        "bits": 16,
+        "scale": 0.03125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA0050>"
+      }
+    ]
+  },
+  {
+    "name": "/Sigmoid",
+    "type": "LUT",
+    "platform": "TargetPlatform.ESPDL_S3_W8A16",
+    "attributes": "{'original_op_type': 'Sigmoid', 'int16_lut_step': 32}",
+    "tensors": [
+      {
+        "name": "/fc/Gemm_output_0",
+        "parameter": false,
+        "shape": [
+          1,
+          521
+        ],
+        "bits": 16,
+        "scale": 0.03125,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.OVERLAPPED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA25D0>"
+      },
+      {
+        "name": "scores",
+        "parameter": false,
+        "shape": [
+          1,
+          521
+        ],
+        "bits": 16,
+        "scale": 6.103515625e-05,
+        "offset": 0.0,
+        "minimum": -32768,
+        "maximum": 32767,
+        "state": "QuantizationStates.ACTIVATED",
+        "rounding": "RoundingPolicy.ROUND_HALF_UP",
+        "policy": "<esp_ppq.core.quant.QuantizationPolicy object at 0x0000022620AA25D0>"
+      }
+    ]
+  }
+]
