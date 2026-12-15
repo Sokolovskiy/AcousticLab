@@ -1,0 +1,15 @@
+test_every_window_and_class_preserved (test_experiment.EvidenceTests.test_every_window_and_class_preserved) ... ok
+test_input_hashes_and_unmodified_pcm_levels (test_experiment.EvidenceTests.test_input_hashes_and_unmodified_pcm_levels) ... ok
+test_reference_probes_and_quantization_clipping (test_experiment.EvidenceTests.test_reference_probes_and_quantization_clipping) ... ok
+test_shared_plot_scale (test_experiment.EvidenceTests.test_shared_plot_scale) ... ok
+test_summary_recomputed_from_all_outputs (test_experiment.EvidenceTests.test_summary_recomputed_from_all_outputs) ... ok
+test_complete_windows_without_padding (test_experiment.MethodTests.test_complete_windows_without_padding) ... ok
+test_partial_overlap_and_global_rmse (test_experiment.MethodTests.test_partial_overlap_and_global_rmse) ... ok
+test_ties_use_canonical_index (test_experiment.MethodTests.test_ties_use_canonical_index) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.102s
+
+OK
+
+exit_code=0

@@ -1,0 +1,646 @@
+{
+  "paired_with": "original.wav in the same model format",
+  "top5_definition": "Mean per-window intersection size / 5; stable index tie break",
+  "rmse_definition": "sqrt(mean squared difference over 19 paired windows and all 521 outputs)",
+  "clip_top5_definition": "Top-5 of arithmetic mean scores over the 19 windows",
+  "records": [
+    {
+      "format": "fp32",
+      "filename": "original.wav",
+      "speech_mean": 0.4129526965399763,
+      "speech_min": 8.221209282055497e-05,
+      "speech_max": 0.9979937672615051,
+      "top1_agreement": 1.0,
+      "top5_agreement": 1.0,
+      "top5_exact_set_agreement": 1.0,
+      "rmse": 0.0,
+      "peak": 0.10279297828674316,
+      "rms": 0.0033760817523217574,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.4129526965399763
+        },
+        {
+          "index": 494,
+          "mid": "/m/028v0c",
+          "name": "Silence",
+          "score": 0.23322597414001187
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.05237905122521639
+        },
+        {
+          "index": 501,
+          "mid": "/t/dd00126",
+          "name": "Inside, large room or hall",
+          "score": 0.004017109668474835
+        },
+        {
+          "index": 485,
+          "mid": "/m/07qc9xj",
+          "name": "Clicking",
+          "score": 0.0032071184657341445
+        }
+      ]
+    },
+    {
+      "format": "fp32",
+      "filename": "fixed-x08.wav",
+      "speech_mean": 0.7253872237511372,
+      "speech_min": 0.01752411387860775,
+      "speech_max": 0.9998665452003479,
+      "top1_agreement": 0.5789473684210527,
+      "top5_agreement": 0.5578947368421053,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.02832559933296206,
+      "peak": 0.8223438262939453,
+      "rms": 0.02700865401857406,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.7253872237511372
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.05972585991319073
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.017661565210728612
+        },
+        {
+          "index": 432,
+          "mid": "/m/07pczhz",
+          "name": "Chop",
+          "score": 0.01758411788301545
+        },
+        {
+          "index": 56,
+          "mid": "/m/0k65p",
+          "name": "Hands",
+          "score": 0.01683651026689354
+        }
+      ]
+    },
+    {
+      "format": "fp32",
+      "filename": "limiter-x16.wav",
+      "speech_mean": 0.805496381203595,
+      "speech_min": 0.029651178047060966,
+      "speech_max": 0.9998041987419128,
+      "top1_agreement": 0.6842105263157895,
+      "top5_agreement": 0.6105263157894738,
+      "top5_exact_set_agreement": 0.05263157894736842,
+      "rmse": 0.028585692011821658,
+      "peak": 0.12499988079071045,
+      "rms": 0.025649793299349636,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.805496381203595
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.053039088171269545
+        },
+        {
+          "index": 476,
+          "mid": "/m/07qwdck",
+          "name": "Ping",
+          "score": 0.00771474222884671
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.007095628033442237
+        },
+        {
+          "index": 412,
+          "mid": "/m/07k1x",
+          "name": "Tools",
+          "score": 0.0049043662568391015
+        }
+      ]
+    },
+    {
+      "format": "fp32",
+      "filename": "limiter-x64.wav",
+      "speech_mean": 0.8131845503261215,
+      "speech_min": 0.03335771709680557,
+      "speech_max": 0.9997973442077637,
+      "top1_agreement": 0.6842105263157895,
+      "top5_agreement": 0.5684210526315789,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.028941291009847336,
+      "peak": 0.12499988079071045,
+      "rms": 0.028181763199628364,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.8131845503261215
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.054559418625247325
+        },
+        {
+          "index": 476,
+          "mid": "/m/07qwdck",
+          "name": "Ping",
+          "score": 0.007331036999168466
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.006082282227441139
+        },
+        {
+          "index": 412,
+          "mid": "/m/07k1x",
+          "name": "Tools",
+          "score": 0.004996268051791061
+        }
+      ]
+    },
+    {
+      "format": "w8a16",
+      "filename": "original.wav",
+      "speech_mean": 0.46417557565789475,
+      "speech_min": 0.00030517578125,
+      "speech_max": 0.99908447265625,
+      "top1_agreement": 1.0,
+      "top5_agreement": 1.0,
+      "top5_exact_set_agreement": 1.0,
+      "rmse": 0.0,
+      "peak": 0.10279297828674316,
+      "rms": 0.0033760817523217574,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.46417557565789475
+        },
+        {
+          "index": 494,
+          "mid": "/m/028v0c",
+          "name": "Silence",
+          "score": 0.17606393914473684
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.04289807771381579
+        },
+        {
+          "index": 3,
+          "mid": "/m/02qldy",
+          "name": "Narration, monologue",
+          "score": 0.005994294819078948
+        },
+        {
+          "index": 378,
+          "mid": "/m/0316dw",
+          "name": "Typing",
+          "score": 0.005984657689144737
+        }
+      ]
+    },
+    {
+      "format": "w8a16",
+      "filename": "fixed-x08.wav",
+      "speech_mean": 0.7546418842516447,
+      "speech_min": 0.01800537109375,
+      "speech_max": 0.9998779296875,
+      "top1_agreement": 0.7368421052631579,
+      "top5_agreement": 0.5684210526315789,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.025887471565315866,
+      "peak": 0.8223438262939453,
+      "rms": 0.02700865401857406,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.7546418842516447
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.040787546258223686
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.017870451274671052
+        },
+        {
+          "index": 56,
+          "mid": "/m/0k65p",
+          "name": "Hands",
+          "score": 0.017603824013157895
+        },
+        {
+          "index": 360,
+          "mid": "/m/07pn_8q",
+          "name": "Chopping (food)",
+          "score": 0.014285438939144737
+        }
+      ]
+    },
+    {
+      "format": "w8a16",
+      "filename": "limiter-x16.wav",
+      "speech_mean": 0.834607576069079,
+      "speech_min": 0.04742431640625,
+      "speech_max": 0.99993896484375,
+      "top1_agreement": 0.7368421052631579,
+      "top5_agreement": 0.5684210526315789,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.026367148371467326,
+      "peak": 0.12499988079071045,
+      "rms": 0.025649793299349636,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.834607576069079
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.03472900390625
+        },
+        {
+          "index": 501,
+          "mid": "/t/dd00126",
+          "name": "Inside, large room or hall",
+          "score": 0.005775853207236842
+        },
+        {
+          "index": 398,
+          "mid": "/t/dd00077",
+          "name": "Mechanisms",
+          "score": 0.0042403371710526315
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.00421142578125
+        }
+      ]
+    },
+    {
+      "format": "w8a16",
+      "filename": "limiter-x64.wav",
+      "speech_mean": 0.8168784693667763,
+      "speech_min": 0.01800537109375,
+      "speech_max": 0.99993896484375,
+      "top1_agreement": 0.7368421052631579,
+      "top5_agreement": 0.5473684210526316,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.02561038486127159,
+      "peak": 0.12499988079071045,
+      "rms": 0.028181763199628364,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.8168784693667763
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.035628469366776314
+        },
+        {
+          "index": 398,
+          "mid": "/t/dd00077",
+          "name": "Mechanisms",
+          "score": 0.010109349300986841
+        },
+        {
+          "index": 501,
+          "mid": "/t/dd00126",
+          "name": "Inside, large room or hall",
+          "score": 0.005599172491776316
+        },
+        {
+          "index": 412,
+          "mid": "/m/07k1x",
+          "name": "Tools",
+          "score": 0.003951223273026316
+        }
+      ]
+    },
+    {
+      "format": "w16a16",
+      "filename": "original.wav",
+      "speech_mean": 0.4002621299342105,
+      "speech_min": 0.0001220703125,
+      "speech_max": 0.99749755859375,
+      "top1_agreement": 1.0,
+      "top5_agreement": 1.0,
+      "top5_exact_set_agreement": 1.0,
+      "rmse": 0.0,
+      "peak": 0.10279297828674316,
+      "rms": 0.0033760817523217574,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.4002621299342105
+        },
+        {
+          "index": 494,
+          "mid": "/m/028v0c",
+          "name": "Silence",
+          "score": 0.24576287520559212
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.057032534950657895
+        },
+        {
+          "index": 501,
+          "mid": "/t/dd00126",
+          "name": "Inside, large room or hall",
+          "score": 0.0034661543996710527
+        },
+        {
+          "index": 3,
+          "mid": "/m/02qldy",
+          "name": "Narration, monologue",
+          "score": 0.0029650236430921054
+        }
+      ]
+    },
+    {
+      "format": "w16a16",
+      "filename": "fixed-x08.wav",
+      "speech_mean": 0.726453279194079,
+      "speech_min": 0.01800537109375,
+      "speech_max": 0.9998779296875,
+      "top1_agreement": 0.6842105263157895,
+      "top5_agreement": 0.5684210526315789,
+      "top5_exact_set_agreement": 0.05263157894736842,
+      "rmse": 0.029264409875553603,
+      "peak": 0.8223438262939453,
+      "rms": 0.02700865401857406,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.726453279194079
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.0680895353618421
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.01832982113486842
+        },
+        {
+          "index": 56,
+          "mid": "/m/0k65p",
+          "name": "Hands",
+          "score": 0.017616673519736843
+        },
+        {
+          "index": 476,
+          "mid": "/m/07qwdck",
+          "name": "Ping",
+          "score": 0.01608115748355263
+        }
+      ]
+    },
+    {
+      "format": "w16a16",
+      "filename": "limiter-x16.wav",
+      "speech_mean": 0.8000038548519737,
+      "speech_min": 0.01800537109375,
+      "speech_max": 0.9998779296875,
+      "top1_agreement": 0.6842105263157895,
+      "top5_agreement": 0.5684210526315789,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.02945422479099181,
+      "peak": 0.12499988079071045,
+      "rms": 0.025649793299349636,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.8000038548519737
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.05675627055921053
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.009052477384868422
+        },
+        {
+          "index": 476,
+          "mid": "/m/07qwdck",
+          "name": "Ping",
+          "score": 0.006688168174342105
+        },
+        {
+          "index": 412,
+          "mid": "/m/07k1x",
+          "name": "Tools",
+          "score": 0.005724455180921052
+        }
+      ]
+    },
+    {
+      "format": "w16a16",
+      "filename": "limiter-x64.wav",
+      "speech_mean": 0.8105308131167763,
+      "speech_min": 0.04742431640625,
+      "speech_max": 0.9998779296875,
+      "top1_agreement": 0.6842105263157895,
+      "top5_agreement": 0.5789473684210527,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.029733695169487255,
+      "peak": 0.12499988079071045,
+      "rms": 0.028181763199628364,
+      "clip_top5": [
+        {
+          "index": 0,
+          "mid": "/m/09x0r",
+          "name": "Speech",
+          "score": 0.8105308131167763
+        },
+        {
+          "index": 500,
+          "mid": "/t/dd00125",
+          "name": "Inside, small room",
+          "score": 0.056977924547697366
+        },
+        {
+          "index": 431,
+          "mid": "/m/083vt",
+          "name": "Wood",
+          "score": 0.008156224300986841
+        },
+        {
+          "index": 476,
+          "mid": "/m/07qwdck",
+          "name": "Ping",
+          "score": 0.006466514185855263
+        },
+        {
+          "index": 412,
+          "mid": "/m/07k1x",
+          "name": "Tools",
+          "score": 0.005396792763157895
+        }
+      ]
+    }
+  ],
+  "same_audio_vs_fp32": [
+    {
+      "format": "fp32",
+      "filename": "original.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 1.0,
+      "top5_exact_set_agreement": 1.0,
+      "rmse": 0.0
+    },
+    {
+      "format": "fp32",
+      "filename": "fixed-x08.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 1.0,
+      "top5_exact_set_agreement": 1.0,
+      "rmse": 0.0
+    },
+    {
+      "format": "fp32",
+      "filename": "limiter-x16.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 1.0,
+      "top5_exact_set_agreement": 1.0,
+      "rmse": 0.0
+    },
+    {
+      "format": "fp32",
+      "filename": "limiter-x64.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 1.0,
+      "top5_exact_set_agreement": 1.0,
+      "rmse": 0.0
+    },
+    {
+      "format": "w8a16",
+      "filename": "original.wav",
+      "top1_agreement": 0.8947368421052632,
+      "top5_agreement": 0.8210526315789475,
+      "top5_exact_set_agreement": 0.3157894736842105,
+      "rmse": 0.0065281807836949255
+    },
+    {
+      "format": "w8a16",
+      "filename": "fixed-x08.wav",
+      "top1_agreement": 0.8421052631578947,
+      "top5_agreement": 0.7578947368421053,
+      "top5_exact_set_agreement": 0.15789473684210525,
+      "rmse": 0.004720015452478277
+    },
+    {
+      "format": "w8a16",
+      "filename": "limiter-x16.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 0.7052631578947368,
+      "top5_exact_set_agreement": 0.0,
+      "rmse": 0.0035850006094186684
+    },
+    {
+      "format": "w8a16",
+      "filename": "limiter-x64.wav",
+      "top1_agreement": 0.9473684210526315,
+      "top5_agreement": 0.7473684210526317,
+      "top5_exact_set_agreement": 0.15789473684210525,
+      "rmse": 0.0028907261910082853
+    },
+    {
+      "format": "w16a16",
+      "filename": "original.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 0.8315789473684211,
+      "top5_exact_set_agreement": 0.3157894736842105,
+      "rmse": 0.002552048355716736
+    },
+    {
+      "format": "w16a16",
+      "filename": "fixed-x08.wav",
+      "top1_agreement": 0.8947368421052632,
+      "top5_agreement": 0.9157894736842106,
+      "top5_exact_set_agreement": 0.631578947368421,
+      "rmse": 0.0022867278661267503
+    },
+    {
+      "format": "w16a16",
+      "filename": "limiter-x16.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 0.8736842105263158,
+      "top5_exact_set_agreement": 0.3684210526315789,
+      "rmse": 0.0019156141669605844
+    },
+    {
+      "format": "w16a16",
+      "filename": "limiter-x64.wav",
+      "top1_agreement": 1.0,
+      "top5_agreement": 0.8631578947368422,
+      "top5_exact_set_agreement": 0.42105263157894735,
+      "rmse": 0.001541523760750707
+    }
+  ]
+}

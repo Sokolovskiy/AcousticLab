@@ -1,0 +1,88 @@
+[
+  {
+    "name": "stage10-1",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_1_20261215",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "stage10",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "stage9-1",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage9_1_20261215",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "repository",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "integrity-stage10",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215\\seal.py",
+      "--verify"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "previous-unchanged",
+    "command": [
+      "git",
+      "diff",
+      "--exit-code",
+      "bff5dbd582b2e8d8921542849a38d4755a3ddb9d",
+      "--",
+      ".",
+      ":(exclude)research/esp32s3_stage10_1_20261215"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "diff-check",
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,19 @@
+test_all_source_records_and_windows_preserved (test_experiment.EvidenceTests.test_all_source_records_and_windows_preserved) ... ok
+test_baseline_reproduction (test_experiment.EvidenceTests.test_baseline_reproduction) ... ok
+test_boost_is_exactly_headroom_subset (test_experiment.EvidenceTests.test_boost_is_exactly_headroom_subset) ... ok
+test_completed_metrics_reference_own_baseline (test_experiment.EvidenceTests.test_completed_metrics_reference_own_baseline) ... ok
+test_measured_frontend_matches_pcm_gain_law (test_experiment.EvidenceTests.test_measured_frontend_matches_pcm_gain_law) ... ok
+test_patch_inventory_and_all_probability_outputs (test_experiment.EvidenceTests.test_patch_inventory_and_all_probability_outputs) ... ok
+test_audio_rms_is_sample_weighted (test_experiment.MethodTests.test_audio_rms_is_sample_weighted) ... ok
+test_clip_mean_not_max (test_experiment.MethodTests.test_clip_mean_not_max) ... ok
+test_gain_changes_only_amplitude (test_experiment.MethodTests.test_gain_changes_only_amplitude) ... ok
+test_no_saturation_or_normalization (test_experiment.MethodTests.test_no_saturation_or_normalization) ... ok
+test_silence_and_rails (test_experiment.MethodTests.test_silence_and_rails) ... ok
+test_threshold_unknowns_and_ties (test_experiment.MethodTests.test_threshold_unknowns_and_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.207s
+
+OK
+
+exit_code=0

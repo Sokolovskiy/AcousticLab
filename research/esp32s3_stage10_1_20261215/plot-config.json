@@ -1,0 +1,15 @@
+{
+  "log_mel_vmin": -6.727510929107666,
+  "log_mel_vmax": 3.3688290119171143,
+  "log_mel_shape": [
+    4,
+    998,
+    64
+  ],
+  "scale": "One global scale for all four files",
+  "speech_times": "Window centers",
+  "top5_xlim": [
+    0,
+    1
+  ]
+}

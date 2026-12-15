@@ -1,0 +1,41 @@
+{
+  "model_sha256": "09590e8f024d69cf13ef76e779f1e91a3902f916b89664b17e32ed19cd9f7075",
+  "input_scale": 0.000244140625,
+  "output_scale": 6.103515625e-05,
+  "records": [
+    {
+      "filename": "original.wav",
+      "patches": 19,
+      "mel_input_clipped": 0,
+      "mel_input_elements": 116736,
+      "output_sha256": "35e238901e617149d3bdfa3e176a132098246333a1df5e48dc23b65ce0426295"
+    },
+    {
+      "filename": "fixed-x08.wav",
+      "patches": 19,
+      "mel_input_clipped": 0,
+      "mel_input_elements": 116736,
+      "output_sha256": "a943a3e6867d83a4181c4ae7b197cbd63ddb0d8d95e43ece08c36459b101e560"
+    },
+    {
+      "filename": "limiter-x16.wav",
+      "patches": 19,
+      "mel_input_clipped": 0,
+      "mel_input_elements": 116736,
+      "output_sha256": "ca799fa6d0b360980ebc726b0c0e532e05ed385be2548421e6baafcbc490f47b"
+    },
+    {
+      "filename": "limiter-x64.wav",
+      "patches": 19,
+      "mel_input_clipped": 0,
+      "mel_input_elements": 116736,
+      "output_sha256": "2eac6fd98a4aef61e77e77722c1f6d6fdb1bcbc2cbdec64845c0aca9a8edd32e"
+    }
+  ],
+  "archived_probe_indices": [
+    0,
+    10919
+  ],
+  "archived_probes_bit_exact": true,
+  "method": "Unchanged Stage 10 FP64 diagnostic reference; no device execution"
+}

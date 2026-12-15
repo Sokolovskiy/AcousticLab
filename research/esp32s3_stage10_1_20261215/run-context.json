@@ -1,0 +1,21 @@
+{
+  "initial_head": "bff5dbd582b2e8d8921542849a38d4755a3ddb9d",
+  "initial_tree": "Clean before creating this study; no unrelated changes",
+  "date": "2026-12-15",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "environments": {
+    "fp32": {
+      "python": "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "version": "Python 3.11.9"
+    },
+    "reference": {
+      "python": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "version": "Python 3.11.9"
+    }
+  },
+  "final_holdout_used": false,
+  "device_access": false,
+  "models_changed": false,
+  "input_source": "Stage 9.1 speech-10s; four derivatives of one physical INMP441 speech recording",
+  "reference": "Stage 10 unchanged FP32 frontend/model and Stage 6/10 FP64 quantized diagnostic"
+}

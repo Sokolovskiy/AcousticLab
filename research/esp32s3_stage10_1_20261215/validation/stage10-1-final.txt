@@ -1,0 +1,21 @@
+test_every_window_and_class_preserved (test_experiment.EvidenceTests.test_every_window_and_class_preserved) ... ok
+test_input_hashes_and_unmodified_pcm_levels (test_experiment.EvidenceTests.test_input_hashes_and_unmodified_pcm_levels) ... ok
+test_reference_probes_and_quantization_clipping (test_experiment.EvidenceTests.test_reference_probes_and_quantization_clipping) ... ok
+test_saved_mel_matches_unprocessed_pcm_windows (test_experiment.EvidenceTests.test_saved_mel_matches_unprocessed_pcm_windows) ... 2026-12-15 19:08:09.308970: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Projects\AcousticLab\.venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-12-15 19:08:13.165490: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+ok
+test_shared_plot_scale (test_experiment.EvidenceTests.test_shared_plot_scale) ... ok
+test_summary_recomputed_from_all_outputs (test_experiment.EvidenceTests.test_summary_recomputed_from_all_outputs) ... ok
+test_complete_windows_without_padding (test_experiment.MethodTests.test_complete_windows_without_padding) ... ok
+test_partial_overlap_and_global_rmse (test_experiment.MethodTests.test_partial_overlap_and_global_rmse) ... ok
+test_ties_use_canonical_index (test_experiment.MethodTests.test_ties_use_canonical_index) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.589s
+
+OK
+
+exit_code=0
