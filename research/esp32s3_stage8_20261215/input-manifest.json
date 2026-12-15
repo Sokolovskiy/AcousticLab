@@ -1,0 +1,116 @@
+{
+  "seed": 20261215,
+  "generator": "numpy PCG64",
+  "pcm": "signed little-endian int16, mono, 16000 Hz, 15600 samples",
+  "quantization": "rint(x*32768), clip[-32768,32767]",
+  "signals": {
+    "silence": {
+      "index": 0,
+      "path": "00-silence.pcm",
+      "sha256": "a3c4111128a60d240f1e13baf5bad9b8b0e7d196ca78ec743665e9142cf40324",
+      "bytes": 31200
+    },
+    "sine_50": {
+      "index": 1,
+      "path": "01-sine_50.pcm",
+      "sha256": "cb5b2e19ed5de2f9b8b0380b961773bcdc1ee496f9965ce86af1cf08fb2b2ba5",
+      "bytes": 31200
+    },
+    "sine_125": {
+      "index": 2,
+      "path": "02-sine_125.pcm",
+      "sha256": "0585e833839098acce914b4a9beef4d62f577eba1161282fd116aeb0350ee6eb",
+      "bytes": 31200
+    },
+    "sine_440": {
+      "index": 3,
+      "path": "03-sine_440.pcm",
+      "sha256": "e639e8a9632b3a413e9298aec267b7a1b618eb2892f04095aa2155c1050df0db",
+      "bytes": 31200
+    },
+    "sine_1000": {
+      "index": 4,
+      "path": "04-sine_1000.pcm",
+      "sha256": "8ae46b2c7fdfa400b0c06a570bc8dcb330bb1e7e82ad19fe28e183a125214c3f",
+      "bytes": 31200
+    },
+    "sine_7490": {
+      "index": 5,
+      "path": "05-sine_7490.pcm",
+      "sha256": "179df2a31652478571aa97884096be99d261ab94eb7391e8facaa1bde58d77ba",
+      "bytes": 31200
+    },
+    "sine_7990": {
+      "index": 6,
+      "path": "06-sine_7990.pcm",
+      "sha256": "71dde9691c0f447934e673ab90423034df1eb7eb2b2da6fc6e6a99aff0543e17",
+      "bytes": 31200
+    },
+    "mixture": {
+      "index": 7,
+      "path": "07-mixture.pcm",
+      "sha256": "6d47a5d5e5b85007a83ed03a582fa9ab11de800958592daf4057637cfb719b8a",
+      "bytes": 31200
+    },
+    "white": {
+      "index": 8,
+      "path": "08-white.pcm",
+      "sha256": "8c731ad11fef909bc2656ff4be811eeee840a265d860efd501aaccb4753d99c7",
+      "bytes": 31200
+    },
+    "pink": {
+      "index": 9,
+      "path": "09-pink.pcm",
+      "sha256": "145b8fb03c695aa9d130ce20e13d2d7676463048df26abadd42b62bc6a5f7ad2",
+      "bytes": 31200
+    },
+    "impulse": {
+      "index": 10,
+      "path": "10-impulse.pcm",
+      "sha256": "f32b3020602c6efbebfd661fdb715d888db3939454db2b49b2ac5f1384b01e76",
+      "bytes": 31200
+    },
+    "sweep": {
+      "index": 11,
+      "path": "11-sweep.pcm",
+      "sha256": "d6e2942f4f820e7566ffbbb001c75ac8bc27809613329496de12a60be87ffa93",
+      "bytes": 31200
+    },
+    "amplitude_3.05176e-05": {
+      "index": 12,
+      "path": "12-amplitude_3.05176e-05.pcm",
+      "sha256": "2a27d0771ad8a6c08899e4779c04b17045970416a17765c6ea3da0db322e8dd9",
+      "bytes": 31200
+    },
+    "amplitude_0.001": {
+      "index": 13,
+      "path": "13-amplitude_0.001.pcm",
+      "sha256": "1c69b20c4505e5d53cd6dbf821f0f08f66bdb4a981786fccd5c537ae75a56943",
+      "bytes": 31200
+    },
+    "amplitude_0.99": {
+      "index": 14,
+      "path": "14-amplitude_0.99.pcm",
+      "sha256": "762ec907608629daaf51b39d10843037d676a3eae7d06c7d504fcc03a781562f",
+      "bytes": 31200
+    },
+    "dc_positive": {
+      "index": 15,
+      "path": "15-dc_positive.pcm",
+      "sha256": "5f5fd193962eb7af91e197c39ca0ff6421ff6131c6cf8a04375b70ccb29907ac",
+      "bytes": 31200
+    },
+    "dc_negative": {
+      "index": 16,
+      "path": "16-dc_negative.pcm",
+      "sha256": "87d5a8c1cd53a08b790e595dcd21a8998192b87e713b05f07b876b3a3506cb09",
+      "bytes": 31200
+    },
+    "alternating_limits": {
+      "index": 17,
+      "path": "17-alternating_limits.pcm",
+      "sha256": "26ef50fc563216f66e743c708c229b5e69a206993945fcc70e7ab05bedadda3d",
+      "bytes": 31200
+    }
+  }
+}

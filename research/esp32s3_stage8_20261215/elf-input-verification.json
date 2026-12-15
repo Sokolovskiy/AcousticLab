@@ -1,0 +1,27 @@
+{
+  "hann": {
+    "bytes": 1600,
+    "sha256": "a6d0b7833522e03110d60b53701c3d4af395085799da2dafb349ff527e6e1896",
+    "elf_symbol_address": 1007366224
+  },
+  "mel_offsets": {
+    "bytes": 130,
+    "sha256": "36a556bbf85ccfa1c8f547306dd4835b8a346c11bf37607b0d162ec308cf3235",
+    "elf_symbol_address": 1006804492
+  },
+  "mel_bins": {
+    "bytes": 922,
+    "sha256": "20d6bf26b525ce231e8a5f58e15690fc7fc4766e2fab43e7986499c4e6b56990",
+    "elf_symbol_address": 1006803568
+  },
+  "mel_values": {
+    "bytes": 1844,
+    "sha256": "d46158b4b9888c971e0915e55604aed1fe5b98e8b5cb3536fdfd66ad9a77a94b",
+    "elf_symbol_address": 1006801724
+  },
+  "pcm_inputs": {
+    "bytes": 561600,
+    "sha256": "f6fae3b1600a75769e6beaa1097a44669268325f4d3df8d39cb2c944fa2e7737",
+    "elf_symbol_address": 1006804624
+  }
+}

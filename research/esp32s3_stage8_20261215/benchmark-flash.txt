@@ -1,0 +1,59 @@
+esptool v5.6.0
+Serial port COM42:
+Connecting....
+Connected to ESP32-S3 on COM42:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                28:84:85:43:f5:08
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 921600...
+Changed.
+
+Configuring flash size...
+
+Writing 'C:\Projects\AcousticLab\research\esp32s3_stage8_20261215\build\bootloader\bootloader.bin' at 0x00000000...
+SHA digest in image updated.
+Flash will be erased from 0x00000000 to 0x00005fff...
+Compressed 21120 bytes to 13582...
+Writing at 0x00005280 ============================== 100.0% 13.26kB/13.26kB [0s]
+Wrote 21120 bytes (13582 compressed) at 0x00000000 in 0.3 seconds (529.8 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'C:\Projects\AcousticLab\research\esp32s3_stage8_20261215\build\partition_table\partition-table.bin' at 0x00008000...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 3072 bytes to 105...
+Writing at 0x00008c00 ============================== 100.0% 105B/105B [0s]
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (898.9 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'C:\Projects\AcousticLab\research\esp32s3_stage8_20261215\build\acousticlab_stage8.bin' at 0x00010000...
+Flash will be erased from 0x00010000 to 0x000cefff...
+Compressed 779664 bytes to 272581...
+Writing at 0x000219f4 =>                               6.0% 16.00kB/266.19kB [0s]
+Writing at 0x00058888 ===>                            12.0% 32.00kB/266.19kB [0s]
+Writing at 0x0005c874 =====                           18.0% 48.00kB/266.19kB [1s]
+Writing at 0x00060955 =======                         24.0% 64.00kB/266.19kB [2s]
+Writing at 0x00064b44 =========                       30.1% 80.00kB/266.19kB [2s]
+Writing at 0x000705b5 ==========>                     36.1% 96.00kB/266.19kB [2s]
+Writing at 0x0007463e ============>                   42.1% 112.00kB/266.19kB [2s]
+Writing at 0x000873b9 ==============                  48.1% 128.00kB/266.19kB [2s]
+Writing at 0x0008b3ac ================                54.1% 144.00kB/266.19kB [3s]
+Writing at 0x000a657d ==================              60.1% 160.00kB/266.19kB [3s]
+Writing at 0x000ae4c8 ===================>            66.1% 176.00kB/266.19kB [3s]
+Writing at 0x000b3f27 =====================>          72.1% 192.00kB/266.19kB [3s]
+Writing at 0x000b9944 =======================         78.1% 208.00kB/266.19kB [4s]
+Writing at 0x000bf0af =========================       84.1% 224.00kB/266.19kB [4s]
+Writing at 0x000c4a6a ===========================     90.2% 240.00kB/266.19kB [4s]
+Writing at 0x000ca95d ============================>   96.2% 256.00kB/266.19kB [4s]
+Writing at 0x000ce590 ============================== 100.0% 266.19kB/266.19kB [4s]
+Wrote 779664 bytes (272581 compressed) at 0x00010000 in 4.8 seconds (1289.5 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...

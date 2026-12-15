@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Projects\AcousticLab\research\esp32s3_stage8_20261215\analyze.py", line 125, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Projects\AcousticLab\research\esp32s3_stage8_20261215\analyze.py", line 75, in main
+    captures=[decode((HERE/f'boot{boot}.uart').read_bytes()) for boot in [1,2,3]]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\AcousticLab\research\esp32s3_stage8_20261215\analyze.py", line 75, in <listcomp>
+    captures=[decode((HERE/f'boot{boot}.uart').read_bytes()) for boot in [1,2,3]]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\AcousticLab\research\esp32s3_stage8_20261215\analyze.py", line 48, in decode
+    assert done and ready==1 and len(init)==1,'Incomplete/duplicate boot'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Incomplete/duplicate boot

@@ -1,0 +1,654 @@
+{
+  "unit_roundoff": 5.960464477539063e-08,
+  "policy": "FP64 FFT is an independent diagnostic of the same quantized window; no arbitrary global pass tolerance; not a replacement for canonical TensorFlow reference",
+  "inputs": {
+    "silence": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "max_abs": 0.0,
+        "relative_nonzero_count": 0,
+        "relative_zero_excluded": 49344,
+        "relative_mae": null,
+        "relative_max": null,
+        "relative_l2": null,
+        "bit_exact": true
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "max_abs": 0.0,
+        "relative_nonzero_count": 0,
+        "relative_zero_excluded": 49344,
+        "relative_mae": null,
+        "relative_max": null,
+        "relative_l2": null,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": null,
+      "max_logmel_location": [
+        0,
+        0
+      ],
+      "reference_logmel": -6.907755374908447,
+      "device_logmel": -6.907755374908447,
+      "reference_mel": 0.0,
+      "device_mel": 0.0,
+      "log_lipschitz_local_bound": 1000.0
+    },
+    "sine_50": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.887174016084808e-07,
+        "rmse": 3.320632077305101e-07,
+        "max_abs": 2.949151834741315e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.0329523781052119,
+        "relative_max": 4.5572086856731175,
+        "relative_l2": 1.0587502875019153e-07,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 9.90549087663186e-07,
+        "rmse": 2.175500693848837e-06,
+        "max_abs": 2.0552557852937525e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.05089342491032612,
+        "relative_max": 2.5843010137955833,
+        "relative_l2": 6.936366123832523e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 5.597525754618843,
+      "max_logmel_location": [
+        0,
+        48
+      ],
+      "reference_logmel": -6.706734657287598,
+      "device_logmel": -6.6946516036987305,
+      "reference_mel": 0.00022264999279286712,
+      "device_mel": 0.00023751278058625758,
+      "log_lipschitz_local_bound": 817.8955595588942
+    },
+    "sine_125": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.6423605304461404e-07,
+        "rmse": 3.0420946086759033e-07,
+        "max_abs": 4.114067792215792e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.05899229229469893,
+        "relative_max": 14.401782474145042,
+        "relative_l2": 9.954772598526643e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 9.857987237313857e-07,
+        "rmse": 2.5316200430576376e-06,
+        "max_abs": 3.2917312559277434e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.15493225115972667,
+        "relative_max": 33.8360365361124,
+        "relative_l2": 8.284325465301771e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 9.490293838894754,
+      "max_logmel_location": [
+        0,
+        34
+      ],
+      "reference_logmel": -6.678426742553711,
+      "device_logmel": -6.672138690948486,
+      "reference_mel": 0.00025775539688766,
+      "device_mel": 0.00026568901375867426,
+      "log_lipschitz_local_bound": 795.0671509536108
+    },
+    "sine_440": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.813596678884984e-07,
+        "rmse": 3.099000406743536e-07,
+        "max_abs": 3.3573182207646823e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.0895673678525117,
+        "relative_max": 105.0885853939994,
+        "relative_l2": 1.0141055421192499e-07,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.0321590611061742e-06,
+        "rmse": 2.324854247094973e-06,
+        "max_abs": 2.783324334565407e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.16370516573656244,
+        "relative_max": 197.41097839301014,
+        "relative_l2": 7.607767883696183e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 7.517158831943812,
+      "max_logmel_location": [
+        4,
+        45
+      ],
+      "reference_logmel": -6.727285861968994,
+      "device_logmel": -6.7339677810668945,
+      "reference_mel": 0.00019777953275479376,
+      "device_mel": 0.0001898027112474665,
+      "log_lipschitz_local_bound": 840.4754759312449
+    },
+    "sine_1000": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.5978598141475263e-07,
+        "rmse": 2.7252153773320456e-07,
+        "max_abs": 2.191121382111305e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.5292492766109573,
+        "relative_max": 141.7917777695794,
+        "relative_l2": 8.91787713116737e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 7.235474578027723e-07,
+        "rmse": 2.0429732757787866e-06,
+        "max_abs": 1.8385207670945647e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 2.747965109840442,
+        "relative_max": 631.2745851040845,
+        "relative_l2": 6.685337535960151e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 5.883719716667371,
+      "max_logmel_location": [
+        0,
+        42
+      ],
+      "reference_logmel": -6.563762187957764,
+      "device_logmel": -6.56924295425415,
+      "reference_mel": 0.00041056907502934337,
+      "device_mel": 0.000402858859160915,
+      "log_lipschitz_local_bound": 712.8300851292518
+    },
+    "sine_7490": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.6280353977537314e-07,
+        "rmse": 3.0905835401748684e-07,
+        "max_abs": 5.248687024561605e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.008674948146061033,
+        "relative_max": 3.405074865376024,
+        "relative_l2": 1.011352165979328e-07,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 8.278856401313085e-07,
+        "rmse": 2.5258927111699866e-06,
+        "max_abs": 3.725856467795552e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.021687144786037227,
+        "relative_max": 5.883331477956161,
+        "relative_l2": 8.265646377993144e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 11.190191648942495,
+      "max_logmel_location": [
+        2,
+        10
+      ],
+      "reference_logmel": -6.824548244476318,
+      "device_logmel": -6.813600540161133,
+      "reference_mel": 8.676656580064446e-05,
+      "device_mel": 9.872961527435109e-05,
+      "log_lipschitz_local_bound": 920.1608068088461
+    },
+    "sine_7990": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.5038722392529527e-07,
+        "rmse": 2.924214303045707e-07,
+        "max_abs": 3.922828909708187e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.019822615659602232,
+        "relative_max": 19.84916671250068,
+        "relative_l2": 7.864855642320095e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 7.400706031685084e-07,
+        "rmse": 3.056568764448685e-06,
+        "max_abs": 7.364911807172803e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.04015815671596831,
+        "relative_max": 47.530668448415014,
+        "relative_l2": 8.220831171017582e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 17.023065263410995,
+      "max_logmel_location": [
+        2,
+        58
+      ],
+      "reference_logmel": -6.209880828857422,
+      "device_logmel": -6.203205585479736,
+      "reference_mel": 0.0010094769531860948,
+      "device_mel": 0.0010229357285425067,
+      "log_lipschitz_local_bound": 497.6419353376836
+    },
+    "mixture": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.308254840781357e-07,
+        "rmse": 2.3365435370423602e-07,
+        "max_abs": 2.5210168637102015e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.019669216723812593,
+        "relative_max": 8.086437216100228,
+        "relative_l2": 1.1036062548900556e-07,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 7.57029063579865e-07,
+        "rmse": 1.5768562085515473e-06,
+        "max_abs": 1.1186658664286142e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.04443235540993207,
+        "relative_max": 9.678649281454573,
+        "relative_l2": 7.447874808369797e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 5.152529396996557,
+      "max_logmel_location": [
+        0,
+        62
+      ],
+      "reference_logmel": -6.467412948608398,
+      "device_logmel": -6.470361232757568,
+      "reference_mel": 0.0005532388458959758,
+      "device_mel": 0.0005486662848852575,
+      "log_lipschitz_local_bound": 645.7169047714441
+    },
+    "white": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 3.154902133658767e-07,
+        "rmse": 4.028265204177042e-07,
+        "max_abs": 2.7719250805802176e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 6.907891410098278e-07,
+        "relative_max": 0.0038799584555089524,
+        "relative_l2": 1.0057872566956414e-07,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 2.621582530871499e-06,
+        "rmse": 3.37669119902968e-06,
+        "max_abs": 1.8223314508070132e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 5.203874829284241e-06,
+        "relative_max": 0.011918262867507063,
+        "relative_l2": 8.43100641501635e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 3.922727064259857,
+      "max_logmel_location": [
+        81,
+        1
+      ],
+      "reference_logmel": -1.3211934566497803,
+      "device_logmel": -1.3212000131607056,
+      "reference_mel": 0.26581668853759766,
+      "device_mel": 0.2658149302005768,
+      "log_lipschitz_local_bound": 3.7479162026212514
+    },
+    "pink": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.1927198797035612e-07,
+        "rmse": 1.7994376213272739e-07,
+        "max_abs": 4.966349379742496e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 1.0304791592351033e-06,
+        "relative_max": 0.0038200633922458615,
+        "relative_l2": 9.196643788191981e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 8.437063603574074e-07,
+        "rmse": 1.2788203259817022e-06,
+        "max_abs": 1.8099411416727662e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 6.048066276107358e-06,
+        "relative_max": 0.02579803717427504,
+        "relative_l2": 6.535850349999021e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 8.506894459278366,
+      "max_logmel_location": [
+        74,
+        0
+      ],
+      "reference_logmel": -2.247021198272705,
+      "device_logmel": -2.247014045715332,
+      "reference_mel": 0.10471365600824356,
+      "device_mel": 0.10471441596746445,
+      "log_lipschitz_local_bound": 9.459515806756507
+    },
+    "impulse": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.065897469707165e-09,
+        "rmse": 6.9921747340123525e-09,
+        "max_abs": 1.123855007945096e-07,
+        "relative_nonzero_count": 2878,
+        "relative_zero_excluded": 46466,
+        "relative_mae": 9.408225483469285e-08,
+        "relative_max": 4.7573417008499555e-06,
+        "relative_l2": 5.703512766991941e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.5119076421112146e-08,
+        "rmse": 9.64468181288898e-08,
+        "max_abs": 2.1994912589862192e-06,
+        "relative_nonzero_count": 2878,
+        "relative_zero_excluded": 46466,
+        "relative_mae": 1.6493514957597603e-06,
+        "relative_max": 0.00013098269312517415,
+        "relative_l2": 7.867161211776733e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 37.631667838425884,
+      "max_logmel_location": [
+        0,
+        2
+      ],
+      "reference_logmel": 0.028005069121718407,
+      "device_logmel": 0.028006112203001976,
+      "reference_mel": 1.0274008512496948,
+      "device_mel": 1.0274019241333008,
+      "log_lipschitz_local_bound": 0.9723834813874546
+    },
+    "sweep": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 3.093891631811941e-07,
+        "rmse": 5.008028762702655e-07,
+        "max_abs": 8.730175920845795e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.015849948557106506,
+        "relative_max": 63.39734809598678,
+        "relative_l2": 1.0242393490995714e-07,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.919069948572299e-06,
+        "rmse": 4.089060703434682e-06,
+        "max_abs": 6.758383601379592e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.08307428200872968,
+        "relative_max": 1164.2477111110595,
+        "relative_l2": 8.362924958630556e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 11.5255068233029,
+      "max_logmel_location": [
+        83,
+        22
+      ],
+      "reference_logmel": -6.658753871917725,
+      "device_logmel": -6.641103267669678,
+      "reference_mel": 0.0002827435964718461,
+      "device_mel": 0.0003055859124287963,
+      "log_lipschitz_local_bound": 779.5790232361906
+    },
+    "amplitude_3.05176e-05": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.0593734177227648e-11,
+        "rmse": 1.9321250991517113e-11,
+        "max_abs": 2.8327220777391027e-10,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.0007088469774535047,
+        "relative_max": 7.4,
+        "relative_l2": 8.970356635430134e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 6.350055616473165e-11,
+        "rmse": 1.4665409453745701e-10,
+        "max_abs": 1.6922643154945911e-09,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.0007240436422125122,
+        "relative_max": 7.4,
+        "relative_l2": 6.808769942612183e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 7.401896626047954,
+      "max_logmel_location": [
+        2,
+        62
+      ],
+      "reference_logmel": -5.895509719848633,
+      "device_logmel": -5.895508766174316,
+      "reference_mel": 0.0017517738742753863,
+      "device_mel": 0.00175177538767457,
+      "log_lipschitz_local_bound": 363.4019529541925
+    },
+    "amplitude_0.001": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 3.149008884178886e-10,
+        "rmse": 6.022292231223782e-10,
+        "max_abs": 1.0660818713925657e-08,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 2.9468664346028235e-05,
+        "relative_max": 0.11491458905523745,
+        "relative_l2": 9.84426497212126e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.5117499684779984e-09,
+        "rmse": 4.114031260901621e-09,
+        "max_abs": 4.681271585649238e-08,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.0001049870380011729,
+        "relative_max": 0.16919446792619694,
+        "relative_l2": 6.724949949444053e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 6.96738335212856,
+      "max_logmel_location": [
+        12,
+        42
+      ],
+      "reference_logmel": -6.758971691131592,
+      "device_logmel": -6.758949279785156,
+      "reference_mel": 0.00016042182687669992,
+      "device_mel": 0.00016044799122028053,
+      "log_lipschitz_local_bound": 861.755593387554
+    },
+    "amplitude_0.99": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 3.1182270151428325e-07,
+        "rmse": 5.979348337286459e-07,
+        "max_abs": 1.0708447661045284e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.02413095478126487,
+        "relative_max": 201.84207822807548,
+        "relative_l2": 9.882105644714325e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.490677668325094e-06,
+        "rmse": 4.044083691162504e-06,
+        "max_abs": 4.8866415340853564e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.1401921239751904,
+        "relative_max": 2136.4239976977906,
+        "relative_l2": 6.683681902745705e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 7.104745374976848,
+      "max_logmel_location": [
+        15,
+        62
+      ],
+      "reference_logmel": -6.491335868835449,
+      "device_logmel": -6.512823581695557,
+      "reference_mel": 0.000516521860845387,
+      "device_mel": 0.00048428287846036255,
+      "log_lipschitz_local_bound": 673.7260225202448
+    },
+    "dc_positive": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 3.6586671232136654e-07,
+        "rmse": 6.247213321959881e-07,
+        "max_abs": 4.380807382631247e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.4317245044347528,
+        "relative_max": 54.87904160117689,
+        "relative_l2": 5.8610406230378414e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.7040894135916637e-06,
+        "rmse": 4.701272915582507e-06,
+        "max_abs": 4.8675171740342194e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 2.25374100872267,
+        "relative_max": 615.6694576129457,
+        "relative_l2": 4.410662821671065e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 4.306435495670707,
+      "max_logmel_location": [
+        0,
+        32
+      ],
+      "reference_logmel": -6.153236389160156,
+      "device_logmel": -6.140828609466553,
+      "reference_mel": 0.001126588205806911,
+      "device_mel": 0.001153138349764049,
+      "log_lipschitz_local_bound": 470.23678456852946
+    },
+    "dc_negative": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 3.491855599505146e-07,
+        "rmse": 5.776807467674989e-07,
+        "max_abs": 4.6193599700927734e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.2575855257404274,
+        "relative_max": 28.387235686044434,
+        "relative_l2": 5.4195476149878684e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 1.699982146015982e-06,
+        "rmse": 4.661557195732166e-06,
+        "max_abs": 5.1510980227931213e-05,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 4.556877703575197,
+        "relative_max": 1989.7427023102146,
+        "relative_l2": 4.373268682334621e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 4.321150103119054,
+      "max_logmel_location": [
+        0,
+        32
+      ],
+      "reference_logmel": -6.1548051834106445,
+      "device_logmel": -6.142395973205566,
+      "reference_mel": 0.0011232543038204312,
+      "device_mel": 0.0011497661471366882,
+      "log_lipschitz_local_bound": 470.97514329803636
+    },
+    "alternating_limits": {
+      "tensorflow_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 3.556850748370479e-07,
+        "rmse": 5.591223289694158e-07,
+        "max_abs": 4.429763066582382e-06,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.4820188901069386,
+        "relative_max": 68.56451668825451,
+        "relative_l2": 5.2455207064226384e-08,
+        "bit_exact": false
+      },
+      "device_vs_fp64_fft": {
+        "count": 49344,
+        "mae": 2.034758247924297e-06,
+        "rmse": 8.237960491756252e-06,
+        "max_abs": 0.0001455051803418428,
+        "relative_nonzero_count": 49152,
+        "relative_zero_excluded": 192,
+        "relative_mae": 0.7608392173002078,
+        "relative_max": 80.42043767353066,
+        "relative_l2": 7.728611450350923e-07,
+        "bit_exact": false
+      },
+      "max_fft_complex_error_over_u_l1": 13.482299630585839,
+      "max_logmel_location": [
+        0,
+        48
+      ],
+      "reference_logmel": -6.727768421173096,
+      "device_logmel": -6.7177734375,
+      "reference_mel": 0.00019720139971468598,
+      "device_mel": 0.0002092274953611195,
+      "log_lipschitz_local_bound": 835.28134885101
+    }
+  }
+}

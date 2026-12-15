@@ -1,0 +1,199 @@
+[
+  {
+    "suite": "repository",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "pytest",
+      "tests",
+      "-q"
+    ],
+    "exit_code": 0,
+    "passed": 146,
+    "log": "repository.txt"
+  },
+  {
+    "suite": "stage7-integrity",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "research/esp32s3_stage7_20261215/verify.py"
+    ],
+    "exit_code": 0,
+    "log": "stage7-integrity.txt"
+  },
+  {
+    "suite": "stage1-test_collect.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage1_20261214",
+      "-p",
+      "test_collect.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 7,
+    "log": "stage1-test_collect.py.txt"
+  },
+  {
+    "suite": "stage2-test_collect.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage2_20261214",
+      "-p",
+      "test_collect.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 8,
+    "log": "stage2-test_collect.py.txt"
+  },
+  {
+    "suite": "stage3-test_analyze.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage3_20261214",
+      "-p",
+      "test_analyze.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 9,
+    "log": "stage3-test_analyze.py.txt"
+  },
+  {
+    "suite": "stage4-test_benchmark.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage4_20261215",
+      "-p",
+      "test_benchmark.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 7,
+    "log": "stage4-test_benchmark.py.txt"
+  },
+  {
+    "suite": "stage5-test_audit.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage5_20261215",
+      "-p",
+      "test_audit.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 8,
+    "log": "stage5-test_audit.py.txt"
+  },
+  {
+    "suite": "stage6-test_evaluation.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage6_20261215",
+      "-p",
+      "test_evaluation.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 6,
+    "log": "stage6-test_evaluation.py.txt"
+  },
+  {
+    "suite": "stage7-test_quality.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage7_20261215",
+      "-p",
+      "test_quality.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 6,
+    "log": "stage7-test_quality.py.txt"
+  },
+  {
+    "suite": "stage7-test_artifacts.py",
+    "command": [
+      "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research/esp32s3_stage7_20261215",
+      "-p",
+      "test_artifacts.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 8,
+    "log": "stage7-test_artifacts.py.txt"
+  },
+  {
+    "suite": "stage8-test_frontend.py",
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "research\\esp32s3_stage8_20261215",
+      "-p",
+      "test_frontend.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "passed": 11,
+    "log": "stage8-tests.txt"
+  }
+]

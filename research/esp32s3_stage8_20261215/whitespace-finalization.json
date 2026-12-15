@@ -1,0 +1,157 @@
+{
+  "reason": "Canonical LF and no trailing whitespace for git diff --check; source semantics unchanged; original terminal logs retained separately as .raw",
+  "files": {
+    ".gitignore": {
+      "before_sha256": "65ab596b3c4efe42f8f4b1d75e8c1081d479d3685a6f78eb432b4523a32b95c1",
+      "after_sha256": "9b2b4916948a9601685371f87ca579ac4ba92b20ebee256471e938f51e8ff8b2"
+    },
+    "analyze.py": {
+      "before_sha256": "564d56c77e3b2446f38f620235d1d8184f199cca92994beb90f7cc372cc42c31",
+      "after_sha256": "455e11fcea588572d84afcd5c6f507ecd062e2d249ae04c6ee03f978690f9260"
+    },
+    "backup-manifest.json": {
+      "before_sha256": "3a94573e8ef6f1be490b965ae3d7119df36722b8161da1e4f6cf4430a1a3b26e",
+      "after_sha256": "3ed7cfc7405e4449463dfd6b9c6b6d19fa945df6cfa609ee49f4d567d9a22d89"
+    },
+    "build.ps1": {
+      "before_sha256": "df874001556673acaefb7a92ebfaf6296b03bc311a4079184706fd4aa9cb2bbf",
+      "after_sha256": "52d9447232af188c043d7b98710821c88ea9cd48ff74c5014a7a472a6db9ab94"
+    },
+    "capture-metadata.json": {
+      "before_sha256": "4dd0af901edbfe939bc299aa2296805189b850cd0a32c756776cee25641e63e3",
+      "after_sha256": "24b75fc3c472cbaa3d0e98ac1121a0e3274dbe03046751897b826db46885bba0"
+    },
+    "checks.json": {
+      "before_sha256": "b26f306db1502aa048f0183318b136b6ac6c9cb4f57790327c666cd5f4404956",
+      "after_sha256": "d3b0b574d6dfd845b597c9a6f00d5d5477af49a8c1ed8f42789f1bb9fd6c5c8d"
+    },
+    "dense-attempt-elf-input-verification.json": {
+      "before_sha256": "77d82a097819ddfdbe104cb3f0fcb1b472a43d5b5679f72485c82fd8b79c45bb",
+      "after_sha256": "6d33522924148954b7d510f015cb517e0dc399feb32f7923fd01a4cef62b17bd"
+    },
+    "dense-attempt-main.c": {
+      "before_sha256": "ea0807bd282b9c645ff95040b94c75ecb760cf389e911dfa61a8b1c7ca31e81b",
+      "after_sha256": "0514b7c2be74c72413a3628b44bdfaf21e19c3e705bd51825583555f86850d78"
+    },
+    "elf-input-verification.json": {
+      "before_sha256": "4d154b20e97da28adb7ceb2fa73025a5fe3660f7e91ded2de4a10791f4c17257",
+      "after_sha256": "f286256ec146f54498ad154d37b2eb355841eab3e689fbb7ca7281a332dc4d3d"
+    },
+    "evidence-manifest.json": {
+      "before_sha256": "f41e43c4640873355aa8d4f3c835d56104ba015f9f95d8a5fd8be6549a1acfb2",
+      "after_sha256": "c96a0b236af02d3640065eefafbce9f9776d23f8b791eb03b9055404462b32e5"
+    },
+    "excluded-artifacts.json": {
+      "before_sha256": "f50c767f7b1b909486b700cb254dc52bdb5f03e4433ec14b37284cd360715936",
+      "after_sha256": "902d49288825c36b698018094b8f3cb3558f86d604fc9f3aa13979dd7b5ed1af"
+    },
+    "execution.json": {
+      "before_sha256": "289b5aef9ee9cf78420f15262179b20346b70068b27772aedfb5df4de9e644b8",
+      "after_sha256": "3397d0172772fc3c1cf5fee954021ea5911f6b44a016bcad812ba5d8ea17ba51"
+    },
+    "final-device-state.json": {
+      "before_sha256": "828d241bca5c02e7aff0b04eb094c30b0c93a36ff3406947fe768c0daa81958b",
+      "after_sha256": "b754752a92e32068b897b401be1fe18b1f07c22666de11afbe4dbec12df2a9a6"
+    },
+    "firmware-size.json": {
+      "before_sha256": "ea77d8c849820e2ff6b9df42d2287938ce63feb6a24d38caf574bdd898c9e2a4",
+      "after_sha256": "f6f6120a38a7f980e6c45710cea1d13eb72ce2fbc9bef7b33c92f7eb00a3b358"
+    },
+    "hardware.py": {
+      "before_sha256": "edb10054f305f301b35711035ed76d9d5a9e601644e65ad189513311b9d950e6",
+      "after_sha256": "d17f8ef4d10986c5a399a05b74fb2454860a61c448dc8c1fb5aab1e7150fd7a1"
+    },
+    "historical-inputs.json": {
+      "before_sha256": "a6d45f33547f06cd66fb49d36ed5af126e8f495205abff9b4bec24d6a40eed9d",
+      "after_sha256": "2b655966a8e77778a488b728cc366b104ee369235b2a5e25b7003ef077a0c409"
+    },
+    "input-manifest.json": {
+      "before_sha256": "440a8ac8932ac1d614a9cc508c5eecfbe68e4a5fdc243490390a2e6a7cd86c64",
+      "after_sha256": "a2fd68a81e15171bcf5c6e79671bcb80167a23f99306eebe951c38c80c731eda"
+    },
+    "numerical-audit.json": {
+      "before_sha256": "d7bd4429973e900796a866c31535d0e5e6d3d6defd8c7216849220cc14c2163b",
+      "after_sha256": "2ac610b15b431e1da76dddb5f700ae4a70a724c4cde2b7786c7fd1b30e675a60"
+    },
+    "numerical_audit.py": {
+      "before_sha256": "2c9fdbc3a64337c6b3c50bd73a8a8987a625124b6c754c67fc48fbd0446311ba",
+      "after_sha256": "e994d483395fd9914d407858b4382a1c289e6fde8e2fd6a5a2ef16e0502a447a"
+    },
+    "prepare.py": {
+      "before_sha256": "bf010c3cd9d0435f74ad9d912ea306c72a81dc5a7fda4376811effc10c45044a",
+      "after_sha256": "45a6b73297266272906172f65799add962f9e342a578756234d8a9c6dad5237d"
+    },
+    "provenance.json": {
+      "before_sha256": "40445c6fcd0b0d09a36cb0a77f082f253404b2b2f82e0363c8a05a56b269ccaa",
+      "after_sha256": "5a1a7f53ecdddf12ae945b53e626859f7e90902671ef6ec033625bf44304ddd6"
+    },
+    "provenance.py": {
+      "before_sha256": "ed2c3120dc4245a5e1b5d2100d55c63eea93c9a868234c66eb8e745757b4aae0",
+      "after_sha256": "1bd542dd3a7b06d4b18409b15b508b3c0dee85019cd78b9d4eb1ad362dcc8e1f"
+    },
+    "README.uk.md": {
+      "before_sha256": "9fffb74ab3714f4f166eb9f868e0bb982c44b549a41cf0446ec3617fd6d4ffd5",
+      "after_sha256": "25674a408f363de5cb25d4c14173b7714742bcac5a503d152ef2a64668563d09"
+    },
+    "reference-config.json": {
+      "before_sha256": "2979fe6185703b9c694e706ea72eaa72b0b07289acc8abeaf6a33bf12c165029",
+      "after_sha256": "f700e25c1fb85077e19aacfbd0fd333865ecd2cace64c0632a63b52d7ffd9ab1"
+    },
+    "regressions.py": {
+      "before_sha256": "74c7621cd6493cf540184a0b0a7ae6e6809fc652ae91c4d835a9ef4a4969b124",
+      "after_sha256": "59246c841aa549fbaadd29563c6a23ccc3306f2823ede0d0925280fdf27c6eb3"
+    },
+    "report.py": {
+      "before_sha256": "0c50c6ac827bba39e79253b1ca5cfc67c1a2b98317258a3e97bacf4d243a4122",
+      "after_sha256": "d03174ae3aa7e8da7ea9e884d14977ad84d8cf21b264e9dfbd3680f4f7b75118"
+    },
+    "REPORT.uk.md": {
+      "before_sha256": "df7a117f47bdf046c39993ce929aada0e7b6fc21cb9dfba4771a6efbfba3a05b",
+      "after_sha256": "a0d9ae7f042465c9ed4edd0c408b11e0af5658ddbabcc4acb029ad465dbe7f7b"
+    },
+    "sdkconfig": {
+      "before_sha256": "85b531718110527bb6a9cc4d4c1e7358ac9dc9b31661f6d4a69a00586086d5df",
+      "after_sha256": "01ac84575c2331517c634208c844c627582a73e19df808e89fdbac950ac7db5e"
+    },
+    "sdkconfig.defaults": {
+      "before_sha256": "fcd1fe76d6c6b9d0fe01ac1bfaeeee138b6cd960fae4e36eb0b75a4ca6c1fd6b",
+      "after_sha256": "140638672f23df5b56325656a194e09722c6575e3ca22d990df2c138faf95ef0"
+    },
+    "SOURCES.uk.md": {
+      "before_sha256": "cdfc39be0fb7bb649b4c9a0704dee45c889bb96e2078584616bec0ab9f4df176",
+      "after_sha256": "303183677dc7879abd48c0f00fd1569cf2cb48c3dbae14d4503880fb027d2757"
+    },
+    "summary.json": {
+      "before_sha256": "08d50f9f601fa0f4cccee18daf9f244c1baf80c07dd4a6dbc28474b50ba82a3f",
+      "after_sha256": "f94088718c087f2d3099f20c8cf7f87a4351e6fa83bb248ffbb10615e8602e6a"
+    },
+    "test_frontend.py": {
+      "before_sha256": "966755ff241170b94217cca322101c04c9059df1246de45aa87db38efbd9878e",
+      "after_sha256": "421e5e19af961b8e5925a6b10904d0fd4d12697661e49f9eca1323d7b198a997"
+    },
+    "verify.py": {
+      "before_sha256": "e5a4f56fa431b2da94e69ec7059ad1cbb1b793b2fedc0c1b962b8672ef9aa97b",
+      "after_sha256": "49e1df857879df7ab4addc615ea3180e1cbeafe42755e8ca0f8a6e9e3afa9413"
+    },
+    "verify_elf.py": {
+      "before_sha256": "8f155f3b746a5700081043e15034f9cce035ccdf987e499c8a974c94cd39e737",
+      "after_sha256": "be300ba3b45cc95b13ec31d1add4d91518650d22a5c1202049cebf1af2d62532"
+    },
+    "firmware/dependencies.lock": {
+      "before_sha256": "9b17562189274304615755d8c7f0a369f7aab915b7b5581321cb5d4d497cf627",
+      "after_sha256": "f1123dcc7f2edb44eeb27d534db3299c6966ac14262b5b5afd3b659788c10593"
+    },
+    "firmware/partitions.csv": {
+      "before_sha256": "a561e9cfe89853ac7e63962be2e88fad520fd018e8fd616987abd533565cb5f2",
+      "after_sha256": "f19b3325bbf4e07672132b57e4579d514b9e2fecc1d80f1ce9d7734ae8a9de26"
+    },
+    "firmware/main/idf_component.yml": {
+      "before_sha256": "0165ae101b2ec1b907427e29d69e1e3c02a7169f241bc40a792e5c33ef4dd0ee",
+      "after_sha256": "297db693b61380563187b2aa0472dd33ed9a69be5dc6ae5b4ba61fb8a1aa6bc7"
+    },
+    "firmware/main/main.c": {
+      "before_sha256": "1bab86c7d8274aa284cae6d37a17a0747b16a1ee681c1b23b284f15c9b0d7db6",
+      "after_sha256": "729dd581fa01c19b38f9bcf29f4d7264f71641f93eea66010b7095cff03a427e"
+    }
+  }
+}

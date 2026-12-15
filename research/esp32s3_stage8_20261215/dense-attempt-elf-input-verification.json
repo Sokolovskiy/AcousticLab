@@ -1,0 +1,17 @@
+{
+  "hann": {
+    "bytes": 1600,
+    "sha256": "a6d0b7833522e03110d60b53701c3d4af395085799da2dafb349ff527e6e1896",
+    "elf_symbol_address": 1007429116
+  },
+  "mel_weights": {
+    "bytes": 65792,
+    "sha256": "3dfc9b7470893aba08bbeae11abdda95dbe61ce603bd3ed6c30e146fb64b549a",
+    "elf_symbol_address": 1007363324
+  },
+  "pcm_inputs": {
+    "bytes": 561600,
+    "sha256": "f6fae3b1600a75769e6beaa1097a44669268325f4d3df8d39cb2c944fa2e7737",
+    "elf_symbol_address": 1006801724
+  }
+}

@@ -1,0 +1,802 @@
+[
+  {
+    "path": "research/esp32s3_stage8_20261215/analysis-attempt1.txt.raw",
+    "bytes": 983,
+    "sha256": "6aeeec06ceb31cae4df46193995578591971ea6d0eb9faa771248b3c9de311ac",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/analysis.txt.raw",
+    "bytes": 244,
+    "sha256": "1b7349324b78c7320c3e3ed58c6acbe756943404aff420b57bbca8410d901262",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/backup-read.txt.raw",
+    "bytes": 353503,
+    "sha256": "71aa9ae075d4315d5fe62e7e2c1854fb84c6a09299b043614c0ac04371eca2f4",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/backup-verify.txt.raw",
+    "bytes": 678,
+    "sha256": "9c8e46117542cadc10a92802bbe92969605a655e55dd61aaddafbbe29f5d4daa",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/benchmark-flash.txt.raw",
+    "bytes": 3150,
+    "sha256": "73574c384870738a54d298d79d5cb846f688068c5f11a22ee4615bc87a6f672a",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/boot1.uart",
+    "bytes": 10121330,
+    "sha256": "52d7b025006fb16b5053672af670ba4f2b49cd2d60d2fc54cd23fbbc17e90743",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/boot2.uart",
+    "bytes": 16439,
+    "sha256": "10bfdc1f02569cc0bf69309cd2ff0fbcf501c29a9662d74a7f0814bd00ca79d3",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/boot3.uart",
+    "bytes": 16439,
+    "sha256": "6fcbff6695e4095a49d9dc8ac3b2119203c24a3881f3c45c7e90c8110ac7cba5",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build/acousticlab_stage8.bin",
+    "bytes": 779664,
+    "sha256": "f964f1563537928bfd8643e13dcbdc97ecedecabb522f9ee78e23fd076eb4333",
+    "purpose": "Exact benchmark firmware or linker/build evidence",
+    "restore": "Build from saved code/config/dependency lock and pinned ESP-IDF; verify saved SHA-256. Build paths/timestamps can affect binary identity.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build/acousticlab_stage8.elf",
+    "bytes": 4917948,
+    "sha256": "3d899e1b5687ae06b805578dce7dc659c8ef3354ddc18e54d0cd73db36126ac2",
+    "purpose": "Exact benchmark firmware or linker/build evidence",
+    "restore": "Build from saved code/config/dependency lock and pinned ESP-IDF; verify saved SHA-256. Build paths/timestamps can affect binary identity.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build/acousticlab_stage8.map",
+    "bytes": 3743924,
+    "sha256": "832533d95a8eeb6b061cd94e02485ad329cfc2f84a904262a14748cecf982b96",
+    "purpose": "Exact benchmark firmware or linker/build evidence",
+    "restore": "Build from saved code/config/dependency lock and pinned ESP-IDF; verify saved SHA-256. Build paths/timestamps can affect binary identity.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build/bootloader/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "72bcff04abb17554d0e2919e46f47b98a2aba167bc3cf794ca7ab94088fdee39",
+    "purpose": "Exact benchmark firmware or linker/build evidence",
+    "restore": "Build from saved code/config/dependency lock and pinned ESP-IDF; verify saved SHA-256. Build paths/timestamps can affect binary identity.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build/flasher_args.json",
+    "bytes": 953,
+    "sha256": "df5b4d69a111eeea0d5d7ce26c30509c132ea135a03674300992ddf9b77a724e",
+    "purpose": "Exact benchmark firmware or linker/build evidence",
+    "restore": "Build from saved code/config/dependency lock and pinned ESP-IDF; verify saved SHA-256. Build paths/timestamps can affect binary identity.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build/partition_table/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "fd8026bff850ca0dee41c41305160317fffe604dda30a9bd5a701ac82d96fa17",
+    "purpose": "Exact benchmark firmware or linker/build evidence",
+    "restore": "Build from saved code/config/dependency lock and pinned ESP-IDF; verify saved SHA-256. Build paths/timestamps can affect binary identity.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build-attempt1.txt.raw",
+    "bytes": 197314,
+    "sha256": "42055046ac586b229659f39853c5f880fcbf38c34de5c8657675ae0679fda171",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/build.txt.raw",
+    "bytes": 5581,
+    "sha256": "3a68a8abd9c1178e2f28721727a8431a3ee6e5c7fb4bc31884768975b58abb2c",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/dense-attempt-boot1.uart",
+    "bytes": 6335,
+    "sha256": "fccd66b34ce278f18ab29c193098b79726472fd52d52ad2477ddf7a02668b584",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/dense-attempt-build.txt.raw",
+    "bytes": 5629,
+    "sha256": "07adfc3df58d679c5c747d7256ecaa034e5cc22a66b68e142c5eb217983b9fb8",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/dense-attempt-flash.txt.raw",
+    "bytes": 3150,
+    "sha256": "08bf87bab8b4a1b1f54584e7af0956e6ed733c4aa0ab693fc0ec591ca7867d97",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/dense-attempt-run.txt.raw",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/dense-attempt.bin",
+    "bytes": 842512,
+    "sha256": "6d20e1e51991c7b6a101518b848f6af650e08e136d3c19042688652ef8779106",
+    "purpose": "Historical incomplete dense frontend attempt; not part of final three series",
+    "restore": "Preserve original bytes; dense-attempt-main.c, locked tools and prepared fixture describe the candidate.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/device-identification.txt.raw",
+    "bytes": 606,
+    "sha256": "1f12a268eb296449c97ac41a83fe9e17783e56e2a2bea5bb992198abd1e8c951",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/hardware-run.txt.raw",
+    "bytes": 125,
+    "sha256": "ba9538694f223995a88f4ea059984cb24cdc8baa463f8e47d31399f1f6381dc4",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/idf-pip-lock.txt.raw",
+    "bytes": 1278,
+    "sha256": "f055c1a96a2852de88e3cee77067af9f6f5c8e2f18c39040f5a2804ef1d9a259",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/numerical-audit.txt.raw",
+    "bytes": 75,
+    "sha256": "3d97f8b7e8b1d465607cbedc49a7b8b18b96f82add52d3e6a8c8d08b12d40347",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/post-stage8-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Original flash backup or restored full readback; irreplaceable physical state evidence",
+    "restore": "Preserve these exact bytes. Regeneration from firmware source cannot recover original full flash.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/pre-hardware-tests.txt.raw",
+    "bytes": 1573,
+    "sha256": "083f437abd0787c820f33e679b0e0a72109e121c2fbb44479661832b25052f91",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/pre-stage8-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Original flash backup or restored full readback; irreplaceable physical state evidence",
+    "restore": "Preserve these exact bytes. Regeneration from firmware source cannot recover original full flash.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/preparation.txt.raw",
+    "bytes": 929,
+    "sha256": "888336e676ca45c7a9256aa64c8f848a880d1b5859c8c0880cd0783cdbe38a83",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/00-device.npz",
+    "bytes": 562716,
+    "sha256": "db374bdfcfd64ed41b4065af6ef4a14982533d9e99b1cfd974d832d69892ffe5",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/00-reference.npz",
+    "bytes": 562716,
+    "sha256": "c9b94c5dd078d514e0c0b048b470c19b010aaf37463a70f283518507759178a8",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/00-silence.pcm",
+    "bytes": 31200,
+    "sha256": "a3c4111128a60d240f1e13baf5bad9b8b0e7d196ca78ec743665e9142cf40324",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/01-device.npz",
+    "bytes": 562716,
+    "sha256": "ec6ee93ac81e7960a2a973b9acfef2c68f3d71b1adc4e8aebe62db0e96c64650",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/01-reference.npz",
+    "bytes": 562716,
+    "sha256": "8705c483b6064bb54b4efb72ad1f640c57237f89fc40f0a872842eef21fb0e10",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/01-sine_50.pcm",
+    "bytes": 31200,
+    "sha256": "cb5b2e19ed5de2f9b8b0380b961773bcdc1ee496f9965ce86af1cf08fb2b2ba5",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/02-device.npz",
+    "bytes": 562716,
+    "sha256": "d56a7de2320b3ac95a33912a461d04da6cf2ae38346d8a715e3c4c5f6f144a08",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/02-reference.npz",
+    "bytes": 562716,
+    "sha256": "e73b37999f6b311b17f2e370a502f3b6c5a4a077b1bacd30a294ee07b8198e24",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/02-sine_125.pcm",
+    "bytes": 31200,
+    "sha256": "0585e833839098acce914b4a9beef4d62f577eba1161282fd116aeb0350ee6eb",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/03-device.npz",
+    "bytes": 562716,
+    "sha256": "b02665a4b74a2bbdb0ac4ec4d5b6d7c98a07fce5efe5c06d48c8a6c943b36e0c",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/03-reference.npz",
+    "bytes": 562716,
+    "sha256": "a5572a7b32f0e898b8eb036d0380d0a8f2d75a068bd639ecb515ba1b81615105",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/03-sine_440.pcm",
+    "bytes": 31200,
+    "sha256": "e639e8a9632b3a413e9298aec267b7a1b618eb2892f04095aa2155c1050df0db",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/04-device.npz",
+    "bytes": 562716,
+    "sha256": "527d7f004283e8bff8f790a1945f3d4eabaeadcdd05e63c8361a41baca06b445",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/04-reference.npz",
+    "bytes": 562716,
+    "sha256": "9cac0ec513e0949f0029e438cde9df971a2c70097e4c6691c3c91cf140098e1a",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/04-sine_1000.pcm",
+    "bytes": 31200,
+    "sha256": "8ae46b2c7fdfa400b0c06a570bc8dcb330bb1e7e82ad19fe28e183a125214c3f",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/05-device.npz",
+    "bytes": 562716,
+    "sha256": "e0e885cdcdbff583f1c6ca804b131ac759096ea92f4244f62fa23e11e2a81a60",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/05-reference.npz",
+    "bytes": 562716,
+    "sha256": "808f3ee1196799866be979599500e801903142f97c67ad1dd21c86da57155f2c",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/05-sine_7490.pcm",
+    "bytes": 31200,
+    "sha256": "179df2a31652478571aa97884096be99d261ab94eb7391e8facaa1bde58d77ba",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/06-device.npz",
+    "bytes": 562716,
+    "sha256": "e3fba9cf4c7c7f8cc4ddc82d4ad70a5bc3b33d3708d51c9f66d0be5ac0826600",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/06-reference.npz",
+    "bytes": 562716,
+    "sha256": "d3b4ea75b21afdc28f5fb01b318f11e783a8ac8064120c214ab26c1310771b40",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/06-sine_7990.pcm",
+    "bytes": 31200,
+    "sha256": "71dde9691c0f447934e673ab90423034df1eb7eb2b2da6fc6e6a99aff0543e17",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/07-device.npz",
+    "bytes": 562716,
+    "sha256": "002ad2abe6ef1ce824c3e932a7282725f3014e5715c7857062a6aea2b5a8289b",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/07-mixture.pcm",
+    "bytes": 31200,
+    "sha256": "6d47a5d5e5b85007a83ed03a582fa9ab11de800958592daf4057637cfb719b8a",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/07-reference.npz",
+    "bytes": 562716,
+    "sha256": "3dd8590df6a2256cb675781071b2ac04bcebd3316fd0b12638c8c4a52ee607f4",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/08-device.npz",
+    "bytes": 562716,
+    "sha256": "e99c0f60989d7305241621a2e9642c075c68bb98852d96ecd16215acea6eb4ed",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/08-reference.npz",
+    "bytes": 562716,
+    "sha256": "fb7baf776a3839a24c614f77b4a2e6aeaea06ffc0bb18b6cacbf54c12919ffd7",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/08-white.pcm",
+    "bytes": 31200,
+    "sha256": "8c731ad11fef909bc2656ff4be811eeee840a265d860efd501aaccb4753d99c7",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/09-device.npz",
+    "bytes": 562716,
+    "sha256": "0ded513fbee8142d31c39ed003c6eba155a76ca3bbdd21fe86db986b2f972ba8",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/09-pink.pcm",
+    "bytes": 31200,
+    "sha256": "145b8fb03c695aa9d130ce20e13d2d7676463048df26abadd42b62bc6a5f7ad2",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/09-reference.npz",
+    "bytes": 562716,
+    "sha256": "c3353be58daf67ba893759a31ff490737c4102ff394c76cf61ae23024291055a",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/10-device.npz",
+    "bytes": 562716,
+    "sha256": "86797f83b8cb373e53aa4265ca2f4a6784ee3ccc2879d35f5aabb68158ff7c6f",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/10-impulse.pcm",
+    "bytes": 31200,
+    "sha256": "f32b3020602c6efbebfd661fdb715d888db3939454db2b49b2ac5f1384b01e76",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/10-reference.npz",
+    "bytes": 562716,
+    "sha256": "1b6d9011c9119d1dfbc012efab37b7421b6950a734c1080331ecf2dd07bcc452",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/11-device.npz",
+    "bytes": 562716,
+    "sha256": "4772c106ac0e1d2312a77e700aa9128277860fb30fe601bc4f47db3f28f95d90",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/11-reference.npz",
+    "bytes": 562716,
+    "sha256": "4160279816f8bc23c8f736ae41e3af91dd1949ad6486fdf36ef51fb52da5a301",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/11-sweep.pcm",
+    "bytes": 31200,
+    "sha256": "d6e2942f4f820e7566ffbbb001c75ac8bc27809613329496de12a60be87ffa93",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/12-amplitude_3.05176e-05.pcm",
+    "bytes": 31200,
+    "sha256": "2a27d0771ad8a6c08899e4779c04b17045970416a17765c6ea3da0db322e8dd9",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/12-device.npz",
+    "bytes": 562716,
+    "sha256": "2247ed6307441897f8008883f442df8dd90df491fafb39d29655d8b1861f8029",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/12-reference.npz",
+    "bytes": 562716,
+    "sha256": "3b95448805c87a7fcc8d0285891dc3db7e5e45b70ef96115f50297e016240235",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/13-amplitude_0.001.pcm",
+    "bytes": 31200,
+    "sha256": "1c69b20c4505e5d53cd6dbf821f0f08f66bdb4a981786fccd5c537ae75a56943",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/13-device.npz",
+    "bytes": 562716,
+    "sha256": "35466ea0b2d5f0c07d748052bc55ba80297b08718bdaa0253aa9fa7f3844b76a",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/13-reference.npz",
+    "bytes": 562716,
+    "sha256": "26c639eff036199de70bd924cf6dc31d96e5f237336cd28e8358e8680869e9a4",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/14-amplitude_0.99.pcm",
+    "bytes": 31200,
+    "sha256": "762ec907608629daaf51b39d10843037d676a3eae7d06c7d504fcc03a781562f",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/14-device.npz",
+    "bytes": 562716,
+    "sha256": "f3b62b5ec096681cc1355e4d2e1a5899331054dba5ee21c260fa1aae8677f193",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/14-reference.npz",
+    "bytes": 562716,
+    "sha256": "ff0f7dd11a138f83e6440a693b8f19ec0721fec3de14aeb73b835dfae549e916",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/15-dc_positive.pcm",
+    "bytes": 31200,
+    "sha256": "5f5fd193962eb7af91e197c39ca0ff6421ff6131c6cf8a04375b70ccb29907ac",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/15-device.npz",
+    "bytes": 562716,
+    "sha256": "1448cee62c69aca8ec5c8732d203666bf550357b5398be45d64139187c51f77c",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/15-reference.npz",
+    "bytes": 562716,
+    "sha256": "5befaa7d9f2c0853026183d3fb073c24a42eee50f3ea4a4575a84856fb9fdd77",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/16-dc_negative.pcm",
+    "bytes": 31200,
+    "sha256": "87d5a8c1cd53a08b790e595dcd21a8998192b87e713b05f07b876b3a3506cb09",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/16-device.npz",
+    "bytes": 562716,
+    "sha256": "0f110df03708e2e173d4889e146b496e4628969dcb012bab1466d578cb4fb7f7",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/16-reference.npz",
+    "bytes": 562716,
+    "sha256": "546d760512b191e5ae318bca2247013d8078eedd48b30dba9603c4f0e2c4c2d4",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/17-alternating_limits.pcm",
+    "bytes": 31200,
+    "sha256": "26ef50fc563216f66e743c708c229b5e69a206993945fcc70e7ab05bedadda3d",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/17-device.npz",
+    "bytes": 562716,
+    "sha256": "6eebc4fb948ed26eb341f388ba696893ef8176a0a249f89df63edcc89b42bb99",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/17-reference.npz",
+    "bytes": 562716,
+    "sha256": "ff3047d66f798f00125af6c56cad64d0240427b0baf1fb24470626c4037148c6",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/prepared/fixture.h",
+    "bytes": 1666465,
+    "sha256": "1b52c6630ef5837a2125b281ca79d43d76c5a83c108e6b06e17c9fc342d8a67e",
+    "purpose": "Deterministic synthetic PCM, coefficients or dense reference/device arrays",
+    "restore": "Inputs/reference: prepare.py in a new stage directory with pinned environment; device arrays: decode archived boot1.uart with analyze.py.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/reference-pip-lock.txt.raw",
+    "bytes": 1510,
+    "sha256": "3b09e23228ef89ae6c730a68ec1fb0e8f70641148524fd4843e2534f80adc4a5",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/repository.txt.raw",
+    "bytes": 2230,
+    "sha256": "fac4d1c8a7f3ab54049a3d82300e976298c0561b6884dd69e30b5c9a876b7f76",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/restore-read.txt.raw",
+    "bytes": 353524,
+    "sha256": "edadef40c77e054969b6ec85157ebd74fbdc968ffbaf9ea991f23e75205f1b5b",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/restore-verify.txt.raw",
+    "bytes": 678,
+    "sha256": "9c8e46117542cadc10a92802bbe92969605a655e55dd61aaddafbbe29f5d4daa",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/restore-write.txt.raw",
+    "bytes": 20585,
+    "sha256": "5438e609a8c70a16da6c6ba99429b3d811591958424080945356083077c9fade",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage1-test_collect.py.txt.raw",
+    "bytes": 624,
+    "sha256": "ea575c7c017e2a9db13ad99d8bf06cdae740c653a531e363916645eb743b8a87",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage2-test_collect.py.txt.raw",
+    "bytes": 693,
+    "sha256": "9dd2f322f6d67a7c320459e1fd52163dff2115e0fbd0169750379b883f0031cf",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage3-test_analyze.py.txt.raw",
+    "bytes": 811,
+    "sha256": "65f3421b9a28bd54ac81be137fd82e529cb23273e79b14c3008dc827001a57fc",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage4-test_benchmark.py.txt.raw",
+    "bytes": 730,
+    "sha256": "5d9738e5a193d2fc6ff911c2b89abdb1e51b63d63c21d0eed398d52241e0a7dc",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage5-test_audit.py.txt.raw",
+    "bytes": 873,
+    "sha256": "805d20575e9ccb8135c706a74299f5c71256959ebd4a6b0289b8758f28aecb3f",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage6-test_evaluation.py.txt.raw",
+    "bytes": 1019,
+    "sha256": "f26087df8795e6e9a51e10d37dd4204b43736c6c09593af97013b0ec375ea446",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage7-integrity.txt.raw",
+    "bytes": 99,
+    "sha256": "9eab40c2975fed4d858f3ec8dd42625dca475c6540adb887c958ba43bb9c0f53",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage7-test_artifacts.py.txt.raw",
+    "bytes": 2395,
+    "sha256": "2490373fef7b9f5d591aa046846018809ca43fe3eeba240ba023cb84c3d99304",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage7-test_quality.py.txt.raw",
+    "bytes": 775,
+    "sha256": "963eaa1f2d5d90ca3973b9d11659b8c7bd05f6d55a3d43f9c48b99dfcdfec8ef",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage8-pre-restore-tests.txt.raw",
+    "bytes": 3416,
+    "sha256": "0d28119b3b9085894b0cd7a5907054385b53abfdf4e852be0cc8527da550d2e3",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage8_20261215/stage8-tests.txt.raw",
+    "bytes": 2054,
+    "sha256": "cec4e3602700972ea5249a9b62d86e4bedf6faf658162732aaf224977b40a73a",
+    "purpose": "Unmodified physical UART capture or original console log",
+    "restore": "Preserve exact bytes. A new physical measurement produces a separate result, not this evidence.",
+    "backup_status": "Local file only; independent external backup not confirmed"
+  }
+]

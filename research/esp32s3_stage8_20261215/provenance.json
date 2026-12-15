@@ -1,0 +1,51 @@
+{
+  "initial_head": "f8ee58c7b247f1681fca67ef8f4d15e331bf3d19",
+  "initial_branch": "main",
+  "initial_tree_clean": true,
+  "stage7_final_commit": "f8ee58c7b247f1681fca67ef8f4d15e331bf3d19 research: evaluate frozen YAMNet formats on independent DESED subset",
+  "sources": {
+    "esp-idf": {
+      "path": "C:\\esp\\v6.1\\esp-idf",
+      "head": "fff9895c82d744c7237be8847347bdd1b07c6643",
+      "tracked_status": ""
+    },
+    "esp-dl": {
+      "path": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\esp-dl",
+      "head": "e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a",
+      "tracked_status": ""
+    }
+  },
+  "esp_dl_audio_reviewed_files": {
+    "esp-dl\\audio\\common\\dl_audio_common.cpp": "5276e5b956d2ccc5f2d6812b20c3529e8540e44b4c2a126c7e8e018936c29250",
+    "esp-dl\\audio\\common\\dl_audio_common.hpp": "bc30d04327f4e587fed660ebac571c9221e085945d70e18a99ac9f89a6efd968",
+    "esp-dl\\audio\\common\\dl_audio_fixed_point.cpp": "d7b264b5c744af1b91cc56c89349b8a03683a6815a2fec2777c79ec02fbc046b",
+    "esp-dl\\audio\\common\\dl_audio_fixed_point.hpp": "7c21b188f1c4321dc52dad460e9218bef81eb7dfb4f33bd4970790bbe1780bad",
+    "esp-dl\\audio\\common\\dl_audio_wav.cpp": "bf56035d9a905a26e199df3f06f2144b2a4c76b271d21e96273d33dacc490ab4",
+    "esp-dl\\audio\\common\\dl_audio_wav.hpp": "618640f11e4728809735d6f69dcb59957d14e22a3873c54fe7bed09412765906",
+    "esp-dl\\audio\\README.md": "15811492a19fb1130927971940c614358e031c8db512bceb4aa435917a32a8d9",
+    "esp-dl\\audio\\speech_features\\dl_fbank.cpp": "c3f4cc44f5c1990f96a9473111bb49179803dfbf31a95dadbb49c227eb5ed0cf",
+    "esp-dl\\audio\\speech_features\\dl_fbank.hpp": "42983fe0220c60e074010aa819ee71fec74bb7a5c79bac7f1fd9da485f56575e",
+    "esp-dl\\audio\\speech_features\\dl_mfcc.cpp": "7ce5c07b12931717cf5cda71bf62e46b10149e94469336603f501a8acdd28062",
+    "esp-dl\\audio\\speech_features\\dl_mfcc.hpp": "a92201f75ac7088f3a14edc0e92c90d0d9a840236017ea1b26f6bf6a4180b55f",
+    "esp-dl\\audio\\speech_features\\dl_spectrogram.cpp": "efed9e54d90da1d678ba142b8e6a3d61f87c36b7e58820943999527df9f66718",
+    "esp-dl\\audio\\speech_features\\dl_spectrogram.hpp": "951dc06b2105ee43eed89808cff3c7128a1a5a1fc066b1cf6038839bd2bd1976",
+    "esp-dl\\audio\\speech_features\\dl_speech_features.cpp": "c59db7c688915d77cd943b8f3b5f0f5080c7e56030bc2e7759e0e7d58ff655b1",
+    "esp-dl\\audio\\speech_features\\dl_speech_features.hpp": "c3369dbe318ad046deb819d9db8072ab42507f291c794c5b5daee5c150c42d86"
+  },
+  "esp_dsp_version": "1.8.2",
+  "esp_dsp_registry_hash": "ed9ac175b14e0414399a2b33c525579414b5bad19a2a67b12ea212def96f9a98",
+  "idf_python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "board": "ESP32-S3 N16R8 revision 0.2",
+  "port": "COM42",
+  "cpu_mhz": 240,
+  "physical_resets": "three RTS/EN hardware resets; no power cycle",
+  "console": "boot 115200; application explicitly switches UART0 to 921600 before READY",
+  "restricted_resources_accessed": false,
+  "energy_measured": false,
+  "references": [
+    "https://github.com/tensorflow/models/tree/master/research/audioset/yamnet",
+    "https://github.com/espressif/esp-dsp/tree/v1.8.2",
+    "https://raw.githubusercontent.com/espressif/esp-dsp/v1.8.2/idf_component.yml",
+    "https://github.com/espressif/esp-dl/tree/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/audio"
+  ]
+}
