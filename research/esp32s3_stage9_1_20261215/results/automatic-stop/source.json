@@ -1,0 +1,19 @@
+{
+  "samples": 28160,
+  "seconds": 1.76,
+  "transport": {
+    "crc_errors": 0,
+    "missing_blocks": 0,
+    "queue_overflows": 0,
+    "read_errors": 0,
+    "packets": 110,
+    "frames": 28160,
+    "complete": true,
+    "truncated": false,
+    "sequence_errors": 0,
+    "framing_errors": 0,
+    "elapsed_us": 1770443,
+    "stop_reason": 1,
+    "transport_ok": true
+  }
+}

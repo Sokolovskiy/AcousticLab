@@ -1,0 +1,16 @@
+test_all_outputs_and_metrics (test_evaluate.EvidenceTests.test_all_outputs_and_metrics) ... ok
+test_original_hashes_preserved (test_evaluate.EvidenceTests.test_original_hashes_preserved) ... ok
+test_attack_release_and_partial_block (test_evaluate.ProcessingTests.test_attack_release_and_partial_block) ... ok
+test_corrupted_source_rejected (test_evaluate.ProcessingTests.test_corrupted_source_rejected) ... ok
+test_fixed_extremes_and_overload (test_evaluate.ProcessingTests.test_fixed_extremes_and_overload) ... ok
+test_scalar_reference_all_gains (test_evaluate.ProcessingTests.test_scalar_reference_all_gains) ... ok
+test_silence_and_invalid_input (test_evaluate.ProcessingTests.test_silence_and_invalid_input) ... ok
+test_unity_exact (test_evaluate.ProcessingTests.test_unity_exact) ... ok
+test_wav_roundtrip (test_evaluate.ProcessingTests.test_wav_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.021s
+
+OK
+
+exit_code=0

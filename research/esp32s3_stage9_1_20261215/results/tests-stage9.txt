@@ -1,0 +1,21 @@
+test_all_pcm16_values_round_trip (test_capture.CaptureTests.test_all_pcm16_values_round_trip) ... ok
+test_crc_and_exact_bytes (test_capture.CaptureTests.test_crc_and_exact_bytes) ... ok
+test_crc_corruption (test_capture.CaptureTests.test_crc_corruption) ... ok
+test_every_truncation (test_capture.CaptureTests.test_every_truncation) ... ok
+test_metrics_known_values (test_capture.CaptureTests.test_metrics_known_values) ... ok
+test_missing_duplicate_reorder (test_capture.CaptureTests.test_missing_duplicate_reorder) ... ok
+test_overflow_read_error_and_trailing (test_capture.CaptureTests.test_overflow_read_error_and_trailing) ... ok
+test_sign_and_full_scale (test_capture.CaptureTests.test_sign_and_full_scale) ... ok
+test_stop_is_distinct_from_transport_error (test_capture.CaptureTests.test_stop_is_distinct_from_transport_error) ... ok
+test_actual_captures_crc_counts_and_raw_identity (test_evidence.EvidenceTests.test_actual_captures_crc_counts_and_raw_identity) ... ok
+test_analyzer_rejects_disk_tampering_before_export (test_evidence.EvidenceTests.test_analyzer_rejects_disk_tampering_before_export) ... ok
+test_flash_backup_and_final_state (test_evidence.EvidenceTests.test_flash_backup_and_final_state) ... ok
+test_raw_low_bits_are_observed_not_assumed_zero (test_evidence.EvidenceTests.test_raw_low_bits_are_observed_not_assumed_zero) ... ok
+test_wav_matches_unamplified_original_and_metrics (test_evidence.EvidenceTests.test_wav_matches_unamplified_original_and_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.247s
+
+OK
+
+exit_code=0

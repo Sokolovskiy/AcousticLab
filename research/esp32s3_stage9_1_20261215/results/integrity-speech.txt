@@ -1,0 +1,34 @@
+{
+  "duration_seconds": 10.0,
+  "frames": 160000,
+  "wav_matches_raw": true,
+  "transport": {
+    "crc_errors": 0,
+    "missing_blocks": 0,
+    "queue_overflows": 0,
+    "read_errors": 0,
+    "packets": 625,
+    "frames": 160000,
+    "complete": true,
+    "truncated": false,
+    "sequence_errors": 0,
+    "framing_errors": 0,
+    "elapsed_us": 10010432,
+    "stop_reason": 0,
+    "transport_ok": true
+  },
+  "peak_dbfs": -19.760731013327085,
+  "rms_dbfs": -49.43174090827158,
+  "clipping_samples_pcm24": 0,
+  "clipping_samples_pcm16": 0,
+  "initial_head": "8e713d16af2b647f50b41740225adb58f4ffb16a",
+  "initial_tree_clean": true,
+  "firmware_flashed": false,
+  "neural_inference_run": false,
+  "playback": "Opened WAV with Windows default file association; listening not independently assessed",
+  "python_analysis": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0"
+}
+PASS: exact WAV/raw match and 12 artifact hashes
+
+exit_code=0

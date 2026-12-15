@@ -1,0 +1,98 @@
+[
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/stereo.s32le",
+    "bytes": 1280000,
+    "sha256": "f843426d7c3b4c72c2b5da5d038343f0017a04bb85a3a94e04882dcdb60a41df",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/stream.uart",
+    "bytes": 1300032,
+    "sha256": "adc4809e077007b4f8c906fc448c7a767ddb52ba6bf5373b65aafd79175ac753",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-10s-01/capture.json",
+    "bytes": 10089,
+    "sha256": "b6b96624258ce8d7816320af53a917e281f767860b112d85e56b042711552681",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/stereo.s32le",
+    "bytes": 3840000,
+    "sha256": "66cdf5fe1140f21b73b9813ca867e078d05454573aeea0029897d0a60cb4947f",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/stream.uart",
+    "bytes": 3900032,
+    "sha256": "1fec96908a141ff204d70117ea1579d8f772af5df622e063b69f2c32ac8f7770",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-30s-01/capture.json",
+    "bytes": 10090,
+    "sha256": "2d3497978617b93a645cf13a616a23e7d153b984c63ade8b3ff95fe24d92b2e5",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/stereo.s32le",
+    "bytes": 225280,
+    "sha256": "09993617fb424e1dfdd8172f4a896e0a79d7f9d2048b942ac6f97701c8538121",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/stream.uart",
+    "bytes": 228832,
+    "sha256": "ca2c133688bc6acb8e8c7775d792f2029b88272078301576c0ef2fd22cb9a65d",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_20261215/automatic-stop-01/capture.json",
+    "bytes": 10115,
+    "sha256": "1bd15905aa4a29d10ff75f6ebdfc13909be952f8f6f381866eb381ac2fb1f913",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_speech_20261215_01/stereo.s32le",
+    "bytes": 1280000,
+    "sha256": "c8053fffd34a04cfb1cbd1f5f01245cd85dea284cd3d5b6131698118449522f7",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_speech_20261215_01/stream.uart",
+    "bytes": 1300032,
+    "sha256": "fca90cae6d7257721b69b00bf5f765281e844250edf2661228caf5822cab76ff",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  },
+  {
+    "path": "research/esp32s3_stage9_speech_20261215_01/capture.json",
+    "bytes": 10106,
+    "sha256": "524054cbad8e275dc260e26b887dfa79a7c7e5677c027ab6c905e5393128f5a9",
+    "backup_status": "Local only; independent backup not confirmed",
+    "purpose": "Original physical capture evidence",
+    "restore": "Preserve exact original bytes; a new capture is not equivalent. See Stage 9 manifests."
+  }
+]

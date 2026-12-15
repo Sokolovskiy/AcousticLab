@@ -1,0 +1,21 @@
+{
+  "sample_rate_hz": 16000,
+  "gains": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "block_samples": 16,
+  "ceiling_pcm24": 1048576,
+  "ceiling_dbfs": -18.06179973983887,
+  "release_step_q8": 4,
+  "initial_gain": "requested gain",
+  "output": "mono PCM24; floor division; saturate to [-8388608,8388607]",
+  "partial_block": "use actual remaining samples; activity weighted by samples",
+  "source_head": "bf87cc914ecac27a6538a31c16c47212687f7064",
+  "reference_head": "e73d687fc7b98db4caf07a7d964a6ca4b745538f"
+}

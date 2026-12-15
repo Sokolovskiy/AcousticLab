@@ -1,0 +1,1234 @@
+[
+  {
+    "path": "research/esp32s3_stage9_1_20261215/.gitignore",
+    "bytes": 6,
+    "sha256": "d4f03934d53940ca75a2aeb0d4a9839aad528e88dcd039ff4744bf322a9cc14a",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/ALGORITHM.uk.md",
+    "bytes": 5053,
+    "sha256": "8756438e780508136941d66be713b042687fd367665047811f719db0512b79c7",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/evaluate.py",
+    "bytes": 11896,
+    "sha256": "e94373a2b1a085516ad61d3b8dd720b047689cd0ed91d11f2bd9a9c75314d90e",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/report.py",
+    "bytes": 10560,
+    "sha256": "e1303f2d92bc51def43b61eb3933280ac137e17f9d9d7f05094412a07e47b5d4",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/REPORT.uk.md",
+    "bytes": 20326,
+    "sha256": "b5130404dfbb3c69c1142ba4cd6e5d60ee913413ccb4aef0e5ec0e75b48bc096",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/fixed-x01.wav",
+    "bytes": 480044,
+    "sha256": "7829cec8d8398fc7e4f62f3fdf883f56f9dfbb7bd381f39fddadc384ea997d23",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/fixed-x02.wav",
+    "bytes": 480044,
+    "sha256": "a8f26127bef8f362e1db5fe7e11442ca93685635ae291dbe3ba5e0cc71e77028",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/fixed-x04.wav",
+    "bytes": 480044,
+    "sha256": "87d9964edffec3250bda5e7bde0d871090bc7813a68ca84614d0995235d33143",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/fixed-x08.wav",
+    "bytes": 480044,
+    "sha256": "74211d884f17381750a4db2d4ceab46eab05ac4b90e4ccad27ff7ef6edb27823",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/fixed-x16.wav",
+    "bytes": 480044,
+    "sha256": "63b9e2d2293ce6618b2486a71d0ecb4aa71530d6d67fe066c741e5041aa39048",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/fixed-x32.wav",
+    "bytes": 480044,
+    "sha256": "4f2ad3204136d4ade287e7cbd753ee8751bccee77233703cb0d0df799f47930e",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/fixed-x64.wav",
+    "bytes": 480044,
+    "sha256": "1c2d6dfeb963695944e7e4420ce7cd9c7de69cadd9e630e708d3434fd54d93f3",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/limiter-x01.wav",
+    "bytes": 480044,
+    "sha256": "7829cec8d8398fc7e4f62f3fdf883f56f9dfbb7bd381f39fddadc384ea997d23",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/limiter-x02.wav",
+    "bytes": 480044,
+    "sha256": "a8f26127bef8f362e1db5fe7e11442ca93685635ae291dbe3ba5e0cc71e77028",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/limiter-x04.wav",
+    "bytes": 480044,
+    "sha256": "cecc888f25f354c4e2227bd96a7a55b097e6a79fd53d16174a5c9cba004a56e1",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/limiter-x08.wav",
+    "bytes": 480044,
+    "sha256": "d804b8b9440ef7922da0aa640b209217b90cf101edd49c874709b06a35693000",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/limiter-x16.wav",
+    "bytes": 480044,
+    "sha256": "457caebbd609a05368bb52333a450596166726d2e7f1099589e74dfcdfe63b04",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/limiter-x32.wav",
+    "bytes": 480044,
+    "sha256": "2756d6e01d36732fe9dcba043648c96f8cdc5e6d8d0ac8af39b7c862639c78aa",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/limiter-x64.wav",
+    "bytes": 480044,
+    "sha256": "2756d6e01d36732fe9dcba043648c96f8cdc5e6d8d0ac8af39b7c862639c78aa",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/original.wav",
+    "bytes": 480044,
+    "sha256": "7829cec8d8398fc7e4f62f3fdf883f56f9dfbb7bd381f39fddadc384ea997d23",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/source.json",
+    "bytes": 373,
+    "sha256": "a7fa690cc3496db2a3b7e8cb709e76e3210ed17d18390998a0b08a590fc4af52",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/source.json.raw",
+    "bytes": 392,
+    "sha256": "6c0d711ec2643b1d9b344e7b5b326970b27a5f0eab8f0796eecd328660b0438f",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x01-gain.png",
+    "bytes": 15835,
+    "sha256": "2cdbbc0aa30c12e02402e96a3dc668dee867a432770d13d6628ef81badd18951",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x01.png",
+    "bytes": 719058,
+    "sha256": "0738c400a0ceac087438630f116779ec6939e3ce59eea19a5b63ff9324508f76",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x02-gain.png",
+    "bytes": 15785,
+    "sha256": "5b348bcda1d25444922a8618225e5a87385238319903746f4b435de8528d3f52",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x02.png",
+    "bytes": 795248,
+    "sha256": "748fcd30f612b9c10d3e69b736eee6944320c1751caa46a00884c800d65a821c",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x04-gain.png",
+    "bytes": 16253,
+    "sha256": "a842a2226799777b726528e51d69b418ff93b1aa9ff85527bab59a5432579bca",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x04.png",
+    "bytes": 829926,
+    "sha256": "b5a04f3cfa7a87fb78f7baffebb7bcaf3381ada91d63703f6b249e95b0894b14",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x08-gain.png",
+    "bytes": 19170,
+    "sha256": "f53e3f24456e3599ef4db01e0a5352accac43002158c7287a3a24c7e1d1a934b",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x08.png",
+    "bytes": 846102,
+    "sha256": "607ac9401575cee9bc559a0c568a01fb793fe3b6de1d0b74e23533b78815decd",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x16-gain.png",
+    "bytes": 33988,
+    "sha256": "53461613cb1804d2eb3b7bd05e8012c51dc40d8b9b9b5f65347db7bd8be32cbe",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x16.png",
+    "bytes": 851604,
+    "sha256": "b9cbe028d7bf1c9ee0b46ab6926226b8e31eb843bd3c03d272bc4ee7ae2ca9e2",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x32-gain.png",
+    "bytes": 36270,
+    "sha256": "0f557002a49a715dcc0f20265e7198d1aed349119f220ecb11b165cb8521461c",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x32.png",
+    "bytes": 861471,
+    "sha256": "121dc6c0ea1b56b5cd9f8dd1fb3e58c96f7eb22554c4645d383901655d552a46",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x64-gain.png",
+    "bytes": 36294,
+    "sha256": "6466d2c6b51c135532525d58b8e80289fd0a69424690c93b6dfe8c480408a3fa",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-10s/x64.png",
+    "bytes": 870436,
+    "sha256": "7d831162a2e97b5d78e6e75bcd789f6223bcf1077e39b4ea00750c868f79c670",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/fixed-x01.wav",
+    "bytes": 1440044,
+    "sha256": "436c1ebcc5877e0250359494293cd170b36af988bd378ff373975085b2fd3c94",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/fixed-x02.wav",
+    "bytes": 1440044,
+    "sha256": "a6b41b0803a0f9490770a848ce1d13f790e053fb29fd47cd5ed589c4ea8f1d73",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/fixed-x04.wav",
+    "bytes": 1440044,
+    "sha256": "49f43d7f86e056f1a0e7baeb60a8658a095fac3f70de07a84d0e7e80e1df4320",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/fixed-x08.wav",
+    "bytes": 1440044,
+    "sha256": "f2e3b25084c0eaf2bc8526b6b907d3dc42827f586d1715480dd67fb72e5a8b2f",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/fixed-x16.wav",
+    "bytes": 1440044,
+    "sha256": "c2fcb9a313456758948c0fa36c7145841a4ab525932ef9fca2a383d0b34b3dc4",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/fixed-x32.wav",
+    "bytes": 1440044,
+    "sha256": "eab052fbaf457abcbf7ffc52990ca1346e56c81414010cc700b1b0c1acf36568",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/fixed-x64.wav",
+    "bytes": 1440044,
+    "sha256": "b0f52bc23606b193d1b52697782d6b502f12d7347de799d7647062367a5244fe",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/limiter-x01.wav",
+    "bytes": 1440044,
+    "sha256": "436c1ebcc5877e0250359494293cd170b36af988bd378ff373975085b2fd3c94",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/limiter-x02.wav",
+    "bytes": 1440044,
+    "sha256": "a6b41b0803a0f9490770a848ce1d13f790e053fb29fd47cd5ed589c4ea8f1d73",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/limiter-x04.wav",
+    "bytes": 1440044,
+    "sha256": "cdbe036cbbcfa93d296a310b97db7a398cd273200f4125b1f7f3d6ae56deccf2",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/limiter-x08.wav",
+    "bytes": 1440044,
+    "sha256": "845899174bff475fc02cf3d6670092d2c749f702ff4085d9d853d3311797fd7a",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/limiter-x16.wav",
+    "bytes": 1440044,
+    "sha256": "dbf41a93ffd9f476feb0adfab0c933dbefeebe4bb784386c0ff62c46f192db5b",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/limiter-x32.wav",
+    "bytes": 1440044,
+    "sha256": "d5de30b0400400be7e59cd08d478be5c4e63eb3d5faa733b673f44158ae4ba0d",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/limiter-x64.wav",
+    "bytes": 1440044,
+    "sha256": "ec371cc08b3ca860e5fd4a7802846a32ceeeb09ae251de7e3b9c6b08390816f1",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/original.wav",
+    "bytes": 1440044,
+    "sha256": "436c1ebcc5877e0250359494293cd170b36af988bd378ff373975085b2fd3c94",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/source.json",
+    "bytes": 374,
+    "sha256": "11ce305550cf8d61173253c4bf6730719b4055d0c39768be853282bb6e7c2c57",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/source.json.raw",
+    "bytes": 393,
+    "sha256": "135f8aef8ec5c13fa088e3c8593135173505bd211456c15d16a95bd2468498bc",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x01-gain.png",
+    "bytes": 16145,
+    "sha256": "7f6cbf5b881c0840c198e493179d26eb5f636dda147b8346290834c3fc4b4ff4",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x01.png",
+    "bytes": 594102,
+    "sha256": "97565f025b4b2656a23e482739dbd6595b7f926855bd1393ddf59792e8a7baca",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x02-gain.png",
+    "bytes": 16087,
+    "sha256": "4ab57b40efc1e9a37d28aa5c9770523ed937174fa8237ffc75b6a29647be91cd",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x02.png",
+    "bytes": 688414,
+    "sha256": "6babc0bfc48d0311949e2dcbdeb3db657556b0404fda157f7a093878d6686d14",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x04-gain.png",
+    "bytes": 18027,
+    "sha256": "5a1ad6f06c54b57494626a7f070157b54d65fba282e6ddfe09b8580106742511",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x04.png",
+    "bytes": 736460,
+    "sha256": "17d441b8380fd1d3590c8d5361f20e4c43d0161ad40f7d5daeb4e4bc11a9e3b7",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x08-gain.png",
+    "bytes": 23806,
+    "sha256": "f758293b08df603c12c86f247ff0b62eddafecf476b02e5d779fec14bd03403b",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x08.png",
+    "bytes": 762920,
+    "sha256": "3bb33fa7d8eca0b03407f7657f87e77936075c992dfd1a114e7736fe9f7b6cf1",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x16-gain.png",
+    "bytes": 28906,
+    "sha256": "d2a383688b3601b1f40f91d7f6be51a5f94c1166716536cd8f63f334edbb5429",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x16.png",
+    "bytes": 777433,
+    "sha256": "3a105c8241b4af7cc26f7c5ef21721b7eaebad441178b0de2f521a9b4f057a18",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x32-gain.png",
+    "bytes": 36589,
+    "sha256": "8bc002ad624a970bdf9c8538d1721bb5ad67b161d0f18c5cade47b6d3effe88a",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x32.png",
+    "bytes": 789033,
+    "sha256": "bdd4c051c4b277d854a5809bccd86f41d78b3202765e47faeb9c1bf749d1b79a",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x64-gain.png",
+    "bytes": 39007,
+    "sha256": "90bef2758ba5c862848320adcca94143553194a67e8f8996aece99ece72a915e",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-30s/x64.png",
+    "bytes": 795664,
+    "sha256": "80c2b728a5df0dca1c6018accb7e458c0af14c45787ceb8d6a63f7bc045e74e7",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/fixed-x01.wav",
+    "bytes": 84524,
+    "sha256": "e4db6a8cf385e67df1fda482458912260de4780fe3bff3239bcdeb5967f204f9",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/fixed-x02.wav",
+    "bytes": 84524,
+    "sha256": "79a20a566def60644a1dfca3971d08814953dea1b062d2f4a3c47265d27343a1",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/fixed-x04.wav",
+    "bytes": 84524,
+    "sha256": "9df7a33134e7703f6896c28451455e7d7b023839b41eb4a648e3cb24d206838b",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/fixed-x08.wav",
+    "bytes": 84524,
+    "sha256": "d7e2c8732202c71bd8b4cde68a8b0c86be01018fe5ffee2b09a2128684ba0d24",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/fixed-x16.wav",
+    "bytes": 84524,
+    "sha256": "bcedda57a59ffd12763c6d375a723af7a621c22f441dcb460f9b0d5f8c5b62e6",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/fixed-x32.wav",
+    "bytes": 84524,
+    "sha256": "47b891fcd33d95a74ecefb04e1af24f0e621ace085ba0e70b0b6d915ee26c623",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/fixed-x64.wav",
+    "bytes": 84524,
+    "sha256": "05f0e8a4f3adb71310efa0e60c840ece07a931af757fdab2354e07f3b1b447d7",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/limiter-x01.wav",
+    "bytes": 84524,
+    "sha256": "e4db6a8cf385e67df1fda482458912260de4780fe3bff3239bcdeb5967f204f9",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/limiter-x02.wav",
+    "bytes": 84524,
+    "sha256": "79a20a566def60644a1dfca3971d08814953dea1b062d2f4a3c47265d27343a1",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/limiter-x04.wav",
+    "bytes": 84524,
+    "sha256": "9df7a33134e7703f6896c28451455e7d7b023839b41eb4a648e3cb24d206838b",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/limiter-x08.wav",
+    "bytes": 84524,
+    "sha256": "d7e2c8732202c71bd8b4cde68a8b0c86be01018fe5ffee2b09a2128684ba0d24",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/limiter-x16.wav",
+    "bytes": 84524,
+    "sha256": "47911b1ec101a4e2594984582e95aad2a77b852d985c67875fd29c3cbe23da7b",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/limiter-x32.wav",
+    "bytes": 84524,
+    "sha256": "fc29b38597603043f6bc7f50727c32cb572e958fc232afe03b494c4d1c058e52",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/limiter-x64.wav",
+    "bytes": 84524,
+    "sha256": "7726cb2bf25a312366fd0ef0dad9f33e24395820d89bcbd6fc3d83cdd8d3c339",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/original.wav",
+    "bytes": 84524,
+    "sha256": "e4db6a8cf385e67df1fda482458912260de4780fe3bff3239bcdeb5967f204f9",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/source.json",
+    "bytes": 370,
+    "sha256": "00654d142860d7a0287e35692503bbe5f2205b73fbf834a2118e7f065533f161",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/source.json.raw",
+    "bytes": 389,
+    "sha256": "502ddf76359969dd718beea4fb254fb48f6231b97eeb4f18bd3bbb276d095288",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x01-gain.png",
+    "bytes": 16498,
+    "sha256": "3ee809cca0a425fafe5d613e445a5c63839143c4a72679d7ed4e60bb0b4f99e1",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x01.png",
+    "bytes": 389170,
+    "sha256": "88c600b8a9b52340f4be956dfc37d258500e5b978aa570d16faff592d846f00f",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x02-gain.png",
+    "bytes": 16387,
+    "sha256": "a359ee02c220b1cc3c3c7435411fb6a18d3b43bba0f4f04be45af5308dd83e0c",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x02.png",
+    "bytes": 560342,
+    "sha256": "2ad4590cfc70c9421f53e8fcde6cff944e1fff07cbdf3834a417361722c9586a",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x04-gain.png",
+    "bytes": 15401,
+    "sha256": "9967ea74f5ed5f99558a12758de29d64a3cc7b58abf32df8858142d807c1c407",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x04.png",
+    "bytes": 656724,
+    "sha256": "c1f066f5e4d11131da99aec80417a9b07dbde9db894d87eb3d663001260f32be",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x08-gain.png",
+    "bytes": 15790,
+    "sha256": "c77efb3d9b0914ca7f4539838802c106877fe8fea00ae8daf10c0b3d0a8317b5",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x08.png",
+    "bytes": 695675,
+    "sha256": "6bf5a4b747fe55baa5b0218e77bf7ac996de67fbd7f7574ec7462d7e3d9c273e",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x16-gain.png",
+    "bytes": 19888,
+    "sha256": "ac738a2bc39cdb55d4c797745c2b4a9fb8fcaf15698c36b1c366ea530021dbcd",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x16.png",
+    "bytes": 703613,
+    "sha256": "29aa0d212f565e1afd8cc6f6493f6075f26822e08f3ab27c6116e55825974e5e",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x32-gain.png",
+    "bytes": 24109,
+    "sha256": "49f66bbc34d4e331adc01bdda6a51b22b6439383158db9b836275dbb15137257",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x32.png",
+    "bytes": 698129,
+    "sha256": "1a82ceb4242dd277e2d36d0ca4dd701a5485e9e5bfdb40e0c163960034711dc2",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x64-gain.png",
+    "bytes": 22402,
+    "sha256": "dac16509a744f6136fdaad31d8986c459caa7c845483e7ca04934ef350a02faf",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/automatic-stop/x64.png",
+    "bytes": 696501,
+    "sha256": "5ab19431ba1954906a0154844c6dbabac2a02fb6ce8fd5a84090a7f0bef4f2da",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/comparison.csv",
+    "bytes": 6794,
+    "sha256": "d85c013094f01ccb546158b3a65a275f0407082b91d8c423e5d3e0fec3ec7804",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/comparison.csv.raw",
+    "bytes": 6855,
+    "sha256": "24382db6de11809c56a547dbc18fa61c5e6aaf596de6306393001017d5c5511f",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/comparison.json",
+    "bytes": 23795,
+    "sha256": "734b35c113b24df72cafbaf0ff70b535c36e21bbe1e5799b8c0200d7ff2b2005",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/comparison.json.raw",
+    "bytes": 24757,
+    "sha256": "e32235a627a9cb543ea24927b8014432df20a067ec49f955e844deac62c6d557",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/config.json",
+    "bytes": 528,
+    "sha256": "897a8a6abd84b93ef1133cf27f041ac770fa7e1345dd5bc04736d1d294d397ff",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/config.json.raw",
+    "bytes": 549,
+    "sha256": "7ea46261ada13e8c54eb1b39d00780ae76601067c57ed98f7af582fec74a56d9",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/environment.json",
+    "bytes": 189,
+    "sha256": "97b8be81a832eaf42476707b669b2c12b4623298168d70c129003a1f850a3a34",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/environment.json.raw",
+    "bytes": 195,
+    "sha256": "fb1f0dc05b8958b447ccf9036d1f9b47f546b15f63a1feaea50f0980e8fe606f",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/inputs.json",
+    "bytes": 4975,
+    "sha256": "9bb1d4e81ea722627b50fcfbc6c03898e7e758dd4305cbeaf6c62635e115e2ac",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/inputs.json.raw",
+    "bytes": 5073,
+    "sha256": "e5f22e7e7f90b7d926aedf98d2baf591256f0e0eca5b2f98315a4a6f05d5ccf4",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/integrity-speech.txt",
+    "bytes": 1008,
+    "sha256": "925c7a43c24cd10441c4528894aa1d6544c045f66a3f36063a4619dfcaa9101c",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/integrity-speech.txt.raw",
+    "bytes": 1042,
+    "sha256": "410294c59a361fc6bdbaab7e1d9f5ee5681f36cdb370a1725fbc6c45a189d2eb",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/integrity-stage9.txt",
+    "bytes": 73,
+    "sha256": "7934eee793360f36917573775502c30723002ac83641c57bd61a3ae073c99fc7",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/integrity-stage9.txt.raw",
+    "bytes": 76,
+    "sha256": "ead27adcef9805ae5507bd7f7bce4769c8b1e6be2b7c8f0ff1d2d088169af29b",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/manifest-before-lf.json.raw",
+    "bytes": 52531,
+    "sha256": "29cf8ad7d8c0b308c658d954e7622d72674ad1d482e54b625a7c345faa9e3989",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/pip-lock.txt",
+    "bytes": 1431,
+    "sha256": "79b364700a4389047ccb672abf0bd4905d9dad7572b183fa4db3c75cf6fcdca3",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/pip-lock.txt.raw",
+    "bytes": 1510,
+    "sha256": "3b09e23228ef89ae6c730a68ec1fb0e8f70641148524fd4843e2534f80adc4a5",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/reference-sha256.json",
+    "bytes": 516,
+    "sha256": "34e105a91448eaa7f1bad532a0c1fb40b836a51f378983b6b774891146f841c4",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/reference-sha256.json.raw",
+    "bytes": 522,
+    "sha256": "f42002af2f9b39494d7c1e7fe7d28dda24745ed962a8a0f6454cf4c06f332e85",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/fixed-x01.wav",
+    "bytes": 480044,
+    "sha256": "aff5d775840c57a4e68765b058993f9e851ece91464d3ed6782e972e43628389",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/fixed-x02.wav",
+    "bytes": 480044,
+    "sha256": "e94421569bb2eb4923308bd85c4366ed4cb1376d1371f24c4a4be766b5fe43dc",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/fixed-x04.wav",
+    "bytes": 480044,
+    "sha256": "df49d77d895cae3cfdc1d7136782ed2180783d19eca071e29656ab783fdaa906",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/fixed-x08.wav",
+    "bytes": 480044,
+    "sha256": "287175996ca96693c6b9be7223de60281aa3252e4b4b0fa69133be87f97d9ba5",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/fixed-x16.wav",
+    "bytes": 480044,
+    "sha256": "51c32f87830edb641fd35e315dd73569d3a45a093f8dbe863bdbe874bbf4dcad",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/fixed-x32.wav",
+    "bytes": 480044,
+    "sha256": "2898759d490a3a03640de40c2068f0dc5791d271cba3b81a4f0efbacb47dca63",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/fixed-x64.wav",
+    "bytes": 480044,
+    "sha256": "deec31122f6eb9b8d18f6e539c9d58f3facebe0af5791b8c4ce2369bf76e046e",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/limiter-x01.wav",
+    "bytes": 480044,
+    "sha256": "aff5d775840c57a4e68765b058993f9e851ece91464d3ed6782e972e43628389",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/limiter-x02.wav",
+    "bytes": 480044,
+    "sha256": "c0023ec7662e78df710920809cd9bdd2f7096dd7f3de7d156500889fb6d577ac",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/limiter-x04.wav",
+    "bytes": 480044,
+    "sha256": "59a3beece37b94dfa98759be05c9c990f3e9ce56175c407a8e7fa3c03aeb8b55",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/limiter-x08.wav",
+    "bytes": 480044,
+    "sha256": "9475353ef77a75de8f6709a7233bd4aaf5ba676ee717ac345b3a2d8607ab5ea5",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/limiter-x16.wav",
+    "bytes": 480044,
+    "sha256": "8c6d062641ee661145999a7d6f2591aa4fe3160e210b63b4d5d627123a1db1e2",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/limiter-x32.wav",
+    "bytes": 480044,
+    "sha256": "978070072e8228f8fdffecadbe31e9e4b2940503094137b73f4fec500c0cbca1",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/limiter-x64.wav",
+    "bytes": 480044,
+    "sha256": "978070072e8228f8fdffecadbe31e9e4b2940503094137b73f4fec500c0cbca1",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/original.wav",
+    "bytes": 480044,
+    "sha256": "aff5d775840c57a4e68765b058993f9e851ece91464d3ed6782e972e43628389",
+    "purpose": "Listening derivative",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/source.json",
+    "bytes": 373,
+    "sha256": "a7fa690cc3496db2a3b7e8cb709e76e3210ed17d18390998a0b08a590fc4af52",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/source.json.raw",
+    "bytes": 392,
+    "sha256": "6c0d711ec2643b1d9b344e7b5b326970b27a5f0eab8f0796eecd328660b0438f",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x01-gain.png",
+    "bytes": 15798,
+    "sha256": "93ccde15370fcfcf27109d77d852d2aced6cff069172ac0463759ca8932f27ae",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x01.png",
+    "bytes": 749214,
+    "sha256": "3ec7fe37739543480ac1c94f781e8b99379d63462571bba501dc8ad59e1f89c3",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x02-gain.png",
+    "bytes": 17162,
+    "sha256": "4bd32af22cb31844ba189617dd46b1aea33ee3d2d8b978bba75dddf121bb01cd",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x02.png",
+    "bytes": 821364,
+    "sha256": "7a09a425c3ae4a8aa8bc6976992e2a504444e6c1e959338fc838aac90bb3b228",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x04-gain.png",
+    "bytes": 15586,
+    "sha256": "fc81c06a10d40495d9345a42b265d47af45eb2bac79da9b6c7ff06aa44214808",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x04.png",
+    "bytes": 853367,
+    "sha256": "0164001f3debd8375a87cebf35d9b0185221eaab1b23543a93b6e5783d6fce2c",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x08-gain.png",
+    "bytes": 21760,
+    "sha256": "e93d210230d28932a3bb802c64687e4d5e5170429b92e5077ab85732af8ed880",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x08.png",
+    "bytes": 868398,
+    "sha256": "3c5c56b69b1ddcfd986601fadf4c7e525096b9b6db04bc285fda77a5f1a18a01",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x16-gain.png",
+    "bytes": 31654,
+    "sha256": "5715592b629a6d2eab653ec736c78fb331b94750a6491530624b76f3f911d635",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x16.png",
+    "bytes": 875364,
+    "sha256": "a5d4c478d7b051b3b31554b3f34e5701853fa43eb1b9a7d608452c1cfe4977ff",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x32-gain.png",
+    "bytes": 30521,
+    "sha256": "a7fcbec26ec683521bf288c1b96724daf4c7e5d660eca7eb20c2c4aa5d2d22f3",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x32.png",
+    "bytes": 878067,
+    "sha256": "7d982570f9d6ef48f27df222811a0cca609bd450f459a26dfcab35676ba5306e",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x64-gain.png",
+    "bytes": 30351,
+    "sha256": "cc3fcce5dfde013ae43cc385b289a7e2c0977475b710dca6806767a93d013a25",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/speech-10s/x64.png",
+    "bytes": 887015,
+    "sha256": "8d3c97c765ecb52556fb2ddd5828cdbb59d58af2deb0f9c457abb5494544cb6b",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/tests-stage9-1.txt",
+    "bytes": 980,
+    "sha256": "95824d6b04f82c872fe9be954c4fd8c94f1db4c1ad4ed370c274ab9a64d6a886",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/tests-stage9-1.txt.raw",
+    "bytes": 996,
+    "sha256": "8767de8a7751432b24d552955a2ee77c002de4c846f1db0cf63d9adc16be74fa",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/tests-stage9.txt",
+    "bytes": 1602,
+    "sha256": "e21bcee3ccd23cafc153b6d4becbe9bfc44bb1b311aed4c024f6092b278ac7dd",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/results/tests-stage9.txt.raw",
+    "bytes": 1623,
+    "sha256": "ca780e2a303bcef0d0a00c718893113d777c06f0b85befa00981aec2f4ee2123",
+    "purpose": "Original generated text before LF normalization",
+    "restore": "Preserve exact local bytes; normalized counterpart is in Git",
+    "backup_status": "Local only; independent backup not confirmed"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/test_evaluate.py",
+    "bytes": 5595,
+    "sha256": "138007a233543d347456ce20ea7f1466329ca78603476e6b4cd32ee6ab25e472",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  },
+  {
+    "path": "research/esp32s3_stage9_1_20261215/validate.py",
+    "bytes": 1298,
+    "sha256": "23bc3dbc2a97ef99953520760d39311fc6251ca14c06bbb99293f562774851e6",
+    "purpose": "Study evidence/code",
+    "restore": "Run evaluate.py into a fresh directory with exact inputs and pinned environment",
+    "backup_status": "Git"
+  }
+]
