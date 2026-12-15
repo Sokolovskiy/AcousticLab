@@ -1,0 +1,7 @@
+{
+  "original": "log-mel-layout-v1.png.raw",
+  "original_sha256": "ab0089edc527d6a11f3ebae3200c734a0f4d1f15dd1a8b1d6746e560c51c9a25",
+  "final": "log-mel.png",
+  "final_sha256": "ba7bf9d3ae6f95ca34130ac14ead5506b80a20ef8acc7f86b01dc750169d1457",
+  "change": "Dedicated colorbar column and two-line titles prevent overlap; identical measured mel patches and shared scales; numeric results unchanged"
+}

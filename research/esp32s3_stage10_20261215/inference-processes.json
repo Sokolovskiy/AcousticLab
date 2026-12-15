@@ -1,0 +1,67 @@
+{
+  "commands": [
+    [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215\\experiment.py",
+      "w8a16",
+      "--shard",
+      "0",
+      "--shards",
+      "3"
+    ],
+    [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215\\experiment.py",
+      "w8a16",
+      "--shard",
+      "1",
+      "--shards",
+      "3"
+    ],
+    [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215\\experiment.py",
+      "w8a16",
+      "--shard",
+      "2",
+      "--shards",
+      "3"
+    ],
+    [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215\\experiment.py",
+      "w16a16",
+      "--shard",
+      "0",
+      "--shards",
+      "3"
+    ],
+    [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215\\experiment.py",
+      "w16a16",
+      "--shard",
+      "1",
+      "--shards",
+      "3"
+    ],
+    [
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "C:\\Projects\\AcousticLab\\research\\esp32s3_stage10_20261215\\experiment.py",
+      "w16a16",
+      "--shard",
+      "2",
+      "--shards",
+      "3"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "method": "Six isolated CPU processes; three contiguous shards per immutable reference; one Torch thread per process"
+}

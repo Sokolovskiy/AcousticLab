@@ -1,0 +1,20 @@
+[
+  {
+    "name": "repository",
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "integrity-stage7",
+    "command": [
+      ".venv/Scripts/python.exe",
+      "research/esp32s3_stage7_20261215/verify.py"
+    ],
+    "exit_code": 0
+  }
+]

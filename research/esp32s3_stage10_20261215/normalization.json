@@ -1,0 +1,37 @@
+[
+  {
+    "path": "f1.svg",
+    "original_sha256": "2aca362d4e28aab2c74f68c676e0a49bf941e64b62630c467a1a2047ebb72156",
+    "original_path": "f1.svg.normalization-2.raw",
+    "normalized_sha256": "e18213f6b9bc5501abac3d19043246872a808631ff0204d000108fdb57f2b99d",
+    "operation": "LF, trailing whitespace removal, one final newline; exact original bytes preserved as .raw"
+  },
+  {
+    "path": "map.svg",
+    "original_sha256": "552f5ee812fe99fc32863e4eee8a11ea36b98cc56507e506aff8e9916bd93d64",
+    "original_path": "map.svg.normalization-2.raw",
+    "normalized_sha256": "ea695c5606579c4490a9f55bbf8168af6d537fb868d1b4961af47955136a231f",
+    "operation": "LF, trailing whitespace removal, one final newline; exact original bytes preserved as .raw"
+  },
+  {
+    "path": "top1.svg",
+    "original_sha256": "65ccf5dabc4c6697e84c198c278d51772a4786b04daddeec6bdc3cf0ac9ac746",
+    "original_path": "top1.svg.normalization-2.raw",
+    "normalized_sha256": "083d156c711572a300e0538f6faebffa4e9808ba7b21d5b66c3424ceb730f5f9",
+    "operation": "LF, trailing whitespace removal, one final newline; exact original bytes preserved as .raw"
+  },
+  {
+    "path": "validation/integrity-stage7.txt",
+    "original_sha256": "98140308cc26c64bef11e9876a6d3c2728d1f460fb68d44b90a5a16eba57c59e",
+    "original_path": "validation/integrity-stage7.txt.raw",
+    "normalized_sha256": "3f9245f5b2f5ee5a152d1d0b5cd2e18691eedfbe2c1d09a7e9dfee402240896a",
+    "operation": "LF, trailing whitespace removal, one final newline; exact original bytes preserved as .raw"
+  },
+  {
+    "path": "validation/repository.txt",
+    "original_sha256": "708e28e82b4550d7f69836014ad417c096ac3a0c0cffbef0bac1a9b391e57135",
+    "original_path": "validation/repository.txt.raw",
+    "normalized_sha256": "682c6e560607b237a3aea2ba2c7fcd5901f91f629a0de0bab810e607cd17d3b1",
+    "operation": "LF, trailing whitespace removal, one final newline; exact original bytes preserved as .raw"
+  }
+]

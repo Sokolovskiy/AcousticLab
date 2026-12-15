@@ -1,0 +1,30 @@
+{
+  "initial_head": "450ef4b1710f5d65aec23cf46696af06542833d9",
+  "initial_tree": "clean; no unrelated changes",
+  "date": "2026-12-15",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "logical_cpus": 12,
+  "environments": {
+    "fp32": {
+      "python": "C:\\Projects\\AcousticLab\\.venv\\Scripts\\python.exe",
+      "version": "Python 3.11.9"
+    },
+    "reference": {
+      "python": "C:\\Projects\\AcousticLab\\research\\esp32s3_stage3_20261214\\deps\\python\\Scripts\\python.exe",
+      "version": "Python 3.11.9"
+    }
+  },
+  "gains": {
+    "g010": 0.1,
+    "g050": 0.5,
+    "g100": 1.0,
+    "g200": 2.0
+  },
+  "intervention": "Float32 PCM multiplication after canonical mono/resample, before canonical mel; no clipping operation",
+  "boost_policy": "All Stage 7 clips whose resampled peak is strictly below 0.5; fixed gain 2, paired subset baseline",
+  "boost_policy_user_approved": true,
+  "final_holdout_used": false,
+  "device_access": false,
+  "source_manifest_sha256": "c8bbabc0e657b299d6be3f106643b9ca1e0b8db6a83e72d4a6f87cc60e33fef8"
+}
