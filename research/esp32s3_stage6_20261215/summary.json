@@ -1,0 +1,596 @@
+{
+  "initial_head": "8ffc08a6313874f94439f70f13a27c94a3dbe7ed",
+  "integrity": {
+    "esp32s3_stage4_20261215/evidence-manifest.json": 131,
+    "esp32s3_stage4_20261215/excluded-artifacts.json": 118,
+    "esp32s3_stage5_20261215/evidence-manifest.json": 125,
+    "esp32s3_stage5_20261215/excluded-artifacts.json": 153
+  },
+  "fp32_classification": {
+    "clips": 48,
+    "positive_label_clips": 43,
+    "known_entries": 106,
+    "positive_label_hit_at_1": 0.3488372093023256,
+    "positive_label_hit_at_5": 0.6976744186046512,
+    "threshold": 0.5,
+    "masked_tp": 16,
+    "masked_fp": 0,
+    "masked_fn": 53,
+    "masked_precision": 1.0,
+    "masked_recall": 0.2318840579710145,
+    "masked_f1": 0.3764705882352941,
+    "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+  },
+  "formats": {
+    "w8a8": {
+      "model_sha256": "9216bdef31d43afa5af99583d8d03730c4c684096ca4f10ec94779c722fbe729",
+      "input_scale": 0.0625,
+      "output_scale": 0.0078125,
+      "evaluation_indices": [
+        0,
+        20,
+        40,
+        61,
+        81,
+        102,
+        122,
+        143
+      ],
+      "previous_vs_corrected": {
+        "elements": 75024,
+        "mismatching_elements": 0,
+        "mismatching_patches": 0,
+        "maximum_lsb": 0,
+        "bit_exact": true
+      },
+      "reference_correction": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "maximum_absolute_error": 0.0,
+        "top1_agreement": 1.0,
+        "top5_set_agreement": 1.0,
+        "top5_exact_set_agreement": 1.0
+      },
+      "previous": {
+        "comparison": {
+          "mae": 0.0036074126865641956,
+          "rmse": 0.04176117231202026,
+          "maximum_absolute_error": 1.0,
+          "top1_agreement": 0.2222222222222222,
+          "top5_set_agreement": 0.1736111111111111,
+          "top5_exact_set_agreement": 0.0
+        },
+        "classification": {
+          "clips": 48,
+          "positive_label_clips": 43,
+          "known_entries": 106,
+          "positive_label_hit_at_1": 0.23255813953488372,
+          "positive_label_hit_at_5": 0.32558139534883723,
+          "threshold": 0.5,
+          "masked_tp": 6,
+          "masked_fp": 0,
+          "masked_fn": 63,
+          "masked_precision": 1.0,
+          "masked_recall": 0.08695652173913043,
+          "masked_f1": 0.16,
+          "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+        }
+      },
+      "corrected": {
+        "comparison": {
+          "mae": 0.0036074126865641956,
+          "rmse": 0.04176117231202026,
+          "maximum_absolute_error": 1.0,
+          "top1_agreement": 0.2222222222222222,
+          "top5_set_agreement": 0.1736111111111111,
+          "top5_exact_set_agreement": 0.0
+        },
+        "classification": {
+          "clips": 48,
+          "positive_label_clips": 43,
+          "known_entries": 106,
+          "positive_label_hit_at_1": 0.23255813953488372,
+          "positive_label_hit_at_5": 0.32558139534883723,
+          "threshold": 0.5,
+          "masked_tp": 6,
+          "masked_fp": 0,
+          "masked_fn": 63,
+          "masked_precision": 1.0,
+          "masked_recall": 0.08695652173913043,
+          "masked_f1": 0.16,
+          "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+        }
+      },
+      "hardware": [
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\device-01.txt",
+          "sha256": "f059975e20703608a177deea514d38575a5944c291260fe15adaa27a58ba4107",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "fp32_comparison": {
+            "mae": 0.004244038766703864,
+            "rmse": 0.04753899029946517,
+            "maximum_absolute_error": 0.9786818623542786,
+            "top1_agreement": 0.125,
+            "top5_set_agreement": 0.15,
+            "top5_exact_set_agreement": 0.0
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\device-02.txt",
+          "sha256": "ab0301759d7754cc27fe133b6e8fff9d0641152bf4b706a28747d44626eeed2e",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "fp32_comparison": {
+            "mae": 0.004244038766703864,
+            "rmse": 0.04753899029946517,
+            "maximum_absolute_error": 0.9786818623542786,
+            "top1_agreement": 0.125,
+            "top5_set_agreement": 0.15,
+            "top5_exact_set_agreement": 0.0
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a8\\device-03.txt",
+          "sha256": "aa014a16528f51a8c50bdeb4d261a50742a6979e45b5d1ee1026bc88a830d8ee",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "fp32_comparison": {
+            "mae": 0.004244038766703864,
+            "rmse": 0.04753899029946517,
+            "maximum_absolute_error": 0.9786818623542786,
+            "top1_agreement": 0.125,
+            "top5_set_agreement": 0.15,
+            "top5_exact_set_agreement": 0.0
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage5_20261215\\baseline-w8a8.txt",
+          "sha256": "aa014a16528f51a8c50bdeb4d261a50742a6979e45b5d1ee1026bc88a830d8ee",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "fp32_comparison": {
+            "mae": 0.004244038766703864,
+            "rmse": 0.04753899029946517,
+            "maximum_absolute_error": 0.9786818623542786,
+            "top1_agreement": 0.125,
+            "top5_set_agreement": 0.15,
+            "top5_exact_set_agreement": 0.0
+          }
+        }
+      ]
+    },
+    "w8a16": {
+      "model_sha256": "4b550d5ff2ffae218eea8ebc107bd8a4a12662147ce7c0d96cdef6973d02ecd0",
+      "input_scale": 0.000244140625,
+      "output_scale": 6.103515625e-05,
+      "evaluation_indices": [
+        0,
+        20,
+        40,
+        61,
+        81,
+        102,
+        122,
+        143
+      ],
+      "previous_vs_corrected": {
+        "elements": 75024,
+        "mismatching_elements": 536,
+        "mismatching_patches": 110,
+        "maximum_lsb": 2453,
+        "bit_exact": false
+      },
+      "reference_correction": {
+        "mae": 2.981630513652298e-05,
+        "rmse": 0.0014511527757324054,
+        "maximum_absolute_error": 0.14971923828125,
+        "top1_agreement": 0.9930555555555556,
+        "top5_set_agreement": 0.9916666666666667,
+        "top5_exact_set_agreement": 0.9583333333333334
+      },
+      "previous": {
+        "comparison": {
+          "mae": 0.001008325005847138,
+          "rmse": 0.009667668801500037,
+          "maximum_absolute_error": 0.5327676236629486,
+          "top1_agreement": 0.8263888888888888,
+          "top5_set_agreement": 0.8236111111111111,
+          "top5_exact_set_agreement": 0.4027777777777778
+        },
+        "classification": {
+          "clips": 48,
+          "positive_label_clips": 43,
+          "known_entries": 106,
+          "positive_label_hit_at_1": 0.32558139534883723,
+          "positive_label_hit_at_5": 0.7209302325581395,
+          "threshold": 0.5,
+          "masked_tp": 15,
+          "masked_fp": 0,
+          "masked_fn": 54,
+          "masked_precision": 1.0,
+          "masked_recall": 0.21739130434782608,
+          "masked_f1": 0.35714285714285715,
+          "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+        }
+      },
+      "corrected": {
+        "comparison": {
+          "mae": 0.0010073854032292982,
+          "rmse": 0.009662231672884056,
+          "maximum_absolute_error": 0.5327676236629486,
+          "top1_agreement": 0.8333333333333334,
+          "top5_set_agreement": 0.825,
+          "top5_exact_set_agreement": 0.4166666666666667
+        },
+        "classification": {
+          "clips": 48,
+          "positive_label_clips": 43,
+          "known_entries": 106,
+          "positive_label_hit_at_1": 0.32558139534883723,
+          "positive_label_hit_at_5": 0.7209302325581395,
+          "threshold": 0.5,
+          "masked_tp": 15,
+          "masked_fp": 0,
+          "masked_fn": 54,
+          "masked_precision": 1.0,
+          "masked_recall": 0.21739130434782608,
+          "masked_f1": 0.35714285714285715,
+          "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+        }
+      },
+      "hardware": [
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\device-01.txt",
+          "sha256": "9cb626cf5c4aef577517222748b3eb411e887d1b7a0183d5275d8383f229fe77",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 150,
+            "mismatching_patches": 35,
+            "maximum_lsb": 1176,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.0007636259337144656,
+            "rmse": 0.006379996725859371,
+            "maximum_absolute_error": 0.16350847482681274,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.775,
+            "top5_exact_set_agreement": 0.125
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\device-02.txt",
+          "sha256": "2f2304ebf5d8ab3bb73cfa77d286ecefd99f5b86a98dac9f4a5d2be5bcea6df0",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 150,
+            "mismatching_patches": 35,
+            "maximum_lsb": 1176,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.0007636259337144656,
+            "rmse": 0.006379996725859371,
+            "maximum_absolute_error": 0.16350847482681274,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.775,
+            "top5_exact_set_agreement": 0.125
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w8a16\\device-03.txt",
+          "sha256": "2f2304ebf5d8ab3bb73cfa77d286ecefd99f5b86a98dac9f4a5d2be5bcea6df0",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 150,
+            "mismatching_patches": 35,
+            "maximum_lsb": 1176,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.0007636259337144656,
+            "rmse": 0.006379996725859371,
+            "maximum_absolute_error": 0.16350847482681274,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.775,
+            "top5_exact_set_agreement": 0.125
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage5_20261215\\baseline-w8a16.txt",
+          "sha256": "7c7488f2e8ccd9777c37e5e628647eec0f60cdc65ac6861dfb7094f343c7a5a7",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 150,
+            "mismatching_patches": 35,
+            "maximum_lsb": 1176,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.0007636259337144656,
+            "rmse": 0.006379996725859371,
+            "maximum_absolute_error": 0.16350847482681274,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.775,
+            "top5_exact_set_agreement": 0.125
+          }
+        }
+      ]
+    },
+    "w16a16": {
+      "model_sha256": "09590e8f024d69cf13ef76e779f1e91a3902f916b89664b17e32ed19cd9f7075",
+      "input_scale": 0.000244140625,
+      "output_scale": 6.103515625e-05,
+      "evaluation_indices": [
+        0,
+        20,
+        40,
+        61,
+        81,
+        102,
+        122,
+        143
+      ],
+      "previous_vs_corrected": {
+        "elements": 75024,
+        "mismatching_elements": 507,
+        "mismatching_patches": 110,
+        "maximum_lsb": 3786,
+        "bit_exact": false
+      },
+      "reference_correction": {
+        "mae": 2.9026356097298864e-05,
+        "rmse": 0.0016716186766846499,
+        "maximum_absolute_error": 0.2310791015625,
+        "top1_agreement": 0.9930555555555556,
+        "top5_set_agreement": 0.9847222222222223,
+        "top5_exact_set_agreement": 0.9236111111111112
+      },
+      "previous": {
+        "comparison": {
+          "mae": 0.00047320503469074716,
+          "rmse": 0.004546847461476686,
+          "maximum_absolute_error": 0.1274135708808899,
+          "top1_agreement": 0.8958333333333334,
+          "top5_set_agreement": 0.8777777777777778,
+          "top5_exact_set_agreement": 0.5555555555555556
+        },
+        "classification": {
+          "clips": 48,
+          "positive_label_clips": 43,
+          "known_entries": 106,
+          "positive_label_hit_at_1": 0.32558139534883723,
+          "positive_label_hit_at_5": 0.6511627906976745,
+          "threshold": 0.5,
+          "masked_tp": 18,
+          "masked_fp": 0,
+          "masked_fn": 51,
+          "masked_precision": 1.0,
+          "masked_recall": 0.2608695652173913,
+          "masked_f1": 0.41379310344827586,
+          "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+        }
+      },
+      "corrected": {
+        "comparison": {
+          "mae": 0.00047329734211967603,
+          "rmse": 0.004533233830461874,
+          "maximum_absolute_error": 0.1274135708808899,
+          "top1_agreement": 0.9027777777777778,
+          "top5_set_agreement": 0.8805555555555554,
+          "top5_exact_set_agreement": 0.5555555555555556
+        },
+        "classification": {
+          "clips": 48,
+          "positive_label_clips": 43,
+          "known_entries": 106,
+          "positive_label_hit_at_1": 0.32558139534883723,
+          "positive_label_hit_at_5": 0.6511627906976745,
+          "threshold": 0.5,
+          "masked_tp": 18,
+          "masked_fp": 0,
+          "masked_fn": 51,
+          "masked_precision": 1.0,
+          "masked_recall": 0.2608695652173913,
+          "masked_f1": 0.41379310344827586,
+          "label_scope": "Publisher clip labels; Unknown excluded; sparse negatives. No event alignment or AcousticLab listening review."
+        }
+      },
+      "hardware": [
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\device-01.txt",
+          "sha256": "8db097ff4a53478529e1c641431d982f179231891d9b042e866aa180da0c99a6",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 125,
+            "mismatching_patches": 35,
+            "maximum_lsb": 185,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.000515438666477259,
+            "rmse": 0.0052524978277785584,
+            "maximum_absolute_error": 0.1274135708808899,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.925,
+            "top5_exact_set_agreement": 0.625
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\device-02.txt",
+          "sha256": "575b3cecc100711dcd05983de0b61cd3057416803148859772e18181017d198b",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 125,
+            "mismatching_patches": 35,
+            "maximum_lsb": 185,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.000515438666477259,
+            "rmse": 0.0052524978277785584,
+            "maximum_absolute_error": 0.1274135708808899,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.925,
+            "top5_exact_set_agreement": 0.625
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage4_20261215\\runs\\espdl-w16a16\\device-03.txt",
+          "sha256": "4ee5c5cea02a69117a3c0cfc9378912d19e5e4faae5ebcffe270c7fc948f272f",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 125,
+            "mismatching_patches": 35,
+            "maximum_lsb": 185,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.000515438666477259,
+            "rmse": 0.0052524978277785584,
+            "maximum_absolute_error": 0.1274135708808899,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.925,
+            "top5_exact_set_agreement": 0.625
+          }
+        },
+        {
+          "capture": "research\\esp32s3_stage5_20261215\\baseline-w16a16.txt",
+          "sha256": "07e1bf505c26bb9bb463e4c4351672dfc783badf3280e354c449823c57847820",
+          "calls": 40,
+          "corrected": {
+            "elements": 20840,
+            "mismatching_elements": 0,
+            "mismatching_patches": 0,
+            "maximum_lsb": 0,
+            "bit_exact": true
+          },
+          "previous": {
+            "elements": 20840,
+            "mismatching_elements": 125,
+            "mismatching_patches": 35,
+            "maximum_lsb": 185,
+            "bit_exact": false
+          },
+          "fp32_comparison": {
+            "mae": 0.000515438666477259,
+            "rmse": 0.0052524978277785584,
+            "maximum_absolute_error": 0.1274135708808899,
+            "top1_agreement": 0.875,
+            "top5_set_agreement": 0.925,
+            "top5_exact_set_agreement": 0.625
+          }
+        }
+      ]
+    }
+  }
+}

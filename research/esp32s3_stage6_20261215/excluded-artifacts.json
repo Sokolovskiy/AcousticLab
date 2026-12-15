@@ -1,0 +1,74 @@
+[
+  {
+    "path": "research/esp32s3_stage6_20261215/prepared/w16a16-outputs.npy",
+    "bytes": 150176,
+    "sha256": "7a11b97a8c7ff3ec8bd2f7db26ef5fd7745b07e0d6667885e24139d5bdd65f9b",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/prepared/w8a16-outputs.npy",
+    "bytes": 150176,
+    "sha256": "3206a23e29fdbc7d56f6028913001d1679f492877d24cd2c5579462fb8471cd2",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/prepared/w8a8-outputs.npy",
+    "bytes": 75152,
+    "sha256": "9bc3fdd326b054323c4870b3b5a3364c18d8d3f80d55e816bf1ae5241f797ad5",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/esp-ppq-pip-lock.txt.raw",
+    "bytes": 1713,
+    "sha256": "ee1504b2f7b501f81411597aa0fa0740d203e5a072d18f15c4f03fdcf2bc8a50",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/evaluation-run.txt.raw",
+    "bytes": 679,
+    "sha256": "0417b0cd306554555b415a157704f9e52085fc73f5dee9f088c57341de329a69",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/repository-tests.txt.raw",
+    "bytes": 2229,
+    "sha256": "8f1773677450809957ded0531d6a06bed0e7a860f828828be928a9a061e2caa0",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/stage4-tests.txt.raw",
+    "bytes": 730,
+    "sha256": "5c91375bebcd5cace05ea8ad5604f695f7fefcc434497386cc4f3cea22fb0eaa",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/stage5-tests.txt.raw",
+    "bytes": 873,
+    "sha256": "83e11d2141929c8c30c5692730f944f7071031b4782d99f088f6d7e9d5b564ea",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  },
+  {
+    "path": "research/esp32s3_stage6_20261215/stage6-tests.txt.raw",
+    "bytes": 1019,
+    "sha256": "b135e5bc665d36eec28134589e618ae4dfe9b759782c60e88e745c275e5ea365",
+    "purpose": "Corrected integer outputs or exact original Stage 6 text capture bytes",
+    "recovery": "Run evaluate.py and validation commands with pinned Stage 4/5 artifacts and environment; raw logs include run-specific timing",
+    "backup": "Local only; independent backup not established"
+  }
+]

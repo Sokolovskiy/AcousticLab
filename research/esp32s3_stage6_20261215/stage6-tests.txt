@@ -1,0 +1,17 @@
+test_all_physical_outputs_exact (test_evaluation.EvaluationTests.test_all_physical_outputs_exact) ... ok
+test_metrics_recomputed_from_saved_outputs (test_evaluation.EvaluationTests.test_metrics_recomputed_from_saved_outputs) ... ok
+test_no_passive_boundary_loses_fp64 (test_evaluation.EvaluationTests.test_no_passive_boundary_loses_fp64) ... ok
+test_one_lsb_is_never_accepted (test_evaluation.EvaluationTests.test_one_lsb_is_never_accepted) ... ok
+test_original_metrics_preserved (test_evaluation.EvaluationTests.test_original_metrics_preserved) ... ok
+test_raw_noise_and_corrupt_measurement (test_evaluation.EvaluationTests.test_raw_noise_and_corrupt_measurement) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.472s
+
+OK
+
+    ___________ ____        ____  ____  ____
+   / ____/ ___// __ \      / __ \/ __ \/ __ \
+  / __/  \__ \/ /_/ /_____/ /_/ / /_/ / / / /
+ / /___ ___/ / ____/_____/ ____/ ____/ /_/ /
+/_____//____/_/         /_/   /_/    \___\_\

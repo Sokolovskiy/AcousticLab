@@ -1,0 +1,32 @@
+{
+  "esp-ppq-pip-lock.txt": {
+    "raw_sha256": "ee1504b2f7b501f81411597aa0fa0740d203e5a072d18f15c4f03fdcf2bc8a50",
+    "normalized_sha256": "76c893bcb5d2b2e0477608a20cb0d35f3fc5e0ca8130b9e3104cd350e9f59713",
+    "rule": "UTF-8; CRLF to LF; remove trailing whitespace and blank lines at EOF; raw retained"
+  },
+  "evaluation-run.txt": {
+    "raw_sha256": "0417b0cd306554555b415a157704f9e52085fc73f5dee9f088c57341de329a69",
+    "normalized_sha256": "e3e6e607dab3fd45e9cf6ad2cc87a58850792e2750f1d6b4c0d0ddb46816ba85",
+    "rule": "UTF-8; CRLF to LF; remove trailing whitespace and blank lines at EOF; raw retained"
+  },
+  "repository-tests.txt": {
+    "raw_sha256": "8f1773677450809957ded0531d6a06bed0e7a860f828828be928a9a061e2caa0",
+    "normalized_sha256": "160af555524121e7c822a593aafc841f6779bd2e75e4218713428fb4c091ec6b",
+    "rule": "UTF-8; CRLF to LF; remove trailing whitespace and blank lines at EOF; raw retained"
+  },
+  "stage4-tests.txt": {
+    "raw_sha256": "5c91375bebcd5cace05ea8ad5604f695f7fefcc434497386cc4f3cea22fb0eaa",
+    "normalized_sha256": "00820f0849d303ffe4ce59dc51e1e46bdceae6518e7937cf96f331355c0f2d1d",
+    "rule": "UTF-8; CRLF to LF; remove trailing whitespace and blank lines at EOF; raw retained"
+  },
+  "stage5-tests.txt": {
+    "raw_sha256": "83e11d2141929c8c30c5692730f944f7071031b4782d99f088f6d7e9d5b564ea",
+    "normalized_sha256": "78a7fd88b10fc47c5e8dc9f1d48355d89d6ce574fe843c5f50d174124cc8ac3a",
+    "rule": "UTF-8; CRLF to LF; remove trailing whitespace and blank lines at EOF; raw retained"
+  },
+  "stage6-tests.txt": {
+    "raw_sha256": "b135e5bc665d36eec28134589e618ae4dfe9b759782c60e88e745c275e5ea365",
+    "normalized_sha256": "f7d6cc020550ada594cfc4e8166ec363504d5ad1aeb65ba636b46b2056a6cb2b",
+    "rule": "UTF-8; CRLF to LF; remove trailing whitespace and blank lines at EOF; raw retained"
+  }
+}

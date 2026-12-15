@@ -1,0 +1,12 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1",
+    "onnx": "1.19.1",
+    "esp-ppq": "1.3.16"
+  },
+  "source_review_sha256": "654f32c21d7bfad399a58b89b53292ecd8d31ac4c923a2420b8323bddf66f2fc",
+  "method": "Stage 5 restore; all operations use ESPDL_S3_H_PRE_INT16 diagnostic dispatch, including passive Relu; frozen quantization configs unchanged",
+  "physical_evidence": "Archived Stage 4 three boots and Stage 5 one boot; no new physical measurements in Stage 6"
+}

@@ -1,0 +1,38 @@
+{
+  "research/esp32s3_stage4_20261215/evidence-manifest.json": {
+    "bytes": 17876,
+    "sha256": "b057ebdebbba15ebb94ebe4b604d1caaaa2ad7033ea67fff93b4b1636da95b4f"
+  },
+  "research/esp32s3_stage4_20261215/excluded-artifacts.json": {
+    "bytes": 61379,
+    "sha256": "01b88e8a89d885b865ccf9716af7609496b7ddcf104f5746d38a1961b986afc1"
+  },
+  "research/esp32s3_stage5_20261215/evidence-manifest.json": {
+    "bytes": 16822,
+    "sha256": "dca24e206406473604244f3dd8f55c33ff69b33e0281b4da6c9dfa70f6b7491f"
+  },
+  "research/esp32s3_stage5_20261215/excluded-artifacts.json": {
+    "bytes": 76130,
+    "sha256": "1662e809d32cec701933ca0187763a75d16dfcc99c629faeb89443c71f27519b"
+  },
+  "research/esp32s3_stage4_20261215/analyze.py": {
+    "bytes": 6790,
+    "sha256": "89895bfd94054e0074c43d9b3b281464e36b09ef8bf2d2a78cae225bab59e248"
+  },
+  "research/esp32s3_stage5_20261215/prepare.py": {
+    "bytes": 6582,
+    "sha256": "b13ec2a04c90db40ff56c259e76c6f8015c095851cdbf265b82755559d26d041"
+  },
+  "research/esp32s3_stage5_20261215/precision.py": {
+    "bytes": 2417,
+    "sha256": "944949073c1243a04891ba732982bf267d79cd0e2e4d315ba565f08a13cef224"
+  },
+  "research/esp32s3_stage5_20261215/common.py": {
+    "bytes": 568,
+    "sha256": "4032a4fbedf2282db6b231eb990ff7b9250b91cb9e5fcbeb978693c038418f8f"
+  },
+  "research/esp32s3_stage5_20261215/source-review.json": {
+    "bytes": 6452,
+    "sha256": "654f32c21d7bfad399a58b89b53292ecd8d31ac4c923a2420b8323bddf66f2fc"
+  }
+}
