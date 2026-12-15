@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en">
+<head>
+  <meta charset="utf-8" />
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KTJ5YS7QWC"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-KTJ5YS7QWC');
+        </script><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to quantize model -  -  &mdash; ESP-DL User Guide latest documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=a60756f2" />
+      <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=949a1ff5" />
+      <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=851bd809" />
+
+
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+
+        <script src="../_static/jquery.js?v=5d32c60e"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js?v=becddca3"></script>
+        <script src="../_static/doctools.js?v=888ff710"></script>
+        <script src="../_static/sphinx_highlight.js?v=4825356b"></script>
+        <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+        <script src="../_static/copybutton.js?v=ff8fa330"></script>
+    <script src="../_static/js/theme.js"></script>
+
+
+
+
+    <script type="text/javascript">
+        DOCUMENTATION_OPTIONS.PAGENAME = 'tutorials/how_to_quantize_model';
+        DOCUMENTATION_OPTIONS.PROJECT_SLUG = 'esp-dl';
+        DOCUMENTATION_OPTIONS.LATEST_BRANCH_NAME = 'master';
+        DOCUMENTATION_OPTIONS.VERSIONS_URL = '.././_static/docs_version.js';
+        DOCUMENTATION_OPTIONS.LANGUAGES = ["en", "zh_CN"];
+        DOCUMENTATION_OPTIONS.RELEASE = 'latest';
+        DOCUMENTATION_OPTIONS.LANGUAGE_URL = 'en';
+
+    </script>
+
+    <script type="text/javascript" src=".././_static/docs_version.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Auto Quantization" href="auto_quantization/index.html" />
+    <link rel="prev" title="Tutorials" href="index.html" />
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../index.html" class="icon icon-home">
+            ESP-DL User Guide
+              <img src="../_static/espressif-logo.svg" class="logo" alt="Logo"/>
+          </a>
+
+
+
+          <div class="selectors">
+            <select id="version-select" style="width: 150px;" hidden>
+              <option value="" disabled selected>Choose version...</option>
+            </select>
+          </div>
+
+
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../introduction/index.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/readme.html">Getting Started</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Tutorials</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">How to quantize model</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#preparation">Preparation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#pre-trained-model">Pre-trained model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#quantize-and-export-espdl">Quantize and export <code class="docutils literal notranslate"><span class="pre">.espdl</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#quantization-schemes-quant-type">Quantization schemes (<code class="docutils literal notranslate"><span class="pre">quant_type</span></code>)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#mixed-quantization">Mixed quantization</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#add-test-input-output">Add test input/output</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#quantized-model-inference-accuracy-evaluation">Quantized model inference &amp; accuracy evaluation</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#advanced-quantization-methods">Advanced Quantization Methods</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#post-training-quantization-ptq">Post Training Quantization (PTQ)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#quantization-aware-training-qat">Quantization Aware Training (QAT)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="auto_quantization/index.html">Auto Quantization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_load_test_profile_model.html">How to load &amp; test &amp; profile model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_run_model.html">How to run model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_strip_operators.html">How to Strip Unused Operators and Kernels at Compile Time</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_add_a_new_module%28operator%29.html">Creating a New Module (Operator)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_implement_operators_with_ai_agent.html">Implement Operators Automatically with AI Agent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_mobilenetv2.html">How to deploy MobileNetV2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_yolo11n.html">How to deploy YOLO11n</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_yolo11n-pose.html">How to deploy YOLO11n-pose</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_streaming_model.html">How to Deploy Streaming Models</a></li>
+<li class="toctree-l2"><a class="reference internal" href="quantize_model_with_TQT.html">Quantizing Models with TQT</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../api_reference/index.html">API Reference</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">ESP-DL User Guide</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html">Tutorials</a></li>
+      <li class="breadcrumb-item active">How to quantize model</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com/espressif/esp-dl/blob/e7eba23/docs/en/tutorials/how_to_quantize_model.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="how-to-quantize-model">
+<h1>How to quantize model<a class="headerlink" href="#how-to-quantize-model" title="Permalink to this heading"></a></h1>
+<p><a class="reference external" href="../../../zh_CN/latest/tutorials/how_to_quantize_model.html">[中文]</a></p>
+<p>ESP-DL must use a proprietary format <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> for model deployment. This is a quantized model format that supports 8-bit (w8a8), 16-bit (w16a16), and mixed-precision (w8a16) quantization. These schemes can be freely combined within a model to preserve accuracy while maximizing inference efficiency. In this tutorial, we will take <a class="reference external" href="https://github.com/espressif/esp-dl/tree/e7eba23/examples/tutorial/how_to_quantize_model/quantize_sin_model">quantize_sin_model </a> as an example to show how to use ESP-PPQ to quantize and export a <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> model. The quantization method is Post Training Quantization (PTQ).</p>
+<nav class="contents local" id="contents">
+<ul class="simple">
+<li><p><a class="reference internal" href="#preparation" id="id2">Preparation</a></p></li>
+<li><p><a class="reference internal" href="#pre-trained-model" id="id3">Pre-trained model</a></p></li>
+<li><p><a class="reference internal" href="#quantize-and-export-espdl" id="id4">Quantize and export <code class="docutils literal notranslate"><span class="pre">.espdl</span></code></a></p>
+<ul>
+<li><p><a class="reference internal" href="#quantization-schemes-quant-type" id="id5">Quantization schemes (<code class="docutils literal notranslate"><span class="pre">quant_type</span></code>)</a></p></li>
+<li><p><a class="reference internal" href="#mixed-quantization" id="id6">Mixed quantization</a></p></li>
+<li><p><a class="reference internal" href="#add-test-input-output" id="id7">Add test input/output</a></p></li>
+<li><p><a class="reference internal" href="#quantized-model-inference-accuracy-evaluation" id="id8">Quantized model inference &amp; accuracy evaluation</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#advanced-quantization-methods" id="id9">Advanced Quantization Methods</a></p>
+<ul>
+<li><p><a class="reference internal" href="#post-training-quantization-ptq" id="id10">Post Training Quantization (PTQ)</a></p></li>
+<li><p><a class="reference internal" href="#quantization-aware-training-qat" id="id11">Quantization Aware Training (QAT)</a></p></li>
+</ul>
+</li>
+</ul>
+</nav>
+<section id="preparation">
+<h2><a class="toc-backref" href="#id2" role="doc-backlink">Preparation</a><a class="headerlink" href="#preparation" title="Permalink to this heading"></a></h2>
+<p><a class="reference internal" href="../getting_started/readme.html#requirements-esp-ppq"><span class="std std-ref">Install ESP_PPQ</span></a></p>
+</section>
+<section id="pre-trained-model">
+<h2><a class="toc-backref" href="#id3" role="doc-backlink">Pre-trained model</a><a class="headerlink" href="#pre-trained-model" title="Permalink to this heading"></a></h2>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="n">sin_model</span><span class="o">.</span><span class="n">py</span>
+</pre></div>
+</div>
+<p>Run <a class="reference external" href="https://github.com/espressif/esp-dl/blob/e7eba23/examples/tutorial/how_to_quantize_model/quantize_sin_model/sin_model.py">sin_model.py </a> . This script trains a simple Pytorch model to fit the sin function in the range [0, 2pi]. After training, the corresponding .pth weights will be saved and the ONNX model will be exported.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>ESP-PPQ provides two interfaces, <code class="docutils literal notranslate"><span class="pre">espdl_quantize_onnx</span></code> and <code class="docutils literal notranslate"><span class="pre">espdl_quantize_torch</span></code>, to support ONNX models and PyTorch models.
+Other deep learning frameworks, such as TensorfFlow, PaddlePaddle, etc., need to be converted to ONNX first.</p>
+<ul class="simple">
+<li><p>Convert TensorFlow to ONNX <a class="reference external" href="https://github.com/onnx/tensorflow-onnx">tf2onnx</a></p></li>
+<li><p>Convert TFLite to ONNX <a class="reference external" href="https://github.com/zhenhuaw-me/tflite2onnx">tflite2onnx</a></p></li>
+<li><p>Convert TFLite to TensorFlow <a class="reference external" href="https://github.com/PINTO0309/tflite2tensorflow">tflite2tensorflow</a></p></li>
+<li><p>Convert PaddlePaddle to ONNX <a class="reference external" href="https://github.com/PaddlePaddle/Paddle2ONNX">paddle2onnx</a></p></li>
+</ul>
+</div>
+</section>
+<section id="quantize-and-export-espdl">
+<h2><a class="toc-backref" href="#id4" role="doc-backlink">Quantize and export <code class="docutils literal notranslate"><span class="pre">.espdl</span></code></a><a class="headerlink" href="#quantize-and-export-espdl" title="Permalink to this heading"></a></h2>
+<p>Reference <a class="reference external" href="https://github.com/espressif/esp-dl/blob/e7eba23/examples/tutorial/how_to_quantize_model/quantize_sin_model/quantize_torch_model.py">quantize_torch_model.py </a> and <a class="reference external" href="https://github.com/espressif/esp-dl/blob/e7eba23/examples/tutorial/how_to_quantize_model/quantize_sin_model/quantize_onnx_model.py">quantize_onnx_model.py </a>, learn how to use the <code class="docutils literal notranslate"><span class="pre">espdl_quantize_onnx</span></code> and <code class="docutils literal notranslate"><span class="pre">espdl_quantize_torch</span></code> interfaces to quantize and export the <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> model.</p>
+<p>After executing the script, three files will be exported:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">**.espdl</span></code>: ESPDL model binary file, which can be deployed on chip for inference directly, and can be visualized with <a class="reference external" href="https://netron.app">Netron</a>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">**.info</span></code>: ESPDL model text file, used to debug and determine whether the <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> model is exported correctly. Contains model structure, quantized model weights, test input/output and other information.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">**.json</span></code>: Quantization information file, used to save and load quantization information.</p></li>
+</ul>
+<section id="quantization-schemes-quant-type">
+<h3><a class="toc-backref" href="#id5" role="doc-backlink">Quantization schemes (<code class="docutils literal notranslate"><span class="pre">quant_type</span></code>)</a><a class="headerlink" href="#quantization-schemes-quant-type" title="Permalink to this heading"></a></h3>
+<p>Use the <code class="docutils literal notranslate"><span class="pre">quant_type</span></code> argument of <code class="docutils literal notranslate"><span class="pre">espdl_quantize_onnx</span></code> / <code class="docutils literal notranslate"><span class="pre">espdl_quantize_torch</span></code> to select the quantization scheme:</p>
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 18.0%" />
+<col style="width: 16.0%" />
+<col style="width: 16.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p><code class="docutils literal notranslate"><span class="pre">quant_type</span></code></p></th>
+<th class="head"><p>Weights</p></th>
+<th class="head"><p>Activations</p></th>
+<th class="head"><p>Typical use</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">w8a8</span></code> (default)</p></td>
+<td><p>INT8</p></td>
+<td><p>INT8</p></td>
+<td><p>Highest inference speed; default for most models</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">w16a16</span></code></p></td>
+<td><p>INT16</p></td>
+<td><p>INT16</p></td>
+<td><p>Highest accuracy; higher compute and memory cost</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">w8a16</span></code></p></td>
+<td><p>INT8</p></td>
+<td><p>INT16</p></td>
+<td><p>Mixed precision: 8-bit weights with 16-bit activations. Applies to Conv / Gemm / MatMul with static weights (ESP-DL ≥ v3.3.11)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">none</span></code></p></td>
+<td><p>FP32</p></td>
+<td><p>FP32</p></td>
+<td><p>Skip quantization (debug / export only)</p></td>
+</tr>
+</tbody>
+</table>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">quant_ppq_graph</span> <span class="o">=</span> <span class="n">espdl_quantize_torch</span><span class="p">(</span>
+    <span class="n">model</span><span class="o">=</span><span class="n">model</span><span class="p">,</span>
+    <span class="n">espdl_export_file</span><span class="o">=</span><span class="s2">&quot;sin_model.espdl&quot;</span><span class="p">,</span>
+    <span class="n">calib_dataloader</span><span class="o">=</span><span class="n">dataloader</span><span class="p">,</span>
+    <span class="n">calib_steps</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span>
+    <span class="n">input_shape</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+    <span class="n">target</span><span class="o">=</span><span class="s2">&quot;esp32s3&quot;</span><span class="p">,</span>          <span class="c1"># &quot;esp32p4&quot;, &quot;esp32s31&quot;, &quot;esp32s3&quot;, or &quot;c&quot;</span>
+    <span class="n">quant_type</span><span class="o">=</span><span class="s2">&quot;w8a8&quot;</span><span class="p">,</span>         <span class="c1"># &quot;w8a8&quot;, &quot;w8a16&quot;, &quot;w16a16&quot;, or &quot;none&quot;</span>
+    <span class="n">collate_fn</span><span class="o">=</span><span class="n">collate_fn</span><span class="p">,</span>
+    <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cpu&quot;</span><span class="p">,</span>
+    <span class="n">error_report</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">export_test_values</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">verbose</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Prefer <code class="docutils literal notranslate"><span class="pre">quant_type</span></code>. It overrides the legacy <code class="docutils literal notranslate"><span class="pre">num_of_bits</span></code> argument when both are set. <code class="docutils literal notranslate"><span class="pre">num_of_bits=8</span></code> is equivalent to <code class="docutils literal notranslate"><span class="pre">quant_type=&quot;w8a8&quot;</span></code>; <code class="docutils literal notranslate"><span class="pre">num_of_bits=16</span></code> is equivalent to <code class="docutils literal notranslate"><span class="pre">quant_type=&quot;w16a16&quot;</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">w8a16</span></code> is fully supported from ESP-DL v3.3.11. Not every operator has a dedicated w8a16 kernel: Conv / Gemm / MatMul with static weights use INT8 weights and INT16 activations; depthwise Conv (<code class="docutils literal notranslate"><span class="pre">group</span> <span class="pre">!=</span> <span class="pre">1</span></code>) and other operators fall back to INT16. See <a class="reference external" href="https://github.com/espressif/esp-dl/blob/master/operator_support_state.md">operator_support_state.md</a>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">debug=True</span></code> enables high-precision INT16 simulation in PPQ. It only affects <code class="docutils literal notranslate"><span class="pre">w16a16</span></code> (legacy alias: <code class="docutils literal notranslate"><span class="pre">hi_precision=True</span></code>).</p></li>
+</ul>
+</div>
+</section>
+<section id="mixed-quantization">
+<span id="mixed-quantization-label"></span><h3><a class="toc-backref" href="#id6" role="doc-backlink">Mixed quantization</a><a class="headerlink" href="#mixed-quantization" title="Permalink to this heading"></a></h3>
+<p>You can mix <code class="docutils literal notranslate"><span class="pre">w8a8</span></code>, <code class="docutils literal notranslate"><span class="pre">w8a16</span></code>, and <code class="docutils literal notranslate"><span class="pre">w16a16</span></code> in the same model. Set a default scheme with <code class="docutils literal notranslate"><span class="pre">quant_type</span></code>, then dispatch selected operators to another scheme through <code class="docutils literal notranslate"><span class="pre">QuantizationSetting.dispatching_table</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">esp_ppq</span><span class="w"> </span><span class="kn">import</span> <span class="n">QuantizationSettingFactory</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">esp_ppq.api</span><span class="w"> </span><span class="kn">import</span> <span class="n">espdl_quantize_onnx</span><span class="p">,</span> <span class="n">get_target_platform</span>
+
+<span class="n">TARGET</span> <span class="o">=</span> <span class="s2">&quot;esp32p4&quot;</span>
+<span class="n">quant_setting</span> <span class="o">=</span> <span class="n">QuantizationSettingFactory</span><span class="o">.</span><span class="n">espdl_setting</span><span class="p">()</span>
+<span class="c1"># Promote accuracy-sensitive layers to mixed precision or full INT16</span>
+<span class="n">quant_setting</span><span class="o">.</span><span class="n">dispatching_table</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="s2">&quot;/features/features.1/conv/conv.0/conv.0.0/Conv&quot;</span><span class="p">,</span>
+    <span class="n">get_target_platform</span><span class="p">(</span><span class="n">TARGET</span><span class="p">,</span> <span class="n">quant_type</span><span class="o">=</span><span class="s2">&quot;w8a16&quot;</span><span class="p">),</span>
+<span class="p">)</span>
+<span class="n">quant_setting</span><span class="o">.</span><span class="n">dispatching_table</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="s2">&quot;/features/features.1/conv/conv.0/conv.0.2/Clip&quot;</span><span class="p">,</span>
+    <span class="n">get_target_platform</span><span class="p">(</span><span class="n">TARGET</span><span class="p">,</span> <span class="n">quant_type</span><span class="o">=</span><span class="s2">&quot;w16a16&quot;</span><span class="p">),</span>
+<span class="p">)</span>
+
+<span class="n">quant_ppq_graph</span> <span class="o">=</span> <span class="n">espdl_quantize_onnx</span><span class="p">(</span>
+    <span class="n">onnx_import_file</span><span class="o">=</span><span class="s2">&quot;model.onnx&quot;</span><span class="p">,</span>
+    <span class="n">espdl_export_file</span><span class="o">=</span><span class="s2">&quot;model.espdl&quot;</span><span class="p">,</span>
+    <span class="n">calib_dataloader</span><span class="o">=</span><span class="n">dataloader</span><span class="p">,</span>
+    <span class="n">calib_steps</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span>
+    <span class="n">input_shape</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">224</span><span class="p">,</span> <span class="mi">224</span><span class="p">],</span>
+    <span class="n">target</span><span class="o">=</span><span class="n">TARGET</span><span class="p">,</span>
+    <span class="n">quant_type</span><span class="o">=</span><span class="s2">&quot;w8a8&quot;</span><span class="p">,</span>
+    <span class="n">setting</span><span class="o">=</span><span class="n">quant_setting</span><span class="p">,</span>
+    <span class="n">collate_fn</span><span class="o">=</span><span class="n">collate_fn</span><span class="p">,</span>
+    <span class="n">device</span><span class="o">=</span><span class="s2">&quot;cpu&quot;</span><span class="p">,</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">get_target_platform(target,</span> <span class="pre">quant_type=&quot;w8a8&quot;)</span></code> is the recommended API. The legacy form <code class="docutils literal notranslate"><span class="pre">get_target_platform(target,</span> <span class="pre">16)</span></code> (or <code class="docutils literal notranslate"><span class="pre">num_of_bits=16</span></code>) still works and maps to <code class="docutils literal notranslate"><span class="pre">w16a16</span></code>.</p>
+<p>Configure mixed precision through <code class="docutils literal notranslate"><span class="pre">setting.dispatching_table</span></code>. The <code class="docutils literal notranslate"><span class="pre">dispatching_override</span></code> and <code class="docutils literal notranslate"><span class="pre">dispatching_method</span></code> arguments of <code class="docutils literal notranslate"><span class="pre">espdl_quantize_*</span></code> are deprecated and will be removed in a later version.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ol class="arabic">
+<li><p>The <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> models of different platforms cannot be mixed; inference results will be inaccurate.</p>
+<ul>
+<li><p><code class="docutils literal notranslate"><span class="pre">ESP32</span></code> uses a <code class="docutils literal notranslate"><span class="pre">Per-Tensor</span></code> quantization strategy; the rounding mode is <code class="docutils literal notranslate"><span class="pre">ROUND_HALF_UP</span></code>.</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>When quantizing <strong>ESP32</strong> platform models with <strong>ESP-PPQ</strong>, set the target to <code class="docutils literal notranslate"><span class="pre">c</span></code>, because ESP-DL implements those operators in C.</p></li>
+<li><p>When deploying <strong>ESP32</strong> platform models with <strong>ESP-DL</strong>, set the project build target to <code class="docutils literal notranslate"><span class="pre">esp32</span></code>.</p></li>
+</ul>
+</div></blockquote>
+</li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ESP32S3</span></code> uses a <code class="docutils literal notranslate"><span class="pre">Per-Tensor</span></code> quantization strategy; the rounding mode is <code class="docutils literal notranslate"><span class="pre">ROUND_HALF_UP</span></code>.</p></li>
+<li><p>On <code class="docutils literal notranslate"><span class="pre">ESP32P4</span></code> and <code class="docutils literal notranslate"><span class="pre">ESP32S31</span></code>, <code class="docutils literal notranslate"><span class="pre">Conv</span></code> and <code class="docutils literal notranslate"><span class="pre">GEMM</span></code> use <code class="docutils literal notranslate"><span class="pre">Per-Channel</span></code> quantization; other operators use <code class="docutils literal notranslate"><span class="pre">Per-Tensor</span></code>; the rounding mode is <code class="docutils literal notranslate"><span class="pre">ROUND_HALF_EVEN</span></code>.</p></li>
+</ul>
+</li>
+<li><p>The quantization strategy currently used by ESP-DL is symmetric quantization + POWER OF TWO.</p></li>
+</ol>
+</div>
+</section>
+<section id="add-test-input-output">
+<span id="id1"></span><h3><a class="toc-backref" href="#id7" role="doc-backlink">Add test input/output</a><a class="headerlink" href="#add-test-input-output" title="Permalink to this heading"></a></h3>
+<p>To verify whether the inference results of the model on the board are correct, you first need to record a set of test input/output on the PC. By turning on the <code class="docutils literal notranslate"><span class="pre">export_test_values</span></code> option in the api, a set of test input/output can be saved in the <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> model. One of the <code class="docutils literal notranslate"><span class="pre">input_shape</span></code> and <code class="docutils literal notranslate"><span class="pre">inputs</span></code> parameters must be specified. The <code class="docutils literal notranslate"><span class="pre">input_shape</span></code> parameter uses a random test input, while <code class="docutils literal notranslate"><span class="pre">inputs</span></code> can use a specific test input. The values ​​of the test input/output can be viewed in the <code class="docutils literal notranslate"><span class="pre">.info</span></code> file. Search for <code class="docutils literal notranslate"><span class="pre">test</span> <span class="pre">inputs</span> <span class="pre">value</span></code> and <code class="docutils literal notranslate"><span class="pre">test</span> <span class="pre">outputs</span> <span class="pre">value</span></code> to view them.</p>
+</section>
+<section id="quantized-model-inference-accuracy-evaluation">
+<h3><a class="toc-backref" href="#id8" role="doc-backlink">Quantized model inference &amp; accuracy evaluation</a><a class="headerlink" href="#quantized-model-inference-accuracy-evaluation" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">espdl_quantize_onnx</span></code> and <code class="docutils literal notranslate"><span class="pre">espdl_quantize_torch</span></code> APIs will return <code class="docutils literal notranslate"><span class="pre">BaseGraph</span></code>. Use <code class="docutils literal notranslate"><span class="pre">BaseGraph</span></code> to build the corresponding <code class="docutils literal notranslate"><span class="pre">TorchExecutor</span></code> to use the quantized model for inference on the PC side.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">executor</span> <span class="o">=</span> <span class="n">TorchExecutor</span><span class="p">(</span><span class="n">graph</span><span class="o">=</span><span class="n">quanted_graph</span><span class="p">,</span> <span class="n">device</span><span class="o">=</span><span class="n">device</span><span class="p">)</span>
+<span class="n">output</span> <span class="o">=</span> <span class="n">executor</span><span class="p">(</span><span class="nb">input</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The output obtained by quantized model inference can be used to calculate various accuracy metrics. Since the board-side <code class="docutils literal notranslate"><span class="pre">esp-dl</span></code> inference result can be aligned with <code class="docutils literal notranslate"><span class="pre">esp-ppq</span></code>, these metrics can be used directly to evaluate the accuracy of the quantized model.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ol class="arabic simple">
+<li><p>Currently esp-dl only supports batch_size of 1, and does not support multi-batch or dynamic batch.</p></li>
+<li><p>The test input/output and the quantized model weights in the <code class="docutils literal notranslate"><span class="pre">.info</span></code> file are all 16-byte aligned. If the length is less than 16 bytes, it will be padded with 0.</p></li>
+</ol>
+</div>
+</section>
+</section>
+<section id="advanced-quantization-methods">
+<h2><a class="toc-backref" href="#id9" role="doc-backlink">Advanced Quantization Methods</a><a class="headerlink" href="#advanced-quantization-methods" title="Permalink to this heading"></a></h2>
+<p>If the default w8a8 quantization does not meet your accuracy needs, switch the whole model to <code class="docutils literal notranslate"><span class="pre">w8a16</span></code> / <code class="docutils literal notranslate"><span class="pre">w16a16</span></code>, mix schemes as shown in <a class="reference internal" href="#mixed-quantization-label"><span class="std std-ref">Mixed quantization</span></a>, or use the following methods to further reduce accuracy loss:</p>
+<section id="post-training-quantization-ptq">
+<h3><a class="toc-backref" href="#id10" role="doc-backlink">Post Training Quantization (PTQ)</a><a class="headerlink" href="#post-training-quantization-ptq" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p><a class="reference internal" href="#mixed-quantization-label"><span class="std std-ref">Mixed quantization (w8a8 / w8a16 / w16a16)</span></a></p></li>
+<li><p><a class="reference internal" href="how_to_deploy_yolo11n.html#bit-ptq-label"><span class="std std-ref">8bit 后量化</span></a></p></li>
+</ul>
+</section>
+<section id="quantization-aware-training-qat">
+<h3><a class="toc-backref" href="#id11" role="doc-backlink">Quantization Aware Training (QAT)</a><a class="headerlink" href="#quantization-aware-training-qat" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p><a class="reference internal" href="how_to_deploy_yolo11n-pose.html#quantization-aware-pose-label"><span class="std std-ref">YOLO11n-pose Quantization-Aware Training</span></a></p></li>
+</ul>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Tutorials" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="auto_quantization/index.html" class="btn btn-neutral float-right" title="Auto Quantization" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2018 - 2026, Espressif Systems (Shanghai) Co., Ltd.</p>
+  </div>
+
+  <ul class="footer">
+        <li>
+
+
+            Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/espressif/sphinx_idf_theme">theme</a>  based on <a href="https://github.com/readthedocs/sphinx_rtd_theme">Read the Docs Sphinx Theme</a>.
+         </li>
+    <li class="footer-aside">
+        <a href="../esp-dl-en-v3.3.16-12-ge7eba2388d.pdf" class="fa fa-file-pdf-o"> Download PDF</a>
+    </li>
+
+  </ul>
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

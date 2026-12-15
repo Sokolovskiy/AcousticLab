@@ -1,0 +1,472 @@
+{
+  "reference": "tflm-w8a16.json",
+  "builds": {
+    "variant": "tflm-w8a16",
+    "runtime": "tflm",
+    "app_bytes": 390368,
+    "app_sha256": "4b01185362d363139162091ab1f6c7c11c22fec627dd6d36c4521aa92c8b86fc",
+    "build_exit": 0
+  },
+  "cold_boots": [
+    {
+      "hardware_measured": true,
+      "observations": 160,
+      "init_us": 1836,
+      "latency_us": {
+        "mean": 158760.275,
+        "min": 158618,
+        "max": 158791,
+        "p95": 158791.0
+      },
+      "max_error_lsb": 0,
+      "mean_error_lsb": 0.0,
+      "exact_output_fraction": 1.0,
+      "max_absolute_error_vs_desktop": 0.0,
+      "max_absolute_error_vs_fp32": 0.12455252002018824,
+      "rmse_vs_fp32": 0.02282750801499238,
+      "output_at_dtype_limit_fraction": 0.0625,
+      "per_sample": {
+        "0": {
+          "max_absolute_error_vs_fp32": 0.00021428961645142408,
+          "max_error_lsb": 0,
+          "output": [
+            14459,
+            19273,
+            30843,
+            1824
+          ]
+        },
+        "1": {
+          "max_absolute_error_vs_fp32": 0.000616405359323835,
+          "max_error_lsb": 0,
+          "output": [
+            11055,
+            19259,
+            31836,
+            1641
+          ]
+        },
+        "2": {
+          "max_absolute_error_vs_fp32": 0.12455252002018824,
+          "max_error_lsb": 0,
+          "output": [
+            12643,
+            21100,
+            32767,
+            3332
+          ]
+        },
+        "3": {
+          "max_absolute_error_vs_fp32": 0.016720922692002205,
+          "max_error_lsb": 0,
+          "output": [
+            13081,
+            20088,
+            32767,
+            2382
+          ]
+        },
+        "4": {
+          "max_absolute_error_vs_fp32": 0.00019903932206943864,
+          "max_error_lsb": 0,
+          "output": [
+            13439,
+            19310,
+            32191,
+            1767
+          ]
+        },
+        "5": {
+          "max_absolute_error_vs_fp32": 0.00019925061133108102,
+          "max_error_lsb": 0,
+          "output": [
+            13732,
+            19450,
+            32335,
+            1956
+          ]
+        },
+        "6": {
+          "max_absolute_error_vs_fp32": 0.00020053611842740793,
+          "max_error_lsb": 0,
+          "output": [
+            13742,
+            19442,
+            32734,
+            2116
+          ]
+        },
+        "7": {
+          "max_absolute_error_vs_fp32": 0.00020695296643680194,
+          "max_error_lsb": 0,
+          "output": [
+            13479,
+            19326,
+            32356,
+            1890
+          ]
+        }
+      },
+      "top1_agreement_vs_desktop": 1.0,
+      "repeatable": true,
+      "heap_delta_initialized_bytes": {
+        "internal": 131076,
+        "psram": 0
+      },
+      "heap_peak_from_baseline_bytes": {
+        "internal": 163107,
+        "psram": 0
+      },
+      "memory": [
+        {
+          "event": "memory",
+          "stage": "baseline",
+          "internal_free": 383147,
+          "internal_largest": 286720,
+          "internal_min": 351116,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        },
+        {
+          "event": "memory",
+          "stage": "initialized",
+          "internal_free": 252071,
+          "internal_largest": 155648,
+          "internal_min": 220040,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        },
+        {
+          "event": "memory",
+          "stage": "complete",
+          "internal_free": 252071,
+          "internal_largest": 155648,
+          "internal_min": 220040,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        }
+      ],
+      "allocated": {
+        "event": "allocated",
+        "init_us": 1836,
+        "arena_used": 36588,
+        "arena_reserved": 131072,
+        "arena_external": false
+      },
+      "buffers": {
+        "event": "buffers",
+        "input_bytes": 12288,
+        "output_bytes": 8,
+        "input_external": false,
+        "output_external": false
+      }
+    },
+    {
+      "hardware_measured": true,
+      "observations": 160,
+      "init_us": 1836,
+      "latency_us": {
+        "mean": 158760.26875,
+        "min": 158618,
+        "max": 158791,
+        "p95": 158791.0
+      },
+      "max_error_lsb": 0,
+      "mean_error_lsb": 0.0,
+      "exact_output_fraction": 1.0,
+      "max_absolute_error_vs_desktop": 0.0,
+      "max_absolute_error_vs_fp32": 0.12455252002018824,
+      "rmse_vs_fp32": 0.02282750801499238,
+      "output_at_dtype_limit_fraction": 0.0625,
+      "per_sample": {
+        "0": {
+          "max_absolute_error_vs_fp32": 0.00021428961645142408,
+          "max_error_lsb": 0,
+          "output": [
+            14459,
+            19273,
+            30843,
+            1824
+          ]
+        },
+        "1": {
+          "max_absolute_error_vs_fp32": 0.000616405359323835,
+          "max_error_lsb": 0,
+          "output": [
+            11055,
+            19259,
+            31836,
+            1641
+          ]
+        },
+        "2": {
+          "max_absolute_error_vs_fp32": 0.12455252002018824,
+          "max_error_lsb": 0,
+          "output": [
+            12643,
+            21100,
+            32767,
+            3332
+          ]
+        },
+        "3": {
+          "max_absolute_error_vs_fp32": 0.016720922692002205,
+          "max_error_lsb": 0,
+          "output": [
+            13081,
+            20088,
+            32767,
+            2382
+          ]
+        },
+        "4": {
+          "max_absolute_error_vs_fp32": 0.00019903932206943864,
+          "max_error_lsb": 0,
+          "output": [
+            13439,
+            19310,
+            32191,
+            1767
+          ]
+        },
+        "5": {
+          "max_absolute_error_vs_fp32": 0.00019925061133108102,
+          "max_error_lsb": 0,
+          "output": [
+            13732,
+            19450,
+            32335,
+            1956
+          ]
+        },
+        "6": {
+          "max_absolute_error_vs_fp32": 0.00020053611842740793,
+          "max_error_lsb": 0,
+          "output": [
+            13742,
+            19442,
+            32734,
+            2116
+          ]
+        },
+        "7": {
+          "max_absolute_error_vs_fp32": 0.00020695296643680194,
+          "max_error_lsb": 0,
+          "output": [
+            13479,
+            19326,
+            32356,
+            1890
+          ]
+        }
+      },
+      "top1_agreement_vs_desktop": 1.0,
+      "repeatable": true,
+      "heap_delta_initialized_bytes": {
+        "internal": 131076,
+        "psram": 0
+      },
+      "heap_peak_from_baseline_bytes": {
+        "internal": 163107,
+        "psram": 0
+      },
+      "memory": [
+        {
+          "event": "memory",
+          "stage": "baseline",
+          "internal_free": 383147,
+          "internal_largest": 286720,
+          "internal_min": 351116,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        },
+        {
+          "event": "memory",
+          "stage": "initialized",
+          "internal_free": 252071,
+          "internal_largest": 155648,
+          "internal_min": 220040,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        },
+        {
+          "event": "memory",
+          "stage": "complete",
+          "internal_free": 252071,
+          "internal_largest": 155648,
+          "internal_min": 220040,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        }
+      ],
+      "allocated": {
+        "event": "allocated",
+        "init_us": 1836,
+        "arena_used": 36588,
+        "arena_reserved": 131072,
+        "arena_external": false
+      },
+      "buffers": {
+        "event": "buffers",
+        "input_bytes": 12288,
+        "output_bytes": 8,
+        "input_external": false,
+        "output_external": false
+      }
+    },
+    {
+      "hardware_measured": true,
+      "observations": 160,
+      "init_us": 1836,
+      "latency_us": {
+        "mean": 158760.275,
+        "min": 158618,
+        "max": 158791,
+        "p95": 158791.0
+      },
+      "max_error_lsb": 0,
+      "mean_error_lsb": 0.0,
+      "exact_output_fraction": 1.0,
+      "max_absolute_error_vs_desktop": 0.0,
+      "max_absolute_error_vs_fp32": 0.12455252002018824,
+      "rmse_vs_fp32": 0.02282750801499238,
+      "output_at_dtype_limit_fraction": 0.0625,
+      "per_sample": {
+        "0": {
+          "max_absolute_error_vs_fp32": 0.00021428961645142408,
+          "max_error_lsb": 0,
+          "output": [
+            14459,
+            19273,
+            30843,
+            1824
+          ]
+        },
+        "1": {
+          "max_absolute_error_vs_fp32": 0.000616405359323835,
+          "max_error_lsb": 0,
+          "output": [
+            11055,
+            19259,
+            31836,
+            1641
+          ]
+        },
+        "2": {
+          "max_absolute_error_vs_fp32": 0.12455252002018824,
+          "max_error_lsb": 0,
+          "output": [
+            12643,
+            21100,
+            32767,
+            3332
+          ]
+        },
+        "3": {
+          "max_absolute_error_vs_fp32": 0.016720922692002205,
+          "max_error_lsb": 0,
+          "output": [
+            13081,
+            20088,
+            32767,
+            2382
+          ]
+        },
+        "4": {
+          "max_absolute_error_vs_fp32": 0.00019903932206943864,
+          "max_error_lsb": 0,
+          "output": [
+            13439,
+            19310,
+            32191,
+            1767
+          ]
+        },
+        "5": {
+          "max_absolute_error_vs_fp32": 0.00019925061133108102,
+          "max_error_lsb": 0,
+          "output": [
+            13732,
+            19450,
+            32335,
+            1956
+          ]
+        },
+        "6": {
+          "max_absolute_error_vs_fp32": 0.00020053611842740793,
+          "max_error_lsb": 0,
+          "output": [
+            13742,
+            19442,
+            32734,
+            2116
+          ]
+        },
+        "7": {
+          "max_absolute_error_vs_fp32": 0.00020695296643680194,
+          "max_error_lsb": 0,
+          "output": [
+            13479,
+            19326,
+            32356,
+            1890
+          ]
+        }
+      },
+      "top1_agreement_vs_desktop": 1.0,
+      "repeatable": true,
+      "heap_delta_initialized_bytes": {
+        "internal": 131076,
+        "psram": 0
+      },
+      "heap_peak_from_baseline_bytes": {
+        "internal": 163107,
+        "psram": 0
+      },
+      "memory": [
+        {
+          "event": "memory",
+          "stage": "baseline",
+          "internal_free": 383147,
+          "internal_largest": 286720,
+          "internal_min": 351116,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        },
+        {
+          "event": "memory",
+          "stage": "initialized",
+          "internal_free": 252071,
+          "internal_largest": 155648,
+          "internal_min": 220040,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        },
+        {
+          "event": "memory",
+          "stage": "complete",
+          "internal_free": 252071,
+          "internal_largest": 155648,
+          "internal_min": 220040,
+          "psram_free": 8386308,
+          "psram_min": 8386308
+        }
+      ],
+      "allocated": {
+        "event": "allocated",
+        "init_us": 1836,
+        "arena_used": 36588,
+        "arena_reserved": 131072,
+        "arena_external": false
+      },
+      "buffers": {
+        "event": "buffers",
+        "input_bytes": 12288,
+        "output_bytes": 8,
+        "input_external": false,
+        "output_external": false
+      }
+    }
+  ],
+  "outputs_equal_across_boots": true
+}

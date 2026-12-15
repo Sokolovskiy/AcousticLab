@@ -1,0 +1,630 @@
+{
+  "self_excluded": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 125,
+      "sha256": "c0ee9909e42496fec5c353c4932008973ab0a636eecbe413ed0bee5e98e63f43"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 135,
+      "sha256": "0d1d4412a38ce7edd65000b6e3ad14b4c8d487c208a12a9309612b34873f828c"
+    },
+    {
+      "path": "README.uk.md",
+      "bytes": 9716,
+      "sha256": "732122a4a2e43979c971abfa42c47854c1abe669c9c61a098bb7e5ce80b0b9b4"
+    },
+    {
+      "path": "REPORT.uk.md",
+      "bytes": 25430,
+      "sha256": "f9fdbafef63d267e9267d1b883d88b372312f8ed5b1f77175beabd19ab353541"
+    },
+    {
+      "path": "analyze.py",
+      "bytes": 6677,
+      "sha256": "7f788ea53d7895727f258ec5689a308288b6280d8da9a8d508dceecd0e15d422"
+    },
+    {
+      "path": "audit_sources.py",
+      "bytes": 4145,
+      "sha256": "1c1c4464bce5987e5671a52cdfe3a0d3a6268fcb9322ea4a654ec447aeaa9443"
+    },
+    {
+      "path": "build.ps1",
+      "bytes": 1726,
+      "sha256": "cf8362547b92a6715ea5da6fcfea1cd3ba7ffcf48ea5c1d7130854d5d91cf24f"
+    },
+    {
+      "path": "capture.py",
+      "bytes": 1437,
+      "sha256": "1cbb5651f9cc66d5064f42106a50dca015cb069761852c1adb402c92861ca39c"
+    },
+    {
+      "path": "collector-tests.txt",
+      "bytes": 797,
+      "sha256": "7c48d1dfec70733a638b8e23c138a322465b026c53b552c378708866d86eb0ec"
+    },
+    {
+      "path": "component-source-manifest.json",
+      "bytes": 142221,
+      "sha256": "dcb989fbd35eae11e1d2668ea226e161a2baeb18987415330271c48e7fd197b6"
+    },
+    {
+      "path": "desktop-pip-lock.txt",
+      "bytes": 1431,
+      "sha256": "79b364700a4389047ccb672abf0bd4905d9dad7572b183fa4db3c75cf6fcdca3"
+    },
+    {
+      "path": "esp-ppq-pip-lock.txt",
+      "bytes": 1626,
+      "sha256": "76c893bcb5d2b2e0477608a20cb0d35f3fc5e0ca8130b9e3104cd350e9f59713"
+    },
+    {
+      "path": "excluded-artifacts.json",
+      "bytes": 56123,
+      "sha256": "b50c5081150a15df587f6449c2f016d8ce727772ea20f33946c1273fb87220ef"
+    },
+    {
+      "path": "export-descriptions/w16a16.info",
+      "bytes": 3853,
+      "sha256": "bdc1b75a58563a8c79e748cdacb7281110a4fd15b511f58366955b6ea7dc6c20"
+    },
+    {
+      "path": "export-descriptions/w16a16.json",
+      "bytes": 7937,
+      "sha256": "0d42582371d6217939d769153462940994ecb3ae18c28ce4188ecfb016c99dc4"
+    },
+    {
+      "path": "export-descriptions/w8a16.info",
+      "bytes": 3605,
+      "sha256": "7716507ecb30ef42cf78711e1dee6b46cda393fcc5b1f844e874ea136a52bd6b"
+    },
+    {
+      "path": "export-descriptions/w8a16.json",
+      "bytes": 7914,
+      "sha256": "07011a67489789354c8ac5d4fd08f47c0ede744dca126448c1a5f3f1143853db"
+    },
+    {
+      "path": "export-descriptions/w8a8.info",
+      "bytes": 3390,
+      "sha256": "262d4c3411e887cba71d54fab8446056bb962de93f8089ef4deb054cffc73b0b"
+    },
+    {
+      "path": "export-descriptions/w8a8.json",
+      "bytes": 7777,
+      "sha256": "7b13fa7b0ea915eca3ab345664648af7b6d4f1bb8347f76febbfb0094f8da2c1"
+    },
+    {
+      "path": "final-device-state.json",
+      "bytes": 441,
+      "sha256": "da503fbce7c646a0f608b39cb165a3b5cfc4f8d934161900de1fffb47e67be0e"
+    },
+    {
+      "path": "finalize.py",
+      "bytes": 5016,
+      "sha256": "0b7030d19d796ae495df8d7a120d07291f898a6dadb2b925821101f4cdb3674d"
+    },
+    {
+      "path": "firmware/CMakeLists.txt",
+      "bytes": 444,
+      "sha256": "810ccec959f93a1d7d1ee6743d49aff989c365841ec5ed771bb1625bc2822e1d"
+    },
+    {
+      "path": "firmware/dependencies.lock",
+      "bytes": 1144,
+      "sha256": "14d565fd89772913193348207f8b9e54422ab0c443162e520c5d94b67a3f5d43"
+    },
+    {
+      "path": "firmware/main/CMakeLists.txt",
+      "bytes": 685,
+      "sha256": "f946a09efba7db7113d2cfec23b8f17eee7eb47812c4702ddaabe973aa4356f1"
+    },
+    {
+      "path": "firmware/main/assets.S.in",
+      "bytes": 301,
+      "sha256": "baac354d2773484f8f47aa3b367a6e80f2e3ec1d67a54b77c1df3bcf08b57b41"
+    },
+    {
+      "path": "firmware/main/benchmark.cc",
+      "bytes": 6954,
+      "sha256": "e6cd74d3e115f161425f65aa7299655036b12b8b480660c20ba69f9e33b19f45"
+    },
+    {
+      "path": "firmware/partitions.csv",
+      "bytes": 142,
+      "sha256": "256d4bdb64dfc0aea19156fff3c6794e2c85a5f60390ac05fea2c388d4289feb"
+    },
+    {
+      "path": "fp32-equivalence.json",
+      "bytes": 87,
+      "sha256": "7df9b7082b3fb767b490c0f84b313c6ed55d5341a0bc5b4d9608af73f265d1cd"
+    },
+    {
+      "path": "freeze.py",
+      "bytes": 4352,
+      "sha256": "5ac237df5b93c9c5dd0bdc3c463c5ee8559a935489671aeb7e275186e89da9b2"
+    },
+    {
+      "path": "idf-pip-lock.txt",
+      "bytes": 1215,
+      "sha256": "06135b1964911838f7688884a10f0be2c331110f50b0cca0d777c8123be770e1"
+    },
+    {
+      "path": "integrity.json",
+      "bytes": 1964,
+      "sha256": "a81a83b3bb000eeb4d446ffecd272f27fbb84fa65fba4721aed49e754ff45929"
+    },
+    {
+      "path": "metadata-normalization.json",
+      "bytes": 2282,
+      "sha256": "5d7c0b74620028dfbca5df81dcc28ce3f1ddd0012c1e1db5ef049e8175ddae1b"
+    },
+    {
+      "path": "normalize.py",
+      "bytes": 1863,
+      "sha256": "5d02b3fcd462df60059fa35653e8f69bd680074800a43e568add82c40dd55969"
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 8264,
+      "sha256": "9126bca5101549d99585253e5efddaabaaa60f3fe3dc39907bcacd18da438eb3"
+    },
+    {
+      "path": "references/espdl-w16a16.json",
+      "bytes": 2121,
+      "sha256": "3ed226e373c4a9648daefc01e4c5a44d51f545b9cb5c3dbbe34010b80912e85b"
+    },
+    {
+      "path": "references/espdl-w8a16.json",
+      "bytes": 2120,
+      "sha256": "b3bfecc1f5c001da9ca68a7acf8ce426f721c08425a2756339fb7e2ebdf493d9"
+    },
+    {
+      "path": "references/espdl-w8a8.json",
+      "bytes": 2029,
+      "sha256": "e08fedb26887d4fb7706084f9d95c7de30903f321560095af71e2e62f5897d3b"
+    },
+    {
+      "path": "references/tflm-w8a16.json",
+      "bytes": 2133,
+      "sha256": "74bd8bae23ee44e816d937fb75fe943a6f92531ef0582b8df035a203f0ba50d8"
+    },
+    {
+      "path": "references/tflm-w8a8.json",
+      "bytes": 2076,
+      "sha256": "e989c8f9fd57e8b5306a31e48d49128156d477d26d2b0f29b4bf627e4583f9b5"
+    },
+    {
+      "path": "repository-tests.txt",
+      "bytes": 2203,
+      "sha256": "5ebd5845c53de5e714ed077893a6b366f4abcf83c528732711ff00a47753deb0"
+    },
+    {
+      "path": "run.ps1",
+      "bytes": 1062,
+      "sha256": "edaebf889a48bd8322faf5af4b91335973f5fd9201fe07f7330e2185e1564742"
+    },
+    {
+      "path": "runs/espdl-w16a16/build-summary.json",
+      "bytes": 181,
+      "sha256": "b84397c2295addddb2199d53bfefe36b27857b3b4ac16f226dde62a73c1f68bf"
+    },
+    {
+      "path": "runs/espdl-w16a16/dependencies.lock",
+      "bytes": 1144,
+      "sha256": "14d565fd89772913193348207f8b9e54422ab0c443162e520c5d94b67a3f5d43"
+    },
+    {
+      "path": "runs/espdl-w16a16/device-01.txt",
+      "bytes": 19651,
+      "sha256": "1754ab4963e913b37ca081fdee6e53b7d66ac6d45e087ae9e1c6077612956dcf"
+    },
+    {
+      "path": "runs/espdl-w16a16/device-02.txt",
+      "bytes": 19651,
+      "sha256": "f8ea4d16b0a625ac322ce952a8fe562d3878242b181a2bb4aa08269866b30a35"
+    },
+    {
+      "path": "runs/espdl-w16a16/device-03.txt",
+      "bytes": 19651,
+      "sha256": "6e5f0f7de200da158708d06dbfc3bdde4ea31da942fb3c9fbe5911a6ebe3569a"
+    },
+    {
+      "path": "runs/espdl-w16a16/embedded-integrity.json",
+      "bytes": 314,
+      "sha256": "dbd83facb203f609b88ab9c2ca49f3a6564727d8c7e6904cf8fe8b1b752546dc"
+    },
+    {
+      "path": "runs/espdl-w16a16/flasher_args.json",
+      "bytes": 929,
+      "sha256": "6b4217c5f52e902fca24133a5da9ff45c34993207e42f55b5388c85fc4cb771a"
+    },
+    {
+      "path": "runs/espdl-w16a16/metrics.json",
+      "bytes": 11598,
+      "sha256": "56d353fa8f046535e382cc55cc7c9d3a5c2ee2fd2395c23c217fc018df5c9e6d"
+    },
+    {
+      "path": "runs/espdl-w16a16/sdkconfig",
+      "bytes": 58460,
+      "sha256": "9cb954b9b5ae820940086c552dbff190c661bbbe1a945360455b9db7cc3b31a4"
+    },
+    {
+      "path": "runs/espdl-w16a16/size.json",
+      "bytes": 1465,
+      "sha256": "b546854a5549dd298669b10b3b3dc310498034c31b3bf4e210a306896d8bf727"
+    },
+    {
+      "path": "runs/espdl-w8a16/build-summary.json",
+      "bytes": 180,
+      "sha256": "b1a13411f716d53e6b1cb53ac5d2b35c8ab7cbdcce304e09bcb727cfd6cb1baa"
+    },
+    {
+      "path": "runs/espdl-w8a16/dependencies.lock",
+      "bytes": 1144,
+      "sha256": "14d565fd89772913193348207f8b9e54422ab0c443162e520c5d94b67a3f5d43"
+    },
+    {
+      "path": "runs/espdl-w8a16/device-01.txt",
+      "bytes": 19650,
+      "sha256": "20b0bb413183b27d5692a1f29e8767e2a42accac9fb7743b3c0fdc471ed86d5e"
+    },
+    {
+      "path": "runs/espdl-w8a16/device-02.txt",
+      "bytes": 19650,
+      "sha256": "20b0bb413183b27d5692a1f29e8767e2a42accac9fb7743b3c0fdc471ed86d5e"
+    },
+    {
+      "path": "runs/espdl-w8a16/device-03.txt",
+      "bytes": 19650,
+      "sha256": "20b0bb413183b27d5692a1f29e8767e2a42accac9fb7743b3c0fdc471ed86d5e"
+    },
+    {
+      "path": "runs/espdl-w8a16/embedded-integrity.json",
+      "bytes": 314,
+      "sha256": "f428c5386ff2227dcb1af9112f09b8334cbba785b8ff26e4d289445e8854fe3e"
+    },
+    {
+      "path": "runs/espdl-w8a16/flasher_args.json",
+      "bytes": 929,
+      "sha256": "6b4217c5f52e902fca24133a5da9ff45c34993207e42f55b5388c85fc4cb771a"
+    },
+    {
+      "path": "runs/espdl-w8a16/metrics.json",
+      "bytes": 11613,
+      "sha256": "9e3614a17c2083a3a9b4921c0259276de30d015c46ea63af2d2bf700791b2c6b"
+    },
+    {
+      "path": "runs/espdl-w8a16/sdkconfig",
+      "bytes": 58460,
+      "sha256": "9cb954b9b5ae820940086c552dbff190c661bbbe1a945360455b9db7cc3b31a4"
+    },
+    {
+      "path": "runs/espdl-w8a16/size.json",
+      "bytes": 1465,
+      "sha256": "9f50505cbb44c9175b3afa80d47fb8464177b8d2a0c455019334784be64db5b6"
+    },
+    {
+      "path": "runs/espdl-w8a8/build-summary.json",
+      "bytes": 179,
+      "sha256": "ed7a68b53217bcbe0b1e4d764825bab5a38bdd2ae9223434f4b26b96b8462b50"
+    },
+    {
+      "path": "runs/espdl-w8a8/dependencies.lock",
+      "bytes": 1144,
+      "sha256": "14d565fd89772913193348207f8b9e54422ab0c443162e520c5d94b67a3f5d43"
+    },
+    {
+      "path": "runs/espdl-w8a8/device-01.txt",
+      "bytes": 18306,
+      "sha256": "c046d9c4ecdb994e2d8752f420f4b7f587e6e695b854953845d996cf42200b47"
+    },
+    {
+      "path": "runs/espdl-w8a8/device-02.txt",
+      "bytes": 18306,
+      "sha256": "9282bed2ba831ff1846360085c2d881da694fde3847dd310896a21974a6ab360"
+    },
+    {
+      "path": "runs/espdl-w8a8/device-03.txt",
+      "bytes": 18306,
+      "sha256": "9282bed2ba831ff1846360085c2d881da694fde3847dd310896a21974a6ab360"
+    },
+    {
+      "path": "runs/espdl-w8a8/embedded-integrity.json",
+      "bytes": 314,
+      "sha256": "591acb18aed200d435961a7a7da95e8eadf957653da9b3f57dde34966d82479b"
+    },
+    {
+      "path": "runs/espdl-w8a8/flasher_args.json",
+      "bytes": 929,
+      "sha256": "6b4217c5f52e902fca24133a5da9ff45c34993207e42f55b5388c85fc4cb771a"
+    },
+    {
+      "path": "runs/espdl-w8a8/metrics.json",
+      "bytes": 11327,
+      "sha256": "46553ff6c5785c4ffe064f43be0d3c8eac21cdd0d4e04b7ed1fb7ccea20d1dec"
+    },
+    {
+      "path": "runs/espdl-w8a8/sdkconfig",
+      "bytes": 58460,
+      "sha256": "9cb954b9b5ae820940086c552dbff190c661bbbe1a945360455b9db7cc3b31a4"
+    },
+    {
+      "path": "runs/espdl-w8a8/size.json",
+      "bytes": 1465,
+      "sha256": "bd62f26786eb1bc2de8aa12afd320bf0c8030c7bf11ab53f49dda96886120198"
+    },
+    {
+      "path": "runs/tflm-w8a16/build-summary.json",
+      "bytes": 177,
+      "sha256": "244f2c9b6e4d2caa3a69a404aea6caffa9a058152e90a0f5f36e856e013b1233"
+    },
+    {
+      "path": "runs/tflm-w8a16/dependencies.lock",
+      "bytes": 1144,
+      "sha256": "14d565fd89772913193348207f8b9e54422ab0c443162e520c5d94b67a3f5d43"
+    },
+    {
+      "path": "runs/tflm-w8a16/device-01.txt",
+      "bytes": 20118,
+      "sha256": "766830d43dd9ab415f15fd82a4888799246eb11e63eddc406232ef022ed3485e"
+    },
+    {
+      "path": "runs/tflm-w8a16/device-02.txt",
+      "bytes": 20118,
+      "sha256": "883bb940bc2ba3bf23b540f52760c1b2d7b5d2c22d3da3dd241a2266dd13de90"
+    },
+    {
+      "path": "runs/tflm-w8a16/device-03.txt",
+      "bytes": 20118,
+      "sha256": "766830d43dd9ab415f15fd82a4888799246eb11e63eddc406232ef022ed3485e"
+    },
+    {
+      "path": "runs/tflm-w8a16/embedded-integrity.json",
+      "bytes": 427,
+      "sha256": "0381e395dcd9ad7f3a55a1d1cb5561f6bd9f609cdb2024ffea2b1a7b61030b09"
+    },
+    {
+      "path": "runs/tflm-w8a16/flasher_args.json",
+      "bytes": 929,
+      "sha256": "6b4217c5f52e902fca24133a5da9ff45c34993207e42f55b5388c85fc4cb771a"
+    },
+    {
+      "path": "runs/tflm-w8a16/metrics.json",
+      "bytes": 11572,
+      "sha256": "15e56f810dad833cd851382d99127ec4c3d830b8621e6395fe7d1d259d41e2d0"
+    },
+    {
+      "path": "runs/tflm-w8a16/sdkconfig",
+      "bytes": 58460,
+      "sha256": "9cb954b9b5ae820940086c552dbff190c661bbbe1a945360455b9db7cc3b31a4"
+    },
+    {
+      "path": "runs/tflm-w8a16/size.json",
+      "bytes": 1461,
+      "sha256": "435b5079f62998a9737a3313fc14c3986437a07c9239fd65093bb357563b338f"
+    },
+    {
+      "path": "runs/tflm-w8a8/build-summary.json",
+      "bytes": 176,
+      "sha256": "8a0e6b7282fdc12c582dad1779841b26a69feeb697234a9ddb961c789a0170cd"
+    },
+    {
+      "path": "runs/tflm-w8a8/dependencies.lock",
+      "bytes": 1144,
+      "sha256": "14d565fd89772913193348207f8b9e54422ab0c443162e520c5d94b67a3f5d43"
+    },
+    {
+      "path": "runs/tflm-w8a8/device-01.txt",
+      "bytes": 18676,
+      "sha256": "54f7b695a2ce3aac8c421624ac41720e3f3a387c65a708185468535f1b83b893"
+    },
+    {
+      "path": "runs/tflm-w8a8/device-02.txt",
+      "bytes": 18676,
+      "sha256": "ceccbf95522d0721576a0cf4637a492951947367e7d744aa80c32db5b11c74b5"
+    },
+    {
+      "path": "runs/tflm-w8a8/device-03.txt",
+      "bytes": 18676,
+      "sha256": "e031790a3803894e1a0fe97d0f77418527e34c41e5f8024419601987d20afb7c"
+    },
+    {
+      "path": "runs/tflm-w8a8/embedded-integrity.json",
+      "bytes": 369,
+      "sha256": "c6257b478c0b7da6f15ee759532fa1e5072ad374e73aba07969cccd8aa70aa17"
+    },
+    {
+      "path": "runs/tflm-w8a8/flasher_args.json",
+      "bytes": 929,
+      "sha256": "6b4217c5f52e902fca24133a5da9ff45c34993207e42f55b5388c85fc4cb771a"
+    },
+    {
+      "path": "runs/tflm-w8a8/metrics.json",
+      "bytes": 11365,
+      "sha256": "f9f83335af9bfaad90725ea98eb68a575c98d48b113286c1f45f19ee940938b9"
+    },
+    {
+      "path": "runs/tflm-w8a8/sdkconfig",
+      "bytes": 58460,
+      "sha256": "9cb954b9b5ae820940086c552dbff190c661bbbe1a945360455b9db7cc3b31a4"
+    },
+    {
+      "path": "runs/tflm-w8a8/size.json",
+      "bytes": 1461,
+      "sha256": "aff098c2a1592c50bc58bc627fcb1b4e466ca9b5e2f4dd2a18fff9bf85755286"
+    },
+    {
+      "path": "sdkconfig.defaults",
+      "bytes": 630,
+      "sha256": "675f7e428a9fcdd915eef5ac5a19e71faaffa5f7ffb1578b081c8bbde5871ba6"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 11650,
+      "sha256": "064ee34bd948dce0ccb32a89ef24cf628f7ad7bcea9a9b9fbd5d57b5562fc292"
+    },
+    {
+      "path": "source-review/esp-dl/LICENSE",
+      "bytes": 1095,
+      "sha256": "3513f1605ebcc227f7364956f6c30a303412597e232648cb3090e76697ca5aa3"
+    },
+    {
+      "path": "source-review/esp-dl/README.md",
+      "bytes": 9623,
+      "sha256": "3e36cfb70c051ab3349999f81c16667758367584230a91cb380cc9c95645ddeb"
+    },
+    {
+      "path": "source-review/esp-dl/docs/en/tutorials/how_to_load_test_profile_model.rst",
+      "bytes": 14163,
+      "sha256": "c0f607b8b4cbaef0f9aea0571314d8002ba046f69e903e16ed043d495581cc4f"
+    },
+    {
+      "path": "source-review/esp-dl/docs/en/tutorials/how_to_quantize_model.rst",
+      "bytes": 9689,
+      "sha256": "7f5479252dbce1b701bb3cd9112c850be843cb56c6fb99cd650208152b8a8483"
+    },
+    {
+      "path": "source-review/esp-dl/docs/en/tutorials/how_to_run_model.rst",
+      "bytes": 4028,
+      "sha256": "a84a69c65b335832c948abe565efa0ccf89e195707cfd22ffa26e1e8d4f7740f"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/Kconfig",
+      "bytes": 350,
+      "sha256": "5583350a44d54b8fca58b155fe2adc95ef1abb6bae96ac1dbc8d95bb19498b5f"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/model/include/dl_model_base.hpp",
+      "bytes": 21566,
+      "sha256": "229c834813cc613a7547d8789865d048032bb3114fedd78491df34f85cd78362"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/model/src/dl_memory_manager_greedy.cpp",
+      "bytes": 20741,
+      "sha256": "286e466473ed42992a62e00dcc84b707d8be565dc810fc5e35dc4248707da299"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/model/src/dl_model_base.cpp",
+      "bytes": 53043,
+      "sha256": "57a954133260e0df2b2f9b397d19d81b799a31677ed7ff109fb3256a42f8bede"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/module/include/dl_module_conv.hpp",
+      "bytes": 1857,
+      "sha256": "83a1a3facd319221d2448a0c4fc422bdc233f9f0f7470bb5aa50b57d02f821fa"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/module/include/dl_module_gemm.hpp",
+      "bytes": 4741,
+      "sha256": "8b174b9c151dbe48dca2ef2bdd6813b054e1c28e8da424350237ac6fb7180ccb"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/module/src/dl_module_conv.cpp",
+      "bytes": 5982,
+      "sha256": "4a7116293d50b44161754660d67472df5cb4fc9eeafb58e2b8135cb0d8b0dda4"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/fbs_loader/include/fbs_model.hpp",
+      "bytes": 14827,
+      "sha256": "2090d10bbfa7359b7826e1a9f491967ccdd7f814638dd63947389c4350db1a22"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/fbs_loader/src/fbs_loader.cpp",
+      "bytes": 30397,
+      "sha256": "4e4fbba81b1be1093680d6f5b0930f4fd2065859ddd2a020c333a75524c455f5"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/idf_component.yml",
+      "bytes": 1700,
+      "sha256": "3f01d8abc888aee41331af30319ffb37785777499c606726ce2dd9f493ecae52"
+    },
+    {
+      "path": "source-review/esp-dl/operator_support_state.md",
+      "bytes": 26692,
+      "sha256": "70332feddab3f2f7d797da1e90b1bad23b05f24fe9c45bb7d87b9801fc77efd3"
+    },
+    {
+      "path": "source-review/esp-ppq/LICENSE",
+      "bytes": 11337,
+      "sha256": "1a0cbc70e448eb814f7a8cf580caa13b1519f0091c7d497a71b1974e8af373b0"
+    },
+    {
+      "path": "source-review/esp-ppq/esp_ppq/api/espdl_interface.py",
+      "bytes": 25472,
+      "sha256": "a4ccc03e5cfd7b369e6697a8418ebe60af3b4f4509c3e0c30daf69d360d50792"
+    },
+    {
+      "path": "source-review/esp-ppq/esp_ppq/quantization/quantizer/EspdlQuantizer.py",
+      "bytes": 23594,
+      "sha256": "11829c3779f6377202f839d376c3a268c3e628bcccab5379a7ca75c0e4cee7b4"
+    },
+    {
+      "path": "source-review/esp-ppq/pyproject.toml",
+      "bytes": 3865,
+      "sha256": "ef05494cf3a350c045571df2aecf11c29e7422a4c98e230d9159454eea9767e3"
+    },
+    {
+      "path": "source-review/how_to_load_test_profile_model.html",
+      "bytes": 41265,
+      "sha256": "adc30f634a4b368a7b70d9a2e8dbd93bde3a8c0fb63b93885d5ea294d96eb6e9"
+    },
+    {
+      "path": "source-review/how_to_quantize_model.html",
+      "bytes": 35744,
+      "sha256": "0e869b06a4c364cb750bc45da41fe39d735e3c266003913b16f256ff3c524d0a"
+    },
+    {
+      "path": "source-review/how_to_run_model.html",
+      "bytes": 24817,
+      "sha256": "149514efbadb97914c7669edc40f2b0567d50a618bea5a750406893d95f8bd5b"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 62293,
+      "sha256": "247c2816fcca4f7e6e5b077d058ade28af8af7ee9062094c34bb58983ec2264a"
+    },
+    {
+      "path": "test_analyze.py",
+      "bytes": 3133,
+      "sha256": "b6eec4161b28e861056b54018e0f0d6316e2f83218a16b4b3d91e9562a8adf54"
+    },
+    {
+      "path": "third-party-licenses/esp-nn-LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party-licenses/esp-tflite-micro-LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party-licenses/flatbuffers-LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "transcript-provenance.json",
+      "bytes": 5670,
+      "sha256": "e87568707a93e4697f058b6a2407e3ec394af8002cb117ead503f3204c12a741"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 891,
+      "sha256": "29229bfc546935ad545c8ece894256d7033fd075065c0264bfc5919b0117bd01"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 3351,
+      "sha256": "04d4e812afab78fc3cce1f9edde60f9a18ce5c4b94d35d9f6450b87255349b28"
+    },
+    {
+      "path": "write_report.py",
+      "bytes": 26452,
+      "sha256": "5e69bc55b9869098af1dfc5aecdba3f3915c03a0ab3abf0786fc16925ba0d5f6"
+    }
+  ]
+}

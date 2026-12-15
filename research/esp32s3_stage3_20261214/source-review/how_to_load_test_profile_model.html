@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en">
+<head>
+  <meta charset="utf-8" />
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KTJ5YS7QWC"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-KTJ5YS7QWC');
+        </script><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to load &amp; test &amp; profile model -  -  &mdash; ESP-DL User Guide latest documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=a60756f2" />
+      <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=949a1ff5" />
+      <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=851bd809" />
+
+
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+
+        <script src="../_static/jquery.js?v=5d32c60e"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js?v=becddca3"></script>
+        <script src="../_static/doctools.js?v=888ff710"></script>
+        <script src="../_static/sphinx_highlight.js?v=4825356b"></script>
+        <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+        <script src="../_static/copybutton.js?v=ff8fa330"></script>
+    <script src="../_static/js/theme.js"></script>
+
+
+
+
+    <script type="text/javascript">
+        DOCUMENTATION_OPTIONS.PAGENAME = 'tutorials/how_to_load_test_profile_model';
+        DOCUMENTATION_OPTIONS.PROJECT_SLUG = 'esp-dl';
+        DOCUMENTATION_OPTIONS.LATEST_BRANCH_NAME = 'master';
+        DOCUMENTATION_OPTIONS.VERSIONS_URL = '.././_static/docs_version.js';
+        DOCUMENTATION_OPTIONS.LANGUAGES = ["en", "zh_CN"];
+        DOCUMENTATION_OPTIONS.RELEASE = 'latest';
+        DOCUMENTATION_OPTIONS.LANGUAGE_URL = 'en';
+
+    </script>
+
+    <script type="text/javascript" src=".././_static/docs_version.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="How to run model" href="how_to_run_model.html" />
+    <link rel="prev" title="Using the espdl-quantize Skill for Automatic Quantization Tuning" href="auto_quantization/how_to_use_espdl_quantize_skill.html" />
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../index.html" class="icon icon-home">
+            ESP-DL User Guide
+              <img src="../_static/espressif-logo.svg" class="logo" alt="Logo"/>
+          </a>
+
+
+
+          <div class="selectors">
+            <select id="version-select" style="width: 150px;" hidden>
+              <option value="" disabled selected>Choose version...</option>
+            </select>
+          </div>
+
+
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../introduction/index.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/readme.html">Getting Started</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Tutorials</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="how_to_quantize_model.html">How to quantize model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="auto_quantization/index.html">Auto Quantization</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">How to load &amp; test &amp; profile model</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#preparation">Preparation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#load-model-from-rodata">Load model from <code class="docutils literal notranslate"><span class="pre">rodata</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#load-model-from-partition">Load model from <code class="docutils literal notranslate"><span class="pre">partition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#load-model-from-sdcard">Load model from <code class="docutils literal notranslate"><span class="pre">sdcard</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#test-whether-on-board-model-inference-is-correct">Test whether on-board model inference is correct</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#profile-model-memory-usage">Profile model memory usage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#profile-model-inference-latency">Profile model inference latency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#combined-profiling-profile-method">Combined profiling: profile() method</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_run_model.html">How to run model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_strip_operators.html">How to Strip Unused Operators and Kernels at Compile Time</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_add_a_new_module%28operator%29.html">Creating a New Module (Operator)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_implement_operators_with_ai_agent.html">Implement Operators Automatically with AI Agent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_mobilenetv2.html">How to deploy MobileNetV2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_yolo11n.html">How to deploy YOLO11n</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_yolo11n-pose.html">How to deploy YOLO11n-pose</a></li>
+<li class="toctree-l2"><a class="reference internal" href="how_to_deploy_streaming_model.html">How to Deploy Streaming Models</a></li>
+<li class="toctree-l2"><a class="reference internal" href="quantize_model_with_TQT.html">Quantizing Models with TQT</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../api_reference/index.html">API Reference</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">ESP-DL User Guide</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html">Tutorials</a></li>
+      <li class="breadcrumb-item active">How to load &amp; test &amp; profile model</li>
+      <li class="wy-breadcrumbs-aside">
+              <a href="https://github.com/espressif/esp-dl/blob/e7eba23/docs/en/tutorials/how_to_load_test_profile_model.rst" class="fa fa-github"> Edit on GitHub</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="how-to-load-test-profile-model">
+<h1>How to load &amp; test &amp; profile model<a class="headerlink" href="#how-to-load-test-profile-model" title="Permalink to this heading"></a></h1>
+<p><a class="reference external" href="../../../zh_CN/latest/tutorials/how_to_load_test_profile_model.html">[中文]</a></p>
+<p>In this tutorial, we will show you how to load, test, profile an espdl model. <a class="reference external" href="https://github.com/espressif/esp-dl/tree/e7eba23/examples/tutorial/how_to_load_test_profile_model">example </a></p>
+<nav class="contents local" id="contents">
+<ul class="simple">
+<li><p><a class="reference internal" href="#preparation" id="id1">Preparation</a></p></li>
+<li><p><a class="reference internal" href="#load-model-from-rodata" id="id2">Load model from <code class="docutils literal notranslate"><span class="pre">rodata</span></code></a></p></li>
+<li><p><a class="reference internal" href="#load-model-from-partition" id="id3">Load model from <code class="docutils literal notranslate"><span class="pre">partition</span></code></a></p></li>
+<li><p><a class="reference internal" href="#load-model-from-sdcard" id="id4">Load model from <code class="docutils literal notranslate"><span class="pre">sdcard</span></code></a></p></li>
+<li><p><a class="reference internal" href="#test-whether-on-board-model-inference-is-correct" id="id5">Test whether on-board model inference is correct</a></p></li>
+<li><p><a class="reference internal" href="#profile-model-memory-usage" id="id6">Profile model memory usage</a></p></li>
+<li><p><a class="reference internal" href="#profile-model-inference-latency" id="id7">Profile model inference latency</a></p></li>
+<li><p><a class="reference internal" href="#combined-profiling-profile-method" id="id8">Combined profiling: profile() method</a></p></li>
+</ul>
+</nav>
+<section id="preparation">
+<h2><a class="toc-backref" href="#id1" role="doc-backlink">Preparation</a><a class="headerlink" href="#preparation" title="Permalink to this heading"></a></h2>
+<ol class="arabic simple">
+<li><p><a class="reference internal" href="../getting_started/readme.html#requirements-esp-idf"><span class="std std-ref">Install ESP_IDF</span></a></p></li>
+<li><p><a class="reference internal" href="how_to_quantize_model.html"><span class="doc">how_to_quantize_model</span></a></p></li>
+</ol>
+</section>
+<section id="load-model-from-rodata">
+<h2><a class="toc-backref" href="#id2" role="doc-backlink">Load model from <code class="docutils literal notranslate"><span class="pre">rodata</span></code></a><a class="headerlink" href="#load-model-from-rodata" title="Permalink to this heading"></a></h2>
+<p>This method embeds the model file directly into the application’s <code class="docutils literal notranslate"><span class="pre">.rodata</span></code> section in FLASH. It’s the simplest approach but has the drawback that the model gets re-flashed every time the application code changes.</p>
+<ol class="arabic">
+<li><p><strong>Add model file in</strong> <code class="docutils literal notranslate"><span class="pre">CMakeLists.txt</span></code></p>
+<p>To embed the <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> model file into the <code class="docutils literal notranslate"><span class="pre">.rodata</span></code> section, add the following code to your <code class="docutils literal notranslate"><span class="pre">CMakeLists.txt</span></code>. The first few lines should be placed before <code class="docutils literal notranslate"><span class="pre">idf_component_register()</span></code> and the last line after <code class="docutils literal notranslate"><span class="pre">idf_component_register()</span></code>.</p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="nb">idf_build_get_property</span><span class="p">(</span><span class="s">component_targets</span><span class="w"> </span><span class="s">__COMPONENT_TARGETS</span><span class="p">)</span>
+<span class="nb">if</span><span class="w"> </span><span class="p">(</span><span class="s2">&quot;___idf_espressif__esp-dl&quot;</span><span class="w"> </span><span class="s">IN_LIST</span><span class="w"> </span><span class="s">component_targets</span><span class="p">)</span>
+<span class="w">   </span><span class="nb">idf_component_get_property</span><span class="p">(</span><span class="s">espdl_dir</span><span class="w"> </span><span class="s">espressif__esp-dl</span><span class="w"> </span><span class="s">COMPONENT_DIR</span><span class="p">)</span>
+<span class="nb">elseif</span><span class="p">(</span><span class="s2">&quot;___idf_esp-dl&quot;</span><span class="w"> </span><span class="s">IN_LIST</span><span class="w"> </span><span class="s">component_targets</span><span class="p">)</span>
+<span class="w">   </span><span class="nb">idf_component_get_property</span><span class="p">(</span><span class="s">espdl_dir</span><span class="w"> </span><span class="s">esp-dl</span><span class="w"> </span><span class="s">COMPONENT_DIR</span><span class="p">)</span>
+<span class="nb">endif</span><span class="p">()</span>
+<span class="nb">set</span><span class="p">(</span><span class="s">cmake_dir</span><span class="w"> </span><span class="o">${</span><span class="nv">espdl_dir</span><span class="o">}</span><span class="s">/fbs_loader/cmake</span><span class="p">)</span>
+<span class="nb">include</span><span class="p">(</span><span class="o">${</span><span class="nv">cmake_dir</span><span class="o">}</span><span class="s">/utilities.cmake</span><span class="p">)</span>
+<span class="nb">set</span><span class="p">(</span><span class="s">embed_files</span><span class="w"> </span><span class="s">your_model_path/model_name.espdl</span><span class="p">)</span>
+
+<span class="nb">idf_component_register</span><span class="p">(</span><span class="s">...</span><span class="p">)</span>
+
+<span class="nb">target_add_aligned_binary_data</span><span class="p">(</span><span class="o">${</span><span class="nv">COMPONENT_LIB</span><span class="o">}</span><span class="w"> </span><span class="o">${</span><span class="nv">embed_files</span><span class="o">}</span><span class="w"> </span><span class="s">BINARY</span><span class="p">)</span>
+</pre></div>
+</div>
+</li>
+<li><p><strong>Load the model in the program</strong></p>
+<p>Include the header file:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;dl_model_base.hpp&quot;</span>
+</pre></div>
+</div>
+<p>Declare the model symbol and create the model:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">// The symbol name is composed of three parts: prefix &quot;_binary_&quot;, filename &quot;model_espdl&quot;, and suffix &quot;_start&quot;</span>
+<span class="k">extern</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">model_espdl</span><span class="p">[]</span><span class="w"> </span><span class="k">asm</span><span class="p">(</span><span class="s">&quot;_binary_model_espdl_start&quot;</span><span class="p">);</span>
+
+<span class="c1">// Basic usage - loads model with default parameters</span>
+<span class="n">dl</span><span class="o">::</span><span class="n">Model</span><span class="w"> </span><span class="o">*</span><span class="n">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">dl</span><span class="o">::</span><span class="n">Model</span><span class="p">((</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">model_espdl</span><span class="p">,</span><span class="w"> </span><span class="n">fbs</span><span class="o">::</span><span class="n">MODEL_LOCATION_IN_FLASH_RODATA</span><span class="p">);</span>
+
+<span class="c1">// Advanced usage with custom parameters:</span>
+<span class="c1">// - Keep parameters in FLASH (saves PSRAM/internal RAM, but lower performance)</span>
+<span class="c1">// - Limit internal RAM usage to 0 bytes (use PSRAM first)</span>
+<span class="c1">// - Use greedy memory manager</span>
+<span class="c1">// - No encryption key</span>
+<span class="c1">// - param_copy = false (keep parameters in FLASH)</span>
+<span class="c1">// dl::Model *model = new dl::Model((const char *)model_espdl,</span>
+<span class="c1">//                                  fbs::MODEL_LOCATION_IN_FLASH_RODATA,</span>
+<span class="c1">//                                  0,  // max_internal_size</span>
+<span class="c1">//                                  dl::MEMORY_MANAGER_GREEDY,</span>
+<span class="c1">//                                  nullptr,  // key</span>
+<span class="c1">//                                  false);   // param_copy</span>
+</pre></div>
+</div>
+</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Performance and Memory Trade-offs:</strong></p>
+<ul class="simple">
+<li><p><strong>Flashing Time:</strong> When using <a class="reference internal" href="#load-model-from-rodata">Load model from rodata</a>, the model file is embedded in the application binary and gets re-flashed every time you modify your code. For large models, this increases flashing time. Consider <a class="reference internal" href="#load-model-from-partition">Load model from partition</a> or <a class="reference internal" href="#load-model-from-sdcard">Load model from sdcard</a> to avoid this.</p></li>
+<li><p><strong>Memory vs Performance:</strong> The <code class="docutils literal notranslate"><span class="pre">param_copy</span></code> parameter controls whether model parameters are copied from FLASH to faster memory (PSRAM/internal RAM). Setting <code class="docutils literal notranslate"><span class="pre">param_copy=false</span></code> saves RAM but reduces inference performance since FLASH access is slower. Only disable parameter copying if RAM is extremely tight.</p></li>
+<li><p><strong>App Partition Size:</strong> Large models embedded in <code class="docutils literal notranslate"><span class="pre">.rodata</span></code> may require increasing the app partition size in <code class="docutils literal notranslate"><span class="pre">partition.csv</span></code>.</p></li>
+</ul>
+</div>
+</section>
+<section id="load-model-from-partition">
+<h2><a class="toc-backref" href="#id3" role="doc-backlink">Load model from <code class="docutils literal notranslate"><span class="pre">partition</span></code></a><a class="headerlink" href="#load-model-from-partition" title="Permalink to this heading"></a></h2>
+<p>This method stores the model in a separate FLASH partition, allowing you to update the model independently of the application code.</p>
+<ol class="arabic">
+<li><p><strong>Add model information in</strong> <code class="docutils literal notranslate"><span class="pre">partition.csv</span></code></p>
+<p>Create or modify your <code class="docutils literal notranslate"><span class="pre">partition.csv</span></code> file to include a partition for the model. For details on partition tables, refer to the <a class="reference external" href="https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/partition-tables.html">ESP-IDF partition table documentation</a>.</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="c1"># Name, Type, SubType, Offset, Size, Flags</span>
+<span class="n">factory</span><span class="p">,</span> <span class="n">app</span><span class="p">,</span> <span class="n">factory</span><span class="p">,</span> <span class="mh">0x010000</span><span class="p">,</span> <span class="mi">4000</span><span class="n">K</span><span class="p">,</span>
+<span class="n">model</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">spiffs</span><span class="p">,</span> <span class="p">,</span> <span class="mi">4000</span><span class="n">K</span><span class="p">,</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><strong>Name:</strong> Any meaningful name (max 16 characters including null terminator)</p></li>
+<li><p><strong>Type:</strong> <code class="docutils literal notranslate"><span class="pre">data</span></code></p></li>
+<li><p><strong>SubType:</strong> <code class="docutils literal notranslate"><span class="pre">spiffs</span></code> (required for model storage)</p></li>
+<li><p><strong>Offset:</strong> Leave blank for automatic calculation</p></li>
+<li><p><strong>Size:</strong> Must be larger than the model file size</p></li>
+</ul>
+</li>
+<li><p><strong>Add model flashing information in</strong> <code class="docutils literal notranslate"><span class="pre">CMakeLists.txt</span></code></p>
+<div class="highlight-cmake notranslate"><div class="highlight"><pre><span></span><span class="nb">idf_component_register</span><span class="p">(</span><span class="s">...</span><span class="p">)</span>
+<span class="nb">set</span><span class="p">(</span><span class="s">image_file</span><span class="w"> </span><span class="s">your_model_path/model_name.espdl</span><span class="p">)</span>
+<span class="nb">esptool_py_flash_to_partition</span><span class="p">(</span><span class="s">flash</span><span class="w"> </span><span class="s2">&quot;model&quot;</span><span class="w"> </span><span class="s2">&quot;${image_file}&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The second parameter in <code class="docutils literal notranslate"><span class="pre">esptool_py_flash_to_partition</span></code> must match the <code class="docutils literal notranslate"><span class="pre">Name</span></code> field in <code class="docutils literal notranslate"><span class="pre">partition.csv</span></code>.</p>
+</li>
+<li><p><strong>Load the model in the program</strong></p>
+<p>Include the header file:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;dl_model_base.hpp&quot;</span>
+</pre></div>
+</div>
+<p>Create the model instance:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">// Basic usage - loads model with default parameters</span>
+<span class="n">dl</span><span class="o">::</span><span class="n">Model</span><span class="w"> </span><span class="o">*</span><span class="n">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">dl</span><span class="o">::</span><span class="n">Model</span><span class="p">(</span><span class="s">&quot;model&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">fbs</span><span class="o">::</span><span class="n">MODEL_LOCATION_IN_FLASH_PARTITION</span><span class="p">);</span>
+
+<span class="c1">// Advanced usage - keep parameters in FLASH to save RAM</span>
+<span class="c1">// dl::Model *model = new dl::Model(&quot;model&quot;,</span>
+<span class="c1">//                                  fbs::MODEL_LOCATION_IN_FLASH_PARTITION,</span>
+<span class="c1">//                                  0,  // max_internal_size</span>
+<span class="c1">//                                  dl::MEMORY_MANAGER_GREEDY,</span>
+<span class="c1">//                                  nullptr,  // key</span>
+<span class="c1">//                                  false);   // param_copy</span>
+</pre></div>
+</div>
+<p>The first parameter (partition label) must match the <code class="docutils literal notranslate"><span class="pre">Name</span></code> field in <code class="docutils literal notranslate"><span class="pre">partition.csv</span></code>.</p>
+</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Flashing Optimization:</strong> Use <code class="docutils literal notranslate"><span class="pre">idf.py</span> <span class="pre">app-flash</span></code> instead of <code class="docutils literal notranslate"><span class="pre">idf.py</span> <span class="pre">flash</span></code> to flash only the application partition without re-flashing the model partition. This significantly reduces flashing time during development.</p>
+</div>
+</section>
+<section id="load-model-from-sdcard">
+<h2><a class="toc-backref" href="#id4" role="doc-backlink">Load model from <code class="docutils literal notranslate"><span class="pre">sdcard</span></code></a><a class="headerlink" href="#load-model-from-sdcard" title="Permalink to this heading"></a></h2>
+<p>This method loads the model from an SD card, which is useful when FLASH space is limited or when you need to update models frequently without re-flashing.</p>
+<ol class="arabic">
+<li><p><strong>Prepare the SD card</strong></p>
+<ul class="simple">
+<li><p><strong>Format:</strong> The SD card should be formatted as FAT32. If not, it will be automatically formatted when mounted (data will be lost).</p></li>
+<li><p><strong>Backup:</strong> Always backup SD card data before using it with ESP-DL.</p></li>
+</ul>
+</li>
+<li><p><strong>Mount the SD card</strong></p>
+<ul>
+<li><p><strong>Using BSP (Board Support Package):</strong></p>
+<p>Enable <code class="docutils literal notranslate"><span class="pre">CONFIG_BSP_SD_FORMAT_ON_MOUNT_FAIL</span></code> in menuconfig to allow automatic formatting.</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;bsp/esp-bsp.h&quot;</span>
+<span class="n">ESP_ERROR_CHECK</span><span class="p">(</span><span class="n">bsp_sdcard_mount</span><span class="p">());</span>
+</pre></div>
+</div>
+</li>
+<li><p><strong>Without BSP:</strong></p>
+<p>Configure the mount options with <code class="docutils literal notranslate"><span class="pre">format_if_mount_failed</span> <span class="pre">=</span> <span class="pre">true</span></code>.</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;esp_vfs_fat.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;sdmmc_cmd.h&quot;</span>
+
+<span class="n">esp_vfs_fat_sdmmc_mount_config_t</span><span class="w"> </span><span class="n">mount_config</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">format_if_mount_failed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">true</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">max_files</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">5</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">allocation_unit_size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">16</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">1024</span>
+<span class="p">};</span>
+<span class="c1">// Mount SD card (implementation depends on your hardware)</span>
+</pre></div>
+</div>
+</li>
+</ul>
+</li>
+<li><p><strong>Copy model to SD card</strong></p>
+<p>Copy your <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> model file to the SD card (e.g., to the root directory as <code class="docutils literal notranslate"><span class="pre">model.espdl</span></code>).</p>
+</li>
+<li><p><strong>Load the model in the program</strong></p>
+<p>Include the header file:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;dl_model_base.hpp&quot;</span>
+</pre></div>
+</div>
+<p>Create the model instance:</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">// Basic usage with BSP</span>
+<span class="n">ESP_ERROR_CHECK</span><span class="p">(</span><span class="n">bsp_sdcard_mount</span><span class="p">());</span>
+<span class="n">dl</span><span class="o">::</span><span class="n">Model</span><span class="w"> </span><span class="o">*</span><span class="n">model</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">dl</span><span class="o">::</span><span class="n">Model</span><span class="p">(</span><span class="s">&quot;/sdcard/model.espdl&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">fbs</span><span class="o">::</span><span class="n">MODEL_LOCATION_IN_SDCARD</span><span class="p">);</span>
+
+<span class="c1">// Or with custom path</span>
+<span class="c1">// dl::Model *model = new dl::Model(&quot;/sdcard/models/my_model.espdl&quot;, fbs::MODEL_LOCATION_IN_SDCARD);</span>
+
+<span class="c1">// Don&#39;t forget to unmount when done</span>
+<span class="c1">// ESP_ERROR_CHECK(bsp_sdcard_unmount());</span>
+</pre></div>
+</div>
+<p>For non-BSP usage, mount the SD card first, then create the model similarly.</p>
+</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><strong>Performance Considerations:</strong> Loading from SD card is slower than from FLASH because the model data must be copied from the SD card to RAM. However, this method saves FLASH space and allows easy model updates by swapping SD cards.</p>
+</div>
+</section>
+<section id="test-whether-on-board-model-inference-is-correct">
+<h2><a class="toc-backref" href="#id5" role="doc-backlink">Test whether on-board model inference is correct</a><a class="headerlink" href="#test-whether-on-board-model-inference-is-correct" title="Permalink to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">test()</span></code> method verifies that the model produces correct inference results by comparing them against ground truth values embedded in the model file.</p>
+<p><strong>Prerequisites:</strong></p>
+<ul class="simple">
+<li><p>The <code class="docutils literal notranslate"><span class="pre">.espdl</span></code> model must be exported with <strong>test inputs and outputs</strong> enabled in ESP-PPQ (use the <code class="docutils literal notranslate"><span class="pre">export_test_values</span></code> option).</p></li>
+<li><p>For deployment, you can export a version without test data to reduce model size.</p></li>
+</ul>
+<p><strong>API:</strong> <code class="docutils literal notranslate"><span class="pre">esp_err_t</span> <span class="pre">dl::Model::test()</span></code></p>
+<p><strong>Returns:</strong> <code class="docutils literal notranslate"><span class="pre">ESP_OK</span></code> if all tests pass, <code class="docutils literal notranslate"><span class="pre">ESP_FAIL</span></code> otherwise.</p>
+<p><strong>Usage:</strong></p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;dl_model_base.hpp&quot;</span>
+
+<span class="c1">// After creating the model...</span>
+<span class="n">esp_err_t</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">model</span><span class="o">-&gt;</span><span class="n">test</span><span class="p">();</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">ESP_OK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">ESP_LOGI</span><span class="p">(</span><span class="n">TAG</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Model test passed!&quot;</span><span class="p">);</span>
+<span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">ESP_LOGE</span><span class="p">(</span><span class="n">TAG</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Model test failed!&quot;</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="c1">// Or using the convenience macro:</span>
+<span class="n">ESP_ERROR_CHECK</span><span class="p">(</span><span class="n">model</span><span class="o">-&gt;</span><span class="n">test</span><span class="p">());</span>
+</pre></div>
+</div>
+<p><strong>How it works:</strong></p>
+<ol class="arabic simple">
+<li><p>Loads test input tensors embedded in the model</p></li>
+<li><p>Runs inference through all model layers</p></li>
+<li><p>Compares each output against the ground truth values (with tolerance for quantization errors)</p></li>
+<li><p>Reports success or failure for each output</p></li>
+</ol>
+<p><strong>Note for INT16 models:</strong> Due to quantization rounding errors, INT16 models allow ±1 difference in comparison.</p>
+</section>
+<section id="profile-model-memory-usage">
+<h2><a class="toc-backref" href="#id6" role="doc-backlink">Profile model memory usage</a><a class="headerlink" href="#profile-model-memory-usage" title="Permalink to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">profile_memory()</span></code> method prints a detailed breakdown of memory usage across different memory types (internal RAM, PSRAM, FLASH).</p>
+<p><strong>API:</strong> <code class="docutils literal notranslate"><span class="pre">void</span> <span class="pre">dl::Model::profile_memory()</span></code></p>
+<p><strong>Usage:</strong></p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;dl_model_base.hpp&quot;</span>
+
+<span class="c1">// After creating and testing the model...</span>
+<span class="n">model</span><span class="o">-&gt;</span><span class="n">profile_memory</span><span class="p">();</span>
+</pre></div>
+</div>
+<p><strong>Output includes:</strong></p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Name</p></th>
+<th class="head"><p>Explanation</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><dl class="simple">
+<dt><code class="docutils literal notranslate"><span class="pre">fbs_model</span></code></dt><dd><p><code class="docutils literal notranslate"><span class="pre">parameter</span></code></p>
+</dd>
+</dl>
+</td>
+<td><p>FlatBuffers model structure (includes model metadata, graph structure, tensor shapes, etc.)
+Model parameters stored within the FlatBuffers model (sub-item of fbs_model)</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">parameter_copy</span></code></p></td>
+<td><p>Parameters copied from FLASH to faster memory (PSRAM/internal RAM). Only present when <code class="docutils literal notranslate"><span class="pre">param_copy=true</span></code> (default). Improves inference performance.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">variable</span></code></p></td>
+<td><p>Memory allocated for model inputs, outputs, and intermediate tensors by the memory manager.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">others</span></code></p></td>
+<td><p>Miscellaneous memory usage (class member variables, alignment overhead, etc.). Usually very small.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">total</span></code></p></td>
+<td><p>Total memory usage across all categories.</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Memory types shown:</strong> Internal RAM, PSRAM, and FLASH usage for each category.</p>
+</section>
+<section id="profile-model-inference-latency">
+<h2><a class="toc-backref" href="#id7" role="doc-backlink">Profile model inference latency</a><a class="headerlink" href="#profile-model-inference-latency" title="Permalink to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">profile_module()</span></code> method prints detailed latency information for each module (layer) in the model.</p>
+<p><strong>API:</strong> <code class="docutils literal notranslate"><span class="pre">void</span> <span class="pre">dl::Model::profile_module(bool</span> <span class="pre">sort_module_by_latency</span> <span class="pre">=</span> <span class="pre">false)</span></code></p>
+<p><strong>Parameters:</strong>
+- <code class="docutils literal notranslate"><span class="pre">sort_module_by_latency</span></code>: If <code class="docutils literal notranslate"><span class="pre">true</span></code>, modules are sorted by latency (highest first). If <code class="docutils literal notranslate"><span class="pre">false</span></code> (default), modules are shown in ONNX topological order.</p>
+<p><strong>Usage:</strong></p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">// Default: topological order</span>
+<span class="n">model</span><span class="o">-&gt;</span><span class="n">profile_module</span><span class="p">();</span>
+
+<span class="c1">// Sorted by latency (highest first)</span>
+<span class="n">model</span><span class="o">-&gt;</span><span class="n">profile_module</span><span class="p">(</span><span class="nb">true</span><span class="p">);</span>
+</pre></div>
+</div>
+<p><strong>Output includes:</strong>
+- Module name
+- Module type (operation type)
+- Inference latency in microseconds (or cycles if <code class="docutils literal notranslate"><span class="pre">DL_LOG_LATENCY_UNIT</span></code> is enabled)
+- Total inference latency at the end</p>
+</section>
+<section id="combined-profiling-profile-method">
+<h2><a class="toc-backref" href="#id8" role="doc-backlink">Combined profiling: profile() method</a><a class="headerlink" href="#combined-profiling-profile-method" title="Permalink to this heading"></a></h2>
+<p>The <code class="docutils literal notranslate"><span class="pre">profile()</span></code> method combines <code class="docutils literal notranslate"><span class="pre">profile_memory()</span></code> and <code class="docutils literal notranslate"><span class="pre">profile_module()</span></code> for comprehensive analysis.</p>
+<p><strong>API:</strong> <code class="docutils literal notranslate"><span class="pre">void</span> <span class="pre">dl::Model::profile(bool</span> <span class="pre">sort_module_by_latency</span> <span class="pre">=</span> <span class="pre">false)</span></code></p>
+<p><strong>Usage:</strong></p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">// Comprehensive profiling in topological order</span>
+<span class="n">model</span><span class="o">-&gt;</span><span class="n">profile</span><span class="p">();</span>
+
+<span class="c1">// Comprehensive profiling sorted by latency</span>
+<span class="n">model</span><span class="o">-&gt;</span><span class="n">profile</span><span class="p">(</span><span class="nb">true</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>This is the most convenient way to get both memory and performance analysis in one call.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="auto_quantization/how_to_use_espdl_quantize_skill.html" class="btn btn-neutral float-left" title="Using the espdl-quantize Skill for Automatic Quantization Tuning" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="how_to_run_model.html" class="btn btn-neutral float-right" title="How to run model" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2018 - 2026, Espressif Systems (Shanghai) Co., Ltd.</p>
+  </div>
+
+  <ul class="footer">
+        <li>
+
+
+            Built with <a href="http://sphinx-doc.org/">Sphinx</a> using a <a href="https://github.com/espressif/sphinx_idf_theme">theme</a>  based on <a href="https://github.com/readthedocs/sphinx_rtd_theme">Read the Docs Sphinx Theme</a>.
+         </li>
+    <li class="footer-aside">
+        <a href="../esp-dl-en-v3.3.16-12-ge7eba2388d.pdf" class="fa fa-file-pdf-o"> Download PDF</a>
+    </li>
+
+  </ul>
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

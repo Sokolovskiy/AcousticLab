@@ -1,0 +1,1018 @@
+[
+  {
+    "path": "backup.log",
+    "bytes": 353502,
+    "sha256": "4e399191eb6e3e12579a60896181b3999fb7cb78d25149330980d77866a21bb0",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "board-identification.log",
+    "bytes": 516,
+    "sha256": "c3e6ce1a4fca9e31bab46224f5afaf9551ba8e47a43e25445c63faadd80c3e14",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32/libfbs_model.a",
+    "bytes": 4035866,
+    "sha256": "ec2c1bc5c7ddbb25b96b1690834b9a47e87c28af1ea14707a7cf3a871f4d7ea9",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32c2/libfbs_model.a",
+    "bytes": 4378350,
+    "sha256": "4813c2f71677805c0acf95ef8a4de8df0a069edabe7db0d32cd4e690d8b4074b",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32c3/libfbs_model.a",
+    "bytes": 4378358,
+    "sha256": "b4364343e8cf36507319acc5904f3a80cf36dcc4eb334ade3193b298b26caf14",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32c5/libfbs_model.a",
+    "bytes": 4414266,
+    "sha256": "2c798568c1c4b802f4f63a9ec9c46b2dce02a983f591b7285dcf2b5d7d51d600",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32c6/libfbs_model.a",
+    "bytes": 4378402,
+    "sha256": "01585b61b26561b5c789692865765871ac048f68fc06f6b0b24c7b7fda73de2b",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32p4/libfbs_model.a",
+    "bytes": 4439506,
+    "sha256": "bcb37c1364fa840e40071257339cf4d439b4956dc0b65e6fefb76eb51b836c2d",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32s2/libfbs_model.a",
+    "bytes": 4073554,
+    "sha256": "e8297da96aefb2dcb460d4525a40c42670dbcf6f004bf198d7217a35a0fdd535",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32s3/libfbs_model.a",
+    "bytes": 4028446,
+    "sha256": "bb5b6ead89ce711cea218eca71070d2a5c70e35416c07109bdb467e35cec8234",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "deps/esp-dl/esp-dl/fbs_loader/lib/esp32s31/libfbs_model.a",
+    "bytes": 7112286,
+    "sha256": "389baae63b14c95cbe7fe4c5f582e22ec5644fef0ddb5e80ab9c641c1f4179d4",
+    "purpose": "Upstream precompiled runtime support library",
+    "restoration": "Restore pinned ESP-DL Git tree from source-manifest.json and verify SHA-256",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "install.log",
+    "bytes": 6367,
+    "sha256": "0bf96a964297ee34c71b7ea9b62aaa7bcb0e7d8a1c8fc41edac6d333a342f387",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "post-restore-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Exact pre-experiment board state and recovery image",
+    "restoration": "Requires these exact bytes; unique physical readout cannot be regenerated by source build",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "pre-stage3-flash.bin",
+    "bytes": 16777216,
+    "sha256": "847ad7d24e86c7efbd36216cc1508e0430a53964ecca988d85b32a1be71c436d",
+    "purpose": "Exact pre-experiment board state and recovery image",
+    "restoration": "Requires these exact bytes; unique physical readout cannot be regenerated by source build",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepare-espdl.log",
+    "bytes": 3677,
+    "sha256": "5b4b3d21c0c1739474b643648f6cc42270959e9a87ce580e97b56d7764dec6f9",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepare-tflm.log",
+    "bytes": 5039,
+    "sha256": "b9fee394ad5b000deeb344959cb4fa97b01a5f76ad2cd16753a9ee442d158d07",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w16a16/bench_data.h",
+    "bytes": 434,
+    "sha256": "19c44c8d98ba8fd158042b8f377cd8b80c17a18d01869760c1791593216e7f9c",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w16a16/inputs.bin",
+    "bytes": 98304,
+    "sha256": "a83ec3ee92d0a2c36e89dba255f629606f8bb73e616045b0089c7f154055be59",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w16a16/model.data",
+    "bytes": 16816,
+    "sha256": "5f278479f36bf42bd9ca7e5dc9d1c68812c1f6fc67ce2e305e88b4eb092a9abd",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w16a16/reference.json",
+    "bytes": 2251,
+    "sha256": "b21a71859e694841a0071d48e6d76a65367dc3d8323af51a75c87d33e283732c",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a16/bench_data.h",
+    "bytes": 433,
+    "sha256": "a38828d45b4f21f25fe1119975b74f19563c6598b57b0abab63ee7b5ed55253e",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a16/inputs.bin",
+    "bytes": 98304,
+    "sha256": "a83ec3ee92d0a2c36e89dba255f629606f8bb73e616045b0089c7f154055be59",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a16/model.data",
+    "bytes": 16736,
+    "sha256": "b38c7e9b46f506291abe144dcd3586337fdea04227158a791ac8de8219612262",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a16/reference.json",
+    "bytes": 2250,
+    "sha256": "5a2bf89221633090777082792fa7cf86a6133389a945afd2beccc4cf5b653700",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a8/bench_data.h",
+    "bytes": 431,
+    "sha256": "eb856f510a6188a7cac25bbd45b2b9ba5b53fae66b2d2745b8512239afe5a661",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a8/inputs.bin",
+    "bytes": 49152,
+    "sha256": "b955d947a8c1867e18277baed3e739c635714f2bc6036b71c0f0eafc413fe05f",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a8/model.data",
+    "bytes": 10464,
+    "sha256": "5887810f2cb86b0d750f7ab322acdd2302bd9f99acd6bebe42214381db88a6db",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/espdl-w8a8/reference.json",
+    "bytes": 2159,
+    "sha256": "cf8004f80f165f7d7f205ffcc86d56ca4df89f0db0ad5825919bc463f9790461",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/neutral.onnx",
+    "bytes": 2604,
+    "sha256": "95129f82fd34cbc4ffc73c89b350c9fe0a079403854da1b6a7ab7fca5900702e",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a16/bench_data.h",
+    "bytes": 432,
+    "sha256": "0c4987ae8b2fc6aa6cb59921652bcf5331b04c8ee1fe009d9df99468d9e6464b",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a16/inputs.bin",
+    "bytes": 98304,
+    "sha256": "552f2435a9cc97dba147fd2d4e34c31e9440e58cbccf7e0c50d6424b7cbe4aa3",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a16/model.data",
+    "bytes": 3808,
+    "sha256": "54085b18a77a360da8e9dde110e79efd4e7da4c39461be7dbf1c5e134e048be6",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a16/reference.json",
+    "bytes": 2261,
+    "sha256": "1f7a8dfbb1590126f1202271194929c766255b1a86ce04f9b7ea566bafdf2763",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a8/bench_data.h",
+    "bytes": 430,
+    "sha256": "497fb55e56d9b0ade8108b2ebcf47f2c58de2f7e0e228b955cde0d2096b9517c",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a8/inputs.bin",
+    "bytes": 49152,
+    "sha256": "28e751a268d6be0e9463033ff3f645e8b033f3ee0b07600f14cb50d9bb448066",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a8/model.data",
+    "bytes": 3384,
+    "sha256": "e593fd7092c9bc2c71d753b2f964a65d720ffee1539227a95423d4e7136bb60f",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/tflm-w8a8/reference.json",
+    "bytes": 2204,
+    "sha256": "e93340b988466252ed9a484cabfd3126ebc042ba6ea46ff51607a5ea06246861",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w16a16.espdl",
+    "bytes": 16816,
+    "sha256": "5f278479f36bf42bd9ca7e5dc9d1c68812c1f6fc67ce2e305e88b4eb092a9abd",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w16a16.info",
+    "bytes": 59488,
+    "sha256": "94c9d6157fcef8065e64ff819b06316d65b2140c6c6ba9ea382f07a4ea36db43",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w16a16.json",
+    "bytes": 10715,
+    "sha256": "1fff5fe66e56b731dae25df0e7a2859d82a34d4194cdb7b718dcfa08b878bdc5",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w8a16.espdl",
+    "bytes": 16736,
+    "sha256": "b38c7e9b46f506291abe144dcd3586337fdea04227158a791ac8de8219612262",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w8a16.info",
+    "bytes": 59236,
+    "sha256": "af69bb5ac3ac0d9e55e15f36fa20a8f60bf97e056dc1b23b8c628ee4ff69e722",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w8a16.json",
+    "bytes": 10692,
+    "sha256": "c7e7df61c859134fdc1a0cfa064903b51bb27eea84be7e4ba19040f25666e2e4",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w8a8.espdl",
+    "bytes": 10464,
+    "sha256": "5887810f2cb86b0d750f7ab322acdd2302bd9f99acd6bebe42214381db88a6db",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w8a8.info",
+    "bytes": 45071,
+    "sha256": "807d791e3a9e2be58e1ebb8654b0f655ef7c1ed449b8395e0a8e4ac23097b9cd",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "prepared/w8a8.json",
+    "bytes": 10555,
+    "sha256": "efc8c493abe510fdbe4c66ce951fc84b4618f2c9996b59a2f8efce834c56c61a",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "repository-tests.log",
+    "bytes": 2230,
+    "sha256": "a39b8ffbbf6d7b253c98822447308a00bc4e220b615151a24df171d3a1d72b7a",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "restore-board-identification.log",
+    "bytes": 516,
+    "sha256": "c3e6ce1a4fca9e31bab46224f5afaf9551ba8e47a43e25445c63faadd80c3e14",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "restore-connected.log",
+    "bytes": 20555,
+    "sha256": "5b7ab8bd54e0e626d9883353d92990c9793d7472db0323c1338111eaf6dc4b0b",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "restore-verify.log",
+    "bytes": 353516,
+    "sha256": "8d1c15a2339b077005bdf42f13d0d6b1627c3028e76477d1e47830a303314d8a",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "restore.log",
+    "bytes": 293,
+    "sha256": "c6fcbf946b61bbdcf1632d5018e2d43117153ac45cc49e1becdcad0917ae37c7",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/acousticlab_stage3.bin",
+    "bytes": 1319536,
+    "sha256": "006138d55e0ed0afa94b94be218edb5265306d6df41bae0a81ce13f079751d86",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/acousticlab_stage3.elf",
+    "bytes": 23546388,
+    "sha256": "834e92cd7ba0d90d9775444124597760de6e650316c1012d3b8484b4c089f164",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/acousticlab_stage3.map",
+    "bytes": 6500164,
+    "sha256": "a178f860d4607e14cebebf4ae5c0c3465c1a9657833e02c21e169ef65511ae86",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "dc3f6947fddd2959f052ed5b02103a2ec9fa72abed8146117872f3c4401cf002",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/build.log",
+    "bytes": 14256,
+    "sha256": "845c482a7db4cfbeaf28fade4ecbf086d473abd0502dac9425e98ff89279fde8",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/capture-01.log",
+    "bytes": 2650,
+    "sha256": "53dafca54581582f0bd7c2f69d88c16802869380ae2dcc62fb43de063a21da13",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/capture-02.log",
+    "bytes": 2650,
+    "sha256": "53dafca54581582f0bd7c2f69d88c16802869380ae2dcc62fb43de063a21da13",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/capture-03.log",
+    "bytes": 2650,
+    "sha256": "53dafca54581582f0bd7c2f69d88c16802869380ae2dcc62fb43de063a21da13",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/dependencies.lock.original.raw",
+    "bytes": 1192,
+    "sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/device-01.uart.raw",
+    "bytes": 19850,
+    "sha256": "0b2d646e6091cffdadfa7d41a18a2a844662ef69ae1740456f038efd17303788",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/device-02.uart.raw",
+    "bytes": 19850,
+    "sha256": "79daa0ade2607d092d8f29a2e53eb7de3ae16acf06e3b0f4247d59f20fdc637d",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/device-03.uart.raw",
+    "bytes": 19850,
+    "sha256": "e37bbaedc72c0dfaa4f95dfba5b4d624e3f04f4794303baa76599f1f634fa8f7",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/flash.log",
+    "bytes": 4861,
+    "sha256": "f2776bbca54b23a33f6950b974b56d85214d1bcd65427a786c3e3b9980a45a6d",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w16a16/sdkconfig.original.raw",
+    "bytes": 60982,
+    "sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/acousticlab_stage3.bin",
+    "bytes": 1319456,
+    "sha256": "ba01d7373e386f0d00e65d0c02984f08624ce323c05c2f5bc7bba06749f3f128",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/acousticlab_stage3.elf",
+    "bytes": 23546388,
+    "sha256": "0188c2b21ca5ee3ab89cc6239353a70e51c6a839188f86c605fb4c1792bf310d",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/acousticlab_stage3.map",
+    "bytes": 6500164,
+    "sha256": "7647e0b4feeee063da138a1efae445d7be52dd2475403d1c25172ea5b8055d7f",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "dc3f6947fddd2959f052ed5b02103a2ec9fa72abed8146117872f3c4401cf002",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/build.log",
+    "bytes": 14255,
+    "sha256": "6291d37f75230b96343bde8e454981a3e337d7a6e72c2cd9eafa422aac7400ed",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/capture-01.log",
+    "bytes": 2649,
+    "sha256": "87508ef4cfa2025ec618531870eedc51a59ead7ef4cb3be9fadee57f3748fa0f",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/capture-02.log",
+    "bytes": 2649,
+    "sha256": "87508ef4cfa2025ec618531870eedc51a59ead7ef4cb3be9fadee57f3748fa0f",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/capture-03.log",
+    "bytes": 2649,
+    "sha256": "87508ef4cfa2025ec618531870eedc51a59ead7ef4cb3be9fadee57f3748fa0f",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/dependencies.lock.original.raw",
+    "bytes": 1192,
+    "sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/device-01.uart.raw",
+    "bytes": 19849,
+    "sha256": "81a0657549e81ba233360db3399d994a8970b763b8edc72c2bce26106b2cc682",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/device-02.uart.raw",
+    "bytes": 19849,
+    "sha256": "81a0657549e81ba233360db3399d994a8970b763b8edc72c2bce26106b2cc682",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/device-03.uart.raw",
+    "bytes": 19849,
+    "sha256": "81a0657549e81ba233360db3399d994a8970b763b8edc72c2bce26106b2cc682",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/flash.log",
+    "bytes": 4858,
+    "sha256": "56ab65fe6132f7f062dec1da674e8873c8dae2c586b3c2853c159b91d73bf2a8",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a16/sdkconfig.original.raw",
+    "bytes": 60982,
+    "sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/acousticlab_stage3.bin",
+    "bytes": 1264032,
+    "sha256": "f2a5220d7dc10a207f1904a5eeda4fd83cc58a383ff0da30527f728439c38320",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/acousticlab_stage3.elf",
+    "bytes": 23489028,
+    "sha256": "7dbb846befe675f4f070532f727a8872778111982dd856ff9def43cb79c5711d",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/acousticlab_stage3.map",
+    "bytes": 6500164,
+    "sha256": "b6858b4bcc2d0a637d9cf315166baaf45e99b3b3b5f3e58d91082c0e8be5f57e",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "dc3f6947fddd2959f052ed5b02103a2ec9fa72abed8146117872f3c4401cf002",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/build.log",
+    "bytes": 4421,
+    "sha256": "0421436d4c2fd2c5e2edbd612799690b1740f2fb58842b3e25db4668aa2804e3",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/capture-01.log",
+    "bytes": 2645,
+    "sha256": "efe9a9b4d9c23f4021d2796b711589383e2d9186954c19d088b4f676fcf5ba57",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/capture-02.log",
+    "bytes": 2645,
+    "sha256": "efe9a9b4d9c23f4021d2796b711589383e2d9186954c19d088b4f676fcf5ba57",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/capture-03.log",
+    "bytes": 2645,
+    "sha256": "efe9a9b4d9c23f4021d2796b711589383e2d9186954c19d088b4f676fcf5ba57",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/dependencies.lock.original.raw",
+    "bytes": 1192,
+    "sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/device-01.uart.raw",
+    "bytes": 18505,
+    "sha256": "61c9a8b9cd0ad7f9f8a6e090bc9d0bb27579cec455b5f414a04e4c27c1a2d8b8",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/device-02.uart.raw",
+    "bytes": 18505,
+    "sha256": "2915283728032081ae07a88831f7d43edcd4a174a18bbd078d3e31fcfd9badca",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/device-03.uart.raw",
+    "bytes": 18505,
+    "sha256": "2915283728032081ae07a88831f7d43edcd4a174a18bbd078d3e31fcfd9badca",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/flash.log",
+    "bytes": 4600,
+    "sha256": "5f95b36d20682c6d0aeb197f6ac0ddb221a22717b8b793eb92408eca456a1d03",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/espdl-w8a8/sdkconfig.original.raw",
+    "bytes": 60982,
+    "sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/acousticlab_stage3.bin",
+    "bytes": 390368,
+    "sha256": "4b01185362d363139162091ab1f6c7c11c22fec627dd6d36c4521aa92c8b86fc",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/acousticlab_stage3.elf",
+    "bytes": 12131972,
+    "sha256": "14d1f9f5150340850bc183ca7f200bbdbef3dd58c4710897073acc8d97dc8b35",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/acousticlab_stage3.map",
+    "bytes": 3855189,
+    "sha256": "33df420fc23063fd0644de8954c19906e99e96172260095b4aef8e86c09d4e68",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "dc3f6947fddd2959f052ed5b02103a2ec9fa72abed8146117872f3c4401cf002",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/build.log",
+    "bytes": 14252,
+    "sha256": "d495504e3d1aa5baa027353a944ad5f885469a09c5d796fdc04e217c7171809d",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/capture-01.log",
+    "bytes": 2637,
+    "sha256": "c1adbcd3e80165ccab84e58044bb3045522248a3cdda7901fa9d17ffc9c55720",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/capture-02.log",
+    "bytes": 2637,
+    "sha256": "c1adbcd3e80165ccab84e58044bb3045522248a3cdda7901fa9d17ffc9c55720",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/capture-03.log",
+    "bytes": 2637,
+    "sha256": "c1adbcd3e80165ccab84e58044bb3045522248a3cdda7901fa9d17ffc9c55720",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/dependencies.lock.original.raw",
+    "bytes": 1192,
+    "sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/device-01.uart.raw",
+    "bytes": 20317,
+    "sha256": "f7c51b4fd8624db8acc30a496cd8e393ac916ab7a611ecda99920255a532c210",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/device-02.uart.raw",
+    "bytes": 20317,
+    "sha256": "c50634ec32c99b57ece0ea56a364b39c8c98120ae465fdf64b6d043519cafb58",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/device-03.uart.raw",
+    "bytes": 20317,
+    "sha256": "f7c51b4fd8624db8acc30a496cd8e393ac916ab7a611ecda99920255a532c210",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/flash.log",
+    "bytes": 3067,
+    "sha256": "1caa21ad36c4174062a3357fdb24c237c79c48f5800b54532dd007e041cf8cd7",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a16/sdkconfig.original.raw",
+    "bytes": 60982,
+    "sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/acousticlab_stage3.bin",
+    "bytes": 340784,
+    "sha256": "3f4b4f8f18edc328b8bdd51b7751a61eb4081ab67f1d124d31b5f163ffabc515",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/acousticlab_stage3.elf",
+    "bytes": 12082836,
+    "sha256": "88a499470565a8430e8c46221914e507359705833e4bf605c3a4e7baaebc4e04",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/acousticlab_stage3.map",
+    "bytes": 3855171,
+    "sha256": "e27a8bd89af96edd18a43ab29f95d55e33fa73ba6c8d3f524ed565aca5a00af1",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/bootloader.bin",
+    "bytes": 21120,
+    "sha256": "dc3f6947fddd2959f052ed5b02103a2ec9fa72abed8146117872f3c4401cf002",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/build.log",
+    "bytes": 15383,
+    "sha256": "c3ddc1cb087e28cb8ea9fdf7438dfe4c537c080264b33d5d95aae640f80df5c9",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/capture-01.log",
+    "bytes": 2635,
+    "sha256": "c8ea8ed181f9c97c5ec5675cea427ab8aa88715236124bc0f84e78eebb239089",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/capture-02.log",
+    "bytes": 2635,
+    "sha256": "c8ea8ed181f9c97c5ec5675cea427ab8aa88715236124bc0f84e78eebb239089",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/capture-03.log",
+    "bytes": 2635,
+    "sha256": "c63bfc6cc427f8c21546b329512a4951bba6ff2860d72a3e0abbbe8bff8536b9",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/dependencies.lock.original.raw",
+    "bytes": 1192,
+    "sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/device-01.uart.raw",
+    "bytes": 18875,
+    "sha256": "34718a84cdd7950e2328256519ebe02c9c18ea90dc04301981ba10f049e87b43",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/device-02.uart.raw",
+    "bytes": 18875,
+    "sha256": "38423e771ef54ae2fe351b9f80a56d48df7470a22a8b99bb46ffc9d8c0b22b3d",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/device-03.uart.raw",
+    "bytes": 18875,
+    "sha256": "2abd44fbcbf0446af4d3934ed613774452aebe885fd88e09030013d672a07107",
+    "purpose": "Original UART bytes; canonical transcript tracked separately",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/flash.log",
+    "bytes": 2809,
+    "sha256": "5c074901db2b16a0b910ebf518810ad82203dcc805489bafb048311b8771ca08",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/partition-table.bin",
+    "bytes": 3072,
+    "sha256": "655cd209ba03a1c8b6108ac5762de3ca6e2610f23a4fbf2e99792d3894a610cf",
+    "purpose": "Neutral graph export/input or exact measured firmware artifact",
+    "restoration": "Rebuild with prepare.py/build.ps1, frozen source SHAs, package locks and sdkconfig; verify hash; exact original bytes require local archive if rebuild differs",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "runs/tflm-w8a8/sdkconfig.original.raw",
+    "bytes": 60982,
+    "sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "purpose": "Original IDF-generated sdkconfig/dependency lock before whitespace normalization",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  },
+  {
+    "path": "whitespace-check.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "purpose": "Original build, tool, test or export diagnostic log",
+    "restoration": "Exact raw bytes require local archive; compact results retained in Git",
+    "backup_status": "Local file only; independent backup not confirmed"
+  }
+]

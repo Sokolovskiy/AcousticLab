@@ -1,0 +1,180 @@
+{
+  "versions": {
+    "esp-dl": {
+      "head": "e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a",
+      "commit": "2026-12-14T16:02:43+08:00 Merge branch 'fix/esp32s3-compile-warnings' into 'master'"
+    },
+    "esp-ppq": {
+      "head": "8af54796548b9b43c0b55420499ad9a300b1bc8c",
+      "commit": "2026-12-09T11:27:33+08:00 Merge branch 'feat/elemwise-ops' into 'master'"
+    },
+    "initial_head": "f1b3f28b99b806534b82b2146c9478970be3fa44",
+    "initial_worktree_clean": true,
+    "idf_head": "fff9895c82d744c7237be8847347bdd1b07c6643",
+    "idf_tracked_clean": true,
+    "access_date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "path": "source-review/esp-dl/README.md",
+      "sha256": "3e36cfb70c051ab3349999f81c16667758367584230a91cb380cc9c95645ddeb",
+      "upstream_sha256": "552b406dac6deff21880c79661b09ea7e841f7f77e60ae7c3fa399bbc568e787",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/README.md"
+    },
+    {
+      "path": "source-review/esp-dl/LICENSE",
+      "sha256": "3513f1605ebcc227f7364956f6c30a303412597e232648cb3090e76697ca5aa3",
+      "upstream_sha256": "e1f5faf085b2292ed14651ef4cfa8709b6752c28001a3b282905c906feaf01e2",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/LICENSE"
+    },
+    {
+      "path": "source-review/esp-dl/operator_support_state.md",
+      "sha256": "70332feddab3f2f7d797da1e90b1bad23b05f24fe9c45bb7d87b9801fc77efd3",
+      "upstream_sha256": "1b4df304464f84da5c694bfa19ec95219adc1d23530aa05423df5f435ce1e352",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/operator_support_state.md"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/idf_component.yml",
+      "sha256": "3f01d8abc888aee41331af30319ffb37785777499c606726ce2dd9f493ecae52",
+      "upstream_sha256": "9863c3d14345f80519bbeee87357f8ea3b47ae568e92ff1d82c06e06891375ab",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/idf_component.yml"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/Kconfig",
+      "sha256": "5583350a44d54b8fca58b155fe2adc95ef1abb6bae96ac1dbc8d95bb19498b5f",
+      "upstream_sha256": "c09371a8824215cbe4bf4eb62392a4d94166a7d534d6268899c81858acfd188a",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/Kconfig"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/model/include/dl_model_base.hpp",
+      "sha256": "229c834813cc613a7547d8789865d048032bb3114fedd78491df34f85cd78362",
+      "upstream_sha256": "3a8c896f4475647500e3c240ec9a6d219bdf7293212d70670e626b3e22e83748",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/dl/model/include/dl_model_base.hpp"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/model/src/dl_model_base.cpp",
+      "sha256": "57a954133260e0df2b2f9b397d19d81b799a31677ed7ff109fb3256a42f8bede",
+      "upstream_sha256": "59e065a554d8dbb8c650604df27d8ce61939c6d39f1ad0a18296cc2d1c74c049",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/dl/model/src/dl_model_base.cpp"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/module/include/dl_module_conv.hpp",
+      "sha256": "83a1a3facd319221d2448a0c4fc422bdc233f9f0f7470bb5aa50b57d02f821fa",
+      "upstream_sha256": "87ddc51fb485a62993c80824fd8094286d85fa29737fbe309595315769aa4dab",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/dl/module/include/dl_module_conv.hpp"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/module/src/dl_module_conv.cpp",
+      "sha256": "4a7116293d50b44161754660d67472df5cb4fc9eeafb58e2b8135cb0d8b0dda4",
+      "upstream_sha256": "b220cb5cc3aafac3ec463e23eb3b594b761eb38886c5fc9eefea7f8dfb417dc9",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/dl/module/src/dl_module_conv.cpp"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/module/include/dl_module_gemm.hpp",
+      "sha256": "8b174b9c151dbe48dca2ef2bdd6813b054e1c28e8da424350237ac6fb7180ccb",
+      "upstream_sha256": "c9bc58416a48372aeb1da3a003a4af85a9ae9f26b276e266b73e46a7c2e187bf",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/dl/module/include/dl_module_gemm.hpp"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/dl/model/src/dl_memory_manager_greedy.cpp",
+      "sha256": "286e466473ed42992a62e00dcc84b707d8be565dc810fc5e35dc4248707da299",
+      "upstream_sha256": "4f080f8c64c16cdde549d6adb2af7881dd267885c9fc3b6f46c6f03209c7d697",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/dl/model/src/dl_memory_manager_greedy.cpp"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/fbs_loader/src/fbs_loader.cpp",
+      "sha256": "4e4fbba81b1be1093680d6f5b0930f4fd2065859ddd2a020c333a75524c455f5",
+      "upstream_sha256": "041029e919902eca36a41d93c02c2b32380f87a9f3e9d5379ba5ebf75b656b63",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/fbs_loader/src/fbs_loader.cpp"
+    },
+    {
+      "path": "source-review/esp-dl/esp-dl/fbs_loader/include/fbs_model.hpp",
+      "sha256": "2090d10bbfa7359b7826e1a9f491967ccdd7f814638dd63947389c4350db1a22",
+      "upstream_sha256": "bd348f3630ef2a7672ba315602066bcdb71a1856cc878b5e11bcca85142ae860",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/esp-dl/fbs_loader/include/fbs_model.hpp"
+    },
+    {
+      "path": "source-review/esp-dl/docs/en/tutorials/how_to_quantize_model.rst",
+      "sha256": "7f5479252dbce1b701bb3cd9112c850be843cb56c6fb99cd650208152b8a8483",
+      "upstream_sha256": "59c0d3b751c8c0fae161be605dc8cfea26b1696591c42ef8505b643b93df6c4b",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/docs/en/tutorials/how_to_quantize_model.rst"
+    },
+    {
+      "path": "source-review/esp-dl/docs/en/tutorials/how_to_run_model.rst",
+      "sha256": "a84a69c65b335832c948abe565efa0ccf89e195707cfd22ffa26e1e8d4f7740f",
+      "upstream_sha256": "bca74a8c296f8fbd6a524afa0a5f5533a1db6246f776d341a59bf9d28167bc6d",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/docs/en/tutorials/how_to_run_model.rst"
+    },
+    {
+      "path": "source-review/esp-dl/docs/en/tutorials/how_to_load_test_profile_model.rst",
+      "sha256": "c0f607b8b4cbaef0f9aea0571314d8002ba046f69e903e16ed043d495581cc4f",
+      "upstream_sha256": "c5dbd351556cffca5e070f249f8aec8281cb96d5b16289f2a76416df7c61a79f",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-dl/blob/e7eba2388d892a71d99c2c9baf3d8e5dbac0cf1a/docs/en/tutorials/how_to_load_test_profile_model.rst"
+    },
+    {
+      "path": "source-review/esp-ppq/LICENSE",
+      "sha256": "1a0cbc70e448eb814f7a8cf580caa13b1519f0091c7d497a71b1974e8af373b0",
+      "upstream_sha256": "823072da7fdfbdccac223fd4dc3db2d3f4eb0620f169f09d667314e08685104c",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-ppq/blob/8af54796548b9b43c0b55420499ad9a300b1bc8c/LICENSE"
+    },
+    {
+      "path": "source-review/esp-ppq/pyproject.toml",
+      "sha256": "ef05494cf3a350c045571df2aecf11c29e7422a4c98e230d9159454eea9767e3",
+      "upstream_sha256": "40e0c651706ca118d22567ff228d11c5e9f5000ba73189ae74a2420db500fbc2",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-ppq/blob/8af54796548b9b43c0b55420499ad9a300b1bc8c/pyproject.toml"
+    },
+    {
+      "path": "source-review/esp-ppq/esp_ppq/api/espdl_interface.py",
+      "sha256": "a4ccc03e5cfd7b369e6697a8418ebe60af3b4f4509c3e0c30daf69d360d50792",
+      "upstream_sha256": "8f6a494019e59f711b4a1142cfcb763b0ae1ff84192ed24fc2a61a12c977d1ab",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-ppq/blob/8af54796548b9b43c0b55420499ad9a300b1bc8c/esp_ppq/api/espdl_interface.py"
+    },
+    {
+      "path": "source-review/esp-ppq/esp_ppq/quantization/quantizer/EspdlQuantizer.py",
+      "sha256": "11829c3779f6377202f839d376c3a268c3e628bcccab5379a7ca75c0e4cee7b4",
+      "upstream_sha256": "ad246385d74350370fe2fba5bad2437f3cb3241128f7726b54da5b19f3ade38c",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed",
+      "url": "https://github.com/espressif/esp-ppq/blob/8af54796548b9b43c0b55420499ad9a300b1bc8c/esp_ppq/quantization/quantizer/EspdlQuantizer.py"
+    },
+    {
+      "path": "source-review/how_to_quantize_model.html",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html",
+      "sha256": "0e869b06a4c364cb750bc45da41fe39d735e3c266003913b16f256ff3c524d0a",
+      "upstream_sha256": "08c00fde35f26dbce237ef84fcf297a408b8a1129010d2e4a1d600d92327c6b1",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed"
+    },
+    {
+      "path": "source-review/how_to_run_model.html",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_run_model.html",
+      "sha256": "149514efbadb97914c7669edc40f2b0567d50a618bea5a750406893d95f8bd5b",
+      "upstream_sha256": "c7d84857b2d27c5638c311ef72a1ed01fa446d26c70b265b307488df8aa050ad",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed"
+    },
+    {
+      "path": "source-review/how_to_load_test_profile_model.html",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_load_test_profile_model.html",
+      "sha256": "adc30f634a4b368a7b70d9a2e8dbd93bde3a8c0fb63b93885d5ea294d96eb6e9",
+      "upstream_sha256": "1364fc0a32060ecab95a4bd43d505987d628ea1c7aace68053e45ec4ebd354ec",
+      "snapshot_normalization": "LF, trailing whitespace and extra blank EOF lines removed"
+    }
+  ]
+}

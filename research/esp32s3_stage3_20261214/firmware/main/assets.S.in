@@ -1,0 +1,13 @@
+.section .rodata.bench,"a"
+.balign 16
+.global stage3_model_start
+stage3_model_start:
+.incbin "@BENCH_DATA@/model.data"
+.global stage3_model_end
+stage3_model_end:
+.balign 16
+.global stage3_inputs_start
+stage3_inputs_start:
+.incbin "@BENCH_DATA@/inputs.bin"
+.global stage3_inputs_end
+stage3_inputs_end:

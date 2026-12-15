@@ -1,0 +1,57 @@
+[
+  {
+    "path": "firmware/dependencies.lock.original.raw",
+    "original_sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "canonical": "firmware/dependencies.lock"
+  },
+  {
+    "path": "runs/espdl-w16a16/dependencies.lock.original.raw",
+    "original_sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "canonical": "runs/espdl-w16a16/dependencies.lock"
+  },
+  {
+    "path": "runs/espdl-w16a16/sdkconfig.original.raw",
+    "original_sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "canonical": "runs/espdl-w16a16/sdkconfig"
+  },
+  {
+    "path": "runs/espdl-w8a16/dependencies.lock.original.raw",
+    "original_sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "canonical": "runs/espdl-w8a16/dependencies.lock"
+  },
+  {
+    "path": "runs/espdl-w8a16/sdkconfig.original.raw",
+    "original_sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "canonical": "runs/espdl-w8a16/sdkconfig"
+  },
+  {
+    "path": "runs/espdl-w8a8/dependencies.lock.original.raw",
+    "original_sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "canonical": "runs/espdl-w8a8/dependencies.lock"
+  },
+  {
+    "path": "runs/espdl-w8a8/sdkconfig.original.raw",
+    "original_sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "canonical": "runs/espdl-w8a8/sdkconfig"
+  },
+  {
+    "path": "runs/tflm-w8a16/dependencies.lock.original.raw",
+    "original_sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "canonical": "runs/tflm-w8a16/dependencies.lock"
+  },
+  {
+    "path": "runs/tflm-w8a16/sdkconfig.original.raw",
+    "original_sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "canonical": "runs/tflm-w8a16/sdkconfig"
+  },
+  {
+    "path": "runs/tflm-w8a8/dependencies.lock.original.raw",
+    "original_sha256": "b8cc47536b45f1a932b4b2520635a7664a9c5cd2a1e1ce5c6ed649d10dfc8c39",
+    "canonical": "runs/tflm-w8a8/dependencies.lock"
+  },
+  {
+    "path": "runs/tflm-w8a8/sdkconfig.original.raw",
+    "original_sha256": "53409b39885d8c0b0e0a78bc23c2d34d2c5b0a8c8b2f69b4e999684868e7e053",
+    "canonical": "runs/tflm-w8a8/sdkconfig"
+  }
+]

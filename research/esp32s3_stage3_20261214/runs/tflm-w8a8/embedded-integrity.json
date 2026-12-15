@@ -1,0 +1,16 @@
+{
+  "model": {
+    "sha256": "e593fd7092c9bc2c71d753b2f964a65d720ffee1539227a95423d4e7136bb60f",
+    "bytes": 3384,
+    "aligned16": true
+  },
+  "inputs": {
+    "sha256": "28e751a268d6be0e9463033ff3f645e8b033f3ee0b07600f14cb50d9bb448066",
+    "bytes": 49152,
+    "aligned16": true
+  },
+  "tensor_dtypes": [
+    "<class 'numpy.int32'>",
+    "<class 'numpy.int8'>"
+  ]
+}

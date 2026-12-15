@@ -1,0 +1,66 @@
+model properties:
+metadata_props:
+
+
+graph main_graph (
+  %input[INT16, 1x96x64x1], exponents: [-14]
+) initializers (
+  %conv.weight[INT8, 3x3x1x8]
+  %conv.bias[INT64, 8]
+  %depthwise.bias[INT64, 8]
+  %fc.weight[INT8, 1x1x8x4]
+  %fc.bias[INT64, 4]
+  %depthwise.weight[INT16, 3x3x8x1]
+  %PPQ_Variable_0[INT64, 2]
+) {
+  %/Relu_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 1, kernel_shape = [3, 3], pads = [0, 0, 0, 0], quant_type = 'W8A16', strides = [2, 2]](%input, %conv.weight, %conv.bias)
+  %/Relu_1_output_0 = Conv[activation = 'Relu', dilations = [1, 1], group = 8, kernel_shape = [3, 3], pads = [0, 0, 0, 0], quant_type = 'S16', strides = [2, 2]](%/Relu_output_0, %depthwise.weight, %depthwise.bias)
+  %/ReduceMean_output_0 = ReduceMean[keepdims = 0, quant_type = 'S16'](%/Relu_1_output_0, %PPQ_Variable_0)
+  %output = Gemm[activation = 'Linear', alpha = 1, beta = 1, quant_type = 'W8A16', transB = 0](%/ReduceMean_output_0, %fc.weight, %fc.bias)
+  return %output
+}
+
+
+initializers value:
+%conv.weight, shape: [3, 3, 1, 8], exponents: [-9], docString: b'layout ==> (N/8)HWC8',
+value: array([  21,  -41,  116,  -56,   63,   33,   31,   73,   27,  -31,  -45,
+       -126,   68,  106,  -91,  -38,  108,    5,  -81, -102,  -14, -110,
+         -8, -109,   24,   95,   12,    9,    0,  -27,   82,  -75,   44,
+        122,   83,  -85,  -96, -108,  -97,  -94,  -46, -124,  125, -103,
+         51,    6,   15,   81,  -59,  -28,  -87,  -88,  -15, -115,  115,
+         15, -111,  105,  -64,   95,   56,   88,  -49,  -23,   67,  122,
+        -34,  -97,  -84,  -19,   60, -114,    0,    0,    0,    0,    0,
+          0,    0,    0], dtype=int8)
+%conv.bias, shape: [8], exponents: [-23], docString: b'layout ==> UNK',
+value: array([ 1801476,  -952765,   959710,   393630, -2007427,  1259399,
+          21939,  -554514], dtype=int64)
+%depthwise.bias, shape: [8], exponents: [-31], docString: b'layout ==> UNK',
+value: array([ 460040768, -183884608,  413436672,  -55788352, -162359104,
+        528632832, -525885440,  267241344], dtype=int64)
+%fc.weight, shape: [1, 1, 8, 4], exponents: [-8], docString: b'layout ==> (N/8)HWC8_UNALIGNED',
+value: array([ 27, -37,   6, -16,  38,  40, -35, -14,   0,   3,  39,  18, -26,
+        48,  40,  -4,  34,  23,  24,  64, -39,  32,  30,  13,  31,   7,
+        25,  -2, -33,  27,  28,  20], dtype=int8)
+%fc.bias, shape: [4], exponents: [-24], docString: b'layout ==> UNK',
+value: array([1481316, 1976874, 3792408, -875716], dtype=int64)
+%depthwise.weight, shape: [3, 3, 8, 1], exponents: [-17], docString: b'layout ==> (N/8)HWC8',
+value: array([ -5112,  13615,    852, -21013,  -8177, -13796, -16000,  19966,
+       -16030,  18689, -24318,  20195, -26890,   7125,   7301,   4284,
+       -31966, -14852, -15302,  28689,  23486,   3329,  14751, -12026,
+       -18154,  14051, -31047, -23167,   2906,  28588,  22673,  -4522,
+        28458,  14373,  13236,   5101, -24506, -11079, -17209,  10733,
+         -707,  21009,  27329,   2447,   7407, -10917,  23349,  24837,
+        21603,  16775, -12021,  26274,  22834,  16153,   3296,  16957,
+        12057,   8312, -13404,  -5102, -18508, -21811,  -2037,  23187,
+       -31141,  18173,  19209,  26530, -23652,   1837, -27312,  -5741],
+      dtype=int16)
+%PPQ_Variable_0, shape: [2], exponents: [0], docString: b'layout ==> UNK',
+value: array([1, 2], dtype=int64)
+
+
+values info:
+%output[INT16, 1x4], exponents: [-16]
+%/Relu_output_0[INT16, 1x47x31x8], exponents: [-14]
+%input[INT16, 1x96x64x1], exponents: [-14]
+%/Relu_1_output_0[INT16, 1x23x15x8], exponents: [-15]
+%/ReduceMean_output_0[INT16, 1x8], exponents: [-16]

@@ -1,0 +1,32 @@
+{
+  "initial_head": "f1b3f28b99b806534b82b2146c9478970be3fa44",
+  "scope": "research/esp32s3_stage3_20261214 only",
+  "measurements_date": "2026-12-14",
+  "finalized_date": "2026-12-15",
+  "physical_series": 15,
+  "timed_invocations": 2400,
+  "max_device_desktop_error_lsb": 0,
+  "repeatable_all_variants": true,
+  "elf_and_graph_integrity": "PASS",
+  "full_flash_restore_and_readback": "PASS",
+  "source_and_excluded_artifact_hashes": "PASS",
+  "python_compile": "PASS",
+  "collector_tests": {
+    "stage3": 9,
+    "stage2": 8,
+    "stage1": 7,
+    "earlier_benchmark": 6,
+    "exit_code": 0
+  },
+  "repository_pytest": {
+    "passed": 146,
+    "warnings": 66,
+    "seconds": 157.09,
+    "exit_code": 0
+  },
+  "git_diff_check": 0,
+  "git_cached_diff_check": 0,
+  "prior_research_and_production_unchanged": true,
+  "independent_artifact_backup_confirmed": false,
+  "push_performed": false
+}

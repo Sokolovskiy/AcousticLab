@@ -1,0 +1,9 @@
+/deps/
+/prepared/
+*.espdl
+/pre-stage3-flash.bin
+/post-restore-flash.bin
+*.uart.raw
+*.original.raw
+/runs/*/build/
+/runs/*/sdkconfig.old

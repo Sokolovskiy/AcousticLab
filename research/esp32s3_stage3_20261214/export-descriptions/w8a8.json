@@ -1,0 +1,316 @@
+{
+  "configs": {
+    "/conv/Conv": {
+      "input": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 3016183374,
+        "dominator": 3016183374
+      },
+      "conv.weight": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 3230100441,
+        "dominator": 3230100441
+      },
+      "conv.bias": {
+        "bit_width": 20,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "PASSIVE",
+        "quant_min": -524288,
+        "quant_max": 524287,
+        "hash": 4206952248,
+        "dominator": 4206952248
+      },
+      "/Relu_output_0": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 137957485,
+        "dominator": 137957485
+      }
+    },
+    "/depthwise/Conv": {
+      "/Relu_output_0": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "OVERLAPPED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 1092575612,
+        "dominator": 137957485
+      },
+      "depthwise.weight": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 3072420431,
+        "dominator": 3072420431
+      },
+      "depthwise.bias": {
+        "bit_width": 20,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "PASSIVE",
+        "quant_min": -524288,
+        "quant_max": 524287,
+        "hash": 4193016790,
+        "dominator": 4193016790
+      },
+      "/Relu_1_output_0": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 2214687683,
+        "dominator": 2214687683
+      }
+    },
+    "/ReduceMean": {
+      "/Relu_1_output_0": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "OVERLAPPED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 841682810,
+        "dominator": 2214687683
+      },
+      "/ReduceMean_output_0": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 137353301,
+        "dominator": 137353301
+      }
+    },
+    "/fc/Gemm": {
+      "/ReduceMean_output_0": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "OVERLAPPED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 638364100,
+        "dominator": 137353301
+      },
+      "fc.weight": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 3898913143,
+        "dominator": 3898913143
+      },
+      "fc.bias": {
+        "bit_width": 20,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "PASSIVE",
+        "quant_min": -524288,
+        "quant_max": 524287,
+        "hash": 444671582,
+        "dominator": 444671582
+      },
+      "output": {
+        "bit_width": 8,
+        "policy": {
+          "PER_TENSOR": true,
+          "PER_CHANNEL": false,
+          "LINEAR": true,
+          "FLOATING": false,
+          "SYMMETRICAL": true,
+          "ASYMMETRICAL": false,
+          "POWER_OF_2": true,
+          "DYNAMIC": false
+        },
+        "state": "ACTIVATED",
+        "quant_min": -128,
+        "quant_max": 127,
+        "hash": 1911432105,
+        "dominator": 1911432105
+      }
+    }
+  },
+  "dispatchings": {
+    "/conv/Conv": "ESPDL_S3_INT8",
+    "/depthwise/Conv": "ESPDL_S3_INT8",
+    "/ReduceMean": "ESPDL_S3_INT8",
+    "/fc/Gemm": "ESPDL_S3_INT8"
+  },
+  "values": {
+    "3016183374": {
+      "scale": 0.0078125,
+      "zero_point": 0.0
+    },
+    "3230100441": {
+      "scale": 0.001953125,
+      "zero_point": 0.0
+    },
+    "4206952248": {
+      "scale": 1.52587890625e-05,
+      "zero_point": 0.0
+    },
+    "137957485": {
+      "scale": 0.0078125,
+      "zero_point": 0.0
+    },
+    "3072420431": {
+      "scale": 0.001953125,
+      "zero_point": 0.0
+    },
+    "4193016790": {
+      "scale": 1.52587890625e-05,
+      "zero_point": 0.0
+    },
+    "2214687683": {
+      "scale": 0.00390625,
+      "zero_point": 0.0
+    },
+    "137353301": {
+      "scale": 0.001953125,
+      "zero_point": 0.0
+    },
+    "3898913143": {
+      "scale": 0.00390625,
+      "zero_point": 0.0
+    },
+    "444671582": {
+      "scale": 7.62939453125e-06,
+      "zero_point": 0.0
+    },
+    "1911432105": {
+      "scale": 0.001953125,
+      "zero_point": 0.0
+    }
+  }
+}
