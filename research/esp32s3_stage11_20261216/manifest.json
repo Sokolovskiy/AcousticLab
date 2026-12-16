@@ -1,0 +1,34 @@
+{
+  "initial_head": "4af141d168d33164852e39ea6e03f919c814c4bd",
+  "scope": "All Stage 11 files except this manifest; no previous research modified",
+  "files": {
+    ".gitattributes": {
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    "audit.py": {
+      "bytes": 5960,
+      "sha256": "c2e3a63b6d222c8e8d4212684a38608c5fcac1404270928dd1ee664ca12aa291"
+    },
+    "integrity.json": {
+      "bytes": 575784,
+      "sha256": "c9d3efb5d0432d277d566c7fbace96b9318c2fac4c5e75f580478d8e683f1533"
+    },
+    "README.uk.md": {
+      "bytes": 2642,
+      "sha256": "7f6d09b62d91762ddcb39d690776951ce7e1ee78d0f97a0d7f213976cae15603"
+    },
+    "REPORT.uk.md": {
+      "bytes": 43745,
+      "sha256": "263a913cc855f17feca1439fc0a8738d3ca0b262dea13b5c2547998a7b1904ba"
+    },
+    "validation/incomplete-audit.json": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "validation/NOTES.uk.md": {
+      "bytes": 1780,
+      "sha256": "97be599b310bbd2371a420e01fac1bd2f18e08be3877bbc2ed6cc94017921fe1"
+    }
+  }
+}
