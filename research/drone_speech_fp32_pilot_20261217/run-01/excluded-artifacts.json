@@ -1,0 +1,90 @@
+[
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C0.001-base.tflite",
+    "bytes": 14938916,
+    "sha256": "5d75fbcd42261fd21a5f44fc2ed56e9587b7af104d3a8cbca8d56aaacd943325",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C0.001-hard.tflite",
+    "bytes": 14938916,
+    "sha256": "39c009086e17d024193730d9fbb23f8c20f371539e6a391ed7da1c6e244f7ce2",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C0.01-base.tflite",
+    "bytes": 14938916,
+    "sha256": "ddc04fe581fa17d3fae9bf83da4111b1b675a95dbdc3bd30db8fe490f38b0df0",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C0.01-hard.tflite",
+    "bytes": 14938916,
+    "sha256": "a2bc7d80db777abfcf9e21e6cbac9a57cc862a0e9cb87b5f7fefa99451c7114c",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C0.1-base.tflite",
+    "bytes": 14938916,
+    "sha256": "9ec068666b248ac91e930907dda7d33fee23e11938e934f30b31f84d3a910fb1",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C0.1-hard.tflite",
+    "bytes": 14938916,
+    "sha256": "e5e7eba5136a0d0a748984f64db5c79e503e620d8b9fd52416aec9b531f0e328",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C1-base.tflite",
+    "bytes": 14938916,
+    "sha256": "624968cdd2fe4d66428741d592c3d70caa7e79fbcaf3e601b2ce763e33777ec2",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/C1-hard.tflite",
+    "bytes": 14938916,
+    "sha256": "a47281a8c0fcf1107826a45951081f6742a24d89e1dcc0ee8af2c0cb3ca89715",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/threshold-sweep.json",
+    "bytes": 852536,
+    "sha256": "5518bd76ec1bf37a3ee5305304816249c5d1afe97fe2722d22a38a59380c65be",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/window-scores.csv",
+    "bytes": 2482368,
+    "sha256": "1a73c68827995606482202418eada237920b8135ace5d6322294e5d7ee571c26",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  },
+  {
+    "path": "output/drone-speech-fp32-pilot-20261217-v2/yamnet_extended_class_map.csv",
+    "bytes": 14120,
+    "sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "purpose": "Isolated FP32 pilot output",
+    "recovery": "Repeat commands in REPORT.uk.md and compare SHA-256",
+    "backup": "Independent backup not confirmed"
+  }
+]

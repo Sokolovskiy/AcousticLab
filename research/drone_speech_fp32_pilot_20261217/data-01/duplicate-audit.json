@@ -1,0 +1,131 @@
+{
+  "target_pairs": 3195,
+  "incoming_pairs": 105,
+  "target_findings": [],
+  "within_batch_findings": [
+    {
+      "first": "librispeech:121-121726-0004",
+      "second": "librispeech:121-123852-0003",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:121"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:121-121726-0004",
+      "second": "librispeech:121-123859-0000",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:121"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:121-121726-0004",
+      "second": "librispeech:121-127105-0022",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:121"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:121-123852-0003",
+      "second": "librispeech:121-123859-0000",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:121"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:121-123852-0003",
+      "second": "librispeech:121-127105-0022",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:121"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:121-123859-0000",
+      "second": "librispeech:121-127105-0022",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:121"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:1221-135766-0014",
+      "second": "librispeech:1221-135767-0022",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:1221"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:237-126133-0020",
+      "second": "librispeech:237-134493-0002",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:237"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:237-126133-0020",
+      "second": "librispeech:237-134500-0014",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:237"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:237-134493-0002",
+      "second": "librispeech:237-134500-0014",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:237"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:2961-960-0012",
+      "second": "librispeech:2961-961-0017",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:2961"
+      ],
+      "waveform_checks": []
+    }
+  ],
+  "blocked_groups": [],
+  "method": "Exact file and PCM hashes, source identities, bidirectional 1 kHz NCC templates 0.995 or whole shorter clip 0.98, confirmation at 8 kHz 0.98",
+  "limitations": "Time stretching, edits and unmatched portions can evade waveform checks"
+}

@@ -1,0 +1,24 @@
+{
+  "records": {
+    "train": 105,
+    "validation": 123
+  },
+  "groups": {
+    "train": 30,
+    "validation": 9
+  },
+  "added": {
+    "train": 10,
+    "validation": 5
+  },
+  "added_negative_seconds": {
+    "train": 1346.9316875,
+    "validation": 34.504999999999995
+  },
+  "previous_records_preserved": true,
+  "sources": {
+    "research/drone_fpv_development_import_20261217/run-01/development-manifest.json": "4017a032c4d39180acdbf3e1af38d3eb5fa2b3dccd732864063496faa6849f63",
+    "research/drone_speech_intake_20261217/intake/development-delta.json": "ad0bf649b67b215aac346d357f6ed354a707622f61e30a4c9a01937e3c9f20cc",
+    "research/drone_speech_fp32_pilot_20261217/protocol.json": "48ec70c1fb420c4a2f457010669f320e514b782b9607b88c320afbcf725a754e"
+  }
+}

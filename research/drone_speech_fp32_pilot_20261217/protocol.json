@@ -1,0 +1,22 @@
+{
+  "new_group_splits": {
+    "ami:meeting:IN1016": "train",
+    "librispeech:speaker:121": "train",
+    "librispeech:speaker:1221": "train",
+    "librispeech:speaker:237": "validation",
+    "librispeech:speaker:2961": "validation",
+    "librispeech:speaker:3729": "train",
+    "librispeech:speaker:4507": "train",
+    "librispeech:speaker:4970": "train"
+  },
+  "seed": 20261217,
+  "C": [0.001, 0.01, 0.1, 1.0],
+  "fit": "Window binary log loss on mean patch sigmoid plus L2 on the 1024 weights only; equal group and within-group recording mass; no automatic class reweighting",
+  "hard_negative_round": "One additional fit per C, double the weight of the highest scoring 10% of verified negative windows per train recording; renormalize within recording",
+  "thresholds": "0.01 through 0.99 plus the exact active FP32 threshold",
+  "rules": ["single", "2_consecutive"],
+  "window_seconds": 0.975,
+  "hop_seconds": 0.5,
+  "output_tolerance": 0.00001,
+  "standalone_research_only": true
+}
