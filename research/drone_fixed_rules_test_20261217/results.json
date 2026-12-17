@@ -1,0 +1,87 @@
+{
+  "frozen_protocol_sha256": "1408d0d6bd1005cca5228c00aea2fc62316f23b352c71abdada434a09e64d454",
+  "independence_audit_sha256": "b86f24fccbd26e80cb6aab9367b1439bdbafd4dfbeefa3827daa0c4a45e4317c",
+  "evaluated_records": 5,
+  "source_groups": 3,
+  "rules": {
+    "current": {
+      "threshold": 0.781000018119812,
+      "rule": "single"
+    },
+    "proposed": {
+      "threshold": 0.699999988079071,
+      "rule": "2_consecutive"
+    }
+  },
+  "metrics": {
+    "current": {
+      "windows": 835,
+      "positive_windows": 236,
+      "negative_windows": 599,
+      "tp": 166,
+      "fp": 0,
+      "fn": 70,
+      "tn": 599,
+      "window_precision": 1.0,
+      "window_recall": 0.7033898305084746,
+      "positive_negative_window_fraction": 0.0,
+      "positive_positive_window_fraction": 0.7033898305084746,
+      "false_events": 0,
+      "negative_seconds": 299.97501133786847,
+      "fa_per_hour": 0.0,
+      "positive_events": 4,
+      "detected_events": 4,
+      "missed_events": 0,
+      "event_recall": 1.0,
+      "median_latency_seconds": 1.4750113378684808,
+      "event_latency": {
+        "poland15190811:X4_D7_Mavic2Pro-0::0": 1.9750113378684808,
+        "poland15190811:X4_D7_Mavic2Pro-1::0": 0.9750113378684807,
+        "poland15190811:X4_D10_Mavic2Zoom-0::0": 0.9750113378684807,
+        "poland15190811:X4_D10_Mavic2Zoom-1::0": 3.9750113378684806
+      }
+    },
+    "proposed": {
+      "windows": 835,
+      "positive_windows": 236,
+      "negative_windows": 599,
+      "tp": 198,
+      "fp": 0,
+      "fn": 38,
+      "tn": 599,
+      "window_precision": 1.0,
+      "window_recall": 0.8389830508474576,
+      "positive_negative_window_fraction": 0.0,
+      "positive_positive_window_fraction": 0.8389830508474576,
+      "false_events": 0,
+      "negative_seconds": 299.97501133786847,
+      "fa_per_hour": 0.0,
+      "positive_events": 4,
+      "detected_events": 4,
+      "missed_events": 0,
+      "event_recall": 1.0,
+      "median_latency_seconds": 1.4750113378684808,
+      "event_latency": {
+        "poland15190811:X4_D7_Mavic2Pro-0::0": 1.4750113378684808,
+        "poland15190811:X4_D7_Mavic2Pro-1::0": 1.4750113378684808,
+        "poland15190811:X4_D10_Mavic2Zoom-0::0": 1.4750113378684808,
+        "poland15190811:X4_D10_Mavic2Zoom-1::0": 3.4750113378684806
+      }
+    }
+  },
+  "paired": {
+    "joint_events": 4,
+    "median_additional_delay_seconds": 5.551115123125783e-17,
+    "additional_delays": {
+      "poland15190811:X4_D10_Mavic2Zoom-0::0": 0.5000000000000001,
+      "poland15190811:X4_D10_Mavic2Zoom-1::0": -0.5,
+      "poland15190811:X4_D7_Mavic2Pro-0::0": -0.5,
+      "poland15190811:X4_D7_Mavic2Pro-1::0": 0.5000000000000001
+    },
+    "new_misses": [],
+    "newly_detected": []
+  },
+  "latency_reference": "End of first accepted window relative to recording start; physical onset unavailable",
+  "final_holdout_used": false,
+  "threshold_adjustment_after_test": false
+}

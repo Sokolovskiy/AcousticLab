@@ -1,0 +1,8 @@
+{
+  "test_records": 5,
+  "development_records": 301,
+  "pairs": 1505,
+  "matches": [],
+  "method": "Source identities, file and PCM hashes, and 1 kHz/8 kHz approximate waveform checks",
+  "limitation": "Heavy edits, time stretching and unmatched portions can evade waveform matching"
+}
