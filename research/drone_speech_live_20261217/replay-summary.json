@@ -1,0 +1,867 @@
+{
+  "model_id": "extended_fp32",
+  "threshold": 0.781000018119812,
+  "windows": 3549,
+  "validation_windows": 2720,
+  "validation_records": 118,
+  "baseline": {
+    "windows": 2720,
+    "positive_windows": 605,
+    "negative_windows": 2115,
+    "tp": 173,
+    "fp": 47,
+    "fn": 432,
+    "tn": 2068,
+    "window_precision": 0.7863636363636364,
+    "window_recall": 0.2859504132231405,
+    "positive_negative_window_fraction": 0.022222222222222223,
+    "positive_positive_window_fraction": 0.2859504132231405,
+    "false_events": 33,
+    "negative_seconds": 1109.750000000001,
+    "fa_per_hour": 107.05113764361334,
+    "positive_events": 10,
+    "detected_events": 7,
+    "missed_events": 3,
+    "event_recall": 0.7,
+    "median_latency_seconds": 1.4750113378684808,
+    "event_latency": {
+      "flip-rec-20260701-0008::0": 0.975,
+      "flip-rec-20260702-0004::0": 26.475,
+      "flip-rec-20260702-0031::0": 14.475,
+      "X4_D3_MavicAir2S-0::0": 1.4750113378684808,
+      "X4_D3_MavicAir2S-1::0": 1.4750113378684808,
+      "X4_D3_MavicAir2S-2::0": 0.9750113378684807,
+      "freesound:677833::2": 0.9749999999999996
+    },
+    "active_negative_seconds": 22.5,
+    "active_negative_fraction": 0.020274836674926768,
+    "speech": {
+      "windows": 28,
+      "positive_windows": 0,
+      "negative_windows": 28,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 28,
+      "window_precision": null,
+      "window_recall": null,
+      "positive_negative_window_fraction": 0.0,
+      "positive_positive_window_fraction": null,
+      "false_events": 0,
+      "negative_seconds": 14.475,
+      "fa_per_hour": 0.0,
+      "positive_events": 0,
+      "detected_events": 0,
+      "missed_events": 0,
+      "event_recall": null,
+      "median_latency_seconds": null,
+      "event_latency": {},
+      "active_negative_seconds": 0.0,
+      "active_negative_fraction": 0.0
+    }
+  },
+  "variants": {
+    "single": {
+      "passing": 0,
+      "best_recall": {
+        "rule": "single",
+        "threshold": 0.05000000074505806,
+        "passes": false,
+        "paired_median_delay": -0.5000000000000001,
+        "new_misses": [],
+        "windows": 2720,
+        "positive_windows": 605,
+        "negative_windows": 2115,
+        "tp": 586,
+        "fp": 1566,
+        "fn": 19,
+        "tn": 549,
+        "window_precision": 0.27230483271375466,
+        "window_recall": 0.968595041322314,
+        "positive_negative_window_fraction": 0.7404255319148936,
+        "positive_positive_window_fraction": 0.968595041322314,
+        "false_events": 123,
+        "negative_seconds": 1109.750000000001,
+        "fa_per_hour": 399.00878576255883,
+        "positive_events": 10,
+        "detected_events": 10,
+        "missed_events": 0,
+        "event_recall": 1.0,
+        "median_latency_seconds": 0.975,
+        "event_latency": {
+          "flip-rec-20260425-0020::0": 0.975,
+          "flip-rec-20260425-0023::0": 0.975,
+          "flip-rec-20260701-0008::0": 0.975,
+          "flip-rec-20260701-0019::0": 0.975,
+          "flip-rec-20260702-0004::0": 1.475,
+          "flip-rec-20260702-0031::0": 0.975,
+          "X4_D3_MavicAir2S-0::0": 0.9750113378684807,
+          "X4_D3_MavicAir2S-1::0": 0.9750113378684807,
+          "X4_D3_MavicAir2S-2::0": 0.9750113378684807,
+          "freesound:677833::2": 0.9749999999999996
+        },
+        "active_negative_seconds": 744.0,
+        "active_negative_fraction": 0.6704212660509118,
+        "speech": {
+          "windows": 28,
+          "positive_windows": 0,
+          "negative_windows": 28,
+          "tp": 0,
+          "fp": 22,
+          "fn": 0,
+          "tn": 6,
+          "window_precision": 0.0,
+          "window_recall": null,
+          "positive_negative_window_fraction": 0.7857142857142857,
+          "positive_positive_window_fraction": null,
+          "false_events": 1,
+          "negative_seconds": 14.475,
+          "fa_per_hour": 248.70466321243524,
+          "positive_events": 0,
+          "detected_events": 0,
+          "missed_events": 0,
+          "event_recall": null,
+          "median_latency_seconds": null,
+          "event_latency": {},
+          "active_negative_seconds": 10.5,
+          "active_negative_fraction": 0.7253886010362695
+        }
+      },
+      "at_baseline_threshold": {
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "paired_median_delay": 0.0,
+        "new_misses": [],
+        "windows": 2720,
+        "positive_windows": 605,
+        "negative_windows": 2115,
+        "tp": 173,
+        "fp": 47,
+        "fn": 432,
+        "tn": 2068,
+        "window_precision": 0.7863636363636364,
+        "window_recall": 0.2859504132231405,
+        "positive_negative_window_fraction": 0.022222222222222223,
+        "positive_positive_window_fraction": 0.2859504132231405,
+        "false_events": 33,
+        "negative_seconds": 1109.750000000001,
+        "fa_per_hour": 107.05113764361334,
+        "positive_events": 10,
+        "detected_events": 7,
+        "missed_events": 3,
+        "event_recall": 0.7,
+        "median_latency_seconds": 1.4750113378684808,
+        "event_latency": {
+          "flip-rec-20260701-0008::0": 0.975,
+          "flip-rec-20260702-0004::0": 26.475,
+          "flip-rec-20260702-0031::0": 14.475,
+          "X4_D3_MavicAir2S-0::0": 1.4750113378684808,
+          "X4_D3_MavicAir2S-1::0": 1.4750113378684808,
+          "X4_D3_MavicAir2S-2::0": 0.9750113378684807,
+          "freesound:677833::2": 0.9749999999999996
+        },
+        "active_negative_seconds": 22.5,
+        "active_negative_fraction": 0.020274836674926768,
+        "speech": {
+          "windows": 28,
+          "positive_windows": 0,
+          "negative_windows": 28,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 28,
+          "window_precision": null,
+          "window_recall": null,
+          "positive_negative_window_fraction": 0.0,
+          "positive_positive_window_fraction": null,
+          "false_events": 0,
+          "negative_seconds": 14.475,
+          "fa_per_hour": 0.0,
+          "positive_events": 0,
+          "detected_events": 0,
+          "missed_events": 0,
+          "event_recall": null,
+          "median_latency_seconds": null,
+          "event_latency": {},
+          "active_negative_seconds": 0.0,
+          "active_negative_fraction": 0.0
+        }
+      }
+    },
+    "2_consecutive": {
+      "passing": 0,
+      "best_recall": {
+        "rule": "2_consecutive",
+        "threshold": 0.05999999865889549,
+        "passes": false,
+        "paired_median_delay": 0.0,
+        "new_misses": [],
+        "windows": 2720,
+        "positive_windows": 605,
+        "negative_windows": 2115,
+        "tp": 572,
+        "fp": 1437,
+        "fn": 33,
+        "tn": 678,
+        "window_precision": 0.2847187655550025,
+        "window_recall": 0.9454545454545454,
+        "positive_negative_window_fraction": 0.6794326241134752,
+        "positive_positive_window_fraction": 0.9454545454545454,
+        "false_events": 114,
+        "negative_seconds": 1109.750000000001,
+        "fa_per_hour": 369.8130209506643,
+        "positive_events": 10,
+        "detected_events": 10,
+        "missed_events": 0,
+        "event_recall": 1.0,
+        "median_latency_seconds": 1.475,
+        "event_latency": {
+          "flip-rec-20260425-0020::0": 1.475,
+          "flip-rec-20260425-0023::0": 1.475,
+          "flip-rec-20260701-0008::0": 1.475,
+          "flip-rec-20260701-0019::0": 1.475,
+          "flip-rec-20260702-0004::0": 1.975,
+          "flip-rec-20260702-0031::0": 1.475,
+          "X4_D3_MavicAir2S-0::0": 1.4750113378684808,
+          "X4_D3_MavicAir2S-1::0": 1.4750113378684808,
+          "X4_D3_MavicAir2S-2::0": 1.4750113378684808,
+          "freesound:677833::2": 1.4749999999999996
+        },
+        "active_negative_seconds": 680.0,
+        "active_negative_fraction": 0.6127506195088979,
+        "speech": {
+          "windows": 28,
+          "positive_windows": 0,
+          "negative_windows": 28,
+          "tp": 0,
+          "fp": 20,
+          "fn": 0,
+          "tn": 8,
+          "window_precision": 0.0,
+          "window_recall": null,
+          "positive_negative_window_fraction": 0.7142857142857143,
+          "positive_positive_window_fraction": null,
+          "false_events": 1,
+          "negative_seconds": 14.475,
+          "fa_per_hour": 248.70466321243524,
+          "positive_events": 0,
+          "detected_events": 0,
+          "missed_events": 0,
+          "event_recall": null,
+          "median_latency_seconds": null,
+          "event_latency": {},
+          "active_negative_seconds": 10.0,
+          "active_negative_fraction": 0.690846286701209
+        }
+      },
+      "at_baseline_threshold": {
+        "rule": "2_consecutive",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "paired_median_delay": 1.9999999999999998,
+        "new_misses": [
+          "flip-rec-20260702-0004::0",
+          "flip-rec-20260702-0031::0"
+        ],
+        "windows": 2720,
+        "positive_windows": 605,
+        "negative_windows": 2115,
+        "tp": 137,
+        "fp": 14,
+        "fn": 468,
+        "tn": 2101,
+        "window_precision": 0.9072847682119205,
+        "window_recall": 0.22644628099173553,
+        "positive_negative_window_fraction": 0.006619385342789598,
+        "positive_positive_window_fraction": 0.22644628099173553,
+        "false_events": 9,
+        "negative_seconds": 1109.750000000001,
+        "fa_per_hour": 29.19576481189455,
+        "positive_events": 10,
+        "detected_events": 5,
+        "missed_events": 5,
+        "event_recall": 0.5,
+        "median_latency_seconds": 3.4750113378684806,
+        "event_latency": {
+          "flip-rec-20260701-0008::0": 4.975,
+          "X4_D3_MavicAir2S-0::0": 3.4750113378684806,
+          "X4_D3_MavicAir2S-1::0": 3.4750113378684806,
+          "X4_D3_MavicAir2S-2::0": 1.4750113378684808,
+          "freesound:677833::2": 1.4749999999999996
+        },
+        "active_negative_seconds": 6.0,
+        "active_negative_fraction": 0.005406623113313805,
+        "speech": {
+          "windows": 28,
+          "positive_windows": 0,
+          "negative_windows": 28,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 28,
+          "window_precision": null,
+          "window_recall": null,
+          "positive_negative_window_fraction": 0.0,
+          "positive_positive_window_fraction": null,
+          "false_events": 0,
+          "negative_seconds": 14.475,
+          "fa_per_hour": 0.0,
+          "positive_events": 0,
+          "detected_events": 0,
+          "missed_events": 0,
+          "event_recall": null,
+          "median_latency_seconds": null,
+          "event_latency": {},
+          "active_negative_seconds": 0.0,
+          "active_negative_fraction": 0.0
+        }
+      }
+    }
+  },
+  "speech_previews": [
+    {
+      "id": "librispeech:121-121726-0004",
+      "group": "librispeech:speaker:121",
+      "windows": 7,
+      "peak": 0.3456829786300659,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:121-123852-0003",
+      "group": "librispeech:speaker:121",
+      "windows": 46,
+      "peak": 0.682815432548523,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:121-123859-0000",
+      "group": "librispeech:speaker:121",
+      "windows": 33,
+      "peak": 0.4487168788909912,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:121-127105-0022",
+      "group": "librispeech:speaker:121",
+      "windows": 9,
+      "peak": 0.7201018333435059,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:1221-135766-0014",
+      "group": "librispeech:speaker:1221",
+      "windows": 8,
+      "peak": 0.4956897497177124,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:1221-135767-0022",
+      "group": "librispeech:speaker:1221",
+      "windows": 27,
+      "peak": 0.593779981136322,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:237-126133-0020",
+      "group": "librispeech:speaker:237",
+      "windows": 3,
+      "peak": 0.5351248383522034,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:237-134493-0002",
+      "group": "librispeech:speaker:237",
+      "windows": 21,
+      "peak": 0.5582956075668335,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:237-134500-0014",
+      "group": "librispeech:speaker:237",
+      "windows": 7,
+      "peak": 0.5623927712440491,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:2961-960-0012",
+      "group": "librispeech:speaker:2961",
+      "windows": 12,
+      "peak": 0.5756759643554688,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:2961-961-0017",
+      "group": "librispeech:speaker:2961",
+      "windows": 18,
+      "peak": 0.2853965163230896,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:3729-6852-0036",
+      "group": "librispeech:speaker:3729",
+      "windows": 9,
+      "peak": 0.6806480288505554,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:4507-16021-0025",
+      "group": "librispeech:speaker:4507",
+      "windows": 17,
+      "peak": 0.34192734956741333,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:4970-29093-0007",
+      "group": "librispeech:speaker:4970",
+      "windows": 13,
+      "peak": 0.6022464632987976,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:4970-29095-0016",
+      "group": "librispeech:speaker:4970",
+      "windows": 12,
+      "peak": 0.4269036650657654,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:4992-23283-0013",
+      "group": "librispeech:speaker:4992",
+      "windows": 12,
+      "peak": 0.5676750540733337,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:4992-41797-0001",
+      "group": "librispeech:speaker:4992",
+      "windows": 55,
+      "peak": 0.5434063076972961,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:4992-41806-0005",
+      "group": "librispeech:speaker:4992",
+      "windows": 6,
+      "peak": 0.17724022269248962,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:5142-33396-0054",
+      "group": "librispeech:speaker:5142",
+      "windows": 10,
+      "peak": 0.6963152289390564,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:5142-36586-0003",
+      "group": "librispeech:speaker:5142",
+      "windows": 9,
+      "peak": 0.5578125715255737,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:5142-36600-0000",
+      "group": "librispeech:speaker:5142",
+      "windows": 4,
+      "peak": 0.49612361192703247,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:6930-75918-0000",
+      "group": "librispeech:speaker:6930",
+      "windows": 6,
+      "peak": 0.7076751589775085,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:6930-76324-0006",
+      "group": "librispeech:speaker:6930",
+      "windows": 7,
+      "peak": 0.5425513386726379,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:6930-81414-0007",
+      "group": "librispeech:speaker:6930",
+      "windows": 7,
+      "peak": 0.4569626450538635,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:7176-88083-0021",
+      "group": "librispeech:speaker:7176",
+      "windows": 24,
+      "peak": 0.639470100402832,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:7176-92135-0018",
+      "group": "librispeech:speaker:7176",
+      "windows": 16,
+      "peak": 0.7058957815170288,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:7729-102255-0045",
+      "group": "librispeech:speaker:7729",
+      "windows": 12,
+      "peak": 0.28411564230918884,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:8230-279154-0036",
+      "group": "librispeech:speaker:8230",
+      "windows": 5,
+      "peak": 0.5998563170433044,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:8463-287645-0008",
+      "group": "librispeech:speaker:8463",
+      "windows": 5,
+      "peak": 0.2504799962043762,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:8463-294825-0019",
+      "group": "librispeech:speaker:8463",
+      "windows": 5,
+      "peak": 0.5238756537437439,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:8463-294828-0017",
+      "group": "librispeech:speaker:8463",
+      "windows": 17,
+      "peak": 0.6821023225784302,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:908-157963-0018",
+      "group": "librispeech:speaker:908",
+      "windows": 7,
+      "peak": 0.46300849318504333,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "librispeech:908-31957-0021",
+      "group": "librispeech:speaker:908",
+      "windows": 20,
+      "peak": 0.4007081091403961,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "ami:meeting:EN2004a",
+      "group": "ami:meeting:EN2004a",
+      "windows": 119,
+      "peak": 0.7049826383590698,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "ami:meeting:EN2009b",
+      "group": "ami:meeting:EN2009d",
+      "windows": 119,
+      "peak": 0.7183755040168762,
+      "threshold_crossings": 0,
+      "state": "Unknown"
+    },
+    {
+      "id": "ami:meeting:IN1009",
+      "group": "ami:meeting:IN1016",
+      "windows": 119,
+      "peak": 0.8624862432479858,
+      "threshold_crossings": 1,
+      "state": "Unknown"
+    }
+  ],
+  "widget_checks": [
+    {
+      "id": "flip-rec-20261013-0011",
+      "score": 0.6116478443145752,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:121-121726-0004",
+      "score": 0.3456829786300659,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:121-123852-0003",
+      "score": 0.682815432548523,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:121-123859-0000",
+      "score": 0.4487168788909912,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:121-127105-0022",
+      "score": 0.7201018333435059,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:1221-135766-0014",
+      "score": 0.4956897497177124,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:1221-135767-0022",
+      "score": 0.593779981136322,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:237-126133-0020",
+      "score": 0.5351248383522034,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:237-134493-0002",
+      "score": 0.5582956075668335,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:237-134500-0014",
+      "score": 0.5623927712440491,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:2961-960-0012",
+      "score": 0.5756759643554688,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:2961-961-0017",
+      "score": 0.2853965163230896,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:3729-6852-0036",
+      "score": 0.6806480288505554,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:4507-16021-0025",
+      "score": 0.34192734956741333,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:4970-29093-0007",
+      "score": 0.6022464632987976,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:4970-29095-0016",
+      "score": 0.4269036650657654,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:4992-23283-0013",
+      "score": 0.5676750540733337,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:4992-41797-0001",
+      "score": 0.5434063076972961,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:4992-41806-0005",
+      "score": 0.17724022269248962,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:5142-33396-0054",
+      "score": 0.6963152289390564,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:5142-36586-0003",
+      "score": 0.5578125715255737,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:5142-36600-0000",
+      "score": 0.49612361192703247,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:6930-75918-0000",
+      "score": 0.7076751589775085,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:6930-76324-0006",
+      "score": 0.5425513386726379,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:6930-81414-0007",
+      "score": 0.4569626450538635,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:7176-88083-0021",
+      "score": 0.639470100402832,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:7176-92135-0018",
+      "score": 0.7058957815170288,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:7729-102255-0045",
+      "score": 0.28411564230918884,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:8230-279154-0036",
+      "score": 0.5998563170433044,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:8463-287645-0008",
+      "score": 0.2504799962043762,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:8463-294825-0019",
+      "score": 0.5238756537437439,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:8463-294828-0017",
+      "score": 0.6821023225784302,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:908-157963-0018",
+      "score": 0.46300849318504333,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "librispeech:908-31957-0021",
+      "score": 0.4007081091403961,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "ami:meeting:EN2004a",
+      "score": 0.7049826383590698,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "ami:meeting:EN2009b",
+      "score": 0.7183755040168762,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "id": "ami:meeting:IN1009",
+      "score": 0.8624862432479858,
+      "status": "Above threshold",
+      "shown_in_accepted_view": true
+    }
+  ],
+  "synthetic_ui_probes": [
+    {
+      "score": 0.5,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    },
+    {
+      "score": 0.781000018119812,
+      "status": "Above threshold",
+      "shown_in_accepted_view": true
+    }
+  ],
+  "input_sha256": {
+    "research/drone_fpv_development_import_20261217/run-01/development-manifest.json": "4017a032c4d39180acdbf3e1af38d3eb5fa2b3dccd732864063496faa6849f63",
+    "research/drone_fp32_readiness_20261216/runs/audit-02/negative-review-queue.csv": "c71e3eefed9ca078271162b6c61c0d9365b21e724caee1c45221271fa6ec7b50",
+    "research/drone_fp32_readiness_20261216/protocol.json": "0c5b2e35c10dc9bdb1766ee336a38647d82e75b73bf13fa79efc746bd55c8dd1",
+    "research/drone_speech_live_20261217/replay.py": "8139a5fff69f4a07099bb7a483a3f4b46c8e6fe436eab054aa6af575a10cba8a",
+    "research/yamnet_extended/models/model_metadata.json": "76ca2543159900e4c4b363b49c9d89984c201f976e509f3c07af671656cf4f21",
+    "research/yamnet_extended/models/yamnet_extended_fp32.tflite": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287"
+  },
+  "output_sha256": {
+    "windows.csv": "4468cd739a790ba66603b70f62699154789abfb331efd15fa691d9bcdc99c968",
+    "threshold-sweep.json": "c7abc4fcdffd79cd4c3aef58469532723046d6c60ab08af64a5a8de885b16603"
+  },
+  "dependencies": {
+    "numpy": "1.26.4",
+    "soundfile": "0.13.1",
+    "PySide6": "6.8.3",
+    "tensorflow": "2.15.1"
+  }
+}

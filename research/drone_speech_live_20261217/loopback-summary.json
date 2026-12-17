@@ -1,0 +1,29 @@
+{
+  "endpoint": "Speakers (Realtek(R) Audio) [Loopback]",
+  "model_id": "extended_fp32",
+  "model_sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+  "captures": [
+    {
+      "id": "librispeech:121-121726-0004",
+      "source_sha256": "44b0420506873ae701c23442188985b373540acd9d505718deffedb81cc2b22c",
+      "envelope_ncc": 0.8469839702928694,
+      "waveform_ncc": 0.3932976535927972,
+      "windows": 6,
+      "threshold_crossings": 0,
+      "score": 0.3331214189529419,
+      "status": "Below threshold",
+      "shown_in_accepted_view": false
+    }
+  ],
+  "rejected": [
+    {
+      "id": "librispeech:1221-135766-0014",
+      "reason": "Expected speech could not be verified: captured 5.25s, peak 0.135953, NCC 0.6729510651329116"
+    },
+    {
+      "id": "librispeech:237-134493-0002",
+      "reason": "Expected speech could not be verified: captured 6.50s, peak 0.259231, NCC 0.7525258103324328"
+    }
+  ],
+  "score_log_sha256": "8b61387ce93b4a66ce08086940ced5318b3da02df1e0b0d6e7c787b84c573d9b"
+}
