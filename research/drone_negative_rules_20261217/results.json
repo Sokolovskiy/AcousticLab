@@ -1,0 +1,526 @@
+{
+  "rules": {
+    "current": {
+      "threshold": 0.781000018119812,
+      "rule": "single"
+    },
+    "proposed": {
+      "threshold": 0.699999988079071,
+      "rule": "2_consecutive"
+    }
+  },
+  "summaries": {
+    "speech": {
+      "recordings": 172,
+      "groups": 20,
+      "exposure_seconds": 1272.1999999999998,
+      "current_events": 4,
+      "proposed_events": 1,
+      "current_windows": 4,
+      "proposed_windows": 1,
+      "current_per_hour": 11.318975003930202,
+      "proposed_per_hour": 2.8297437509825505,
+      "difference_per_hour": -8.48923125294765,
+      "paired_source_bootstrap_difference_ci95": [
+        -17.320262292731925,
+        0.0
+      ]
+    },
+    "wind": {
+      "recordings": 35,
+      "groups": 35,
+      "exposure_seconds": 309.62539682539676,
+      "current_events": 11,
+      "proposed_events": 16,
+      "current_windows": 18,
+      "proposed_windows": 39,
+      "current_per_hour": 127.8964852561211,
+      "proposed_per_hour": 186.0312512816307,
+      "difference_per_hour": 58.134766025509585,
+      "paired_source_bootstrap_difference_ci95": [
+        -51.22921788879161,
+        200.90248757255858
+      ]
+    },
+    "transport": {
+      "recordings": 71,
+      "groups": 71,
+      "exposure_seconds": 619.7258049886624,
+      "current_events": 36,
+      "proposed_events": 38,
+      "current_windows": 92,
+      "proposed_windows": 124,
+      "current_per_hour": 209.12474348614703,
+      "proposed_per_hour": 220.74278479093297,
+      "difference_per_hour": 11.618041304785946,
+      "paired_source_bootstrap_difference_ci95": [
+        -59.539437500936764,
+        82.32762204364089
+      ]
+    },
+    "domestic": {
+      "recordings": 151,
+      "groups": 151,
+      "exposure_seconds": 751.2267120181423,
+      "current_events": 65,
+      "proposed_events": 54,
+      "current_windows": 200,
+      "proposed_windows": 235,
+      "current_per_hour": 311.49052111228553,
+      "proposed_per_hour": 258.7767406163603,
+      "difference_per_hour": -52.71378049592525,
+      "paired_source_bootstrap_difference_ci95": [
+        -119.80404658164828,
+        9.584323726531863
+      ]
+    },
+    "overall": {
+      "recordings": 429,
+      "groups": 277,
+      "exposure_seconds": 2952.7779138322135,
+      "current_events": 116,
+      "proposed_events": 109,
+      "current_windows": 314,
+      "proposed_windows": 399,
+      "current_per_hour": 141.4261458824124,
+      "proposed_per_hour": 132.8918094929565,
+      "difference_per_hour": -8.534336389455921,
+      "paired_source_bootstrap_difference_ci95": [
+        -34.723644837545216,
+        19.043824359218938
+      ]
+    }
+  },
+  "source_labeled_alarm_records": {
+    "esc50:14262": {
+      "family": "domestic",
+      "current": 3,
+      "proposed": 1
+    },
+    "esc50:26177": {
+      "family": "transport",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:30214": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 0
+    },
+    "esc50:51170": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:54752": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:56269": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:72195": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 2
+    },
+    "esc50:79236": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:117116": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 1
+    },
+    "esc50:122820": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:138465": {
+      "family": "transport",
+      "current": 3,
+      "proposed": 1
+    },
+    "esc50:54086": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 0
+    },
+    "esc50:67422": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:70367": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:72677": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:74977": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:78562": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:96063": {
+      "family": "domestic",
+      "current": 3,
+      "proposed": 1
+    },
+    "esc50:112356": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 0
+    },
+    "esc50:132340": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:139958": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:159346": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:159348": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:182023": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 0
+    },
+    "esc50:93010": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:123680": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 2
+    },
+    "esc50:126046": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:141365": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 1
+    },
+    "esc50:145006": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 1
+    },
+    "esc50:152958": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:172366": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 1
+    },
+    "esc50:172732": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:172733": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:172734": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 2
+    },
+    "esc50:172736": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:175846": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 0
+    },
+    "esc50:175855": {
+      "family": "transport",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:181999": {
+      "family": "domestic",
+      "current": 3,
+      "proposed": 2
+    },
+    "esc50:189332": {
+      "family": "domestic",
+      "current": 3,
+      "proposed": 0
+    },
+    "esc50:198841": {
+      "family": "domestic",
+      "current": 3,
+      "proposed": 2
+    },
+    "esc50:204684": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:209536": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:209698": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:156698": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:177034": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:179865": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:179866": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:182010": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 1
+    },
+    "esc50:182404": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:185908": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:210612": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:211408": {
+      "family": "domestic",
+      "current": 2,
+      "proposed": 1
+    },
+    "esc50:212054": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:212059": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:219242": {
+      "family": "domestic",
+      "current": 5,
+      "proposed": 2
+    },
+    "esc50:223176": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:231551": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:233645": {
+      "family": "domestic",
+      "current": 0,
+      "proposed": 1
+    },
+    "esc50:234247": {
+      "family": "domestic",
+      "current": 1,
+      "proposed": 1
+    },
+    "esc50:251963": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 1
+    },
+    "librispeech:6241-61943-0008": {
+      "family": "speech",
+      "current": 1,
+      "proposed": 1
+    },
+    "librispeech:5694-64025-0010": {
+      "family": "speech",
+      "current": 1,
+      "proposed": 0
+    },
+    "librispeech:6319-275224-0004": {
+      "family": "speech",
+      "current": 1,
+      "proposed": 0
+    },
+    "librispeech:1673-143396-0004": {
+      "family": "speech",
+      "current": 1,
+      "proposed": 0
+    },
+    "fsd50k:64003": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 1
+    },
+    "fsd50k:205405": {
+      "family": "transport",
+      "current": 0,
+      "proposed": 2
+    },
+    "fsd50k:425861": {
+      "family": "transport",
+      "current": 2,
+      "proposed": 1
+    },
+    "fsd50k:93110": {
+      "family": "transport",
+      "current": 3,
+      "proposed": 4
+    },
+    "fsd50k:44223": {
+      "family": "transport",
+      "current": 2,
+      "proposed": 1
+    },
+    "fsd50k:47519": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 2
+    },
+    "fsd50k:77910": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 5
+    },
+    "fsd50k:43945": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 1
+    },
+    "fsd50k:100850": {
+      "family": "transport",
+      "current": 1,
+      "proposed": 1
+    },
+    "fsd50k:6984": {
+      "family": "transport",
+      "current": 3,
+      "proposed": 2
+    },
+    "fsd50k:319751": {
+      "family": "transport",
+      "current": 4,
+      "proposed": 4
+    },
+    "fsd50k:64162": {
+      "family": "transport",
+      "current": 2,
+      "proposed": 2
+    },
+    "fsd50k:220220": {
+      "family": "transport",
+      "current": 4,
+      "proposed": 5
+    },
+    "fsd50k:129427": {
+      "family": "wind",
+      "current": 5,
+      "proposed": 3
+    },
+    "fsd50k:71736": {
+      "family": "transport",
+      "current": 3,
+      "proposed": 1
+    },
+    "fsd50k:351503": {
+      "family": "wind",
+      "current": 0,
+      "proposed": 1
+    },
+    "fsd50k:381152": {
+      "family": "wind",
+      "current": 0,
+      "proposed": 1
+    },
+    "fsd50k:411846": {
+      "family": "wind",
+      "current": 2,
+      "proposed": 3
+    },
+    "fsd50k:386033": {
+      "family": "wind",
+      "current": 1,
+      "proposed": 0
+    },
+    "fsd50k:393003": {
+      "family": "wind",
+      "current": 2,
+      "proposed": 2
+    },
+    "fsd50k:104517": {
+      "family": "wind",
+      "current": 1,
+      "proposed": 6
+    }
+  },
+  "windows": 5498,
+  "source_manifest_sha256": "2616b6d60ba4e213560798504d5b40c2293d5ce0e7a2e8919e059e6181d41357",
+  "protocol_sha256": "0ddd35c4ec04420cf337ef51d152bb4120811b50d6fdad27d8dece455ff4fcb0",
+  "final_holdout_audio_opened": false,
+  "group_bootstrap": "Paired, resampled within the four contexts; 2,000 draws; ignores label and source-distribution uncertainty"
+}

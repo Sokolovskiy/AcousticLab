@@ -1,0 +1,43 @@
+{
+  "rules": {
+    "current": {
+      "threshold": 0.781000018119812,
+      "rule": "single"
+    },
+    "proposed": {
+      "threshold": 0.699999988079071,
+      "rule": "2_consecutive"
+    }
+  },
+  "negative_labels": "Read speech protocol and ESC-50/FSD50K environmental labels",
+  "initial_head": "213355b3b9f43cb6bc005acfa87740d9700e5b77",
+  "files": {
+    "output/drone-negative-rules-20261217/run-01/source-manifest.json": "2616b6d60ba4e213560798504d5b40c2293d5ce0e7a2e8919e059e6181d41357",
+    "research/drone_negative_rules_20261217/evaluate.py": "d35a76e4be05d186ffb8bd516167a01f8b142a95ea64421dbb8d9dcdac983cae",
+    "research/drone_negative_rules_20261217/prepare.py": "fb89069a533546ac146b64a247e050c18c6b5a1f6a124e8d27705eac211c0a1e",
+    "research/drone_fixed_rules_test_20261217/frozen-protocol.json": "1408d0d6bd1005cca5228c00aea2fc62316f23b352c71abdada434a09e64d454",
+    "research/yamnet_extended/models/yamnet_extended_fp32.tflite": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "research/yamnet_extended/models/model_metadata.json": "76ca2543159900e4c4b363b49c9d89984c201f976e509f3c07af671656cf4f21",
+    "models/registry.json": "5fdc6b406215e800c88aa2b2813cb1438df172dedda22e4f1c23fc9035ce3da4",
+    "src/audio.py": "686e800f8d98d340b32bea743dd491ccf2ea5d2fa9bec716624d48069da976e3",
+    "src/dsp.py": "ed3746aee764223f677106a28c525341de7bb27cd69aa16563dd9273c10bbd2c",
+    "src/config.py": "2417f10b692fdfdac8af3ba102efddc1f7190a3b493e20f19589de6d0f21ddcd",
+    "src/live_thresholds.py": "042e6ed4e775f588e83c5fbdcfedc48f55b0e3f8264928c533cf50c167febee8",
+    "src/models/base.py": "bba6cc9808519f435cbb4fa119f7102aa07d55475c8f3a33aeb536d9575b9b5a",
+    "src/models/yamnet.py": "1e14d6fd2b69d9b6fc20a28083ecf95c44a60154ed4b91f1dacd520793ca6341",
+    "src/models/yamnet_extended.py": "107458e82188730ac32a77342b81b46a183b8ef467d3fb1f09ac631e62c111f1",
+    "research/drone_false_alarms_20261214/analysis.py": "e67cc05e443bce49a30b13c1b17d6c0420e51b4e16ff6dacb06ed894c817770a",
+    "research/drone_false_alarms_20261214/temporal.py": "c2120f3724ae6b56c5c5702c0ffd50ebafce72e7707d3b9047855fefee740241",
+    "research/drone_fixed_rules_test_20261217/run.py": "0e2124097a3919b99dd59e081de60fa8645d03df7146759f4ca4614527938c40",
+    "models/validation/esc50/esc50.csv": "ca660da60191a97de289983a05821c9382d852a38a2ba8428980816b68cf6246",
+    "models/validation/esc50/LICENSE": "f6aec3a3283a2efdcbb1feff334adad7ab17c097bdec0cbb4eebdb9e16886074",
+    "models/validation/esc50/source-tree.json": "93e592916efb1c0a3cefa339bdceccb0f6157ede8dfc126f01e90570de1a698b"
+  },
+  "versions": {
+    "tensorflow-intel": "2.15.1",
+    "numpy": "1.26.4",
+    "soundfile": "0.13.1",
+    "scipy": "1.13.1"
+  }
+}
