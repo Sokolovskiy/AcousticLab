@@ -1,0 +1,44 @@
+{
+  "target_records": 209,
+  "incoming_records": 4,
+  "target_pairs": 836,
+  "incoming_pairs": 6,
+  "target_findings": [],
+  "within_batch_findings": [
+    {
+      "first": "freesound:854464",
+      "second": "freesound:854465",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "dvids:1004667:2026-04-17"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "freesound:854464",
+      "second": "freesound:854466",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "dvids:1004667:2026-04-17"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "freesound:854465",
+      "second": "freesound:854466",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "dvids:1004667:2026-04-17"
+      ],
+      "waveform_checks": []
+    }
+  ],
+  "method": "File/PCM SHA-256, origin identities, 1 kHz whole-clip NCC >= 0.98 and 2–5 s template NCC >= 0.995, confirmed at 8 kHz >= 0.98",
+  "limitations": "Truncated templates, time stretching and heavy edits can evade matching"
+}

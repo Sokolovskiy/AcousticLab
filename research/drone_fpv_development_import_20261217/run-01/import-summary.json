@@ -1,0 +1,30 @@
+{
+  "records": {
+    "train": 95,
+    "validation": 118
+  },
+  "groups": {
+    "train": 24,
+    "validation": 7
+  },
+  "imported": {
+    "freesound:677833": {
+      "group": "freesound:Sadiquecat:2022-01-30",
+      "split": "validation"
+    },
+    "freesound:854464": {
+      "group": "dvids:1004667:2026-04-17",
+      "split": "train"
+    },
+    "freesound:854465": {
+      "group": "dvids:1004667:2026-04-17",
+      "split": "train"
+    },
+    "freesound:854466": {
+      "group": "dvids:1004667:2026-04-17",
+      "split": "train"
+    }
+  },
+  "speech": "Unknown",
+  "previous_records_preserved": true
+}

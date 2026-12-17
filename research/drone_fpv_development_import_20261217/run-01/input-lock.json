@@ -1,0 +1,16 @@
+{
+  "files": {
+    "research/drone_false_alarms_20261214/manifest.json": "bf0dd5bf4564e9808ebf9169ae5358b5d64f9bba82e66cc701898ad33fdff3f9",
+    "research/drone_fpv_intake_20261217/intake/development-delta.json": "a9f5a74549a821feacea814b0543ff84c11c7062935d8ab1833477d41076fd0a",
+    "research/drone_source_expansion_20261214/fpv-acquisition.json": "b9e2dfb1bebdde9ddcddfb753f83ae8e677d0dc81f373de19f8bd4781f232da5",
+    "research/drone_fpv_development_import_20261217/group-splits.json": "2408db9dc94df88fee26a1aee478c0fd2e834545f6fed0e6dfa4e466b190314f",
+    "research/drone_fpv_development_import_20261217/import_fpv.py": "a6988906da87f4d083c73f10c7a264d32b4032bcf21d777806d3685c9f970d90"
+  },
+  "head": "bc98ffbf1fda9dac170175e1b777be892a5a1192",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "soundfile": "0.13.1"
+  }
+}
