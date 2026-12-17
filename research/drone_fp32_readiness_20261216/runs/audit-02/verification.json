@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "verified_review_queue_records": 105,
+  "weights_sha256": "d6bd376e3e845da5ca736f4d5b210185fc4196fa20f0b2f7bd84d64b4f188e35",
+  "weight_sum_max_errors": {
+    "group_sums": 4.405364961712621e-12,
+    "recording_sums": 3.240074875066057e-12
+  },
+  "baseline_fp32_sha256": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+  "class_map_sha256": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+  "classes": 522
+}
