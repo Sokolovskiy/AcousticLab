@@ -1,0 +1,213 @@
+{
+  "records": [
+    {
+      "id": "freesound:677833",
+      "path": "research/drone_source_expansion_20261214/data/fpv/677833-hq.wav",
+      "sha256": "1e6f8319625ea1eefeffca705499422b10fcf716dc8100e1595be88e330199f7",
+      "pcm_sha256": "3a6b28828aafeff5f4e379461c7ee09d72e344952f6b7a4438ebfc6a9450cb70",
+      "duration": 45.23645833333333,
+      "sample_rate": 48000,
+      "channels": 2,
+      "group_id": "freesound:Sadiquecat:2022-01-30",
+      "session_id": "freesound:Sadiquecat:2022-01-30",
+      "source_recording_id": "freesound:Sadiquecat:2022-01-30",
+      "source": "Licensed FPV development queue",
+      "source_url": "https://freesound.org/people/Sadiquecat/sounds/677833/",
+      "license": "CC0-1.0",
+      "license_status": "documented_research_use",
+      "family": "drone",
+      "target_type": "electric_fpv_multicopter",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 3.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human event annotation"
+        },
+        {
+          "start": 3.0,
+          "end": 3.5,
+          "label": null,
+          "verified": false,
+          "evidence": "Unspecified gap"
+        },
+        {
+          "start": 3.5,
+          "end": 41.0,
+          "label": 1,
+          "verified": true,
+          "evidence": "Explicit human event annotation"
+        },
+        {
+          "start": 41.0,
+          "end": 45.23645833333333,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human event annotation"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Completed human annotation of Drone intervals",
+      "previous_use": "Human FPV development review",
+      "reviewed_at": "2026-12-17T08:54:27.312342+00:00",
+      "review_scope": [
+        521
+      ],
+      "speech_state": "Unknown",
+      "drone_speech_intervals": [],
+      "speech_comment_status": "empty"
+    },
+    {
+      "id": "freesound:854464",
+      "path": "research/drone_source_expansion_20261214/data/fpv/854464-hq.wav",
+      "sha256": "398955b53bcde7b46997e37d02c7517b46ecdf3a226be3429a48ea35defefa6f",
+      "pcm_sha256": "78b34318a6c9c2950ae0648ee67f146629b7249fffc819115403f01a109ad9a2",
+      "duration": 13.747708333333334,
+      "sample_rate": 48000,
+      "channels": 1,
+      "group_id": "dvids:1004667:2026-04-17",
+      "session_id": "dvids:1004667:2026-04-17",
+      "source_recording_id": "dvids:1004667:2026-04-17",
+      "source": "Licensed FPV development queue",
+      "source_url": "https://freesound.org/people/qubodup/sounds/854464/",
+      "license": "CC0-1.0",
+      "license_status": "documented_research_use",
+      "family": "drone",
+      "target_type": "electric_fpv_multicopter",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 0.5,
+          "label": null,
+          "verified": false,
+          "evidence": "Unspecified gap"
+        },
+        {
+          "start": 0.5,
+          "end": 13.2,
+          "label": 1,
+          "verified": true,
+          "evidence": "Explicit human event annotation"
+        },
+        {
+          "start": 13.2,
+          "end": 13.747708333333334,
+          "label": null,
+          "verified": false,
+          "evidence": "Unspecified tail"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Completed human annotation of Drone intervals",
+      "previous_use": "Human FPV development review",
+      "reviewed_at": "2026-12-17T08:55:37.951815+00:00",
+      "review_scope": [
+        521
+      ],
+      "speech_state": "Unknown",
+      "drone_speech_intervals": [],
+      "speech_comment_status": "empty"
+    },
+    {
+      "id": "freesound:854465",
+      "path": "research/drone_source_expansion_20261214/data/fpv/854465-hq.wav",
+      "sha256": "cff29b5ea5487f7a07b2fe06247b919201c15573a513dc51eb7a9383895fe7ac",
+      "pcm_sha256": "286b99ce6dd3fd1bee204a7c35994e01d7d45d44a04adea0f2e7fb87f8c3cc98",
+      "duration": 7.741145833333333,
+      "sample_rate": 48000,
+      "channels": 1,
+      "group_id": "dvids:1004667:2026-04-17",
+      "session_id": "dvids:1004667:2026-04-17",
+      "source_recording_id": "dvids:1004667:2026-04-17",
+      "source": "Licensed FPV development queue",
+      "source_url": "https://freesound.org/people/qubodup/sounds/854465/",
+      "license": "CC0-1.0",
+      "license_status": "documented_research_use",
+      "family": "drone",
+      "target_type": "electric_fpv_multicopter",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 7.741145833333333,
+          "label": 1,
+          "verified": true,
+          "evidence": "Explicit human event annotation"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Completed human annotation of Drone intervals",
+      "previous_use": "Human FPV development review",
+      "reviewed_at": "2026-12-17T08:56:01.421724+00:00",
+      "review_scope": [
+        521
+      ],
+      "speech_state": "Unknown",
+      "drone_speech_intervals": [],
+      "speech_comment_status": "empty"
+    },
+    {
+      "id": "freesound:854466",
+      "path": "research/drone_source_expansion_20261214/data/fpv/854466-hq.wav",
+      "sha256": "2f939dc86c835538b43d931e2565f647bd501e36405d94bef305642faa5fce9c",
+      "pcm_sha256": "dcd648f86b5785b3343c5c85f239d869caa998a81364191deb620bd8195329f8",
+      "duration": 13.480541666666667,
+      "sample_rate": 48000,
+      "channels": 1,
+      "group_id": "dvids:1004667:2026-04-17",
+      "session_id": "dvids:1004667:2026-04-17",
+      "source_recording_id": "dvids:1004667:2026-04-17",
+      "source": "Licensed FPV development queue",
+      "source_url": "https://freesound.org/people/qubodup/sounds/854466/",
+      "license": "CC0-1.0",
+      "license_status": "documented_research_use",
+      "family": "drone",
+      "target_type": "electric_fpv_multicopter",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 13.480541666666667,
+          "label": 1,
+          "verified": true,
+          "evidence": "Explicit human event annotation"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Completed human annotation of Drone intervals",
+      "previous_use": "Human FPV development review",
+      "reviewed_at": "2026-12-17T08:56:34.749158+00:00",
+      "review_scope": [
+        521
+      ],
+      "speech_state": "Unknown",
+      "drone_speech_intervals": [],
+      "speech_comment_status": "empty"
+    }
+  ],
+  "training_admitted": false,
+  "independent_test_eligible": false,
+  "required_before_admission": [
+    "cross-corpus deduplication",
+    "group split freeze"
+  ]
+}

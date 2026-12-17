@@ -1,0 +1,24 @@
+{
+  "files": {
+    "research/drone_source_expansion_20261214/review/development-manifest.json": "d1a4df4349fa5aa9c30b6be50b9eb7ca9978b0a272d2748439ca8684e6f72ede",
+    "research/drone_source_expansion_20261214/review/queue-lock.json": "89ae644a50444ef62dea12cb8891c902bf141d131e896e676760039e0c81de7c",
+    "research/drone_source_expansion_20261214/review/class-mapping.json": "e35d3dcb8f723b80de363fdc1d11af73f1fce91afd5f745b5a90a286d218a4c7",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "research/drone_source_expansion_20261214/ATTRIBUTION.uk.md": "98456f4f85d9616c564b967b776744ba4c74f3f0739fea720d272cad2a087682",
+    "research/drone_fpv_intake_20261217/prepare.py": "fbf8f4404264c08d255ac0c695ac468af096d520866c19e91044bb4efd2d4b10"
+  },
+  "private_review": {
+    "path": "research/drone_source_expansion_20261214/review/local-review/default/development-reviews.json",
+    "sha256": "59726af999a40826b7ab65245c1b2d36d95baab088f08ffbaa76a723f0981616",
+    "bytes": 45484,
+    "backup_status": "not confirmed"
+  },
+  "git_head": "558741e989f8da964e4a4a76a78eb5b228e1fbb2",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "dependencies": {
+    "soundfile": "0.13.1",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.6.1",
+    "PySide6": "6.8.3"
+  }
+}

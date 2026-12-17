@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "id": "freesound:677833",
+      "duration": 45.23645833333333,
+      "drone_seconds": 37.5,
+      "no_drone_seconds": 7.236458333333331,
+      "unknown_seconds": 0.5,
+      "comments_present": false
+    },
+    {
+      "id": "freesound:854464",
+      "duration": 13.747708333333334,
+      "drone_seconds": 12.7,
+      "no_drone_seconds": 0,
+      "unknown_seconds": 1.0477083333333344,
+      "comments_present": false
+    },
+    {
+      "id": "freesound:854465",
+      "duration": 7.741145833333333,
+      "drone_seconds": 7.741145833333333,
+      "no_drone_seconds": 0,
+      "unknown_seconds": 0,
+      "comments_present": false
+    },
+    {
+      "id": "freesound:854466",
+      "duration": 13.480541666666667,
+      "drone_seconds": 13.480541666666667,
+      "no_drone_seconds": 0,
+      "unknown_seconds": 0,
+      "comments_present": false
+    }
+  ],
+  "groups": 2,
+  "totals": {
+    "duration": 80.20585416666667,
+    "drone_seconds": 71.4216875,
+    "no_drone_seconds": 7.236458333333331,
+    "unknown_seconds": 1.5477083333333344
+  }
+}
