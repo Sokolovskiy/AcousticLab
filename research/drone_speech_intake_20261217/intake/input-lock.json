@@ -1,0 +1,24 @@
+{
+  "files": {
+    "output/drone-speech-review-20261217/development-manifest.json": "0bf9200487654ed2c77d93523c9db44063cb2357620ed3d3c5b4bfab6e107f44",
+    "output/drone-speech-review-20261217/queue-lock.json": "74eee66c3cde44216e2074a28b88bf723a14ba5359f10e9c141144f5a2c136bc",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "research/non_music_expansion_20261213/SOURCES.uk.md": "6a806be6e7378ac61cf7579cbb0012279cf70f3ce7f3c2be5164832bcd597c80",
+    "research/drone_speech_intake_20261217/prepare.py": "ce3371d68d7d6c5067d6fa3212abec1fcc00082ad921e8a35771873e7fc3a0b9",
+    "research/drone_review_intake_20261213/intake.py": "0fc8c634e4d9fd618305960b2de029cd7cf23525029cb6d3140618e3d43bdd92"
+  },
+  "private_snapshot": {
+    "path": "output/drone-speech-intake-20261217-private/source-review.json",
+    "sha256": "58bef223e37104b27eab57ba558880b91b47e6d9d6a3ad8ef865a7c57c2884fe",
+    "bytes": 169172,
+    "backup_status": "not confirmed"
+  },
+  "git_head": "e72cf5719dc06f689e08ed81d1ab74fb6277dda3",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "dependencies": {
+    "soundfile": "0.13.1",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.6.1",
+    "PySide6": "6.8.3"
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "records": [
+    {
+      "id": "librispeech:121-121726-0004",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-121-121726-0004.flac",
+      "sha256": "44b0420506873ae701c23442188985b373540acd9d505718deffedb81cc2b22c",
+      "pcm_sha256": "3ca32eeea988f1a899f84800ba248127eb135a19e564b5f05578e1b9c24267b0",
+      "duration": 4.02,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:121",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:121726",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 4.02,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:43:10.790222+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:121-123852-0003",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-121-123852-0003.flac",
+      "sha256": "5a10c9d928483a6850edfdac439751bae191b7af126165627d330bc83bc6083e",
+      "pcm_sha256": "3a38f537e7e6ea7e7ffa274d68bc6ae48d71148ed693e36d2fd5e87f0999d78c",
+      "duration": 23.505,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:121",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:123852",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 23.505,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:46:25.904771+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:121-123859-0000",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-121-123859-0000.flac",
+      "sha256": "bd507b31ede22afb0a49e9386ce62c3168cf6b2d93e88b6b548ff109d9d070b0",
+      "pcm_sha256": "bfda8618525a4098125b52ac41ccc075e849f9517e7c0f2b178a85f41422cd72",
+      "duration": 17.39,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:121",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:123859",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 17.39,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:46:41.935693+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:121-127105-0022",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-121-127105-0022.flac",
+      "sha256": "fb25d5d8b07290d6d072475eaddac1ba51fc33c58f07ab475d2dd176dab6414e",
+      "pcm_sha256": "85549299de0365ad6bb715f9a7f7e1b3a47546b5560ae79caa1e37d10fe9ec5f",
+      "duration": 5.075,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:121",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:127105",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.075,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:47:08.314954+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:1221-135766-0014",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-1221-135766-0014.flac",
+      "sha256": "9378d3b134dfadc2aec857f0a212c18c01e453de25643b3ef68a8705cd775814",
+      "pcm_sha256": "d3e05c7a040f66fba0fa02146721764eec8fc4e71a1008785754d04a97fca97b",
+      "duration": 4.75,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:1221",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:135766",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 4.75,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:47:24.306263+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:1221-135767-0022",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-1221-135767-0022.flac",
+      "sha256": "605e4a0996766b31d74e9d07af1c4d5105c5ec715e1784dc1c159c7ac05cd494",
+      "pcm_sha256": "dae96fd692e2e9de079d20960bf11cd7fa3251a5ec442f423e5b92ae6189c7ce",
+      "duration": 14.395,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:1221",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:135767",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 14.395,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:47:44.435058+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:237-126133-0020",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-237-126133-0020.flac",
+      "sha256": "04451ba20dec05427ee4daf18b2f7f16da848b53a9fcff9a06e9f349c0b8f2f8",
+      "pcm_sha256": "db55ec9a60bf4716efde113566e8bf1936cbd5a09308ff99c6493c9203f04a13",
+      "duration": 2.24,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:237",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:126133",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 2.24,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:47:59.738640+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:237-134493-0002",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-237-134493-0002.flac",
+      "sha256": "6392d5b316fa0fa59ebdb4c17d4c3292fb1dd68529e98ccdb3de2054a8c0b7c2",
+      "pcm_sha256": "7c34186c1175d582b63e55da4beb9c32e9df2ef6ecc911e9d02546214f3a11f3",
+      "duration": 11.395,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:237",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:134493",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 11.395,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:48:15.842185+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:237-134500-0014",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-237-134500-0014.flac",
+      "sha256": "48fbfe7b599e8346e14ee0bad2f828d29e3b27a713bc68e5585ba529aaf90466",
+      "pcm_sha256": "ebfda4d81af6003264c162f726259c7ae06ba549686110427e0630622099b54c",
+      "duration": 4.25,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:237",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:134500",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 4.25,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:48:29.758002+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:2961-960-0012",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-2961-960-0012.flac",
+      "sha256": "f826af04b7df4abba8fa174409ac319b5792d787066060042653cf38fa877f4c",
+      "pcm_sha256": "78c6ebd39d1286a86b13df7cd376cf5ec7387d97bacd872096a2680ee6af630c",
+      "duration": 6.89,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:2961",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:960",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 6.89,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:48:45.403596+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:2961-961-0017",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-2961-961-0017.flac",
+      "sha256": "258d757fbc6afeb4623ac3e83bac5f34bac17ac71333271eacb9a530e797f48e",
+      "pcm_sha256": "8edd13ffc7df2a68a33a3d6798ab6368c42050460ae50e6a0533cc77c483439d",
+      "duration": 9.73,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:2961",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:961",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 9.73,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:49:00.022610+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:3729-6852-0036",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-3729-6852-0036.flac",
+      "sha256": "3a90450a2b4bf0b20a380212655a2b15f63d2ce07837d53d91f32f1ba7c77229",
+      "pcm_sha256": "3219930b111cd31af74f40c84420cafaa5adf44459aed58a05a684fe7a098000",
+      "duration": 5.24,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:3729",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:6852",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.24,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:49:20.989420+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:4507-16021-0025",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-4507-16021-0025.flac",
+      "sha256": "52ce72362866dbb53ce55528dba5c6c061da39213ba41e4f78c9bdb00cefcf97",
+      "pcm_sha256": "5268f99c77ae5e84a83f53e074a63855c6db21c078f157edeaab445d6ed8a824",
+      "duration": 9.215,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:4507",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:16021",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 9.215,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:50:03.522439+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "librispeech:4970-29093-0007",
+      "path": "research/non_music_expansion_20261213/audio/librispeech-4970-29093-0007.flac",
+      "sha256": "cfc5dab205cbb3ef4aa2f97e86cfe181999aa2e1eb2bddfc8e6f7a0b350b5696",
+      "pcm_sha256": "22ab540d4b01e84077d4d77fd786506188ab51e5e10a851b95c4871df88c0306",
+      "duration": 6.995,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "librispeech:speaker:4970",
+      "session_id": null,
+      "source_recording_id": "librispeech:chapter:29093",
+      "source": "Human speech development review",
+      "source_url": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+      "license": "CC BY 4.0",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 6.995,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:50:26.062115+00:00",
+      "full_clip_listened": true
+    },
+    {
+      "id": "ami:meeting:IN1009",
+      "path": "research/non_music_expansion_20261213/audio/ami-IN1009.wav",
+      "sha256": "7ee90aac9105734ab40d3085dcb4d0ad4ba06adc1c24facb2ad843529b489506",
+      "pcm_sha256": "623e5c10aff9d7be58982596fad4286aff9a652d23f42bca483262d1bdff0199",
+      "duration": 1256.3466875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "group_id": "ami:meeting:IN1016",
+      "session_id": null,
+      "source_recording_id": "ami:meeting:IN1009",
+      "source": "Human speech development review",
+      "source_url": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IN1009/audio/IN1009.Mix-Headset.wav",
+      "license": "CC BY 4.0; AMI Consortium; Carletta et al., 2005",
+      "license_status": "documented_research_use",
+      "family": "speech",
+      "speech_audibility": "Unknown",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 1256.3466875,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "review",
+      "prospective_split": "development_only",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "reviewed_at": "2026-12-17T09:46:00.824662+00:00",
+      "full_clip_listened": true
+    }
+  ],
+  "training_admitted": false,
+  "independent_test_eligible": false,
+  "required_before_admission": [
+    "cross-corpus deduplication",
+    "group split freeze"
+  ]
+}

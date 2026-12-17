@@ -1,0 +1,331 @@
+{
+  "records": [
+    {
+      "id": "librispeech:121-121726-0004",
+      "group": "librispeech:speaker:121",
+      "duration": 4.02,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 4.02,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 4.02,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": false
+    },
+    {
+      "id": "librispeech:121-123852-0003",
+      "group": "librispeech:speaker:121",
+      "duration": 23.505,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 7.112,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 23.505,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "librispeech:121-123859-0000",
+      "group": "librispeech:speaker:121",
+      "duration": 17.39,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 3.528,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 17.39,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "librispeech:121-127105-0022",
+      "group": "librispeech:speaker:121",
+      "duration": 5.075,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 5.075,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 5.075,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": false
+    },
+    {
+      "id": "librispeech:1221-135766-0014",
+      "group": "librispeech:speaker:1221",
+      "duration": 4.75,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 4.75,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 4.75,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": false
+    },
+    {
+      "id": "librispeech:1221-135767-0022",
+      "group": "librispeech:speaker:1221",
+      "duration": 14.395,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 4.296,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 14.395,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "librispeech:237-126133-0020",
+      "group": "librispeech:speaker:237",
+      "duration": 2.24,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 2.24,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 2.24,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": false
+    },
+    {
+      "id": "librispeech:237-134493-0002",
+      "group": "librispeech:speaker:237",
+      "duration": 11.395,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 4.296,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 11.395,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "librispeech:237-134500-0014",
+      "group": "librispeech:speaker:237",
+      "duration": 4.25,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 4.25,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 4.25,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": false
+    },
+    {
+      "id": "librispeech:2961-960-0012",
+      "group": "librispeech:speaker:2961",
+      "duration": 6.89,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 4.808,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 6.89,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "librispeech:2961-961-0017",
+      "group": "librispeech:speaker:2961",
+      "duration": 9.73,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 3.528,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 9.73,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "librispeech:3729-6852-0036",
+      "group": "librispeech:speaker:3729",
+      "duration": 5.24,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 5.24,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 5.24,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": false
+    },
+    {
+      "id": "librispeech:4507-16021-0025",
+      "group": "librispeech:speaker:4507",
+      "duration": 9.215,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 3.2720000000000002,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 9.215,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "librispeech:4970-29093-0007",
+      "group": "librispeech:speaker:4970",
+      "duration": 6.995,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 4.296,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 6.995,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    },
+    {
+      "id": "ami:meeting:IN1009",
+      "group": "ami:meeting:IN1016",
+      "duration": 1256.3466875,
+      "raw_negative_intervals": [
+        {
+          "index": 521,
+          "start": 0.0,
+          "end": 814.575,
+          "state": "Negative"
+        }
+      ],
+      "prepared_interval": {
+        "start": 0.0,
+        "end": 1256.3466875,
+        "label": 0,
+        "verified": true,
+        "evidence": "Explicit human clip-wide Negative plus declared full listening"
+      },
+      "extended_from_partial_intervals": true
+    }
+  ],
+  "total_negative_seconds": 1381.4366874999998,
+  "source_groups": {
+    "librispeech:speaker:121": 4,
+    "librispeech:speaker:1221": 2,
+    "librispeech:speaker:237": 3,
+    "librispeech:speaker:2961": 2,
+    "librispeech:speaker:3729": 1,
+    "librispeech:speaker:4507": 1,
+    "librispeech:speaker:4970": 1,
+    "ami:meeting:IN1016": 1
+  },
+  "extended_from_partial_intervals": 9
+}
