@@ -1,0 +1,959 @@
+{
+  "parent_sha256": "ef1300f177c71770c4661e2ff9a379cb490fecbb299da396573a979e13d61d81",
+  "threshold": 0.781000018119812,
+  "strict_comparison": ">",
+  "peaks": {
+    "esc50:141682": 0.8757653832435608,
+    "esc50:60460": 0.981778621673584,
+    "esc50:169508": 0.965003490447998,
+    "esc50:51909": 0.8594926595687866,
+    "esc50:150409": 0.900803804397583,
+    "esc50:184323": 0.852263331413269,
+    "esc50:121532": 0.8261942267417908,
+    "esc50:118658": 0.7847630977630615,
+    "esc50:208820": 0.7890276908874512,
+    "esc50:27165": 0.8170912861824036,
+    "esc50:27166": 0.919857382774353,
+    "esc50:238021": 0.9029357433319092,
+    "esc50:59241": 0.8209365606307983,
+    "esc50:245040": 0.8247278928756714,
+    "esc50:68630": 0.8121335506439209,
+    "esc50:28808": 0.9022295475006104,
+    "esc50:176631": 0.8347342014312744,
+    "esc50:251971": 0.8155075311660767,
+    "esc50:78781": 0.7847795486450195,
+    "esc50:73585": 0.829204797744751,
+    "esc50:110913": 0.8371821641921997,
+    "esc50:162786": 0.8761181235313416,
+    "esc50:210540": 0.7944702506065369,
+    "esc50:7456": 0.8729263544082642,
+    "esc50:80840": 0.8088233470916748
+  },
+  "records": [
+    {
+      "id": "esc50:141682",
+      "path": "research/non_music_expansion_20261213/audio/2-141682-A-36.wav",
+      "sha256": "86fe6179c0cf6a81dff3620cdc9ece6cfacc208630e6af8664ecc937e862806e",
+      "pcm_sha256": "f7d552e41624e8f80f01aed5ef7ec237447bec1d261a5b1954d08bf210a81cb6",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:DJ Burnham",
+      "session_id": null,
+      "source_recording_id": "freesound:141682",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-141682-A-36.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "vacuum_cleaner",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:60460",
+      "path": "research/non_music_expansion_20261213/audio/1-60460-A-36.wav",
+      "sha256": "b5be86f8883d3deb8ecde4d8bd18ca9264abebd2726439f06684028061ef5dd2",
+      "pcm_sha256": "f9b956e8422f3c869088b4bddf75d85fed388d2598687bb907dd6aeb6ab89b44",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:JimAward",
+      "session_id": null,
+      "source_recording_id": "freesound:60460",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-60460-A-36.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "vacuum_cleaner",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:169508",
+      "path": "research/non_music_expansion_20261213/audio/4-169508-A-37.wav",
+      "sha256": "1b78f0e61352c9d8d4c95987ba852cc3f9e84c3d6a4f3be7424e2704057570a2",
+      "pcm_sha256": "e7caf3a41f4b707d27e6122ca6818c14a08212f98ea4efafb48d79ad82aaf84d",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:Olalr",
+      "session_id": null,
+      "source_recording_id": "freesound:169508",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-169508-A-37.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "clock_alarm",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:51909",
+      "path": "research/non_music_expansion_20261213/audio/3-51909-A-42.wav",
+      "sha256": "5f5c273e29bd8fbcb52cecc798cbbcdb4497f503e04731ef7bcdc3094d0b046d",
+      "pcm_sha256": "bb462d56527c7d22f954ce4c353258a2992a65a55c86448759add907460b573a",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:guitarguy1985",
+      "session_id": null,
+      "source_recording_id": "freesound:51909",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-51909-A-42.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "siren",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:150409",
+      "path": "research/non_music_expansion_20261213/audio/5-150409-A-42.wav",
+      "sha256": "9e8901e0a7f22c3546c2f1b42bcc3e2ca8077e94f755702ba744feb2f39d55ac",
+      "pcm_sha256": "741da3f45a2e1ea8facb8b69d65198dfc1140b94882b701dd422c53c1402d951",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:radiopassiveboy",
+      "session_id": null,
+      "source_recording_id": "freesound:150409",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-150409-A-42.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "siren",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:184323",
+      "path": "research/non_music_expansion_20261213/audio/5-184323-A-42.wav",
+      "sha256": "bc3d8abd08b3e37ed980c21972acb5ce5ba83ee001f7ddffd95f04e5e6b642ea",
+      "pcm_sha256": "591f94cf6baa7d8ded1ae43bd520ba8ff0d9e39ca473e19543075265978e3156",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:reinsamba",
+      "session_id": null,
+      "source_recording_id": "freesound:184323",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-184323-A-42.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "siren",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:121532",
+      "path": "research/non_music_expansion_20261213/audio/4-121532-A-42.wav",
+      "sha256": "9f7d32892f55d06a7ce39a0c97c5fd24fcc477c3e517c6e34003a5a9d2c822f5",
+      "pcm_sha256": "1ec45bc04473e9222e4533a18aff84f5e143858a07343367a0fb2102b8288dda",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:thaighaudio",
+      "session_id": null,
+      "source_recording_id": "freesound:121532",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-121532-A-42.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "siren",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:118658",
+      "path": "research/non_music_expansion_20261213/audio/3-118658-A-41.wav",
+      "sha256": "55f4073b9095db0ad4d20230badbb7decc9549e5f080df29717d7d379648405e",
+      "pcm_sha256": "6173b0969efd9a3d316aded2d8a337e5edd91d1fe48dc6a9d13cd6338d37c56d",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:Kyster",
+      "session_id": null,
+      "source_recording_id": "freesound:118658",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-118658-A-41.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "chainsaw",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:208820",
+      "path": "research/non_music_expansion_20261213/audio/3-208820-A-49.wav",
+      "sha256": "7469dd85a3d413e216a139c0c82cb25956de27c98d21ed6954979ca455655607",
+      "pcm_sha256": "8d7ae4f54dc47ef62555137ff25122899da22b36225b64cedb7ca9b5abfceb76",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:vumseplutten1709",
+      "session_id": null,
+      "source_recording_id": "freesound:208820",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-208820-A-49.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "hand_saw",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:27165",
+      "path": "research/non_music_expansion_20261213/audio/1-27165-A-35.wav",
+      "sha256": "e6cad0b77f3204159226c4b12003156401f284a32351b9eacd2051df7f6e8237",
+      "pcm_sha256": "99db15f0428d383bccc338b99d14b42dfb15912be3db4dd1adfdfc34e62ef472",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:dobroide",
+      "session_id": null,
+      "source_recording_id": "freesound:27165",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-27165-A-35.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "washing_machine",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:27166",
+      "path": "research/non_music_expansion_20261213/audio/1-27166-A-35.wav",
+      "sha256": "eb7e1055a911665a03ac65d7085798b77cfa3e0718c123f93e93b7b07ad34796",
+      "pcm_sha256": "59f622d5320b714387db70d3993bd426305ebbc15ce7e1dd89a631f81a148e9e",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:dobroide",
+      "session_id": null,
+      "source_recording_id": "freesound:27166",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-27166-A-35.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "washing_machine",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:238021",
+      "path": "research/non_music_expansion_20261213/audio/5-238021-A-35.wav",
+      "sha256": "5b3fb9d4fa999f75e8e7ca37e96304322beb04a73949a64012eabba0834f6fbf",
+      "pcm_sha256": "c7d723182482bf2eab2083027efe09db3efa076fd1ba7493c1adc3319ed8db85",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:eaglechopper",
+      "session_id": null,
+      "source_recording_id": "freesound:238021",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-238021-A-35.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "washing_machine",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:59241",
+      "path": "research/non_music_expansion_20261213/audio/2-59241-A-35.wav",
+      "sha256": "9f262449b28554c66ba730ebfdb8d2504eadb3686ea3b4e3a531c2f015e06b94",
+      "pcm_sha256": "eb9f24540dd5cdd5a1a01c7dd85f0eb105f3cbba474c76fec22255c6d8d5c612",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:info@in-tune.nl",
+      "session_id": null,
+      "source_recording_id": "freesound:59241",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-59241-A-35.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "washing_machine",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:245040",
+      "path": "research/non_music_expansion_20261213/audio/5-245040-A-35.wav",
+      "sha256": "85d7fbe82d1bbd17d316cfe0fa1ff27453434996154e6f79132993183967ebd5",
+      "pcm_sha256": "7da27f11532b70649fd7e2321d7209f3a56d30f98dd6e89e9f63dd6e90f7ae6d",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:kwahmah_02",
+      "session_id": null,
+      "source_recording_id": "freesound:245040",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-245040-A-35.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "washing_machine",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:68630",
+      "path": "research/non_music_expansion_20261213/audio/3-68630-A-40.wav",
+      "sha256": "f085e649b44c0ff59ce93228fd367da81c68f53e5f932fb3c2dbbcc66c997a66",
+      "pcm_sha256": "1d1678e96f3d1e2c95a75b42fa3d1a95daadd698af5cada9a54af46a04185a3c",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:bwav",
+      "session_id": null,
+      "source_recording_id": "freesound:68630",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-68630-A-40.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "helicopter",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:28808",
+      "path": "research/non_music_expansion_20261213/audio/1-28808-A-43.wav",
+      "sha256": "23c54679c820a7f6a71674df1ef064afffd3344d8ea859d9c5978301ce2736a5",
+      "pcm_sha256": "6ce59782a6f7ad32d042f0548a05234297df9edc8c12cb47febb4c9ce63664c1",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:ERH",
+      "session_id": null,
+      "source_recording_id": "freesound:28808",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-28808-A-43.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "car_horn",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:176631",
+      "path": "research/non_music_expansion_20261213/audio/4-176631-A-43.wav",
+      "sha256": "81a26b475d2206ffc57c1e1bead922dee628bf6ce8f3cc1f7e0d95a1692e384c",
+      "pcm_sha256": "22cf36b03eb46264709f07c74f9fbe0d8fa0e3b557da6b77969a150352149128",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:jorickhoofd",
+      "session_id": null,
+      "source_recording_id": "freesound:176631",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/4-176631-A-43.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "car_horn",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:251971",
+      "path": "research/non_music_expansion_20261213/audio/5-251971-A-47.wav",
+      "sha256": "ba15a37c7fa2d183324f28930ad7eac334ac076791a2e590e6e3612ee3632b7f",
+      "pcm_sha256": "e38049e2dcc768af9a69cb65142f6f0fe57b973b2524257c0b3219fd4efadd25",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:cliftonmcarlson",
+      "session_id": null,
+      "source_recording_id": "freesound:251971",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-251971-A-47.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "airplane",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:78781",
+      "path": "research/non_music_expansion_20261213/audio/2-78781-A-47.wav",
+      "sha256": "7bf3a5523e101e029332bb09e7de9baa3622de2a971e3d543c509f6b6636eeab",
+      "pcm_sha256": "863b310bfea09f775849c4ed1adf28028e550324ddf70df71ecea9e4614e689f",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:patchen",
+      "session_id": null,
+      "source_recording_id": "freesound:78781",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/2-78781-A-47.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "airplane",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:73585",
+      "path": "research/non_music_expansion_20261213/audio/1-73585-A-7.wav",
+      "sha256": "167d606a6707a59115243e50b344c5cf97f5865f3ec70585feb7480e15b20dbd",
+      "pcm_sha256": "e6272c830a792d222becb7ce23bcfbcf745fecc5f065fba9c431e8fcaa6abf07",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:J.Zazvurek",
+      "session_id": null,
+      "source_recording_id": "freesound:73585",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-73585-A-7.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "insects",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:110913",
+      "path": "research/non_music_expansion_20261213/audio/3-110913-A-7.wav",
+      "sha256": "1d807fd9a43b9493102f43e59e1b231f4698da8164c5f634ec0acf0d4eb4b968",
+      "pcm_sha256": "95f3bf79bae25cc919bb1bc5810c76f717c64dce4da598859455633ab9f345f8",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:dobroide",
+      "session_id": null,
+      "source_recording_id": "freesound:110913",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-110913-A-7.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "insects",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:162786",
+      "path": "research/non_music_expansion_20261213/audio/3-162786-A-13.wav",
+      "sha256": "b8eb49bd608bd3f525c021689601857a51c1a94f99f75c2e9854e52ff9885c56",
+      "pcm_sha256": "05f171f2b21ce0c873d5e2e75f26f6f598e1df76e9e9b9ba739c4ebd5dd786aa",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:Mark_Ian",
+      "session_id": null,
+      "source_recording_id": "freesound:162786",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/3-162786-A-13.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "crickets",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:210540",
+      "path": "research/non_music_expansion_20261213/audio/5-210540-A-13.wav",
+      "sha256": "fca4028d5f7dfe996871952a6088867a594ff1eecc57b4dd0233a1f72ed4683e",
+      "pcm_sha256": "798781ab4539be605ab70825ad0d08bc15e5ed255dece8e2a608c34d5f3124b2",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:Sclolex",
+      "session_id": null,
+      "source_recording_id": "freesound:210540",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/5-210540-A-13.wav",
+      "license": "CC0",
+      "license_status": "documented_research_use",
+      "family": "crickets",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:7456",
+      "path": "research/non_music_expansion_20261213/audio/1-7456-A-13.wav",
+      "sha256": "e0d183004905b786e6e5e48aa9b6e0aa7630b4b4dfbaeae5da900c041b5e7408",
+      "pcm_sha256": "3148b7fd32b93d74a65c81fe270120643c3916f2ca995d8fa275a116cf77b12d",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:mystiscool",
+      "session_id": null,
+      "source_recording_id": "freesound:7456",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-7456-A-13.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "crickets",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    },
+    {
+      "id": "esc50:80840",
+      "path": "research/non_music_expansion_20261213/audio/1-80840-A-13.wav",
+      "sha256": "9cfbec9acd3a7deee1f7cc758a562911ec357291c633b487880403d3b326d050",
+      "pcm_sha256": "a659623961161b1b1c694f1c5da1160db5f3ceef44e133f14027d7db3b02f241",
+      "duration": 5.0,
+      "sample_rate": 44100,
+      "channels": 1,
+      "group_id": "freesound-uploader:sunsinger",
+      "session_id": null,
+      "source_recording_id": "freesound:80840",
+      "source": "Human development hard-negative review",
+      "source_url": "https://raw.githubusercontent.com/karolpiczak/ESC-50/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-80840-A-13.wav",
+      "license": "CC-BY",
+      "license_status": "documented_research_use",
+      "family": "crickets",
+      "intervals": [
+        {
+          "start": 0.0,
+          "end": 5.0,
+          "label": 0,
+          "verified": true,
+          "evidence": "Explicit human clip-wide Negative plus declared full listening"
+        }
+      ],
+      "split": "train",
+      "quarantined": false,
+      "previously_reviewed": true,
+      "independent_session": false,
+      "verification": "human_review",
+      "evidence": "Explicit human clip-wide Negative plus declared full listening",
+      "review_scope": [
+        521
+      ],
+      "full_clip_listened": true,
+      "development_imported": true
+    }
+  ]
+}
