@@ -1,0 +1,546 @@
+{
+  "status_counts": {
+    "Negative": 73,
+    "Unknown": 1
+  },
+  "reviews": [
+    {
+      "id": "librispeech:4992-23283-0013",
+      "state": "Negative",
+      "duration": 6.63,
+      "audio_sha256": "7d5e299105b21a84f0c15147d0ed1b56e8f9fb5ab0d4299cb8d1b977c26f91a6",
+      "explicit_event_seconds": 6.63
+    },
+    {
+      "id": "librispeech:4992-41797-0001",
+      "state": "Negative",
+      "duration": 28.41,
+      "audio_sha256": "09c24f770860e694fb782ff968b1dbde8d1816a40857996895777c799a546f18",
+      "explicit_event_seconds": 28.0
+    },
+    {
+      "id": "librispeech:5142-33396-0054",
+      "state": "Negative",
+      "duration": 5.745,
+      "audio_sha256": "4416a0fd2c34f5f38f6af918599488e931fa3f477418bf3ed0f0f0c4f6a2e0c7",
+      "explicit_event_seconds": 5.745
+    },
+    {
+      "id": "librispeech:5142-36586-0003",
+      "state": "Negative",
+      "duration": 5.055,
+      "audio_sha256": "c555f8217d787f651d569d333bc84a84b8c160665d752e8e92f9b7653d17b10b",
+      "explicit_event_seconds": 5.055
+    },
+    {
+      "id": "librispeech:6930-75918-0000",
+      "state": "Negative",
+      "duration": 3.505,
+      "audio_sha256": "9ce35224156f071ab58eb7feb8a5ceae600f6f9f353da2a6cbf797b6b1ac8a23",
+      "explicit_event_seconds": 3.505
+    },
+    {
+      "id": "librispeech:6930-76324-0006",
+      "state": "Negative",
+      "duration": 4.455,
+      "audio_sha256": "4873994e64812d4ea670632dcdc4d462244e97d92224b033381269ee3c630fd1",
+      "explicit_event_seconds": 4.455
+    },
+    {
+      "id": "librispeech:7176-88083-0021",
+      "state": "Negative",
+      "duration": 12.605,
+      "audio_sha256": "d93caacf3a0662d6b796ee6bcdab2984a75aacc71104cd66bdf3a35d869b571b",
+      "explicit_event_seconds": 12.605
+    },
+    {
+      "id": "librispeech:7176-92135-0018",
+      "state": "Negative",
+      "duration": 8.94,
+      "audio_sha256": "383cfcbb7e5e785ba590aa3acfe038ad2bc57886abd5c15d43b1732b7735f6a6",
+      "explicit_event_seconds": 8.94
+    },
+    {
+      "id": "librispeech:8230-279154-0036",
+      "state": "Negative",
+      "duration": 3.235,
+      "audio_sha256": "85ea2cdbfedcfa02a0d0d43fa75089781f0ba7e722234323283e22f67b448651",
+      "explicit_event_seconds": 3.235
+    },
+    {
+      "id": "librispeech:8463-294825-0019",
+      "state": "Negative",
+      "duration": 3.39,
+      "audio_sha256": "5bd3e72abe88404ba73f8ded5296f339daf0647a31587743e18a03f11228b85b",
+      "explicit_event_seconds": 3.39
+    },
+    {
+      "id": "librispeech:8463-294828-0017",
+      "state": "Negative",
+      "duration": 9.3,
+      "audio_sha256": "11a3b46b58ea04ede2bd7862d2ea4b328a7edd78e6e91869e7eb48f17fffac10",
+      "explicit_event_seconds": 9.3
+    },
+    {
+      "id": "esc50:141682",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "86fe6179c0cf6a81dff3620cdc9ece6cfacc208630e6af8664ecc937e862806e",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:60460",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "b5be86f8883d3deb8ecde4d8bd18ca9264abebd2726439f06684028061ef5dd2",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:141240",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "135d63cb91ced3e627920812c1b416835dc4ab788fa5db36fe6addb52a8f08ea",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:169508",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "1b78f0e61352c9d8d4c95987ba852cc3f9e84c3d6a4f3be7424e2704057570a2",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:120526",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "9e45012b982eeb50eeaeb84f1ba27035027f1d5967b593707840306e880e4ab3",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:51909",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "5f5c273e29bd8fbcb52cecc798cbbcdb4497f503e04731ef7bcdc3094d0b046d",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:54084",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "b0ce84a3c012d144a1f97394cab2830512078d660e809eecb8abc4fa8ad0a9e1",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:150409",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "9e8901e0a7f22c3546c2f1b42bcc3e2ca8077e94f755702ba744feb2f39d55ac",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:184323",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "bc3d8abd08b3e37ed980c21972acb5ce5ba83ee001f7ddffd95f04e5e6b642ea",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:121532",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "9f7d32892f55d06a7ce39a0c97c5fd24fcc477c3e517c6e34003a5a9d2c822f5",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:171653",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "2fcbbc97d0ac376a8219ec709ee6d90ccfca3df7bcbd2abbbf9a60491cddbb5d",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:118658",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "55f4073b9095db0ad4d20230badbb7decc9549e5f080df29717d7d379648405e",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:185579",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "aa779381c3411b478b46c61cc46fd0ac9bac4ecfd4f37c0ac412cec1421a8578",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:253094",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "adef71efcffdbc20d1889b60ad57b15b7b3df8fc10628ca1ccd9fe62f6be98ea",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:253101",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "f5374218d77413d294d1d14e9759af6ab48ecc2cfb7698d3f8c62f89e247d923",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:208820",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "7469dd85a3d413e216a139c0c82cb25956de27c98d21ed6954979ca455655607",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:27165",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "e6cad0b77f3204159226c4b12003156401f284a32351b9eacd2051df7f6e8237",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:27166",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "eb7e1055a911665a03ac65d7085798b77cfa3e0718c123f93e93b7b07ad34796",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:238021",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "5b3fb9d4fa999f75e8e7ca37e96304322beb04a73949a64012eabba0834f6fbf",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:59241",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "9f262449b28554c66ba730ebfdb8d2504eadb3686ea3b4e3a531c2f015e06b94",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:245040",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "85d7fbe82d1bbd17d316cfe0fa1ff27453434996154e6f79132993183967ebd5",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:151269",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "a36007dc9716a76d7aedbd05afa4a99c72cacaccb442eccb2dda4cb74f3849db",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:151273",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "1f093cd623b2171570e3342e9bfa7bf3c18b5112590321e762c65bcd079d956a",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:68630",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "f085e649b44c0ff59ce93228fd367da81c68f53e5f932fb3c2dbbcc66c997a66",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:262579",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "c4e18f7278701d60955aad71274e39f9b44f46a30cff56b64bdd74621133def6",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:138212",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "09aee3b73b209b98b2e34a1651cb72309a5840c2fc1831c342b968bea693cc4d",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:64473",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "51db6d6c1d2bb8ed7146ecb8c151b76980f50f30ea2f112fe1f46937b9c88d7f",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:136451",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "f667f7d746b4c70278a041fd8bf5e09c631f0f5d150e8c3f4660baa0b9fbd3b2",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:122067",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "359ec594e1755c59072bc2091b138124ecd3a6a8e0a4e12b4f0e5315d0cc9094",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:62509",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "03b1aeb6ccec6537abb404a569ec44c53d0f9eaada3f1d97f396293e9757cb24",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:54065",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "db5b6aaa683dcc52b4868e3ad6799a1d2093228326283605aae671c0942fe9b1",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:159445",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "28e9d41a002374dff5fa73616b8c1711a6de78cd4ba3d009d0d0db8156229042",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:28808",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "23c54679c820a7f6a71674df1ef064afffd3344d8ea859d9c5978301ce2736a5",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:176631",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "81a26b475d2206ffc57c1e1bead922dee628bf6ce8f3cc1f7e0d95a1692e384c",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:24796",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "68937dd7e09efa68aa4afe588e933fd77fd60558c337c241f072e2cd99b5fe03",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:251959",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "a008167674520b58ef43718cedfcb2d758e754d5e4ef351651800a78c5a78f06",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:251971",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "ba15a37c7fa2d183324f28930ad7eac334ac076791a2e590e6e3612ee3632b7f",
+      "explicit_event_seconds": 4.658
+    },
+    {
+      "id": "esc50:193767",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "8b7715663277c0fcacf8fb4c44603c6eeab43ac114922e219fb00cabfd7f35a8",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:128512",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "30f335c4e9f4deb9b6e472941c04a2515555aa2e0117a20ebb6d03581a6799cb",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:43807",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "6db3e1268af65c1bcb0df1d0e8f78fe1515eedd8da1d883977fdf99624730a81",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:78781",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "7bf3a5523e101e029332bb09e7de9baa3622de2a971e3d543c509f6b6636eeab",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:136608",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "0fb13968566e14200c01ac1aa3f0f878f8e11ba806fb4d5e2b19d34eb4844cc8",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:109371",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "0cf39cf3983eaedfffa3ba3a2a70a4a55146845029f2888fdc66d4c070809c37",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:109374",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "a4aaa0c3473b7db30a3738ad432299d2360d2236bb5816c9c5cf1f0fa855f52d",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:51035",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "d8b851e1a4210e2a8ef92ce603b4dabe12743a51318a59d3b1d393e856de12b0",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:51036",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "77aee0377d909fb77cd085ef1a1828c8aec3da8306e8ca7cf8c17f5c77ae3111",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:51037",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "3609c5ef4959aab64c320e757d5d7d6aab49ab027ba9cf955de00874d16e8b23",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:179496",
+      "state": "Unknown",
+      "duration": 5.0,
+      "audio_sha256": "d84895990f4738c2d28c2045add1c49310081994b9bf344861537b1b76c6c482",
+      "explicit_event_seconds": 0
+    },
+    {
+      "id": "esc50:73585",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "167d606a6707a59115243e50b344c5cf97f5865f3ec70585feb7480e15b20dbd",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:110913",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "1d807fd9a43b9493102f43e59e1b231f4698da8164c5f634ec0acf0d4eb4b968",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:195517",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "5bc17ca82342b70769a0129336aa6517a668a577b551cb4d9a705315f2b3410c",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:195518",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "d826d4ceb38127fac8fdead53b89274ffe716088acfedd2c5168913ad4564e14",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:191246",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "18442565ed3bbf8c39da5b81b5edaedc103e00ad6cd3c373d26a6e15081c7a03",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:9841",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "42d997027d8227c21fdf7edf24fcee019d6450bfb3343dbfffb5d3210a24c0ff",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:162786",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "b8eb49bd608bd3f525c021689601857a51c1a94f99f75c2e9854e52ff9885c56",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:210540",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "fca4028d5f7dfe996871952a6088867a594ff1eecc57b4dd0233a1f72ed4683e",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:195805",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "e5d8b0efbdc1b7c828b6abae7376e7cc87c0212af4efde6378a8ab41fa420ef0",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:194246",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "6f1517ceb086279528d9876869ea5149a1cac7cec22554a0863c025e0c029c12",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:7456",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "e0d183004905b786e6e5e48aa9b6e0aa7630b4b4dfbaeae5da900c041b5e7408",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:171823",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "28e90df696050c77041c2d97c0d7f495440afbe7ed34cf20b9b1969ab1524371",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:80840",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "9cfbec9acd3a7deee1f7cc758a562911ec357291c633b487880403d3b326d050",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:80841",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "dea6239d0ea4995f0f6103bc060541b70a5b514523d5a68187363ff16ea385d9",
+      "explicit_event_seconds": 5.0
+    },
+    {
+      "id": "esc50:80844",
+      "state": "Negative",
+      "duration": 5.0,
+      "audio_sha256": "c782c333b6535d2bdefce90246df3f6890bfb2d241eaf8e3e9278b774abe5397",
+      "explicit_event_seconds": 5.0
+    }
+  ],
+  "admitted_recordings": 73,
+  "admitted_groups": 49,
+  "admitted_negative_seconds": 401.27,
+  "split_counts": {
+    "train": 178,
+    "validation": 123
+  },
+  "files": {
+    "research/drone_speech_fp32_pilot_20261217/data-01/development-manifest.json": "ef1300f177c71770c4661e2ff9a379cb490fecbb299da396573a979e13d61d81",
+    "research/drone_hard_negative_review_20261217/selection.json": "4d63a8edaa8af8861e729b968ee43ecb9f57540f2fd2e3c738db77c17c16676d",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "output/drone-hard-negative-review-20261217/development-manifest.json": "efdb247800745318364cb4a7e81012263e175d8115c11b45c890220ef0634ea4",
+    "output/drone-hard-negative-review-20261217/queue-lock.json": "b0b80c39a9e5a338c0306dc0a76639ff4bb8a99ef111351aaf2cda7e64e7329d"
+  },
+  "private_snapshot": {
+    "path": "output/drone-hard-negative-fp32-20261217/private/source-review.json",
+    "sha256": "2da2d8e921cfc9b70b6434b597520481bba60809307fb5402acabd7fbe2a9416",
+    "bytes": 832680,
+    "backup_status": "independent backup not confirmed"
+  }
+}

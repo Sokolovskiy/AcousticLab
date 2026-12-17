@@ -1,0 +1,25 @@
+{
+  "files": {
+    "output/drone-hard-negative-fp32-20261217/data-01/development-manifest.json": "98a2cef9fb216cbc899a0a45b709a999130f725f4cd90e62104818187b2156b2",
+    "research/drone_speech_fp32_pilot_20261217/protocol.json": "48ec70c1fb420c4a2f457010669f320e514b782b9607b88c320afbcf725a754e",
+    "research/yamnet_extended/models/yamnet_extended_fp32.tflite": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "models/registry.json": "5fdc6b406215e800c88aa2b2813cb1438df172dedda22e4f1c23fc9035ce3da4",
+    "research/drone_speech_fp32_pilot_20261217/train.py": "6451c1d3be322c05ebe40f6de4e21e16572406a59aab2898dd2d800987b9f803",
+    "research/drone_speech_fp32_pilot_20261217/fit_head.py": "159c8a7efabfdf60048d772f4348f4cb3b65ae9c57dcc7d13f2fa1062e8eb5f2",
+    "research/drone_speech_fp32_pilot_20261217/evaluate.py": "e837a60bb61c9b7d1ee2f14af57e049a71a47604627a3dd9f1f5f70ae9e8ce95",
+    "src/audio.py": "686e800f8d98d340b32bea743dd491ccf2ea5d2fa9bec716624d48069da976e3",
+    "src/models/yamnet.py": "1e14d6fd2b69d9b6fc20a28083ecf95c44a60154ed4b91f1dacd520793ca6341",
+    "src/models/yamnet_extended.py": "107458e82188730ac32a77342b81b46a183b8ef467d3fb1f09ac631e62c111f1"
+  },
+  "head": "3168fd513dd6347205393648026b7534d99f8e90",
+  "resumed_input_lock_sha256": null,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "tensorflow": "2.15.1",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "soundfile": "0.13.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

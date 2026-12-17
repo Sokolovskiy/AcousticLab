@@ -1,0 +1,538 @@
+{
+  "target_pairs": 16644,
+  "incoming_pairs": 2628,
+  "target_findings": [],
+  "within_batch_findings": [
+    {
+      "first": "librispeech:4992-23283-0013",
+      "second": "librispeech:4992-41797-0001",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:4992"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:5142-33396-0054",
+      "second": "librispeech:5142-36586-0003",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:5142"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:6930-75918-0000",
+      "second": "librispeech:6930-76324-0006",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:6930"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:7176-88083-0021",
+      "second": "librispeech:7176-92135-0018",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:7176"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "librispeech:8463-294825-0019",
+      "second": "librispeech:8463-294828-0017",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "librispeech:speaker:8463"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:51909",
+      "second": "esc50:54084",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:guitarguy1985"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:184323",
+      "second": "esc50:54065",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:reinsamba"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:185579",
+      "second": "esc50:122067",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:lonemonk"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:185579",
+      "second": "esc50:62509",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:lonemonk"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:253094",
+      "second": "esc50:253101",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:YleArkisto"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27165",
+      "second": "esc50:27166",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27165",
+      "second": "esc50:109371",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27165",
+      "second": "esc50:109374",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27165",
+      "second": "esc50:51035",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27165",
+      "second": "esc50:51036",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27165",
+      "second": "esc50:51037",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27165",
+      "second": "esc50:110913",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27166",
+      "second": "esc50:109371",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27166",
+      "second": "esc50:109374",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27166",
+      "second": "esc50:51035",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27166",
+      "second": "esc50:51036",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27166",
+      "second": "esc50:51037",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:27166",
+      "second": "esc50:110913",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:151269",
+      "second": "esc50:151273",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:timgormly"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:64473",
+      "second": "esc50:128512",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:daveincamas"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:64473",
+      "second": "esc50:43807",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:daveincamas"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:122067",
+      "second": "esc50:62509",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:lonemonk"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:251959",
+      "second": "esc50:251971",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:cliftonmcarlson"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:128512",
+      "second": "esc50:43807",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:daveincamas"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109371",
+      "second": "esc50:109374",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109371",
+      "second": "esc50:51035",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109371",
+      "second": "esc50:51036",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109371",
+      "second": "esc50:51037",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109371",
+      "second": "esc50:110913",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109374",
+      "second": "esc50:51035",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109374",
+      "second": "esc50:51036",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109374",
+      "second": "esc50:51037",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:109374",
+      "second": "esc50:110913",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:51035",
+      "second": "esc50:51036",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:51035",
+      "second": "esc50:51037",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:51035",
+      "second": "esc50:110913",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:51036",
+      "second": "esc50:51037",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:51036",
+      "second": "esc50:110913",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:51037",
+      "second": "esc50:110913",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:dobroide"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:195517",
+      "second": "esc50:195518",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:jamesrodavidson"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:80840",
+      "second": "esc50:80841",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:sunsinger"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:80840",
+      "second": "esc50:80844",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:sunsinger"
+      ],
+      "waveform_checks": []
+    },
+    {
+      "first": "esc50:80841",
+      "second": "esc50:80844",
+      "exact_or_identity": [
+        "shared_origin"
+      ],
+      "shared_origin": [
+        "freesound-uploader:sunsinger"
+      ],
+      "waveform_checks": []
+    }
+  ],
+  "blocked_groups": [],
+  "method": "File and decoded PCM SHA-256, source relations, 1 kHz waveform templates with 8 kHz confirmation",
+  "limitations": "Time stretching, edits and unmatched portions can evade waveform checks"
+}

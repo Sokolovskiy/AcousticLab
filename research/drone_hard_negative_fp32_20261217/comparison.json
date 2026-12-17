@@ -1,0 +1,234 @@
+{
+  "validation_identity": {
+    "windows": 2781,
+    "per_window_baseline_scores_equal": true,
+    "per_event_baseline_metrics_equal": true
+  },
+  "selected_candidate": "C0.01-base",
+  "criteria_passed": false,
+  "baseline_at_current_rule": {
+    "model": "baseline",
+    "rule": "single",
+    "threshold": 0.781000018119812,
+    "passes": false,
+    "false_events": 33,
+    "fa_per_hour": 103.97111913357396,
+    "recall": 0.7,
+    "detected_events": 7,
+    "active_fraction": 0.01969149983590416,
+    "delay": 0.0,
+    "speech_false_events": 0,
+    "speech_fa_per_hour": 0.0,
+    "speech_active_fraction": 0.0,
+    "new_misses": []
+  },
+  "candidate_at_current_rule": {
+    "model": "C0.01-base",
+    "rule": "single",
+    "threshold": 0.781000018119812,
+    "passes": false,
+    "false_events": 36,
+    "fa_per_hour": 113.42303905480796,
+    "recall": 0.3,
+    "detected_events": 3,
+    "active_fraction": 0.02056667760638879,
+    "delay": -8.0,
+    "speech_false_events": 0,
+    "speech_fa_per_hour": 0.0,
+    "speech_active_fraction": 0.0,
+    "new_misses": [
+      "X4_D3_MavicAir2S-0::0",
+      "X4_D3_MavicAir2S-1::0",
+      "X4_D3_MavicAir2S-2::0",
+      "flip-rec-20260701-0008::0",
+      "flip-rec-20260702-0031::0",
+      "freesound:677833::2"
+    ]
+  },
+  "candidate_validation_point": {
+    "model": "C0.01-base",
+    "rule": "2_consecutive",
+    "threshold": 0.20000000298023224,
+    "passes": false,
+    "false_events": 82,
+    "fa_per_hour": 258.3524778470626,
+    "recall": 0.9,
+    "detected_events": 9,
+    "active_fraction": 0.35138387484957867,
+    "delay": 3.5,
+    "speech_false_events": 1,
+    "speech_fa_per_hour": 76.02956705385428,
+    "speech_active_fraction": 0.27455121436114044,
+    "new_misses": [
+      "X4_D3_MavicAir2S-1::0"
+    ]
+  },
+  "previous_pilot_diagnostic": {
+    "model": "C1-hard",
+    "rule": "2_consecutive",
+    "threshold": 0.9599999785423279,
+    "passes": false,
+    "false_events": 20,
+    "fa_per_hour": 63.01279947489331,
+    "recall": 0.9,
+    "detected_events": 9,
+    "active_fraction": 0.016628377639207957,
+    "delay": 6.5,
+    "speech_false_events": 0,
+    "speech_fa_per_hour": 0.0,
+    "speech_active_fraction": 0.0,
+    "new_misses": []
+  },
+  "window_scores": {
+    "all_negative": {
+      "windows": 2176,
+      "recordings": 114,
+      "baseline": {
+        "q05": 0.0006072624673834071,
+        "median": 0.40358953177928925,
+        "p95": 0.7170029580593109,
+        "max": 0.9448420405387878,
+        "windows_at_least_0_5": 739,
+        "fraction_at_least_0_5": 0.3396139705882353
+      },
+      "candidate": {
+        "q05": 0.011770584853366017,
+        "median": 0.1396249756217003,
+        "p95": 0.7237751632928848,
+        "max": 0.9549274444580078,
+        "windows_at_least_0_5": 487,
+        "fraction_at_least_0_5": 0.22380514705882354
+      }
+    },
+    "speech_negative": {
+      "windows": 89,
+      "recordings": 6,
+      "baseline": {
+        "q05": 0.0056636519264429835,
+        "median": 0.3074914515018463,
+        "p95": 0.5539248704910278,
+        "max": 0.6116478443145752,
+        "windows_at_least_0_5": 11,
+        "fraction_at_least_0_5": 0.12359550561797752
+      },
+      "candidate": {
+        "q05": 0.0008442959631793202,
+        "median": 0.022848278284072876,
+        "p95": 0.5179657459259033,
+        "max": 0.7178404331207275,
+        "windows_at_least_0_5": 6,
+        "fraction_at_least_0_5": 0.06741573033707865
+      }
+    },
+    "all_positive": {
+      "windows": 605,
+      "recordings": 10,
+      "baseline": {
+        "q05": 0.11529932767152787,
+        "median": 0.6467141509056091,
+        "p95": 0.9592028379440307,
+        "max": 0.9949763417243958,
+        "windows_at_least_0_5": 438,
+        "fraction_at_least_0_5": 0.7239669421487603
+      },
+      "candidate": {
+        "q05": 0.031156552582979204,
+        "median": 0.14721865952014923,
+        "p95": 0.7904653429985046,
+        "max": 0.9569587111473083,
+        "windows_at_least_0_5": 112,
+        "fraction_at_least_0_5": 0.18512396694214875
+      }
+    }
+  },
+  "excluded_artifacts": [
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/data-01/development-manifest.json",
+      "bytes": 603601,
+      "sha256": "98a2cef9fb216cbc899a0a45b709a999130f725f4cd90e62104818187b2156b2",
+      "purpose": "training and fixed-validation inputs",
+      "recovery": "concatenate the frozen parent manifest and training-delta records",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/window-scores.csv",
+      "bytes": 2696394,
+      "sha256": "c21898210d51b51bf7b8d2a9e42ad31c87ffe6ca280b5f2fc60f4a2b9f8b4d44",
+      "purpose": "evaluation evidence",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/threshold-sweep.json",
+      "bytes": 957596,
+      "sha256": "5eb9f98b9bc75cae0023f5f462c2d07070a360b59e0d1c15ffade642f9597ed6",
+      "purpose": "evaluation evidence",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C0.001-base.tflite",
+      "bytes": 14938916,
+      "sha256": "8675b3c0ca5f68b2cac46c48bc81305e313ee4d54d66825318d45b55e366b105",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C0.001-hard.tflite",
+      "bytes": 14938916,
+      "sha256": "29fb9b42e09ef4d50927c1704710722f53a32350b998387629b4701c61393291",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C0.01-base.tflite",
+      "bytes": 14938916,
+      "sha256": "a9d43d6b740ae5a1631d2f96c1282e4fa6915b3cb9d014535d915a7ecd8807d2",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C0.01-hard.tflite",
+      "bytes": 14938916,
+      "sha256": "76927788bf5fde80cd08a39d56ede7f8ece864faff6047813332916c7874118d",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C0.1-base.tflite",
+      "bytes": 14938916,
+      "sha256": "45f047150a8fdd3ca0f1a985946545ecec4b1148b5d60cc48f962d9a837812cc",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C0.1-hard.tflite",
+      "bytes": 14938916,
+      "sha256": "b9d4160b50c4d90a56f21ca40572fd83d19203cb936303c051c740788137a14d",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C1-base.tflite",
+      "bytes": 14938916,
+      "sha256": "15934d801ccd5b951cb8c89136c38a0e3a1180c2abeb663ba7e44b9ffefa0a01",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-hard-negative-fp32-20261217/run-01/C1-hard.tflite",
+      "bytes": 14938916,
+      "sha256": "6048a94b57a0d7aeb61bf7053f5e9634fc59b075a825e4e9bf3f6dfb05337a02",
+      "purpose": "FP32 model export",
+      "recovery": "rerun the FP32 pilot with the frozen manifest and input lock",
+      "backup_status": "independent backup not confirmed"
+    }
+  ]
+}
