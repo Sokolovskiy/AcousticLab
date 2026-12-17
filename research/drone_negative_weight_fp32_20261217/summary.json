@@ -1,0 +1,1488 @@
+{
+  "factors": [
+    0.0,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "regularization": [
+    0.01,
+    1.0
+  ],
+  "baseline_threshold": 0.781000018119812,
+  "validation_windows": 2781,
+  "new_train_windows": 724,
+  "preserving_at_current_threshold": [],
+  "fixed_finalist": "C1-w0.25",
+  "recall_90_finalist": "C1-w0.1",
+  "comparisons": {
+    "baseline": {
+      "fixed": {
+        "model": "baseline",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 33,
+        "fa_per_hour": 103.97111913357396,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.01969149983590416,
+        "delay": 0.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": []
+      },
+      "matched_recall": {
+        "model": "baseline",
+        "rule": "2_consecutive",
+        "threshold": 0.7099999785423279,
+        "passes": false,
+        "false_events": 23,
+        "fa_per_hour": 72.46471939612731,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.016628377639207957,
+        "delay": 0.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "flip-rec-20260702-0031::0"
+        ]
+      },
+      "recall_90": {
+        "model": "baseline",
+        "rule": "single",
+        "threshold": 0.7400000095367432,
+        "passes": false,
+        "false_events": 50,
+        "fa_per_hour": 157.53199868723328,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.033256755278415914,
+        "delay": 0.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": []
+      },
+      "passing": 0
+    },
+    "C0.01-w0": {
+      "fixed": {
+        "model": "C0.01-w0",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 85,
+        "fa_per_hour": 267.80439776829655,
+        "recall": 0.5,
+        "detected_events": 5,
+        "active_fraction": 0.06520074390110489,
+        "delay": 4.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "X4_D3_MavicAir2S-2::0",
+          "flip-rec-20260702-0031::0"
+        ]
+      },
+      "matched_recall": {
+        "model": "C0.01-w0",
+        "rule": "2_consecutive",
+        "threshold": 0.5899999737739563,
+        "passes": false,
+        "false_events": 94,
+        "fa_per_hour": 296.16015753199855,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.13565255442511756,
+        "delay": 0.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0"
+        ]
+      },
+      "recall_90": {
+        "model": "C0.01-w0",
+        "rule": "2_consecutive",
+        "threshold": 0.5699999928474426,
+        "passes": false,
+        "false_events": 100,
+        "fa_per_hour": 315.06399737446657,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.1522809320643255,
+        "delay": 0.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0"
+        ]
+      },
+      "passing": 0
+    },
+    "C0.01-w0.05": {
+      "fixed": {
+        "model": "C0.01-w0.05",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 76,
+        "fa_per_hour": 239.44863800459459,
+        "recall": 0.4,
+        "detected_events": 4,
+        "active_fraction": 0.056011377311016276,
+        "delay": 2.75,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "X4_D3_MavicAir2S-2::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "matched_recall": {
+        "model": "C0.01-w0.05",
+        "rule": "2_consecutive",
+        "threshold": 0.550000011920929,
+        "passes": false,
+        "false_events": 90,
+        "fa_per_hour": 283.5575976370199,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.15053057652335625,
+        "delay": 3.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "flip-rec-20260702-0031::0"
+        ]
+      },
+      "recall_90": {
+        "model": "C0.01-w0.05",
+        "rule": "2_consecutive",
+        "threshold": 0.41999998688697815,
+        "passes": false,
+        "false_events": 101,
+        "fa_per_hour": 318.2146373482112,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.2205447981621266,
+        "delay": 1.5,
+        "speech_false_events": 2,
+        "speech_fa_per_hour": 152.05913410770856,
+        "speech_active_fraction": 0.04223864836325236,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0"
+        ]
+      },
+      "passing": 0
+    },
+    "C0.01-w0.1": {
+      "fixed": {
+        "model": "C0.01-w0.1",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 69,
+        "fa_per_hour": 217.39415818838194,
+        "recall": 0.4,
+        "detected_events": 4,
+        "active_fraction": 0.05163548845859313,
+        "delay": 2.75,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "X4_D3_MavicAir2S-2::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "matched_recall": {
+        "model": "C0.01-w0.1",
+        "rule": "2_consecutive",
+        "threshold": 0.5400000214576721,
+        "passes": false,
+        "false_events": 89,
+        "fa_per_hour": 280.40695766327525,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.15053057652335625,
+        "delay": 4.75,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "flip-rec-20260702-0031::0"
+        ]
+      },
+      "recall_90": {
+        "model": "C0.01-w0.1",
+        "rule": "2_consecutive",
+        "threshold": 0.4000000059604645,
+        "passes": false,
+        "false_events": 105,
+        "fa_per_hour": 330.81719724318987,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.22842139809648826,
+        "delay": 1.75,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.06335797254487856,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0"
+        ]
+      },
+      "passing": 0
+    },
+    "C0.01-w0.25": {
+      "fixed": {
+        "model": "C0.01-w0.25",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 63,
+        "fa_per_hour": 198.49031834591395,
+        "recall": 0.3,
+        "detected_events": 3,
+        "active_fraction": 0.04944754403238156,
+        "delay": -8.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "X4_D3_MavicAir2S-2::0",
+          "flip-rec-20260701-0008::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "matched_recall": {
+        "model": "C0.01-w0.25",
+        "rule": "2_consecutive",
+        "threshold": 0.4699999988079071,
+        "passes": false,
+        "false_events": 93,
+        "fa_per_hour": 293.0095175582539,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.18116179849031827,
+        "delay": 6.5,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.021119324181626188,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C0.01-w0.25",
+        "rule": "2_consecutive",
+        "threshold": 0.36000001430511475,
+        "passes": false,
+        "false_events": 105,
+        "fa_per_hour": 330.81719724318987,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.2481128979323924,
+        "delay": 3.5,
+        "speech_false_events": 5,
+        "speech_fa_per_hour": 380.14783526927135,
+        "speech_active_fraction": 0.10559662090813093,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0"
+        ]
+      },
+      "passing": 0
+    },
+    "C0.01-w0.5": {
+      "fixed": {
+        "model": "C0.01-w0.5",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 63,
+        "fa_per_hour": 198.49031834591395,
+        "recall": 0.3,
+        "detected_events": 3,
+        "active_fraction": 0.043758888524231467,
+        "delay": -8.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "X4_D3_MavicAir2S-2::0",
+          "flip-rec-20260701-0008::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "matched_recall": {
+        "model": "C0.01-w0.5",
+        "rule": "2_consecutive",
+        "threshold": 0.4300000071525574,
+        "passes": false,
+        "false_events": 90,
+        "fa_per_hour": 283.5575976370199,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.19779017612952624,
+        "delay": 6.5,
+        "speech_false_events": 2,
+        "speech_fa_per_hour": 152.05913410770856,
+        "speech_active_fraction": 0.04223864836325236,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C0.01-w0.5",
+        "rule": "2_consecutive",
+        "threshold": 0.20999999344348907,
+        "passes": false,
+        "false_events": 103,
+        "fa_per_hour": 324.51591729570055,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.3531342303905479,
+        "delay": 1.75,
+        "speech_false_events": 2,
+        "speech_fa_per_hour": 152.05913410770856,
+        "speech_active_fraction": 0.25343189017951423,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0"
+        ]
+      },
+      "passing": 0
+    },
+    "C0.01-w1": {
+      "fixed": {
+        "model": "C0.01-w1",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 52,
+        "fa_per_hour": 163.8332786347226,
+        "recall": 0.3,
+        "detected_events": 3,
+        "active_fraction": 0.03456952193414286,
+        "delay": -8.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-0::0",
+          "X4_D3_MavicAir2S-1::0",
+          "X4_D3_MavicAir2S-2::0",
+          "flip-rec-20260701-0008::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "matched_recall": {
+        "model": "C0.01-w1",
+        "rule": "2_consecutive",
+        "threshold": 0.41999998688697815,
+        "passes": false,
+        "false_events": 96,
+        "fa_per_hour": 302.4614374794879,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.18991357619516458,
+        "delay": 9.5,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.021119324181626188,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "flip-rec-20260702-0031::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C0.01-w1",
+        "rule": "2_consecutive",
+        "threshold": 0.1599999964237213,
+        "passes": false,
+        "false_events": 96,
+        "fa_per_hour": 302.4614374794879,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.37151296357072516,
+        "delay": 3.5,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.27455121436114044,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0"
+        ]
+      },
+      "passing": 0
+    },
+    "C1-w0": {
+      "fixed": {
+        "model": "C1-w0",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 178,
+        "fa_per_hour": 560.8139153265505,
+        "recall": 1.0,
+        "detected_events": 10,
+        "active_fraction": 0.1522809320643255,
+        "delay": 0.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": []
+      },
+      "matched_recall": {
+        "model": "C1-w0",
+        "rule": "2_consecutive",
+        "threshold": 0.9800000190734863,
+        "passes": false,
+        "false_events": 16,
+        "fa_per_hour": 50.41023957991465,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.011814899901542495,
+        "delay": 6.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "flip-rec-20260701-0008::0",
+          "flip-rec-20260702-0031::0"
+        ]
+      },
+      "recall_90": {
+        "model": "C1-w0",
+        "rule": "2_consecutive",
+        "threshold": 0.9700000286102295,
+        "passes": false,
+        "false_events": 23,
+        "fa_per_hour": 72.46471939612731,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.017065966524450273,
+        "delay": 6.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": []
+      },
+      "passing": 0
+    },
+    "C1-w0.05": {
+      "fixed": {
+        "model": "C1-w0.05",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 150,
+        "fa_per_hour": 472.59599606169985,
+        "recall": 1.0,
+        "detected_events": 10,
+        "active_fraction": 0.13171425445793672,
+        "delay": 0.0,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.010559662090813094,
+        "new_misses": []
+      },
+      "matched_recall": {
+        "model": "C1-w0.05",
+        "rule": "2_consecutive",
+        "threshold": 0.949999988079071,
+        "passes": false,
+        "false_events": 24,
+        "fa_per_hour": 75.61535936987198,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.024504977573569623,
+        "delay": 10.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C1-w0.05",
+        "rule": "2_consecutive",
+        "threshold": 0.8199999928474426,
+        "passes": false,
+        "false_events": 58,
+        "fa_per_hour": 182.73711847719062,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.05994967727819711,
+        "delay": 2.75,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "freesound:677833::2"
+        ]
+      },
+      "passing": 0
+    },
+    "C1-w0.1": {
+      "fixed": {
+        "model": "C1-w0.1",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 148,
+        "fa_per_hour": 466.29471611421053,
+        "recall": 1.0,
+        "detected_events": 10,
+        "active_fraction": 0.12602559894978663,
+        "delay": 2.5,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.010559662090813094,
+        "new_misses": []
+      },
+      "matched_recall": {
+        "model": "C1-w0.1",
+        "rule": "2_consecutive",
+        "threshold": 0.949999988079071,
+        "passes": false,
+        "false_events": 25,
+        "fa_per_hour": 78.76599934361664,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.02362979980308499,
+        "delay": 11.0,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C1-w0.1",
+        "rule": "2_consecutive",
+        "threshold": 0.8100000023841858,
+        "passes": false,
+        "false_events": 58,
+        "fa_per_hour": 182.73711847719062,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.05819932173722785,
+        "delay": 4.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "freesound:677833::2"
+        ]
+      },
+      "passing": 0
+    },
+    "C1-w0.25": {
+      "fixed": {
+        "model": "C1-w0.25",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 143,
+        "fa_per_hour": 450.5415162454872,
+        "recall": 1.0,
+        "detected_events": 10,
+        "active_fraction": 0.12340006563833274,
+        "delay": 3.5,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.010559662090813094,
+        "new_misses": []
+      },
+      "matched_recall": {
+        "model": "C1-w0.25",
+        "rule": "2_consecutive",
+        "threshold": 0.9100000262260437,
+        "passes": false,
+        "false_events": 34,
+        "fa_per_hour": 107.12175910731864,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.034131933048900547,
+        "delay": 10.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C1-w0.25",
+        "rule": "2_consecutive",
+        "threshold": 0.8100000023841858,
+        "passes": false,
+        "false_events": 58,
+        "fa_per_hour": 182.73711847719062,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.058636910622470166,
+        "delay": 4.25,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "freesound:677833::2"
+        ]
+      },
+      "passing": 0
+    },
+    "C1-w0.5": {
+      "fixed": {
+        "model": "C1-w0.5",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 140,
+        "fa_per_hour": 441.0895963242532,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.12252488786784811,
+        "delay": 3.0,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.010559662090813094,
+        "new_misses": [
+          "freesound:677833::2"
+        ]
+      },
+      "matched_recall": {
+        "model": "C1-w0.5",
+        "rule": "2_consecutive",
+        "threshold": 0.8799999952316284,
+        "passes": false,
+        "false_events": 42,
+        "fa_per_hour": 132.32687889727595,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.04200853298326221,
+        "delay": 10.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C1-w0.5",
+        "rule": "2_consecutive",
+        "threshold": 0.7400000095367432,
+        "passes": false,
+        "false_events": 72,
+        "fa_per_hour": 226.84607810961592,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.07351493272070886,
+        "delay": 4.25,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "freesound:677833::2"
+        ]
+      },
+      "passing": 0
+    },
+    "C1-w1": {
+      "fixed": {
+        "model": "C1-w1",
+        "rule": "single",
+        "threshold": 0.781000018119812,
+        "passes": false,
+        "false_events": 142,
+        "fa_per_hour": 447.3908762717425,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.1190241767859096,
+        "delay": 3.25,
+        "speech_false_events": 1,
+        "speech_fa_per_hour": 76.02956705385428,
+        "speech_active_fraction": 0.010559662090813094,
+        "new_misses": [
+          "freesound:677833::2"
+        ]
+      },
+      "matched_recall": {
+        "model": "C1-w1",
+        "rule": "2_consecutive",
+        "threshold": 0.8299999833106995,
+        "passes": false,
+        "false_events": 53,
+        "fa_per_hour": 166.9839186084673,
+        "recall": 0.7,
+        "detected_events": 7,
+        "active_fraction": 0.050760310688108504,
+        "delay": 6.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "X4_D3_MavicAir2S-1::0",
+          "freesound:677833::2"
+        ]
+      },
+      "recall_90": {
+        "model": "C1-w1",
+        "rule": "2_consecutive",
+        "threshold": 0.6399999856948853,
+        "passes": false,
+        "false_events": 83,
+        "fa_per_hour": 261.50311782080723,
+        "recall": 0.9,
+        "detected_events": 9,
+        "active_fraction": 0.09014331035991682,
+        "delay": 3.5,
+        "speech_false_events": 0,
+        "speech_fa_per_hour": 0.0,
+        "speech_active_fraction": 0.0,
+        "new_misses": [
+          "freesound:677833::2"
+        ]
+      },
+      "passing": 0
+    }
+  },
+  "score_distributions": {
+    "baseline": {
+      "all_negative": {
+        "q05": 0.0006072624673834071,
+        "median": 0.40358953177928925,
+        "p95": 0.7170029580593109,
+        "max": 0.9448420405387878,
+        "windows_at_least_0_5": 739,
+        "fraction_at_least_0_5": 0.3396139705882353
+      },
+      "speech_negative": {
+        "q05": 0.0056636519264429835,
+        "median": 0.3074914515018463,
+        "p95": 0.5539248704910278,
+        "max": 0.6116478443145752,
+        "windows_at_least_0_5": 11,
+        "fraction_at_least_0_5": 0.12359550561797752
+      },
+      "all_positive": {
+        "q05": 0.11529932767152787,
+        "median": 0.6467141509056091,
+        "p95": 0.9592028379440307,
+        "max": 0.9949763417243958,
+        "windows_at_least_0_5": 438,
+        "fraction_at_least_0_5": 0.7239669421487603
+      }
+    },
+    "C0.01-w0": {
+      "all_negative": {
+        "q05": 0.01766962092369795,
+        "median": 0.2963224947452545,
+        "p95": 0.8215780258178711,
+        "max": 0.9668882489204407,
+        "windows_at_least_0_5": 654,
+        "fraction_at_least_0_5": 0.3005514705882353
+      },
+      "speech_negative": {
+        "q05": 0.0005784743349067867,
+        "median": 0.03121686354279518,
+        "p95": 0.455917739868164,
+        "max": 0.7083236575126648,
+        "windows_at_least_0_5": 4,
+        "fraction_at_least_0_5": 0.0449438202247191
+      },
+      "all_positive": {
+        "q05": 0.07193999737501144,
+        "median": 0.43144428730010986,
+        "p95": 0.9079343557357787,
+        "max": 0.9873287677764893,
+        "windows_at_least_0_5": 271,
+        "fraction_at_least_0_5": 0.4479338842975207
+      }
+    },
+    "C0.01-w0.05": {
+      "all_negative": {
+        "q05": 0.014663374051451683,
+        "median": 0.2531544268131256,
+        "p95": 0.8037730306386948,
+        "max": 0.9680400490760803,
+        "windows_at_least_0_5": 592,
+        "fraction_at_least_0_5": 0.27205882352941174
+      },
+      "speech_negative": {
+        "q05": 0.000520804338157177,
+        "median": 0.027012748643755913,
+        "p95": 0.4636655807495115,
+        "max": 0.6963033676147461,
+        "windows_at_least_0_5": 3,
+        "fraction_at_least_0_5": 0.033707865168539325
+      },
+      "all_positive": {
+        "q05": 0.0615792952477932,
+        "median": 0.36720195412635803,
+        "p95": 0.9022580385208129,
+        "max": 0.9850401282310486,
+        "windows_at_least_0_5": 211,
+        "fraction_at_least_0_5": 0.3487603305785124
+      }
+    },
+    "C0.01-w0.1": {
+      "all_negative": {
+        "q05": 0.013578439364209771,
+        "median": 0.2308661788702011,
+        "p95": 0.8007046580314636,
+        "max": 0.969072699546814,
+        "windows_at_least_0_5": 571,
+        "fraction_at_least_0_5": 0.2624080882352941
+      },
+      "speech_negative": {
+        "q05": 0.0005145320435985922,
+        "median": 0.02491742931306362,
+        "p95": 0.4698753178119656,
+        "max": 0.6913689374923706,
+        "windows_at_least_0_5": 3,
+        "fraction_at_least_0_5": 0.033707865168539325
+      },
+      "all_positive": {
+        "q05": 0.056444676220417024,
+        "median": 0.32926636934280396,
+        "p95": 0.896083652973175,
+        "max": 0.9835329651832581,
+        "windows_at_least_0_5": 182,
+        "fraction_at_least_0_5": 0.30082644628099175
+      }
+    },
+    "C0.01-w0.25": {
+      "all_negative": {
+        "q05": 0.010626220842823386,
+        "median": 0.19508811831474304,
+        "p95": 0.7913917005062103,
+        "max": 0.9717406034469604,
+        "windows_at_least_0_5": 554,
+        "fraction_at_least_0_5": 0.2545955882352941
+      },
+      "speech_negative": {
+        "q05": 0.00045776433544233444,
+        "median": 0.0193424541503191,
+        "p95": 0.46672911643981907,
+        "max": 0.6819263100624084,
+        "windows_at_least_0_5": 2,
+        "fraction_at_least_0_5": 0.02247191011235955
+      },
+      "all_positive": {
+        "q05": 0.043231731653213507,
+        "median": 0.2575779855251312,
+        "p95": 0.8839041829109191,
+        "max": 0.9807135462760925,
+        "windows_at_least_0_5": 155,
+        "fraction_at_least_0_5": 0.256198347107438
+      }
+    },
+    "C0.01-w0.5": {
+      "all_negative": {
+        "q05": 0.00803059944882989,
+        "median": 0.1663571372628212,
+        "p95": 0.7788167148828506,
+        "max": 0.9745441675186157,
+        "windows_at_least_0_5": 530,
+        "fraction_at_least_0_5": 0.24356617647058823
+      },
+      "speech_negative": {
+        "q05": 0.00036936785909347236,
+        "median": 0.01647762767970562,
+        "p95": 0.45334672331809994,
+        "max": 0.6655232906341553,
+        "windows_at_least_0_5": 2,
+        "fraction_at_least_0_5": 0.02247191011235955
+      },
+      "all_positive": {
+        "q05": 0.031695878505706786,
+        "median": 0.20848046243190765,
+        "p95": 0.8772282004356384,
+        "max": 0.9779537320137024,
+        "windows_at_least_0_5": 136,
+        "fraction_at_least_0_5": 0.22479338842975208
+      }
+    },
+    "C0.01-w1": {
+      "all_negative": {
+        "q05": 0.005532349809072912,
+        "median": 0.13730310648679733,
+        "p95": 0.7598759829998016,
+        "max": 0.9775823354721069,
+        "windows_at_least_0_5": 493,
+        "fraction_at_least_0_5": 0.2265625
+      },
+      "speech_negative": {
+        "q05": 0.0002654131327290088,
+        "median": 0.012687970884144306,
+        "p95": 0.4550753951072692,
+        "max": 0.6355635523796082,
+        "windows_at_least_0_5": 2,
+        "fraction_at_least_0_5": 0.02247191011235955
+      },
+      "all_positive": {
+        "q05": 0.02094280645251274,
+        "median": 0.15781211853027344,
+        "p95": 0.8722207784652709,
+        "max": 0.9749133586883545,
+        "windows_at_least_0_5": 125,
+        "fraction_at_least_0_5": 0.2066115702479339
+      }
+    },
+    "C1-w0": {
+      "all_negative": {
+        "q05": 4.353983877081191e-05,
+        "median": 0.12937269359827042,
+        "p95": 0.9710951894521713,
+        "max": 0.9999823570251465,
+        "windows_at_least_0_5": 646,
+        "fraction_at_least_0_5": 0.296875
+      },
+      "speech_negative": {
+        "q05": 1.1226257043972513e-07,
+        "median": 0.0004335808043833822,
+        "p95": 0.3319054543972014,
+        "max": 0.7658484578132629,
+        "windows_at_least_0_5": 1,
+        "fraction_at_least_0_5": 0.011235955056179775
+      },
+      "all_positive": {
+        "q05": 0.0030205793678760536,
+        "median": 0.7077528834342957,
+        "p95": 0.9979732155799865,
+        "max": 0.9999440312385559,
+        "windows_at_least_0_5": 368,
+        "fraction_at_least_0_5": 0.6082644628099173
+      }
+    },
+    "C1-w0.05": {
+      "all_negative": {
+        "q05": 3.020987696800148e-05,
+        "median": 0.09077868983149529,
+        "p95": 0.962259441614151,
+        "max": 0.9998302459716797,
+        "windows_at_least_0_5": 571,
+        "fraction_at_least_0_5": 0.2624080882352941
+      },
+      "speech_negative": {
+        "q05": 1.16729171395491e-07,
+        "median": 0.0005043965065851808,
+        "p95": 0.3370081007480621,
+        "max": 0.8195223212242126,
+        "windows_at_least_0_5": 1,
+        "fraction_at_least_0_5": 0.011235955056179775
+      },
+      "all_positive": {
+        "q05": 0.0016485317843034865,
+        "median": 0.5077654719352722,
+        "p95": 0.9956115126609802,
+        "max": 0.9999731183052063,
+        "windows_at_least_0_5": 306,
+        "fraction_at_least_0_5": 0.5057851239669422
+      }
+    },
+    "C1-w0.1": {
+      "all_negative": {
+        "q05": 2.6961231014865916e-05,
+        "median": 0.08349309116601944,
+        "p95": 0.9600593000650406,
+        "max": 0.9997990727424622,
+        "windows_at_least_0_5": 547,
+        "fraction_at_least_0_5": 0.25137867647058826
+      },
+      "speech_negative": {
+        "q05": 1.0002678578757697e-07,
+        "median": 0.0004379059246275574,
+        "p95": 0.3311004519462585,
+        "max": 0.8243751525878906,
+        "windows_at_least_0_5": 2,
+        "fraction_at_least_0_5": 0.02247191011235955
+      },
+      "all_positive": {
+        "q05": 0.001257669203914702,
+        "median": 0.44138526916503906,
+        "p95": 0.9944838881492615,
+        "max": 0.9999690651893616,
+        "windows_at_least_0_5": 282,
+        "fraction_at_least_0_5": 0.46611570247933887
+      }
+    },
+    "C1-w0.25": {
+      "all_negative": {
+        "q05": 2.2453002657130128e-05,
+        "median": 0.06916167959570885,
+        "p95": 0.9569030702114105,
+        "max": 0.9997776746749878,
+        "windows_at_least_0_5": 520,
+        "fraction_at_least_0_5": 0.23897058823529413
+      },
+      "speech_negative": {
+        "q05": 8.086499008186365e-08,
+        "median": 0.0003519140009302646,
+        "p95": 0.34881343841552725,
+        "max": 0.8513985276222229,
+        "windows_at_least_0_5": 2,
+        "fraction_at_least_0_5": 0.02247191011235955
+      },
+      "all_positive": {
+        "q05": 0.0007865947321988644,
+        "median": 0.3599458336830139,
+        "p95": 0.9925637483596802,
+        "max": 0.9999674558639526,
+        "windows_at_least_0_5": 261,
+        "fraction_at_least_0_5": 0.43140495867768597
+      }
+    },
+    "C1-w0.5": {
+      "all_negative": {
+        "q05": 1.6904639323911397e-05,
+        "median": 0.05990741588175297,
+        "p95": 0.9552478790283203,
+        "max": 0.9997604489326477,
+        "windows_at_least_0_5": 501,
+        "fraction_at_least_0_5": 0.23023897058823528
+      },
+      "speech_negative": {
+        "q05": 6.879019025518573e-08,
+        "median": 0.00022868311498314142,
+        "p95": 0.3698747098445892,
+        "max": 0.8726732730865479,
+        "windows_at_least_0_5": 2,
+        "fraction_at_least_0_5": 0.02247191011235955
+      },
+      "all_positive": {
+        "q05": 0.0004911937285214663,
+        "median": 0.2908889055252075,
+        "p95": 0.9917465209960937,
+        "max": 0.9999727010726929,
+        "windows_at_least_0_5": 242,
+        "fraction_at_least_0_5": 0.4
+      }
+    },
+    "C1-w1": {
+      "all_negative": {
+        "q05": 1.1385078096282086e-05,
+        "median": 0.05049552209675312,
+        "p95": 0.9591104984283447,
+        "max": 0.9997512102127075,
+        "windows_at_least_0_5": 480,
+        "fraction_at_least_0_5": 0.22058823529411764
+      },
+      "speech_negative": {
+        "q05": 5.279884263131862e-08,
+        "median": 0.00014349310367833823,
+        "p95": 0.3903285980224609,
+        "max": 0.8914945721626282,
+        "windows_at_least_0_5": 3,
+        "fraction_at_least_0_5": 0.033707865168539325
+      },
+      "all_positive": {
+        "q05": 0.00029551472980529083,
+        "median": 0.2185116857290268,
+        "p95": 0.9920420169830322,
+        "max": 0.9999781250953674,
+        "windows_at_least_0_5": 221,
+        "fraction_at_least_0_5": 0.3652892561983471
+      }
+    }
+  },
+  "fits": {
+    "C0.01-w0": {
+      "c": 0.01,
+      "factor": 0.0,
+      "optimizer": {
+        "iterations": 213,
+        "loss": 1837.3718524182837,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.0,
+      "exact_grid_checks": 4,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C0.01-w0.05": {
+      "c": 0.01,
+      "factor": 0.05,
+      "optimizer": {
+        "iterations": 194,
+        "loss": 1936.8963776351836,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.07550077041602465,
+      "exact_grid_checks": 8,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C0.01-w0.1": {
+      "c": 0.01,
+      "factor": 0.1,
+      "optimizer": {
+        "iterations": 182,
+        "loss": 2001.8597979658002,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.14040114613180515,
+      "exact_grid_checks": 5,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C0.01-w0.25": {
+      "c": 0.01,
+      "factor": 0.25,
+      "optimizer": {
+        "iterations": 187,
+        "loss": 2135.156830695846,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.2899408284023668,
+      "exact_grid_checks": 3,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C0.01-w0.5": {
+      "c": 0.01,
+      "factor": 0.5,
+      "optimizer": {
+        "iterations": 185,
+        "loss": 2280.544850955248,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.4495412844036697,
+      "exact_grid_checks": 7,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C0.01-w1": {
+      "c": 0.01,
+      "factor": 1.0,
+      "optimizer": {
+        "iterations": 191,
+        "loss": 2469.652105914251,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.6202531645569619,
+      "exact_grid_checks": 2,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C1-w0": {
+      "c": 1.0,
+      "factor": 0.0,
+      "optimizer": {
+        "iterations": 1327,
+        "loss": 725.9863784796785,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.0,
+      "exact_grid_checks": 5,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C1-w0.05": {
+      "c": 1.0,
+      "factor": 0.05,
+      "optimizer": {
+        "iterations": 1030,
+        "loss": 794.8169962925895,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.07550077041602465,
+      "exact_grid_checks": 4,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C1-w0.1": {
+      "c": 1.0,
+      "factor": 0.1,
+      "optimizer": {
+        "iterations": 756,
+        "loss": 825.994766226367,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.14040114613180515,
+      "exact_grid_checks": 2,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      },
+      "full_validation_runtime": {
+        "windows": 2781,
+        "multi_patch_windows": 177,
+        "first_521_max_abs_error": 0.0,
+        "drone_max_abs_error": 4.231929779052734e-06,
+        "multi_patch_max_abs_error": 1.7881393432617188e-07
+      }
+    },
+    "C1-w0.25": {
+      "c": 1.0,
+      "factor": 0.25,
+      "optimizer": {
+        "iterations": 898,
+        "loss": 878.3710906562824,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.2899408284023668,
+      "exact_grid_checks": 5,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      },
+      "full_validation_runtime": {
+        "windows": 2781,
+        "multi_patch_windows": 177,
+        "first_521_max_abs_error": 0.0,
+        "drone_max_abs_error": 4.380941390991211e-06,
+        "multi_patch_max_abs_error": 2.384185791015625e-07
+      }
+    },
+    "C1-w0.5": {
+      "c": 1.0,
+      "factor": 0.5,
+      "optimizer": {
+        "iterations": 809,
+        "loss": 927.9771947456234,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.4495412844036697,
+      "exact_grid_checks": 3,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    },
+    "C1-w1": {
+      "c": 1.0,
+      "factor": 1.0,
+      "optimizer": {
+        "iterations": 989,
+        "loss": 986.4802308189703,
+        "convergence": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+      },
+      "new_weight_fraction": 0.6202531645569619,
+      "exact_grid_checks": 4,
+      "verification": {
+        "backbone_constants_bitwise_equal": true,
+        "initial_521_columns_bitwise_equal": true,
+        "compared_constant_tensors": 56,
+        "trainable_parameters": 1025
+      }
+    }
+  },
+  "input_sha256": {
+    "research/drone_speech_fp32_pilot_20261217/data-01/development-manifest.json": "ef1300f177c71770c4661e2ff9a379cb490fecbb299da396573a979e13d61d81",
+    "research/drone_hard_negative_fp32_20261217/training-delta.json": "0bc76db27fd45470b0dbaa8538e0bc5bfb8098439ccd4fcadb52adb4e275b0aa",
+    "research/drone_hard_negative_fp32_20261217/summary.json": "1a0f62a4239d7c5ad070be2690d9c8d0c768b5e3ee5d85575a71cfbb8f08ec80",
+    "output/drone-hard-negative-fp32-20261217/run-01/window-scores.csv": "c21898210d51b51bf7b8d2a9e42ad31c87ffe6ca280b5f2fc60f4a2b9f8b4d44",
+    "research/yamnet_extended/models/yamnet_extended_fp32.tflite": "e6e7af8e1899229f2f8b582c7b9360e10874cf591c9411045fb7ffc61d2f0cff",
+    "research/yamnet_extended/models/yamnet_extended_class_map.csv": "0ab739025688d9f1dea8a78c7168dcfb6533a43a63e158be721eb30e14c3d287",
+    "models/registry.json": "5fdc6b406215e800c88aa2b2813cb1438df172dedda22e4f1c23fc9035ce3da4",
+    "research/drone_speech_fp32_pilot_20261217/protocol.json": "48ec70c1fb420c4a2f457010669f320e514b782b9607b88c320afbcf725a754e",
+    "research/drone_speech_fp32_pilot_20261217/train.py": "6451c1d3be322c05ebe40f6de4e21e16572406a59aab2898dd2d800987b9f803",
+    "research/drone_speech_fp32_pilot_20261217/fit_head.py": "159c8a7efabfdf60048d772f4348f4cb3b65ae9c57dcc7d13f2fa1062e8eb5f2",
+    "research/drone_speech_fp32_pilot_20261217/evaluate.py": "e837a60bb61c9b7d1ee2f14af57e049a71a47604627a3dd9f1f5f70ae9e8ce95",
+    "research/drone_negative_weight_fp32_20261217/run.py": "df21e41021d68c33c1c0052cdf2bbbcabb1308093c9c0e5e6b3c62efa8ae9f3d"
+  },
+  "versions": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "tensorflow": "2.15.1",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "soundfile": "0.13.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "excluded_artifacts": [
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C0.01-w0.05.tflite",
+      "bytes": 14938916,
+      "sha256": "6a290bec36926ea6c57bfe9458b0f6e3a0837f35e7fa2e4fa7f64be502fd8d1a",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C0.01-w0.1.tflite",
+      "bytes": 14938916,
+      "sha256": "88fb5a695cb79457f821fb22c12f9b88c174a9b5f336c3f94a6e2d79f19482e9",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C0.01-w0.25.tflite",
+      "bytes": 14938916,
+      "sha256": "7a34dfeeb84b05707346ab074fa104ae42d202f59383aa24ed9b4faf595c394a",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C0.01-w0.5.tflite",
+      "bytes": 14938916,
+      "sha256": "6107473410bc0362086c9e7dffcd1e8d093187a27a6f72b6abc23f504a9e36ff",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C0.01-w0.tflite",
+      "bytes": 14938916,
+      "sha256": "a88e7cd802e44265d9dbec026eb4b6f2947aea7ec190390efe910eddbd88cab5",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C0.01-w1.tflite",
+      "bytes": 14938916,
+      "sha256": "a1db8c3e83838936802f828e93b365f53901c0639671da6af35bc8725076254d",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C1-w0.05.tflite",
+      "bytes": 14938916,
+      "sha256": "7c5282932fdca92d22d2446bede86dd7420f2c640e527ec15540b3418cd4ef10",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C1-w0.1.tflite",
+      "bytes": 14938916,
+      "sha256": "1022b0b05e892ca811c07368618f8d0f6beeaae54709153e95743510888de595",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C1-w0.25.tflite",
+      "bytes": 14938916,
+      "sha256": "8727bfe5acb9e4234f6d23d4ba875bb5f3830dd42ae4f90017f1570404dd3dc0",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C1-w0.5.tflite",
+      "bytes": 14938916,
+      "sha256": "79502e271b9a1ecf1432487bb5fc0f531b8bf15f021426cf921d674dc0c5e500",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C1-w0.tflite",
+      "bytes": 14938916,
+      "sha256": "de543cff9e8e5f3a30ef1d149190e1ce254b7925ec6d42325adf289f44448ba0",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/C1-w1.tflite",
+      "bytes": 14938916,
+      "sha256": "0b613b043bb9b35715c07565bb04bd791add4997aed816f34cf9b18df466aa09",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/threshold-sweep.json",
+      "bytes": 1242992,
+      "sha256": "3ab41652bd28a52153d28047aa8eef7e0cc58248649acea65fcfc58d583b213d",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    },
+    {
+      "path": "output/drone-negative-weight-fp32-20261217/run-02/validation-scores.csv",
+      "bytes": 718121,
+      "sha256": "35265875c77127094230f29dd8d3a7d7911715291490a6665f2156eb3341d4c9",
+      "purpose": "Weighted FP32 evaluation",
+      "recovery": "Rerun the weighted FP32 experiment with the locked inputs",
+      "backup_status": "independent backup not confirmed"
+    }
+  ]
+}
